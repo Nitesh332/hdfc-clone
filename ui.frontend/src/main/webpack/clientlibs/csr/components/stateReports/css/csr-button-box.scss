@@ -1,0 +1,214 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+// btn-box
+.btn-box {
+	position: relative;
+	display: flex;
+
+	.all-btn {
+		margin-left: 0.5rem;
+
+		@include respond-to(medium) {
+			margin-left: 0.3rem;
+		}
+	}
+
+	.view-report {
+		background: $colorPrimary;
+		padding: 0.375rem 0.625rem;
+		border-radius: 0.25rem;
+		display: flex;
+		align-items: center;
+
+		&:first-child {
+			margin: 0;
+		}
+
+		p {
+			font-size: 0.875rem;
+			color: $white;
+			font-family: $font-opensemibold;
+			width: calc(100% - 1.0625rem);
+
+			@include respond-to(medium) {
+				font-size: 0.75rem;
+				width: calc(100% - 0.625rem);
+			}
+		}
+
+		.report-icon {
+			width: 0.8125rem;
+			height: 0.8125rem;
+			margin-left: 0.3125rem;
+			display: inline-block;
+			color: $white;
+			font-size: 0.875rem;
+
+			@include respond-to(medium) {
+				width: 0.625rem;
+				height: 0.625rem;
+				line-height: 0.7rem;
+			}
+		}
+	}
+
+	.download-btn {
+		background: $primary50;
+		border-radius: 0.25rem;
+		padding: 0.4375rem;
+		width: 2.0625rem;
+		height: 2.0625rem;
+		text-align: center;
+		color: $colorPrimary;
+		border: 1px solid $primary50;
+		transition: ease-in-out .3s all;
+		font-size: 1rem;
+
+		&:hover {
+			background: $white;
+			border: 1px solid $primary50;
+		}
+
+		@include respond-to(medium) {
+			width: 1.875rem;
+			height: 1.875rem;
+			font-size: 0.875rem;
+		}
+	}
+
+	.share-box {
+		background: $primary50;
+		border-radius: 0.25rem;
+		padding: 0.4375rem;
+		width: 2.0625rem;
+		height: 2.0625rem;
+		text-align: center;
+		color: $colorPrimary;
+		border: 1px solid $primary50;
+		transition: ease-in-out .3s all;
+		display: flex;
+		align-items: center;
+
+		&:hover {
+			background: $white;
+			border: 1px solid $primary50;
+		}
+
+		@include respond-to(medium) {
+			width: 1.875rem;
+			height: 1.875rem;
+			font-size: 0.875rem;
+		}
+
+		span {
+			@include respond-to(medium) {
+				display: block;
+			}
+		}
+	}
+
+	.sharedropdown {
+		position: absolute;
+		top: 130%;
+		right: -13px;
+		background-color: $white;
+		border-radius: 0.375rem;
+		box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+		padding: 10px;
+		z-index: 2;
+		opacity: 0;
+		visibility: hidden;
+		transition: all 0.2s ease-in-out;
+
+		.list-share {
+			display: flex;
+			list-style-type: none;
+			margin: 0;
+			padding: 0;
+
+			li {
+				margin-right: 10px;
+				display: inline-block;
+
+				&:last-child {
+					margin-right: 0;
+				}
+
+				a {
+					border: 1px solid rgba(0, 0, 0, 0.1);
+					border-radius: 0.375rem;
+					width: 32px;
+					height: 32px;
+					color: inherit;
+					padding: 6px;
+					display: flex;
+					-webkit-box-align: center;
+					-moz-box-align: center;
+					-ms-flex-align: center;
+					align-items: center;
+					-webkit-box-pack: center;
+					justify-content: center;
+					transition: all 0.2s ease-in-out;
+
+					&:hover {
+						color: $colorPrimary;
+						border-color: $colorPrimary;
+					}
+				}
+
+				@include respond-to(medium) {
+					margin-top: 5px;
+				}
+			}
+		}
+
+		&::after {
+			content: "";
+			position: absolute;
+			top: -10px;
+			left: auto;
+			right: 16px;
+			margin: auto;
+			width: 0;
+			border-bottom: 12px solid $white;
+			border-right: 12px solid transparent;
+			border-left: 12px solid transparent;
+			filter: drop-shadow(4px -2px 2px rgba(0, 0, 0, 0.1));
+		}
+	}
+
+	.sharedropdown.show {
+		opacity: 1;
+		visibility: visible;
+	}
+
+	.social-share-wrapper {
+		position: relative;
+		font-size: 1rem;
+	}
+}
+
+
+body.darkscreen {
+	.social-share-wrapper .sharedropdown {
+		background-color: $black700;
+
+		&:after {
+			border-bottom: 12px solid $black700;
+		}
+
+		.list-share {
+			li {
+				a {
+					color: $white;
+					border: 0.661px solid rgba(255, 255, 255, 0.1);
+
+					&:hover {
+						color: $lightblueD;
+						border-color: $lightblueD;
+					}
+				}
+			}
+		}
+	}
+}

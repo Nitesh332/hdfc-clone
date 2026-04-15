@@ -1,0 +1,17 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<div id="share-dropdown">
+  <ul class="list-share">
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'shareList'}">
+            <sly data-sly-list.iconData="${caData.children}">
+              <li>
+                <a href="" class="${iconData.socialClass}">
+                      <span class="icon ${iconData.iconClass}"></span>
+                </a>
+              </li>
+            </sly>
+        </sly>
+    </sly>
+  </ul>
+</div>
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    jcr:primaryType="cq:ClientLibraryFolder"
+    categories="[hdfcbankpws.productCategory]"
+    embed="[hdfcbankpws.heroBanner,hdfcbankpws.categoryCards,hdfcbankpws.detailedAccordion,hdfcbankpws.theBestThing,hdfcbankpws.faqAccordion,hdfcbankpws.testimonial,hdfcbankpws.growingWithTrust,hdfcbankpws.calulatorTabs,hdfcbankpws.needHelp,hdfcbankpws.imageWithInfo,hdfcbankpws.benifitsCard,hdfcbankpws.keyFeatures,hdfcbankpws.videoModal,hdfcbankpws.docsNeeded,hdfcbankpws.getInstantLoan,hdfcbankpws.storybox,hdfcbankpws.benefitOffer,hdfcbankpws.productOffer,hdfcbankpws.adsBlock,hdfcbankpws.housingLoanProducts,hdfcbankpws.HousingLoanInterestRates,hdfcbankpws.formVisionReality,hdfcbankpws.videoFaq,hdfcbankpws.housingLoanCities,hdfcbankpws.bannerContent,hdfcbankpws.homeLoanBudget]"
+    dependencies="[]"
+    cssProcessor="[default:none,min:none]"
+    jsProcessor="[default:none,min:none]"
+    allowProxy="{Boolean}true"/>

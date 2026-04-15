@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Properties"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.teaser.v2.editor,core.wcm.components.image.v3.editor,hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/custom/banking-fast-easy">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        granite:class="cq-RichText-FixedColumn-column"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <rootpath
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Data Reference"
+                                                name="./cqTagPath"
+                                                rootPath="/content/cq:tags/hdfc-bank-pws/blogs"/>
+                                            <text
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="SubCategory Title To be Displayed on screen"
+                                                fieldLabel="SubCategory Title"
+                                                name="./subCategoryTitle"/>
+                                            <subCategoryList
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldDescription="Enter the List you want to Add for sub category"
+                                                fieldLabel="Add Sub Category Listing">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./listSubCategory">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <text
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldDescription="SubCategory Listing To be Displayed on screen"
+                                                            fieldLabel="SubCategory List Text"
+                                                            name="./subCategoryListingText"/>
+                                                        <textId
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldDescription="SubCategory Listing To be Displayed on screen"
+                                                            fieldLabel="SubCategory List Value ID"
+                                                            name="./subCategoryListingId"/>
+                                                        <textIdCompo
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldDescription="SubCategory Listing To be Displayed on screen"
+                                                            fieldLabel="Value to match with component ID"
+                                                            name="./valueCompoId"/>
+                                                    </items>
+                                                </field>
+                                            </subCategoryList>
+                                            <list
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldDescription="Enter the List you want to Add"
+                                                fieldLabel="List Item">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./listField">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <iconname
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                            fieldDescription="Select the Proper Category Title"
+                                                            fieldLabel="Title"
+                                                            name="./listTitle">
+                                                            <datasource
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="hdfcbankpws/components/hdfc/datasources/categoryslider"/>
+                                                        </iconname>
+                                                        <pageLink
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Page Link"
+                                                            name="./pageLink"
+                                                            rootPath="/content/hdfcbankpws/in/en"
+                                                            useFixedInlineToolbar="{Boolean}true"/>
+                                                    </items>
+                                                </field>
+                                            </list>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <swiperCard
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Card Swiper"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        granite:class="cq-RichText-FixedColumn-column"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <tabs
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                                                maximized="{Boolean}true">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <Settings
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/Settings"/>
+                                                    <navigation
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/navigation"/>
+                                                    <effects
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/effects"/>
+                                                    <responsive
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/responsive"/>
+                                                </items>
+                                            </tabs>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </swiperCard>
+                </items>
+                <aos
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Animation On Scroll"
+                    sling:resourceType="granite/ui/components/coral/foundation/include"
+                    margin="{Boolean}true"
+                    path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/aos"/>
+                <childAos
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/include"
+                    path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/childaos"/>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

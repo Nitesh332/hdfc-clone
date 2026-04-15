@@ -1,0 +1,90 @@
+@import "../../../../global/css/_variables";
+
+body.darkscreen {
+    .banking-product {
+        background: #0d0d0d;
+
+        .section-title,
+        .subtitle p,
+        .product-tab-item,
+        .tabpara-content {
+            color: $white;
+        }
+
+        .product-tab-item {
+            .cmp-tabs__tablist {
+                .cmp-tabs__tab {
+                    color: $white;
+
+                    &.cmp-tabs__tab--active {
+                        font-size: 1rem;
+                        color: #a3baf9;
+
+                        &::after {
+                            background-color: #a3baf9;
+                        }
+                    }
+
+                    &.active,
+                    &:hover {
+                        color: $white;
+
+                        &::after {
+                            background-color: #a3baf9;
+                        }
+                    }
+                }
+            }
+        }
+
+        .banking-prod-wrap {
+
+            .swiper-button-next-el,
+            .swiper-button-prev-el {
+                background: $lightblueD;
+
+                &::after {
+                    color: $black;
+                }
+            }
+
+            .cmp-teaser {
+
+                .cmp-teaser__action-container {
+                    .cmp-teaser__action-link {
+
+                        &.btn-primary {
+                            color: $colorgray;
+                            border: 1px solid $lightblueD;
+                        }
+
+                        &.outline-btn {
+                            color: $colorgray;
+                            border-color: $colorgray;
+
+                            &:hover {
+                                border: 1px solid $lightblueD;
+                                background: $lightblueD;
+                                color: $colorgray;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .product-tab-item::after {
+            background: $white;
+        }
+    }
+
+    .bank-prod-slider .swiper-button-prev-el,
+    .bank-prod-slider .swiper-button-next-el {
+        background: $lightblueD;
+    }
+
+    .bank-prod-slider .swiper-button-next-el:after,
+    .bank-prod-slider .swiper-button-prev-el:after {
+        color: $colorgray;
+    }
+}

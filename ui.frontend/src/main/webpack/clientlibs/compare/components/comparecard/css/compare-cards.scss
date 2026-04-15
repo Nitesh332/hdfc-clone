@@ -1,0 +1,605 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.compare {
+  .container {
+    @include respond-to(small) {
+      // padding: 0 1rem;
+    }
+  }
+
+  .breadcrumb-ul_list .breadcrumb_listing {
+    @include respond-to(small) {
+      padding: 0.75rem 0 0.875rem;
+    }
+  }
+}
+
+.comparemaincard {
+  >.compare-card {
+    @include respond-to(medium) {
+
+      margin: 0;
+      padding: 0;
+    }
+  }
+}
+
+.customPrint .compare-card {
+  position: sticky;
+}
+
+.customPrint {
+  &.active {
+    .compare-card-block .cc-img-wrap img {
+          max-width: 125px;
+          width: 100%;
+    }
+  }
+}
+
+.compare-card {
+  box-shadow: 0rem 0.75rem 1rem 0rem rgba(0, 0, 0, 0.04);
+  background-color: $white;
+  padding: 0.75rem 0;
+  position: unset;
+  // position: -webkit-sticky;
+  top: 6.875rem;
+  z-index: 1;
+  padding-bottom: 2.5rem;
+
+  @include respond-to(large) {
+    top: 3.9375rem;
+    margin-bottom: 2rem;
+    padding: 1.25rem 0 1rem;
+    max-width: unset;
+    zoom: unset;
+    margin: auto;
+  }
+
+  .container {
+    @include respond-to(small) {
+      padding: 0 1rem;
+    }
+  }
+
+  .downPrint-wraper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 0.75rem;
+
+    @include respond-to(large) {
+      margin-bottom: 0;
+    }
+
+    .printBtn {
+      border: 1px solid #00000033;
+      font-size: 1.375rem;
+      padding: 0.4375rem;
+      border-radius: 0.375rem;
+      color: $colorPrimary;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      @include respond-to(large) {
+        background: #004C8F;
+        border-color: #004C8F;
+        color: #FFF;
+        font-size: 18px;
+      }
+
+      &:hover {
+        background-color: $colorPrimary;
+        color: $white;
+        border-color: $colorPrimary;
+      }
+    }
+  }
+
+  .downloadBtn {
+    display: flex;
+    align-items: center;
+    margin-right: 1rem;
+    color: $colorPrimary;
+    transition: all 0.3s ease;
+    border-radius: 0.5rem;
+
+    @include respond-to(medium) {
+      width: 34px;
+      height: 34px;
+      margin-right: 0;
+
+    }
+
+    &:hover {
+      color: $white;
+      background-color: #00437D;
+    }
+
+    .icon-pdf {
+      font-family: $font-openregular !important;
+      font-size: 0.875rem;
+      line-height: normal;
+      border: 1px solid #00000033;
+      border-right: none;
+      padding: 0.5625rem 0.9375rem 0.5625rem 0.8125rem;
+      border-radius: 0.5rem 0 0 0.5rem;
+      display: flex;
+      align-items: center;
+
+      &::before {
+        font-size: 1.0625rem;
+        margin-right: 0.4375rem;
+        font-family: "icomoon";
+      }
+    }
+
+    .icon-download {
+      font-size: 0.9375rem;
+      border: 1px solid $colorPrimary;
+      background: $colorPrimary;
+      color: #fff;
+      padding: 0.625rem 0.5625rem;
+      border-radius: 0 8px 8px 0;
+      align-self: stretch;
+
+      @include respond-to(medium) {
+        border-radius: 8px;
+        font-size: 0.875rem;
+      }
+
+      &:before {
+        content: "\e98f";
+      }
+    }
+  }
+}
+
+.cc-wrap {
+  display: flex;
+
+  @include respond-to(large) {
+    flex-wrap: wrap;
+  }
+
+  .cc-block {
+    margin: 0 0.625rem;
+    flex: 1;
+
+    @include respond-to(medium) {
+      margin: 0;
+      margin-right: 0.375rem;
+      margin-left: 0.375rem;
+      min-width: calc(33.33% - 0.75rem);
+    }
+
+    @include respond-to(xssmall) {
+      margin-right: 0.25rem;
+      margin-left: 0.25rem;
+      min-width: calc(33.33% - 0.5rem);
+    }
+
+    .section-title,
+    .compare-heading {
+      font-size: 2.375rem;
+      margin-bottom: 1.3125rem;
+
+      @include respond-to(large) {
+        margin-bottom: 0;
+      }
+
+      @include respond-to(medium) {
+        font-size: 1.5rem;
+      }
+    }
+
+    .btn-primary-outline {
+      font-size: 1rem;
+      padding: 0.8125rem 0.9375rem 0.625rem;
+      border: 0.0625rem solid $colorPrimary;
+      color: $colorPrimary;
+      @include rounded(0.5rem);
+      display: inline-block;
+      cursor: pointer;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  .mob-cc-block {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    margin: 0 1.25rem 0 0;
+
+    @include respond-to(large) {
+      flex-basis: 100%;
+      // display: flex;
+      align-items: center;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      margin-bottom: 1.6875rem;
+      margin-right: 0.625rem;
+    }
+
+    @include respond-to(medium) {
+      margin-bottom: 1.6875rem;
+      margin-right: 0;
+      justify-content: flex-end;
+    }
+
+    .compare-heading {
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+      }
+    }
+
+    .section-title {
+      @include respond-to(medium) {
+        margin-left: 1rem;
+      }
+    }
+
+    .title {
+      @include respond-to(medium) {
+        margin-left: 0.875rem;
+      }
+    }
+
+    .section-title,
+    .compare-heading {
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+      }
+    }
+
+    .icon-arrow-left-big {
+      @include respond-to(medium) {
+        font-size: 12px;
+      }
+    }
+
+    .btn-primary-outline {
+      @include respond-to(medium) {
+        font-size: 12px;
+        padding: 8px 10px 6px;
+        border-radius: 4px;
+      }
+    }
+
+    .mobile-download-icon .icon-download {
+      @include respond-to(medium) {
+        color: #004C8F;
+        font-size: 18px;
+      }
+    }
+
+    .right-icon-section {
+      @include respond-to(medium) {
+        margin-left: auto;
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: baseline;
+      }
+    }
+
+    .printBtn {
+      @include respond-to(medium) {
+        margin-left: 10px;
+      }
+    }
+  }
+}
+
+.compare-card-block {
+  @include rounded(0.5rem);
+  background: #f4f6fa;
+  // padding: 0.875rem 0 1.375rem;
+  position: relative;
+  padding: .875rem 0rem 1.375rem;
+
+  @include respond-to(medium) {
+    padding: 1.5rem .5rem .75rem;
+    text-align: center;
+  }
+
+  @include respond-to(xssmall) {
+
+    // padding: 2rem 1rem 0.75rem;
+    padding: 2rem .75rem .75rem;
+
+  }
+
+  .cmp-teaser {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .cmp-teaser__content {
+    flex: 1 0 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .cmp-teaser__image {
+    @include respond-to(medium) {
+      margin-top: 24px;
+    }
+  }
+
+  .ccclose {
+    font-size: 0.75rem;
+    color: $colorPrimary;
+    position: absolute;
+    top: 0.875rem;
+    right: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+
+    @include respond-to(medium) {
+      position: static;
+      display: inline-block;
+      margin-bottom: 0.75rem;
+      position: absolute;
+      left: 0;
+      right: 0;
+    }
+  }
+
+  .cc-img-wrap {
+    img {
+      max-width: 125px;
+
+      @include respond-to(small) {
+        max-width: 100%;
+        min-width: 69px;
+      }
+    }
+  }
+}
+
+.cc-img-wrap {
+  text-align: center;
+  margin-bottom: 0.6875rem;
+}
+
+.cc-title {
+  color: $colorgray;
+  font-family: $font-opensemibold;
+  font-size: 1rem;
+  line-height: normal;
+  margin-bottom: 0.875rem;
+  text-align: center;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  padding: 0 1rem;
+  width: 100%;
+
+  @include respond-to(medium) {
+    font-size: 0.75rem;
+    margin-bottom: 1rem;
+    font-family: "OpenSans_Regular";
+    padding: 0;
+  }
+}
+
+.cc-btn-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include respond-to(extralarge) {
+    flex-direction: column;
+  }
+
+  .btn {
+    padding: 0.375rem 1rem;
+
+    @include respond-to(extralarge) {
+      margin-right: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    @include respond-to(small) {
+      font-size: 0.75rem;
+      line-height: 1.125rem;
+      padding: 0.625rem 0.25rem;
+    }
+
+    &:hover {
+      border-color: $colorPrimary;
+      color: $colorPrimary;
+    }
+  }
+
+  .btn-primary {
+    margin-right: 0.75rem;
+
+    @include respond-to(extralarge) {
+      margin-right: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    @include respond-to(medium) {
+      margin-bottom: 0.375rem;
+    }
+
+    @include respond-to(xssmall) {
+      padding: 0.5rem 0.375rem;
+    }
+  }
+}
+
+.add-card-block {
+  @include rounded(0.5rem);
+  background: #f4f6fa;
+  padding: 1.5rem 0;
+
+  @include respond-to(xssmall) {
+    min-width: 6.25rem;
+  }
+}
+
+.add-card-wrap {
+  @include rounded(0.5rem);
+  background: #e7eaf1;
+  text-align: center;
+  width: 12.4375rem;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+
+  @include respond-to(medium) {
+    background: #f4f6fa;
+    width: auto;
+  }
+
+  .icon-plus {
+    font-size: 1.75rem;
+    color: $neutral100;
+    padding: 1rem;
+    background-color: $colorPrimary;
+    border-radius: 50%;
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    width: 3.75rem;
+    height: 3.75rem;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+    @include respond-to(medium) {
+      width: 2.5rem;
+      height: 2.5rem;
+      font-size: 0.75rem;
+    }
+
+    @include respond-to(small) {
+      font-size: 0.75rem;
+      padding: 0.875rem;
+    }
+
+    &:before {
+      font-size: 1.5rem;
+      position: relative;
+      top: 0.0625rem;
+
+      @include respond-to(medium) {
+        font-size: 0.75rem;
+      }
+    }
+  }
+
+  .cc-title {
+    margin-bottom: 0;
+  }
+}
+
+.compare-card {
+
+  @include respond-to(medium) {
+    display: none;
+  }
+}
+
+.compare-details .compare-card .right-icon-section {
+  display: none;
+
+  @include respond-to(medium) {
+    display: block;
+  }
+}
+
+.compare-details .compare-card {
+  @include respond-to(medium) {
+    display: block;
+  }
+}
+
+.cmp-teaser__action-link.btn {
+  @include respond-to(extralarge) {
+    text-align: center;
+    margin: 5px 10px;
+  }
+
+  @include respond-to(smdesktop) {
+    margin: 5px auto;
+  }
+}
+
+.firefox-browser .cmp-teaser__action-link.btn {
+  @include respond-to(extralarge) {
+    margin: 5px auto;
+  }
+}
+
+.compare-details.active {
+  .cmp-teaser__action-container .btn {
+    font-size: 16px;
+    padding: .375rem 1rem !important;
+    margin-bottom: 10px;
+    // margin-right: 0;
+  }
+
+  .cmp-teaser__action-container {
+    flex-direction: column;
+  }
+
+  #downloadWrap {
+    letter-spacing: normal !important;
+    word-spacing: normal !important;
+    white-space: normal !important;
+  }
+
+  .cmp-teaser__action-container .cmp-teaser__action-link {
+    border: none;
+  }
+
+  .compare-card {
+    box-shadow: none;
+  }
+}
+
+.compare-heading {
+  font-family: $font-openbold;
+  font-size: var(--section-title);
+  margin-bottom: 1rem;
+  line-height: normal;
+  color: var(--colorgray);
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1280px) {
+    .comparemaincard .compare-card {
+      top: 5.52rem;
+    }
+  }
+  @media screen and (device-width: 1366px) {
+    .comparemaincard .compare-card {
+      top: 6.32rem;
+    }
+  } 
+
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+   .comparemaincard .compare-card
+   {
+      top:4.79rem
+   }
+  }
+}
+
+@import "./compare-cards-darkmode.scss";

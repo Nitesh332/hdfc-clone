@@ -1,0 +1,411 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.bd-table-wrap {
+  overflow-x:auto;
+  .overflow-table
+  {
+    overflow: auto;
+  }
+  table {
+    display: block;
+    // overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    @include rounded(0.8rem);
+    border: 1px solid rgba(41, 41, 41, 0.2);
+    width: 100%;
+    max-width: 100%;
+    background-color: transparent;
+    border-collapse: collapse;
+
+    @include respond-to(medium) {
+      max-width: 37.5rem;
+      width: 37.5rem;
+    }
+
+    th,
+    td {
+      width: calc((100% / 3) - 3%);
+      color: $colorgray;
+      line-height: normal;
+      text-align: center;
+      border-right: 1px solid #29292929;
+
+      &:last-child {
+        border-right: none;
+      }
+    }
+
+    th {
+      background: #edfafa;
+      padding: 1.125rem 0;
+      font-family: $font-openbold;
+      font-size: 1rem;
+      // border-right: none;
+
+      &:first-child{
+        border-top-left-radius: 12px;
+      }
+
+      &:last-child{
+        border-top-right-radius: 12px;
+      }
+    }
+
+    tbody {
+      tr {
+        &:nth-child(even) {
+          border-bottom: 1px solid rgba(41, 41, 41, 0.08);
+          border-top: 1px solid rgba(41, 41, 41, 0.08);
+          background: rgba(219, 220, 221, .2);
+        }
+
+        &:first-child {
+          border-bottom: none;
+          border-top: none;
+        }
+
+        &:last-child {
+          border-bottom: none;
+          // border-bottom-right-radius: 12px;
+
+          td{
+            &:first-child{
+              border-bottom-left-radius: 12px;
+            }
+
+            &:last-child{
+              border-bottom-right-radius: 12px;
+            }
+          }
+        }
+      }
+    }
+
+    td {
+      font-size: 0.875rem;
+      padding: 0.5rem 3.2rem;
+      height: 51px;
+      font-family: $font-opensemibold;
+
+      @include respond-to(small) {
+        padding: 14px 1rem;
+      }
+    }
+  }
+}
+
+// liked disliked wrapper
+.feedback-wrap {
+  @include rounded(0.5rem);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: #fff8f8;
+  width: 100%;
+  padding: 0.9375rem 1.875rem;
+  display: flex;
+  align-items: center;
+
+  @include respond-to(medium) {
+    padding: 0.75rem 0.875rem 0.875rem;
+  }
+
+  @include respond-to(small) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .likeDislike-wrapper {
+    display: flex;
+    align-items: center;
+  }
+
+  .feedback-content {
+    color: $colorgray;
+    font-family: $font-openexbold;
+    font-size: 1.125rem;
+    line-height: normal;
+    margin-right: 1.3125rem;
+
+    @include respond-to(medium) {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+      margin-right: 0;
+    }
+  }
+
+  .icon {
+    color: $colorPrimary;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.375rem;
+    margin-right: 1.125rem;
+    display: flex;
+    align-items: center;
+
+    span {
+      font-size: 0.875rem;
+      line-height: normal;
+      font-family: $font-opensemibold;
+      margin-left: 4px;
+    }
+
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+
+  .likeDislike {
+    width: 0;
+    visibility: hidden;
+  }
+
+  input[name="likeDislike"]:checked+label.icon-like.icon:before {
+    content: "\e991";
+  }
+
+  input[name="likeDislike"]:checked+label.icon-dislike.icon:before {
+    content: "\e993";
+  }
+}
+
+.bd-left {
+  >.cmp-container {
+
+    .feedback {
+
+      .helpus-wrapper {
+        margin-top: 0;
+        padding-top: 0;
+        margin-bottom: 2.625rem;
+
+        @include respond-to(large) {
+          margin-bottom: 2.5rem;
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+        }
+      }
+
+      &:first-child {
+        .helpus-wrapper {
+          padding-top: 2.5rem;
+          margin-bottom: 0;
+          margin-top: 1.3125rem;
+
+          @include respond-to(medium) {
+            margin-top: 2.5rem;
+            // padding-top: 0;
+          }
+        }
+      }
+
+    }
+  }
+
+}
+
+.help-rc-wrapper {
+  @include rounded(0.5rem);
+  border: 1px solid $grey300;
+  background: rgba(241, 241, 241, 0.3);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  margin-top: 1.3125rem;
+
+  @include respond-to(large) {
+    padding: 1rem;
+  }
+
+  @include respond-to(small) {
+    padding: 0.75rem;
+    padding-right: 0.5rem;
+    margin-bottom: 1rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .help-rc-title .cmp-title__text {
+    font-size: 1.125rem;
+    line-height: normal;
+    font-family: $font-opensemibold;
+    color: $colorgray;
+    margin-bottom: 1.5rem;
+
+    @include respond-to(medium) {
+      font-size: 1rem;
+      line-height: 1.375rem;
+    }
+  }
+
+  .btn-wrapper {
+    margin-top: 1.5rem;
+
+    .cmp-button {
+      font-family: $font-openregular;
+    }
+  }
+}
+
+.helpUs-checkbox-list {
+  .custom-check {
+    position: relative;
+    margin-bottom: 1.5rem;
+    display: flex;
+
+    @include respond-to(small) {
+      margin-bottom: 1rem;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    label {
+      color: $colorgray;
+      font-family: $font-openregular;
+      font-size: 1rem;
+      line-height: normal;
+      cursor: pointer;
+      padding-left: 1.75rem;
+
+      @include respond-to(medium) {
+        font-size: 1rem;
+        line-height: normal;
+      }
+
+      &:before {
+        content: "";
+        display: block;
+        width: 1.125rem;
+        height: 1.125rem;
+        border-radius: 0.25rem;
+        transition: 0.1s;
+        border: 0.5px solid $grey400;
+        margin: auto 0.5rem auto 0;
+        position: absolute;
+        left: 0;
+      }
+
+      &:active {
+        &:before {
+          transform: scale(0.9);
+        }
+      }
+    }
+
+    input {
+      display: none;
+
+      &:checked+label {
+        color: $colorPrimary;
+      }
+
+      &:checked+label:before {
+        background: $colorPrimary;
+        border-color: $colorPrimary;
+      }
+
+      &:checked+label:after {
+        content: "";
+        display: inline-block;
+        width: 5px;
+        height: 10px;
+        border: solid #fff;
+        border-width: 0 2px 2px 0;
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg);
+        -webkit-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -webkit-border-radius: 0px;
+        border-radius: 0px;
+        left: 7px;
+        position: absolute;
+        top: 3px;
+        // margin: auto 0;
+        bottom: 0;
+      }
+    }
+  }
+
+  .custom-radio {
+    position: relative;
+    margin-bottom: 1.5rem;
+    display: flex;
+    padding-left: 1.75rem;
+
+    @include respond-to(small) {
+      margin-bottom: 1rem;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    label {
+      color: $colorgray;
+      font-family: $font-openregular;
+      font-size: 1rem;
+      line-height: normal;
+      cursor: pointer;
+      // padding-left: 1.75rem;
+      vertical-align: top;
+
+      @include respond-to(medium) {
+        font-size: 1rem;
+        line-height: normal;
+      }
+
+      &:before {
+        content: "";
+        display: block;
+        width: 1.125rem;
+        height: 1.125rem;
+        margin-right: 0.5rem;
+        transition: 0.1s;
+        border-radius: 50%;
+        border: 0.5px solid $neutral300;
+        position: absolute;
+        left: 0;
+      }
+
+      &:active {
+        &:before {
+          transform: scale(0.9);
+        }
+      }
+    }
+
+    input {
+      display: none;
+
+      &:checked+label {
+        color: $colorPrimary;
+      }
+
+      &:checked+label:before {
+        background: $white;
+        border: 5px solid $colorPrimary;
+        width: 10px;
+        height: 10px;
+      }
+
+      // &:checked+label:after {
+      //   content: "";
+      //   display: inline-block;
+      //   width: 0.625rem;
+      //   height: 0.625rem;
+      //   border-radius: 50%;
+      //   background-color: $white;
+      //   left: 5px;
+      //   position: absolute;
+      //   top: -1px;
+      //   margin: auto 0;
+      //   bottom: 0;
+      // }
+    }
+  }
+}
+
+@import "./bd-joining-fees-darkmode.scss";

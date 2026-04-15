@@ -1,0 +1,106 @@
+<sly data-sly-use.newsPDFRowModelObj="${'com.hdfcbank.pws.core.models.NewsPDFRowModel'}">
+  <sly data-sly-test.newsPDFRowObjCFData="${newsPDFRowModelObj.getMediaRoomPdf}" />
+
+  <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.pdfProps="${caConfig.getCAProperties}">
+
+      <div class="box-container container">
+        <div class="cmp-container">
+          <div class="text text-center">
+            <div class="cmp-text">
+              ${pdfProps.title @context = 'html'}
+            </div>
+          </div>
+
+          <div class="news-pdf-row" rootPath="${pdfProps.dataReferenceForPDFrow}" compData='{"cardType":"${pdfProps.filterType}","socialShareBox":"${pdfProps.socialShareBox}","numberOfPdf":"${pdfProps.numberOfPdf}","viewMoreCta":"${pdfProps.viewMoreCta}","linkCta":"${pdfProps.linkCta}","blueBoxCnt":"${pdfProps.blueBoxCnt}","whatsappTarget":"${pdfProps.whatsappTarget}","linkedinTarget":"${pdfProps.linkedinTarget}","twitterTarget":"${pdfProps.twitterTarget}","printTarget":"${pdfProps.printTarget}","ctaText":"${pdfProps.ctaText}","target":"${pdfProps.target}","viewMoreCta":"${pdfProps.viewMoreCta}","viewLessCta":"${pdfProps.viewLessCta}","whatsappUrl":"${pdfProps.whatsappClass}","linkedinUrl":"${pdfProps.linkdlnClass}","twitterXUrl":"${pdfProps.twitterClass}","printUrl":"${pdfProps.printClass}"}'>
+            <sly data-sly-list.newsPDFRowData="${newsPDFRowObjCFData}">
+              <sly data-sly-use.inLimitation="${'cardLimit.js' @count=newsPDFRowDataList.count,limit=pdfProps.numberOfPdf}" />
+              <sly data-sly-test="${inLimitation}">
+                <div class="news-pdf-box">
+
+                  <div class="date-box text-center" data-sly-test="${!pdfProps.blueBoxCnt && newsPDFRowData.pdfImage}">
+                    <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=newsPDFRowData.pdfImage, imageFormat=pdfProps.dmPreset}" />
+                    <img data-sly-test="${dmService.getDMURL}" data-src="${dmService.getDMURL @context='uri'}" src=""
+                      title="${pdfProps.pdfImageAltText}" alt="Download Pdf ${pdfProps.pdfImageAltText}" loading="lazy"
+                      class="lazy pdf-icon">
+                    <span class="pdf-size">${newsPDFRowData.pdfSize}</span>
+                  </div>
+
+                  <div class="date-box text-center" data-sly-test="${pdfProps.blueBoxCnt}" data-sly-use.dateMonthYear="${'script.js' @data=newsPDFRowData.date}">
+                    <p class="news-date">${dateMonthYear[0]}</p>
+                    <div><span class="news-month">${dateMonthYear[1]}</span>
+                      <span class="news-year">${dateMonthYear[2]}</span>
+                    </div>
+                  </div>
+
+                  <div class="news-content">
+                    <div class="pr-15" data-sly-test="${!pdfProps.blueBoxCnt}">
+                      <span class="source" data-sly-test="${newsPDFRowData.date}"
+                        data-sly-use.dateMonthYear="${'script.js' @data=newsPDFRowData.date}">${dateMonthYear[0]} ${dateMonthYear[1]} ${dateMonthYear[2]}</span>
+                        <span class="news-text" data-sly-test="${newsPDFRowData.pdfTitle @context='html'}">${newsPDFRowData.pdfTitle @context='html'}</span>
+                        <span class="source-desc" data-sly-test="${newsPDFRowData.description}">${newsPDFRowData.description @context = 'html'}</span>
+                    </div>
+                    <div class="pr-15" data-sly-test="${pdfProps.blueBoxCnt}">
+                      <span class="source-desc" data-sly-test="${newsPDFRowData.description}">${newsPDFRowData.description @context = 'html'}</span>
+                      <span class="source" data-sly-test="${newsPDFRowData.pdfTitle @context='html'}">${newsPDFRowData.pdfTitle @context='html'}</span>
+                    </div>
+                    <sly data-sly-test="${!compData.socialShareBox}">
+                    <div class="btn-box social-content-wrapper">
+                      <a aria-label="Download ${newsPDFRowData.pdfTitle}, File Format: ${newsPDFRowData.disablePdfDownload == 'true' ? 'Video' : 'PDF'}, File Size:${newsPDFRowData.pdfSize}" href="${newsPDFRowData.pdfUrl}" class="all-btn download-btn"
+                        data-sly-attribute.download="${newsPDFRowData.isPdfDowloadable == 'true'}"
+                        data-sly-attribute.disabled="${newsPDFRowData.disablePdfDownload == 'true'}"
+                        data-sly-test="${newsPDFRowData.isPdfDowloadable}">
+                        <span class="icon-download2"></span>
+                      </a>
+                      <a aria-label="Share ${newsPDFRowData.pdfTitle}, File Format: ${newsPDFRowData.disablePdfDownload == 'true' ? 'Video' : 'PDF'}, File Size:${newsPDFRowData.pdfSize}" class="all-btn share-box social-share social-share-links"
+                        data-sly-test="${newsPDFRowData.isSocialShareable}"
+                        data-sly-attribute.disabled="${newsPDFRowData.disableSocialShare == 'true'}">
+                        <span class="icon-share"></span>
+                      </a>
+                      <div class="sharedropdown">
+                        <ul class="list-share">
+                          <sly data-sly-use.pdfUrl="${'urlEncoder.js' @data=newsPDFRowData.pdfUrl,scheme=request.scheme,serverName=request.serverName}" />
+                            <li data-sly-test="${pdfProps.whatsappClass}">
+                                <a aria-label="whatsapp link" href="" class="${pdfProps.whatsappClass}">
+                                    <span class="icon icon-whatsapp-filled"></span>
+                                </a>
+                            </li>
+                            <li data-sly-test="${pdfProps.linkdlnClass}">
+                                <a aria-label="linkedin link" class="${pdfProps.linkdlnClass}">
+                                    <span class="icon icon-linkedin"></span>
+                                </a>
+                            </li>
+                            <li data-sly-test="${pdfProps.twitterClass}">
+                                <a aria-label="twitterX link" href="" class="${pdfProps.twitterClass}">
+                                    <span class="icon icon-twitter-square"></span>
+                                </a>
+                            </li>
+                            <li data-sly-test="${pdfProps.printClass}">
+                                <a aria-label="print" href="" class="${pdfProps.printClass}">
+                                    <span class="icon icon-print"></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                      <a aria-label="Download ${newsPDFRowData.pdfTitle}, File Format: ${newsPDFRowData.disablePdfDownload == 'true' ? 'Video' : 'PDF'}, File Size:${newsPDFRowData.pdfSize}" href="${newsPDFRowData.pdfUrl}" target="${pdfProps.target ? '_blank' : '_self'}"
+                        class="all-btn download-btn"
+                        data-sly-attribute.disabled="${newsPDFRowData.disablePdfPreview == 'true'}"
+                        data-sly-test="${newsPDFRowData.isPreviewAvaliable}">
+                        <span class="report-icon icon-share-external"></span>
+                      </a>
+                    </div>
+                  </sly>
+                  </div>
+                </div>
+            </sly>
+            </sly>
+          </div>
+          <div data-aos="fade-up" data-aos-duration="600" class="text-center" data-sly-test="${pdfProps.viewMoreCta}"><a href="${pdfProps.linkCta}"
+            aria-label="${pdfProps.viewMoreCta}" class="btn btn-primary pdf-board-viewall ${pdfProps.viewMoreCta?'loaded':'not-loaded'}" data-labeltext="${pdfProps.viewMoreCta @context='text'}">${pdfProps.viewMoreCta}<span
+                class="icon-right icon-arrow-right-bold"></span></a></div>  
+        </div>
+      </div>
+
+    </sly>
+
+</sly>

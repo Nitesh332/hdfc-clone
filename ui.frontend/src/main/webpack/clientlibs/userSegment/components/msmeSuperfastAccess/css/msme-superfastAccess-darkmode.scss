@@ -1,0 +1,78 @@
+@import "../../../../global/css/_mixins";
+@import "../../../../global/css/_variables";
+
+body.darkscreen {
+    .superfast_listwrap .cmp-list .xpressway_listitem .xpressway_link {
+        background: rgba(27, 27, 27, 0.8);
+    }
+
+    .superfast_listwrap ul .xpressway_link .icon_wrap {
+        color: #004c8f;
+    }
+
+    .superfast_listwrap .cmp-list .xpressway_listitem .xpressway_link::before {
+        background: linear-gradient(97deg,
+                rgba(255, 255, 255, 0.3) 8.28%,
+                rgba(27, 27, 27, 0.7) 57.12%,
+                rgba(177, 216, 255, 0.67) 89.83%);
+    }
+
+    .btn-wrap .btn span {
+        color: $colorgray;
+    }
+
+        .msme.xpressway-panel {
+            &.xpressway-panel-type2 {
+                background: #000;
+            }
+
+            >.cmp-container {
+                .teaser {
+                    .cmp-teaser {
+                        .cmp-teaser__content {
+                            .cmp-teaser__description {
+                                ul {
+                                    li {
+                                        background: rgba(27, 27, 27, .8);
+                                        &:hover{
+                                            background: linear-gradient(213deg, rgba(255, 255, 255, .13) 8.28%, rgba(255, 255, 255, .28) 57.12%, rgba(200, 225, 249, .06) 89.83%, rgba(255, 255, 255, .08) 89.83%);
+                                            background-position: 50% 100%;
+                                        }
+                                        .icon_wrap {
+                                            color: #004a8c;
+                                        }
+                                        .card-subtitle{
+                                            a{
+                                                background: transparent;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .img-wrap {
+                    .cmp-image {
+                        .cmp-image__picture-second {
+                            filter: grayscale(1) invert(1);
+                            opacity: .8;
+                        }
+                    }
+                }
+            }
+        }
+
+    
+
+    .agri{
+        .xpressway-wrap
+        {
+            .btn-wrap .btn span {
+                color:#e02424;
+            }
+        }
+        
+    }
+}

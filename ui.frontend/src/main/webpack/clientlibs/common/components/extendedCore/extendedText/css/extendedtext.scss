@@ -1,0 +1,11 @@
+.cmp-extended-text-cta {
+    text-decoration: none;
+    position: relative;
+  }
+  
+  .cmp-extended-text-cta .cmp-extended-text-cta__text[data-unicode]::after {
+    content: attr(data-unicode);
+    display: inline-block;
+    font-family: "icomoon", sans-serif;
+    font-weight: 900;
+  }

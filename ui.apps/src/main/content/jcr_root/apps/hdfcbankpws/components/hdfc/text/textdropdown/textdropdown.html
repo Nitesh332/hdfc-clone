@@ -1,0 +1,77 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.extendedText="${caConfig.getCAProperties}">
+  <div id="${component.id}" class="cmp-extended-text"
+    data-textcolor="${extendedText.textColor @context='text'}" data-bgcolor="${extendedText.backgroundColor @context='text'}"
+    data-displayprop="${extendedText.displayProp @context='text'}" data-aos="${extendedText.aosEffect @context='text'}"
+    data-aos-duration="${extendedText.aosDuration @context='text'}" data-aos-offset="${extendedText.aosOffset @context='text'}"
+    data-aos-delay="${extendedText.aosDelay @context='text'}" data-aos-anchor="${extendedText.aosAnchor @context='text'}"
+    data-delaystep="${extendedText.aosDelayStep @context='text'}" data-durationstep="${extendedText.aosDurationStep @context='text'}"
+    data-onparent="${extendedText.listApplyParent @context='text'}"
+    jsname="aosInit"
+    data-aos-anchor-placement="${extendedText.aosAnchorPlacement @context='text'}"
+    data-sly-use.textModel="com.adobe.cq.wcm.core.components.models.Text"
+    data-sly-use.component="com.adobe.cq.wcm.core.components.models.Component"
+    data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @context='text'}" data-multiple="${childAosItems.applyOnMultiple @context='text'}" />
+        </sly>
+      </sly>
+    </sly> 
+      <h3 class="active" data-sly-element="${extendedText.desktopDropdownTitlElement}">
+        <a href="${extendedText.titleredirecturl}" target="${extendedText.titletarget == 'true' ? '_blank' : '_self'}">${extendedText.desktopDropdownTitle @context='html'}</a>
+      </h3>
+      <p data-sly-element="${extendedText.mobileHeadingElement}">${extendedText.mobileHeading}</p>
+      <h4 data-sly-element="${extendedText.mobileDropdownTitlElement}">
+        <span class="info-text">
+          <span class="des-text">
+            ${extendedText.mobileDropdownTitle @ context='html'}
+          </span>
+        </span>
+        </h4>
+        <ul class="open">
+          <sly data-sly-list.listItem="${resource.children}">
+            <sly data-sly-test="${listItem.name == 'itemlist'}">
+              <sly data-sly-list.data="${listItem.children}">
+          <li>
+            <a href="${data.redirectUrlitem}" target="${data.target ? '_blank' : '_self'}">${data.text @context='html'}</a>
+          </li>
+            </sly>
+           </sly>
+          </sly>
+        </ul>
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-set.isAction="${caData.name == 'actions'}"></sly>
+          <sly data-sly-test="${isAction}">
+            <ul class="cmp-extended-text-cta_list">
+              <sly data-sly-list.textwithcta="${caData.children}">
+                <li class="cmp-extended-text-cta_list_items">
+                  <button
+                    type="${textwithcta.link ? '' : 'button'}"
+                    id="${button.id}"
+                    class="cmp-extended-text-cta ${textwithcta.ctaClassName}"
+                    href="${textwithcta.link}"
+                    rel="${textwithcta.enableNofollow}"
+                    target="${textwithcta.linkTarget}"
+                    data-bgcolor="${textwithcta.bgColor @context='text'}"
+                    data-textcolor="${textwithcta.textColor @context='text'}"
+                    data-bordercolor="${textwithcta.borderColor @context='text'}"
+                    data-hoverbgcolor="${textwithcta.hoverBgColor @context='text'}"
+                    data-hovertextcolor="${textwithcta.hoverTextColor @context='text'}"
+                    title="${textwithcta.linkAltText ? textwithcta.linkAltText : textwithcta.text}" data-sly-element="${textwithcta.link ? 'a' : 'button'}">
+                    <span class="cmp-extended-text-cta__text"
+                      data-unicode="${textwithcta.checkForCode ? textwithcta.unicode : '' @ context='html'}" data-sly-test="${textwithcta.text}">
+                      ${textwithcta.text}
+                    </span>
+                  </button>
+                </li>
+              </sly>
+            </ul>
+          </sly>
+        </sly>
+  </div>
+  <sly data-sly-call="${templates.placeholder @ isEmpty = !text, classAppend='cmp-extended-text'}"></sly>
+</sly>

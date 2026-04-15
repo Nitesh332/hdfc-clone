@@ -1,0 +1,177 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+    <div class="calc_wrap loan_against_car loan-against-car-calc"
+        data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @context='text'}">
+        <div class="calc_form_wrap">
+            <div class="range_main_wrap loan_against_car_wrap inner_form_wrap">
+                <div class="form_control">
+                    <label for="loanagainstcarFixedLoanRange-Amt"
+                        data-sly-test="${calcValues.loanAmountLabel}">${calcValues.loanAmountLabel}</label>
+                    <div class="input_wrap amount_wrap"><span class="rupee">${calcValues.symbol}</span>
+                        <input id="loanagainstcarFixedLoanRange-Amt" name="loan_amt" type="tel"
+                            placeholder="${calcValues.placeholderValue}" value="${calcValues.loanAmountValue}"
+                            maxlength="${calcValues.maxlength}" class="numericOnly"><span style="display:none;"
+                            class="tooltip"> Please enter a value between
+                            ${calcValues.minLoanAmt} and ${calcValues.maxLoanAmt}.</span>
+                    </div>
+                </div>
+                <div class="range_wrap">
+                    <div id="loanagainstcarFixedLoanRange" name="loan_range_slider" type="range"
+                        aria-label="${calcValues.loanAmountLabel}" min="${calcValues.minLoanAmt}"
+                        max="${calcValues.maxLoanAmt}"
+                        step="${calcValues.loanAmountSteps ? calcValues.loanAmountSteps : 1}"
+                        value="${calcValues.loanAmountValue}" class="slider"
+                        data-sly-test="${calcValues.minLoanAmt || maxLoanAmt}"></div>
+                </div>
+                <sly data-sly-set.minLoanSlider="${calcValues.minLoanSliderAmt}" />
+                <sly data-sly-set.minLoanAmt="${calcValues.minLoanAmt}" />
+                <sly data-sly-set.maxLoanAmt="${calcValues.maxLoanAmt}" />
+                <sly data-sly-set.currencySymbol="${calcValues.symbol}" />
+
+                <div class="number_wrap">
+                    <span class="min_amt" data-sly-test="${minLoanSlider}">
+                        ${currencySymbol} ${minLoanAmt}
+                    </span>
+                    <span class="max_amt" data-sly-test="${maxLoanAmt}">
+                        ${currencySymbol} ${maxLoanAmt}
+                    </span>
+                </div>
+
+            </div>
+            <div class="range_main_wrap loan_against_car_wrap inner_form_wrap">
+                <div class="form_control">
+                    <label for="carLoanNewFixedLoanTenureRange-Amt"
+                        data-sly-test="${calcValues.tenureLabel}">${calcValues.tenureLabel}</label>
+                    <input id="loanagainstcarfixedLoanTenureRange-Amt" name="loan_tenure" type="tel"
+                        value="${calcValues.maxTenureAmt}" maxlength="${calcValues.maxlengthTenure}"
+                        class="numericOnly d-none" data-sly-test="${calcValues.maxTenureAmt}">
+                    <div class="month_year_wrap"><span
+                            data-sly-test="${calcValues.tenureForLabel}">${calcValues.tenureForLabel}</span>
+                        <div class="input_wrap">
+                            <input id="loanagainstcarFixedLoanTenureRangeYear-Amt" name="loan_tenure_years" type="tel"
+                                placeholder="${calcValues.tenureYearValue}" value="${calcValues.tenureYearValue}"
+                                maxlength="${calcValues.maxlengthTenure}" class="numericOnly yearVal"
+                                data-sly-test="${calcValues.tenureYearValue}">
+                        </div><span data-sly-test="${calcValues.tenureYearLabel}">${calcValues.tenureYearLabel}</span>
+                        <sly data-sly-set.tenureValue="${calcValues.tenureMonthValue}" />
+                        <sly data-sly-set.maxTenureLength="${calcValues.maxlengthTenure}" />
+
+                        <div class="input_wrap">
+                            <input id="loanagainstcarFixedLoanTenureRangeMonth-Amt" name="loan_tenure_months" type="tel"
+                                placeholder="${tenureValue}" value="${tenureValue}" maxlength="${maxTenureLength}"
+                                class="numericOnly monthsVal" data-sly-test="${tenureValue}" />
+                        </div>
+                        <span data-sly-test="${calcValues.tenureMonthLabel}">${calcValues.tenureMonthLabel}</span><span
+                            style="display:none;" class="tooltip"> Please enter total value
+                            of between ${calcValues.minTenureAmt} and ${calcValues.maxTenureAmt} months.</span>
+                    </div>
+
+
+
+                </div>
+                <div class="range_wrap">
+                    <div id="loanagainstcarFixedLoanTenureRange" name="loan_tenure_slider" type="range"
+                        aria-label="${calcValues.loanAmountLabel}" min="${calcValues.minTenureAmt}"
+                        max="${calcValues.maxTenureAmt}" step="${calcValues.tenureSteps}"
+                        value="${calcValues.defaultValue}" class="slider"></div>
+                </div>
+                <div class="number_wrap"><span class="min_amt">${calcValues.minTenureAmt}
+                        ${calcValues.minLabel}</span><span class="max_amt">${calcValues.maxTenureAmt}
+                        ${calcValues.maxLabel}</span>
+                </div>
+            </div>
+            <div class="range_main_wrap loan_against_car_wrap inner_form_wrap">
+                <div class="form_control">
+                    <label for="carLoanNewFixedInterestRateRange-Amt"
+                        data-sly-test="${calcValues.roiLabel}">${calcValues.roiLabel}</label>
+                    <div class="input_wrap percent_wrap">
+                        <input id="loanagainstcarFixedInterestRateRange-Amt" name="interest_rate" type="tel"
+                            placeholder="${calcValues.roiPlaceholderValue}" value="${calcValues.roiValue}"
+                            maxlength="${calcValues.maxlengthRateInterest}" class="numericDotInputs"
+                            data-sly-test="${calcValues.roiValue}"><span
+                            class="years">${calcValues.roiSymbol}</span><span style="display:none;"
+                            class="tooltip">Please enter interest rate
+                            between ${calcValues.minRoiAmt} to ${calcValues.maxRoiAmt}.</span>
+                    </div>
+                </div>
+                <div class="range_wrap">
+                    <div id="loanagainstcarFixedInterestRateRange" name="interest_rate_slider" type="range"
+                        aria-label="${calcValues.roiLabel}" min="${calcValues.minRoiAmt}" max="${calcValues.maxRoiAmt}"
+                        step="${calcValues.roiSteps}" value="${calcValues.roiValue}" class="slider"
+                        data-sly-test="${calcValues.minRoiAmt || calcValues.maxRoiAmt}">
+                    </div>
+                </div>
+                <sly data-sly-set.minRoi="${calcValues.minRoiAmt}" />
+                <sly data-sly-set.maxRoi="${calcValues.maxRoiAmt}" />
+                <sly data-sly-set.label="${calcValues.labelForMinMax}" />
+
+                <div class="number_wrap">
+                    <span class="min_amt" data-sly-test="${minRoi}">
+                        ${minRoi} ${label}
+                    </span>
+                    <span class="max_amt" data-sly-test="${maxRoi}">
+                        ${maxRoi} ${label}
+                    </span>
+                </div>
+
+            </div>
+        </div>
+        <div class="graph_wrap">
+            <div class="main_emi_amt_wrap">
+                <div class="emi_amt_wrap">
+                    <div class="amt_txt_wrap" aria-live="polite" role="status"><span aria-label="Your Monthly EMI will be" class="emi_amt_text"
+                            data-sly-test="${calcValues.monthlyEmiLabel}">${calcValues.monthlyEmiLabel}</span>
+                        <p aria-label="10,747" class="emi_amt"> <span class="rupee">${calcValues.symbol}</span><span
+                                id="loanagainstcarEmiResult"></span></p>
+                    </div>
+                </div>
+                <div class="amt_wrap" aria-live="polite" role="status">
+                    <div class="int_prin amount_wrap">
+                        <p class="text_cont" data-sly-test="${calcValues.amtPayableLabel}">
+                            ${calcValues.amtPayableLabel}</p>
+                        <p class="amount"><span class="rupee">${calcValues.symbol}</span><span
+                                id="loanagainstcarPFixedTotalAmount" class="addCommaDefault"> </span></p>
+                    </div>
+                    <div class="int_prin interest_wrap">
+                        <p class="text_cont" data-sly-test="${calcValues.interestAmountLabel}">
+                            ${calcValues.interestAmountLabel}</p>
+                        <p class="amount"><span class="rupee">${calcValues.symbol}</span><span
+                                id="loanagainstcarFixedEmiResult" class="addCommaDefault"> </span></p>
+                    </div>
+                    <div class="int_prin principal_wrap">
+                        <p class="text_cont" data-sly-test="${calcValues.principalAmtLabel}">
+                            ${calcValues.principalAmtLabel}</p>
+                        <p class="amount"><span class="rupee">${calcValues.symbol}</span><span
+                                id="loanagainstcarFixedPrincipalAmt" class="addCommaDefault"></span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="btn_wrap">
+                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'actions'}">
+                        <sly data-sly-list.action="${caData.children}">
+                            <button class="cmp-teaser__action-link ${action.ctaClassName}" href="${action.link}"
+                                target='${action.linkTarget}'
+                                title="${action.linkAltText ? action.linkAltText : action.text}"
+                                data-textcolor='${action.textColor @context = "text"}'
+                                data-bgcolor='${action.bgColor @context = "text"}'
+                                data-bordercolor='${action.borderColor @context = "text"}'
+                                data-hoverbgcolor='${action.hoverBgColor @context = "text"}'
+                                rel="${action.enableNofollow}"
+                                data-hovertextcolor='${action.hoverTextColor @context = "text"}'
+                                data-iconcolor="${action.iconColor @context = 'text'}"
+                                data-iconcolorhover="${action.iconColorHover @context = 'text'}"
+                                data-labeltext="${action.text @context = 'text'}"
+                                data-sly-element="${action.link ? 'a' : 'button'}"
+                                data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                <span class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                    data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                            </button>
+                        </sly>
+                    </sly>
+                </sly>
+            </div>
+        </div>
+    </div>
+</sly>

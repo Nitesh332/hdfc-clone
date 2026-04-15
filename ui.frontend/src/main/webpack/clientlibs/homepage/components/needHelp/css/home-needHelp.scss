@@ -1,0 +1,1049 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.needhelp-wrapper {
+  position: relative;
+  padding: 8.625rem 0 7.75rem;
+  z-index: 0;
+  overflow: hidden;
+  // border: 2px solid red;
+
+  @include respond-to(laptop) {
+    padding: 7.25rem 0;
+  }
+
+  @include respond-to(large) {
+    padding: 0;
+  }
+
+  > .cmp-container {
+    position: relative;
+    padding: 0;
+
+    @include respond-to(large) {
+      position: initial;
+    }
+
+    @include respond-to(medium) {
+      padding: 0;
+    }
+  }
+
+  .section-title > .cmp-title__text {
+    @include respond-to(laptop) {
+      font-size: 2.375rem;
+    }
+
+    @include respond-to(large) {
+      font-size: 1.5rem;
+    }
+  }
+
+  .support-service-wrap {
+    display: flex;
+
+    @include respond-to(large) {
+      flex-direction: column;
+    }
+
+    @include respond-to(medium) {
+      padding-top: 0;
+    }
+  }
+
+  .service-left-wrap {
+    width: 45%;
+    z-index: 1;
+    position: relative;
+
+    @include respond-to(large) {
+      width: 100%;
+      text-align: center;
+      padding-top: 2.75rem;
+    }
+
+    .section-title {
+      margin-bottom: 1.75rem;
+    }
+
+    .nhsearchBlock {
+      width: 90%;
+      position: relative;
+      z-index: 1;
+
+      @include respond-to(large) {
+        width: 72%;
+        margin: 0 auto;
+      }
+
+      @include respond-to(medium) {
+        width: 76%;
+        margin-bottom: 2.5rem;
+      }
+    }
+
+    .input-wrap {
+      background: $white;
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      border: 1px solid $grey400;
+      position: relative;
+
+      @include respond-to(large) {
+        margin: 0 auto;
+      }
+
+      @include respond-to(medium) {
+        border-radius: 0.5rem;
+      }
+
+      .microicon {
+        color: $colorRed;
+        font-size: 1.25rem;
+        padding-right: 0.8125rem;
+        position: absolute;
+        right: 15px;
+        cursor: pointer;
+
+        @include respond-to(small) {
+          right: 0.6875rem;
+          font-size: 0.875rem;
+          padding-right: 0.5625rem;
+        }
+
+        &::before {
+          @include respond-to(small) {
+            font-size: 0.875rem;
+          }
+        }
+      }
+
+      input {
+        color: $colorgray;
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        display: block;
+        width: 100%;
+        font-family: $font-openbold;
+        padding: 1.125rem 5rem 1.125rem 1rem;
+        border-radius: 0.5rem;
+        border: 1px solid $grey400;
+
+        &::placeholder {
+          color: #535353;
+          font-family: $font-openregular;
+        }
+
+        @include respond-to(small) {
+          padding: 0.625rem 3.7375rem 0.625rem 0.625rem;
+          font-size: 0.75rem;
+        }
+      }
+
+      .nhseach-close {
+        font-size: 1rem;
+        position: absolute;
+        right: 3.6rem;
+        background: $white;
+        color: $colorgray;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        display: none;
+
+        &:hover {
+          color: $colorPrimary;
+        }
+
+        @include respond-to(small) {
+          font-size: 0.75rem;
+          right: 2.5rem;
+        }
+      }
+
+      .nhcloseactive {
+        display: block;
+      }
+    }
+
+    .nhsearchGroup {
+      background-color: $white;
+      @include rounded(0.5rem);
+      padding: 1.5rem 1rem;
+      display: none;
+      height: 0;
+      transition: height 0.3s ease-in-out;
+      transition-delay: 0.1s;
+      margin-top: 4.5px;
+      position: absolute;
+      width: 100%;
+
+      .nhsearchList {
+        margin-bottom: 0.75rem;
+        position: relative;
+        font-size: 0.875rem;
+        color: $colorgray;
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        @include respond-to(large) {
+          text-align: left;
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        @include respond-to(small) {
+          font-size: 0.75rem;
+        }
+      }
+
+      .icon-search {
+        font-size: 0.75rem;
+        margin-right: 0.75rem;
+        color: $grey400;
+      }
+    }
+
+    .nhshow-list {
+      visibility: visible;
+      opacity: 1;
+      transform: translateY(0px);
+      display: block;
+      height: auto;
+    }
+  }
+
+  .service-right-wrap {
+
+    .cmp-image {
+      width: 50%;
+      position: absolute;
+      right: 7%;
+      bottom: 0;
+      top: 0;
+      z-index: -1;
+
+      @include respond-to(laptop) {
+        zoom: 80%;
+      }
+
+      @include respond-to(extralarge) {
+        width: 29.375rem;
+      }
+
+      @include respond-to(xldesktop) {
+        right: 9.5%;
+      }
+
+      @media screen and (max-width: 1024px) {
+        width: 15.125rem;
+      }
+
+      @include respond-to(smdesktop) {
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .cmp-image__picture {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+
+        @media screen and (max-width: 1350px) {
+          display: flex;
+          justify-content: center;
+        }
+
+        img {
+          @media screen and (max-width: 1350px) {
+            height: auto;
+          }
+
+          @include respond-to(large) {
+            display: block;
+            width: 70%;
+            margin: 0 auto;
+            height: auto;
+          }
+        }
+      }
+
+      .cmp-image__picture-second {
+        width: 23.1875rem;
+        height: 22.375rem;
+        position: absolute;
+        top: -1.375rem;
+        -ms-transform: translatey(0px);
+        transform: translatey(0px);
+        animation: float 6s ease-in-out infinite;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        z-index: 1;
+
+        @include respond-to(laptop) {
+          margin: 5% auto;
+        }
+
+        @include respond-to(extralarge) {
+          width: 18.75rem;
+          height: 16.25rem;
+          margin: 7% auto;
+        }
+
+        @include respond-to(large) {
+          width: 12.5rem;
+          height: auto;
+        }
+
+        @include respond-to(medium) {
+          width: 18.75rem;
+          height: 16.25rem;
+          right: 0;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          margin: 10% auto;
+        }
+
+        @include respond-to(small) {
+          width: 10.0625rem;
+          height: 9.625rem;
+          right: 0;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          margin: 15% auto;
+        }
+
+      }
+
+      @include respond-to(large) {
+        width: 100%;
+      }
+    }
+
+                &.img-center {
+                  .cmp-image {
+                    .cmp-image__picture-second {
+                      justify-content: center !important;
+                    }
+                  }
+                }
+
+    &.disable-animation {
+      .cmp-image {
+        .cmp-image__picture-second {
+          animation: none;
+        }
+
+        .cmp-image__picture {
+          animation: none;
+        }
+      }
+    }
+  }
+
+  .popularsearches {
+    margin-top: 6.25rem;
+
+    @include respond-to(smdesktop) {
+      margin-top: 4.5rem;
+    }
+
+    @include respond-to(large) {
+      margin-top: 5rem;
+    }
+
+    @include respond-to(medium) {
+      margin-top: 0;
+    }
+
+    @include respond-to(smdesktop) {
+      order: 1;
+    }
+
+    .sectionheading > .cmp-extended-text {
+      font-family: $font-opensemibold;
+      margin-bottom: 14px;
+      color: $colorgray;
+
+      h2,
+      h3,
+      h4,
+      h5,
+      h1,
+      h6,
+      p {
+        font-size: 1.125rem;
+        font-weight: 600;
+        line-height: 1.25rem;
+
+        @include respond-to(small) {
+          font-size: 1rem;
+          line-height: normal;
+        }
+      }
+
+      @include respond-to(large) {
+        text-align: center;
+      }
+
+      @include respond-to(small) {
+        margin-bottom: 1.5rem;
+      }
+    }
+  }
+
+  .searchContents {
+    > .cmp-container {
+      display: flex;
+      box-sizing: border-box;
+      justify-content: space-between;
+
+      @include respond-to(extralarge) {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: auto;
+      }
+
+      @include respond-to(large) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      @include respond-to(small) {
+        flex-direction: column;
+        width: 100%;
+      }
+    }
+
+    .searchbox {
+      margin-right: 2.75rem;
+      flex: 1;
+
+      @include respond-to(extralarge) {
+        margin-right: 1rem;
+      }
+
+      @include respond-to(small) {
+        margin-right: 0;
+      }
+
+      @include respond-to(smdesktop) {
+        flex: 0 0 49%;
+        margin-right: 0;
+        margin-bottom: 1rem;
+      }
+
+      @include respond-to(medium) {
+        margin-bottom: 0.9375rem;
+      }
+
+      @include respond-to(small) {
+        width: calc(100% - 3.5rem);
+        margin: 0 1.75rem 0.75rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .cmp-extended-text {
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 0.625rem;
+        overflow: hidden;
+        backdrop-filter: blur(2rem);
+        margin: auto;
+        padding: 1.5rem 1.5rem 3rem 1.5rem;
+        height: 100%;
+        position: relative;
+
+        @include respond-to(small) {
+          padding: 1rem 1rem 0.625rem;
+        }
+      }
+
+      &:last-child {
+        margin-right: 0;
+
+        @include respond-to(small) {
+          margin-right: auto;
+        }
+      }
+    }
+  }
+
+  .listTitle {
+    font-size: 1.375rem;
+    margin-bottom: 1rem;
+    color: $colorgray;
+    z-index: 1;
+    position: relative;
+    display: block;
+    line-height: 1.7188rem;
+    font-family: $font-openbold;
+
+    @include respond-to(mdlaptop) {
+      font-size: 1.25rem;
+      line-height: 1.625rem;
+      margin-bottom: 0.625rem;
+    }
+
+    @include respond-to(medium) {
+      font-size: 1.125rem;
+      line-height: 125%;
+      margin-bottom: 0.625rem;
+      display: inline-block;
+    }
+  }
+
+  .searchContents {
+    ul {
+      position: relative;
+      z-index: 1;
+
+      @include respond-to(small) {
+        position: relative;
+      }
+
+      li {
+        list-style: none;
+        line-height: 1.3125rem;
+        font-size: 0.875rem;
+        font-family: $font-opensemibold;
+        margin-bottom: 0.75rem;
+
+        @include respond-to(medium) {
+          margin-bottom: 0.5rem;
+          font-size: 0.875rem;
+          line-height: 150%;
+        }
+
+        @include respond-to(small) {
+          display: inline;
+
+          &::after {
+            content: "|";
+            color: $colorMidGrey;
+            padding: 0 0.75rem;
+            position: relative;
+            top: -1px;
+            display: inline-flex;
+            width: 1px;
+          }
+
+          &:last-of-type {
+            &::after {
+              content: "";
+              padding: 0;
+              display: none;
+            }
+          }
+        }
+
+        @include respond-to(xssmall) {
+          font-size: 0.875rem;
+          line-height: 1.125rem;
+        }
+
+        a {
+          color: #292929;
+          position: unset;
+          line-height: inherit;
+          font-size: 0.875rem;
+
+          @include respond-to(small) {
+            display: inline;
+          }
+
+          &:hover {
+            color: $colorBlue1;
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+
+    a {
+      font-family: $font-opensemibold;
+      font-size: 0.875rem;
+      line-height: normal;
+      color: $colorBlue1;
+      position: absolute;
+
+      &:hover {
+        color: $colorDarkGrey;
+      }
+
+      @include respond-to(small) {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        font-size: 0.75rem;
+      }
+
+      .viewarrow-icon {
+        color: $colorRed;
+        font-size: 0.875rem;
+        margin-left: 0.5rem;
+        padding-top: 4px;
+        display: inline-block;
+        @include transition(all, 0.3s, ease-in);
+      }
+
+      &:hover {
+        .viewarrow-icon {
+          @include transform(translateX(0.375rem));
+        }
+      }
+    }
+  }
+
+  @keyframes float {
+    0% {
+      transform: translatey(0px);
+    }
+
+    50% {
+      transform: translatey(-1.25rem);
+    }
+
+    100% {
+      transform: translatey(0px);
+    }
+  }
+}
+
+// type 1
+
+.needhelp-wrapper {
+  &.type1 {
+    padding: 0;
+    &.needhelp-varient {
+      .searchContents {
+        a .viewarrow-icon {
+          font-size: inherit;
+        }
+
+        .searchbox .cmp-extended-text {
+          @include respond-to(medium) {
+            padding: 0.75rem;
+          }
+        }
+      }
+
+      .service-right-wrap .cmp-image .cmp-image__picture-second {
+        @include respond-to(defaulttab) {
+          width: 170px;
+          margin-top: 3rem;
+        }
+
+        img {
+          @include respond-to(defaulttab) {
+            min-height: unset;
+          }
+        }
+      }
+    }
+    > .cmp-container {
+      padding: 8.625rem 0 7.75rem;
+
+      .service-right-wrap >.cmp-image picture.cmp-image__picture img
+      {
+        @supports (-moz-appearance: none) {
+          height: unset !important;
+        }
+      }
+      @include respond-to(laptop) {
+        padding-top: 40px;
+        padding-bottom: 40px;
+      }
+
+      @include respond-to(large) {
+        padding: 0;
+      }
+
+      @include respond-to(extralarge) {
+        padding: 6.1875rem 0;
+      }
+
+      @include respond-to(smdesktop) {
+        padding: 8.1875rem 0;
+        padding-bottom: 0;
+      }
+
+      @include respond-to(medium) {
+        padding: 0;
+      }
+
+      .searchContents a {
+        bottom: 1.5rem;
+
+        @include respond-to(small) {
+          bottom: auto;
+        }
+      }
+
+      ul {
+        li {
+          font-family: $font-opensemibold;
+        }
+      }
+
+      .searchContents {
+        > .cmp-container {
+          @include respond-to(large) {
+            align-items: normal;
+          }
+        }
+      }
+    }
+
+    .service-right-wrap .cmp-image {
+      bottom: 0;
+      display: flex;
+      flex-direction: column-reverse;
+      justify-content: flex-start;
+      width: 45%;
+      right: 7.78%;
+
+      @include respond-to(smdesktop) {
+        width: 15.125rem;
+      }
+
+      .cmp-image__picture-second {
+        width: 23.125rem;
+        height: auto;
+        position: relative;
+        top: 0.625rem;
+        display: flex;
+        align-items: flex-end;
+        justify-content: start;
+        margin: 0 auto;
+
+        @include respond-to(smdesktop) {
+          width: 12.375rem;
+          height: auto;
+          z-index: 1;
+        }
+      }
+
+      .cmp-image__picture {
+        img {
+          @supports (-moz-appearance: none) {
+            height: 460px !important;
+
+            @include respond-to(smdesktop) {
+              height: auto !important;
+            }
+          }
+
+          -webkit-box-shadow: 3.375rem 4.5rem 3.9375rem 0.875rem
+            rgba(0, 0, 0, 33%);
+          box-shadow: 3.375rem 4.5rem 3.9375rem 0.875rem rgba(0, 0, 0, 33%);
+          height: 420px;
+
+          @media screen and (max-width: 1350px) {
+            height: 465px;
+          }
+
+          @include respond-to(smdesktop) {
+            height: auto;
+          }
+
+          @include respond-to(medium) {
+            width: 100%;
+          }
+        }
+
+        @include respond-to(large) {
+          width: 100%;
+        }
+      }
+
+      .cmp-image__picture-second {
+        img {
+          min-height: 165px;
+        }
+      }
+    }
+  }
+}
+.personal-loan-category {
+  .needhelp-wrapper {
+    &.type1{
+      padding: 0;
+      @include respond-to(large){
+        padding-top: 2.75rem;
+      }
+    }
+  }
+}
+
+.needhelp-wrapper {
+  &.type2 {
+    background: #b0edf0;
+    padding: 8.0313rem 0;
+
+    @include respond-to(smdesktop) {
+      padding-bottom: 0;
+    }
+
+    .popularsearches {
+      margin-top: 6.25rem;
+
+      @include respond-to(large) {
+        margin-top: 3rem;
+      }
+
+      @include respond-to(medium) {
+        margin-bottom: 1rem;
+        margin-top: 1.1875rem;
+      }
+    }
+
+    .service-left-wrap .input-wrap input {
+      color: #535353;
+    }
+
+    .popularsearches .sectionheading {
+      color: #292929;
+      font-size: 1.125rem;
+      margin-top: 2rem;
+    }
+
+    .listTitle {
+      color: #292929;
+      margin-bottom: 0.875rem;
+
+      @include respond-to(large) {
+        font-size: 0.875rem;
+        display: inline-block;
+      }
+
+      @include respond-to(small) {
+        font-size: 1.125rem;
+      }
+
+      @include respond-to(xssmall) {
+        font-size: 0.925rem;
+      }
+    }
+
+    .searchContents {
+      ul li a {
+        color: #292929;
+      }
+    }
+
+    .service-right-wrap .cmp-image {
+      width: 44%;
+
+      @include respond-to(large) {
+        width: 100%;
+      }
+
+      .cmp-image__picture {
+        width: 50%;
+        left: 18.125rem;
+        top: 1.25rem;
+
+        @include respond-to(smdesktop) {
+          left: 13.375rem;
+        }
+
+        @include respond-to(large) {
+          width: 16.3125rem;
+          height: 21.8125rem;
+          position: static;
+          margin: auto;
+          margin-top: 6rem;
+        }
+
+        @include respond-to(medium) {
+          width: 24%;
+          height: 24%;
+          position: static;
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        @include respond-to(small) {
+          width: 50%;
+          height: 50%;
+          margin-left: 8rem;
+        }
+      }
+    }
+
+    .cmp-image__picture {
+      position: absolute;
+      top: -80%;
+      right: -12%;
+
+      @include respond-to(large) {
+        width: 50%;
+        height: auto;
+        max-width: 100%;
+        position: absolute;
+        top: inherit;
+        right: 20%;
+        bottom: 0;
+      }
+
+      @include respond-to(medium) {
+        right: 25%;
+      }
+
+      @include respond-to(small) {
+        width: 100%;
+        right: 0;
+      }
+
+      &.type2 {
+        position: absolute;
+        top: -2rem;
+        right: 15.75rem;
+
+        @include respond-to(xldesktop) {
+          top: 5rem;
+          right: 4.75rem;
+        }
+
+        @include respond-to(large) {
+          position: static;
+        }
+
+        @include respond-to(medium) {
+          width: 88%;
+        }
+      }
+    }
+
+    a {
+      @include respond-to(large) {
+        position: absolute;
+        top: 1.025rem;
+        right: 1.0625rem;
+        font-size: 0.75rem;
+      }
+
+      @include respond-to(xssmall) {
+        top: 1.025rem;
+      }
+    }
+
+    .viewarrow-icon {
+      font-size: 0.6875rem;
+      margin-left: 0.5rem;
+    }
+  }
+}
+
+.needhelp-wrapper {
+  &.linear-gradient {
+    background: linear-gradient(112deg, #ffdf63 1.38%, #ffc94d 95.94%);
+  }
+}
+.home-loans {
+  .needhelp-wrapper.type1 {
+    .service-right-wrap {
+      .cmp-image {
+        bottom: -7.75rem;
+      }
+    }
+  }
+}
+
+// Msme Testimonials
+.msme {
+  .our-users {
+    padding: 2.5rem 0;
+  }
+}
+
+// Corporate Testimonials
+.corporate-page {
+  .our-users {
+    @include respond-to(xssmall) {
+      padding: 1.875rem 0;
+    }
+    .container {
+      .cmp-container {
+        .text {
+          p {
+            &:nth-child(2) {
+              .sub-sec-heading {
+                @include respond-to(medium) {
+                  font-size: 1rem;
+                }
+              }
+            }
+          }
+          .section-title {
+            @include respond-to(large) {
+              font-size: 2.375rem;
+            }
+            @include respond-to(medium) {
+              font-size: 1.75rem;
+            }
+            @include respond-to(xssmall) {
+              font-size: 1.5rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Need Help Msme
+.msme {
+  .needhelp-wrapper {
+    &.type-4 {
+      > .cmp-container {
+        .service-right-wrap {
+          .cmp-image {
+            right: 2.78%;
+          }
+        }
+      }
+    }
+  }
+}
+//housing loan
+.housing-loans section.needhelp-wrapper.type1 {
+  padding: 0;
+}
+.needhelp-wrapper{
+  > .cmp-container{
+    .searchContents{
+      .textwithlist{
+        ul{
+          li{
+            &::after{
+              @include respond-to(medium){
+                padding-left: 10px;
+              }
+            }
+            a{
+              p{
+                line-height: 21px;
+                @include respond-to(medium){
+                  display: inline;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+//darkmode
+@import "./home-needHelp-darkmode";

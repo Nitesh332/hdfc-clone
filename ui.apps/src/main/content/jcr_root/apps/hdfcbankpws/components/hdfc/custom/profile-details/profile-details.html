@@ -1,0 +1,41 @@
+<sly data-sly-use.profileDetail="com.hdfcbank.pws.core.models.ProfileDetailsModel">
+    <sly data-sly-test.profileObj="${profileDetail.getProfileDetailsData}" />
+
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.profileDetailProps="${caConfig.getCAProperties}">
+
+        <section class="box-container about-us-section">
+            <div class="cmp-container">
+                <div class="about-us-wrapper">
+                    <div class="image profile-pic">
+                        <div class="cmp-image">
+                            <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=profileObj.profilePicture, imageFormat=profileObj.dmPreset}" />
+                            <img data-src="${dmService.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" alt="" class="lozad">
+                        </div>
+                    </div>
+                    <div class="profile-content">
+                        <div class="label-grp-wrapper">
+                            <div class="grp-head"> ${profileObj.designation} </div>
+                            <div class="back-link">
+                                <a class="${profileDetailProps.classname ? profileDetailProps.classname : 'return-wrap'}"
+                                    href="${profileDetailProps.listingLink}"
+                                    alt="${profileDetailProps.linkAltText}" target="${profileDetailProps.linkTarget}"
+                                    rel="${profileDetailProps.enableNofollow ? 'nofollow' : ''}"
+                                    style="background-color: ${profileDetailProps.backgroundColor @ context='styleString'}; color : ${profileDetailProps.textColor @ context='styleString'};"
+                                    data-sly-test="${profileDetailProps.listingLink}">
+                                    <span class="${profileDetailProps.icon ? profileDetailProps.icon : 'icon icon-arw icon-arrow-right-bold'}" style="color: ${profileDetailProps.iconColor @ context='styleString'};"></span>${profileDetailProps.listText}
+                                </a>
+                            </div>
+                        </div>
+                        <h1 class="title">${profileObj.name}</h1>
+                        <div class="text profile-desc-para">
+                            <div class="cmp-text">
+                                ${profileObj.detailDescription @context='html'}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </sly>
+</sly>

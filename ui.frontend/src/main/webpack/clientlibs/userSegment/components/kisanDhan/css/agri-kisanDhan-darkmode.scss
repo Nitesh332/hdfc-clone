@@ -1,0 +1,31 @@
+@import "../../../../global/css/_mixins";
+@import "../../../../global/css/_variables";
+
+body.darkscreen {
+    .section-title,
+    .sub-title,
+    .agri-kisanDhan .section-cont .cmp-teaser__title,
+    .agri-kisanDhan .section-cont li {
+        color: $white;
+    }
+    .agri-kisanDhan .section-wrap > .cmp-container {
+        background: #161616;
+    }
+    .agri-kisanDhan .agri-tabs-wrap .swiper-button-next::after,
+    .agri-kisanDhan .agri-tabs-wrap .swiper-button-prev::after {
+        color: #A3BAF9;
+    }
+    .agri-kisanDhan .swiper-button-next.swiper-button-disabled::after,
+    .agri-kisanDhan .swiper-button-prev.swiper-button-disabled::after {
+        color: rgba(163, 186, 249, 0.30);
+    }
+    .agri-kisanDhan .cmp-tabs__tablist .cmp-tabs__tab.cmp-tabs__tab--active {
+        background: #a3baf9;
+        color: #292929;
+        border: 1px solid #a3baf9;
+    }
+    .agri-kisanDhan .swiper-button-next.swiper-button-disabled,
+    .agri-kisanDhan .swiper-button-prev.swiper-button-disabled {
+        background: transparent;
+    }
+}

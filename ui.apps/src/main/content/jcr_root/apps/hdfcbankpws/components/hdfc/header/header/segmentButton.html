@@ -1,0 +1,75 @@
+<sly data-sly-use.headerData="${'com.hdfcbank.pws.core.models.HeaderMenuModel' @segmentValue=inheritedPageProperties.segmentHeader}">
+	<sly data-sly-test.headerCFData="${headerData.getDataRefrence}" />
+	<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+	<sly data-sly-list.headerConfig="${caConfig.getCAProperties}">
+		<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+			<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+				<sly data-sly-test="${levelOneData.activated=='true'}">
+					<button data-target="target1" type="button"  aria-label="${levelOneData.loginCtaText}"
+						class="btn btn-primary btnLogin jsOpenmenu" data-sly-test="${!levelOneData.loginLink}">${levelOneData.loginCtaText}<span
+							class="icon-arrow-down"></span></button>
+					<a class="btn btn-primary btnLogin jsOpenmenu" aria-label="${levelOneData.loginCtaText}" target="${levelOneData.target @context='text'}" href="${levelOneData.loginLink @context='text'}"
+						 data-sly-test="${levelOneData.loginLink}">
+						${levelOneData.loginCtaText}
+					</a>
+				</sly>
+			</sly>
+		</sly>
+		<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+			<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+				<div id="target1"
+					class="login_dropdown headcustom-scroll jsopenDropdown" data-sly-test="${!levelOneData.loginLink && levelOneData.activated=='true'}">
+					<div class="login-ddwrap ${levelOneData.activated=='true' ? 'show' : ''}"
+						segmentData="${levelOneData.text}" data-target="${levelOneData.text @ context='attribute'}">
+						<sly data-sly-list.loginData="${levelOneData.loginList}">
+				
+								<div class="dropdown_list" data-sly-test="${loginData}">
+									<a
+										href="${loginData.titleLink}" target="${loginData.titleTarget}"
+										rel="${loginData.enableTitleNoFollow ? 'nofollow' : 'follow'}"
+										title="${loginData.title}" class="mainTitle" data-sly-test="${loginData.title && !loginData.brandLogoLightTheme && !loginData.brandLogoDarkTheme }"><span class="anchor_wrap">${loginData.title}</span><span
+											class="arrow icon-arrow-right-bold ldd-right_bold"
+											data-sly-test="${loginData.titleLink && !loginData.primaryCta}"></span></a>
+									<a
+										href="${loginData.logoLink}" title="${loginData.logoAltText}"
+										class="mainTitle prod_logo" style="font-size: 0.9375rem;" data-sly-test="${!loginData.title && loginData.brandLogoLightTheme && loginData.brandLogoDarkTheme }">
+										<sly
+											data-sly-use.brandLogoLight="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=loginData.brandLogoLightTheme, imageFormat=loginData.dmPresetLogoTheme}" />
+										<img data-src="${brandLogoLight.getDMURL @ context='text'}" title="${loginData.logoAltText @ context='text'}"
+											alt="${loginData.logoAltText @ context='text'}" width="120px" height="19px"
+											src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+											class="xpresshlogo normal lozad"
+											style="font-size: 0.875rem; display: block;">
+										<sly
+											data-sly-use.brandLogoDark="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=loginData.brandLogoDarkTheme, imageFormat=loginData.dmPresetLogoTheme}" />
+										<img data-src="${brandLogoDark.getDMURL @ context='text'}" title="${loginData.logoAltText @ context='text'}"
+											alt="${loginData.logoAltText @ context='text'}" width="120px" height="19px"
+											src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+											class="xpresshlogo dark lozad" style="font-size: 0.875rem; display: none;">
+									</a>
+									<p tabindex="0" class="subtitle" data-sly-test="${loginData.subTitle}">
+										${loginData.subTitle}</p>
+									<div class="reg-know-btn">
+										<a href="${loginData.primaryCtaLink}"
+											target="${loginData.primaryCtaTarget}"
+											rel="${loginData.enablePrimaryCtaNoFollow ? 'nofollow':'follow'}"
+											title="${loginData.primaryCta}"
+											class="know-more" data-sly-test="${loginData.primaryCta}">${loginData.primaryCta}<span
+												class="arrow icon-arrow-right-bold ldd-right_bold"></span></a>
+										<a 
+											href="${loginData.secondaryCtaLink}"
+											target="${loginData.secondaryCtaTarget}"
+											rel="${loginData.enableSecondaryCtaNoFollow?'nofollow':follow}"
+											title="${loginData.secondaryCta}"
+											class="know-more" data-sly-test="${loginData.secondaryCta}">${loginData.secondaryCta}<span
+												class="arrow icon-arrow-right-bold ldd-right_bold"></span></a>
+									</div>
+								</div>
+						
+						</sly>
+					</div>
+				</div>
+			</sly>
+		</sly>
+	</sly>
+</sly>

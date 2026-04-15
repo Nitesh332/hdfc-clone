@@ -1,0 +1,190 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.nri-users.shape-align.bar-rating{
+  overflow: hidden;
+  position: relative;
+  padding:0;
+  >.cmp-container
+  {
+    padding:40px 0;
+    @include respond-to(large){
+      padding: 30px 0;
+    }
+    .shape3{
+      top: 2.625rem;
+      left: 0;
+      position: absolute;
+      img{
+        width: 70px;
+      }
+      @include respond-to(defaulttab){
+        display: none;
+      }
+    }
+  }
+
+  .cmp-container{
+    .box-container{
+      .cmp-container{
+        @include respond-to(small){
+          padding: unset;
+        }
+        @include respond-to(medium){
+          padding: 0 16px;
+        }
+        .barRating{
+          .uc-slider{
+            .uc-wrap{
+              .teaser{
+                .user-cards{
+                  padding: 3.375rem 2.625rem;
+                  justify-content: space-between;
+                  max-width: 831px;
+                  margin: 0 auto;
+                  box-shadow: 1px 5px 26px 0 rgba(41, 41, 41, .06);
+                  border-radius: .625rem;
+                  border: 1px solid rgba(0, 0, 0, .1);
+                  background: #fff;
+                  display: flex;
+                  align-items: center;
+                  @include respond-to(large){
+                    flex-wrap: wrap;
+                    padding: 1rem;
+                  }
+                  .cmp-teaser__content{
+                    width: 50%;
+                    @include respond-to(large){
+                      width: 100%;
+                      display: flex;
+                      justify-content: center;
+                    }
+                    .rating-wrap{
+                      h2{
+                        font-size: 6.25rem;
+                        @include respond-to(large){
+                          font-size: 4rem;
+                          line-height: inherit;
+                        }
+                      }
+                      .nri-rating-wrap{
+                        .rating-stars-wrap{
+                          padding: 0;
+                          margin-bottom: .75rem;
+                        }
+                        .nri-rating-count{
+                          color: rgba(51, 51, 51, .63);
+                          font-size: 1.25rem;
+                          font-family: OpenSans_Regular, sans-serif;
+                          line-height: 1.25rem;
+                          text-align: center;
+                          margin-top: .75rem;
+                          font-weight: 400;
+                          @include respond-to(large){
+                            font-size: 1rem;
+                          }
+                        }
+                      }
+                    }
+                  }
+                  .cmp-teaser__rating-progressbar{
+                    width: 50%;
+                    @include respond-to(large){
+                      width: 100%;
+                    }
+                    .rating-review-item{
+                      width: 100%;
+                      display: flex;
+                      align-items: center;
+                      .right-rating{
+                        flex: 1 1 100%;
+                        max-width: 100%;
+                        .order-list{
+                          margin-bottom: 0;
+                          padding-left: 0;
+                          list-style: none;
+                          li{
+                            display: flex;
+                            align-items: center;
+                            margin-bottom: 15px;
+                            &:last-child{
+                              margin-bottom: unset;
+                            }
+                            .star-value{
+                              display: flex;
+                              align-items: center;
+                              justify-content: center;
+                              margin-right: .5625rem;
+                              min-width: .875rem;
+                              h3{
+                                margin: 0 2px 0 0;
+                                color: #292929;
+                                font-family: OpenSans_Regular, sans-serif;
+                                font-size: 1rem;
+                                line-height: 1.25rem;
+                              }
+                            }
+                            .progress{
+                              flex: 1 1 100%;
+                              margin-bottom: 0;
+                              background-color: #ddd;
+                              display: flex;
+                              height: .625rem;
+                              overflow: hidden;
+                              line-height: 0;
+                              font-size: .75rem;
+                              background-color: rgba(217, 217, 217, .4);
+                              border-radius: .25rem;
+                              @include respond-to(large){
+                                height: .375rem;
+                              }
+                              .progress-bar{
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: center;
+                                overflow: hidden;
+                                color: #fff;
+                                text-align: center;
+                                white-space: nowrap;
+                                background-color: #004c8f;
+                                transition: width .6s ease;
+                                border-radius: .25rem;
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+body.darkscreen
+{
+  .nri-users{
+    background: #000 !important;
+  }
+  .nri-users.shape-align.bar-rating .cmp-container .box-container .cmp-container .barRating .uc-slider .uc-wrap .teaser .user-cards
+  {
+    border: .0625rem solid rgba(255, 255, 255, .2);
+    background: #1b1b1b;
+  }
+  .nri-users.shape-align.bar-rating .cmp-container .box-container .cmp-container .barRating .uc-slider .uc-wrap .teaser .user-cards .cmp-teaser__rating-progressbar .rating-review-item .right-rating .order-list li .progress .progress-bar
+  {
+    background: #a3baf9;; 
+  }
+  .nri-users.shape-align.bar-rating .cmp-container .box-container .cmp-container .barRating .uc-slider .uc-wrap .teaser .user-cards .cmp-teaser__rating-progressbar .rating-review-item .right-rating .order-list li .star-value h3
+  {
+    color:#fff;
+  }
+  .nri-users.shape-align.bar-rating .cmp-container .box-container .cmp-container .barRating .uc-slider .uc-wrap .teaser .user-cards .cmp-teaser__content .rating-wrap .nri-rating-wrap .nri-rating-count
+  {
+    color:#fff;
+  }
+}

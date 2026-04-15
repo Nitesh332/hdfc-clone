@@ -1,0 +1,182 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.news-pdf-section.awards {
+    .investor-selector {
+        width: 240px;
+        margin: 0;
+
+        &:not(:last-child) {
+            margin-right: 20px;
+        }
+
+        @include respond-to(large) {
+            width: 100%;
+
+            &:not(:last-child) {
+                margin-right: 0px;
+            }
+        }
+
+        .selector-wraplist.selector-wrap {
+            @include respond-to(large) {
+                width: 100%;
+            }
+        }
+    }
+
+    .select-wrap {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding: 1.55rem 1rem;
+        background: #f9f9f9;
+
+        @include respond-to(large) {
+            flex-direction: column;
+            z-index: initial;
+            padding: 1rem 1rem 0.6rem;
+            margin-bottom: 1rem;
+        }
+    }
+
+    .container {
+        @include respond-to(xssmall) {
+            padding: 0;
+        }
+    }
+
+    .selector-wraplist {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        position: relative;
+        z-index: auto;
+
+        @include respond-to(small) {
+            flex-direction: column;
+        }
+
+        &.selector-wrap {
+            width: 240px;
+
+            &:not(:last-child) {
+                margin-right: 20px;
+            }
+
+            @include respond-to(small) {
+                width: calc(100% - 0px);
+                margin: 0.5rem 0;
+            }
+        }
+
+        .options {
+            top: 43px;
+            z-index: 4;
+        }
+    }
+
+    .news-pdf-row {
+        .news-pdf-box {
+            border: 1px solid rgba(41, 41, 41, 0.1);
+            border-radius: 0.5rem;
+
+            @include respond-to(medium) {
+                width: calc(100% - 0px);
+            }
+
+            @include respond-to(small) {
+                margin: 6px 15px;
+            }
+
+            .btn {
+                @include respond-to(medium) {
+                    padding: 25px 12px;
+                    font-size: 12px;
+                }
+            }
+
+            .date-box {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                background: #fff;
+                padding: 0 16px 0 30px;
+
+                @include respond-to(extralarge) {
+                    padding: 0 16px 0 16px;
+                }
+
+                @include respond-to(medium) {
+                    padding: 0 8px 0 12px;
+                }
+
+                .pdf-size {
+                    font-size: 10px;
+                    color: rgba(41, 41, 41, 0.6);
+                    margin-top: 0.5rem;
+                    font-weight: 600;
+                }
+            }
+
+            .news-content {
+                border: none;
+                padding: 14px;
+                padding-left: 0;
+
+                .pr-15 {
+                    @include respond-to(extralarge) {
+                        width: 100%;
+                        padding-right: 0;
+                    }
+                }
+
+                .source {
+                    margin-top: 0;
+                    margin-bottom: 0.5rem;
+                    font-weight: 600;
+                }
+            }
+
+            .btn-primary {
+                height: 100%;
+                width: 150px;
+                align-items: center;
+                border-radius: 0 0.5rem 0.5rem 0;
+                margin: 0;
+                font-size: 0.875rem;
+            }
+        }
+    }
+}
+
+
+// Remove padding on mobile view
+.award-component{
+    .box-container{
+        >.cmp-container{
+            @include respond-to(small){
+                padding: 0;
+            }
+        }
+    }
+}
+
+.darkscreen .news-pdf-section.awards {
+    .selector-wraplist {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .date-box {
+        background: #1b1b1b !important;
+    }
+}
+
+.darkscreen .media-room {
+    .news-pdf-section.awards {
+        .selector-wraplist {
+            background-color: rgba(0, 0, 0, 0);
+        }
+    }
+}

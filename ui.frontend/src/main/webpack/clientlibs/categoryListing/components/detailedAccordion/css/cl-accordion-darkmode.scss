@@ -1,0 +1,186 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .detailed-accordion {
+        .cmp-teaser__action-container .cmp-teaser__action-link.rmaccordion-link {
+            color: $lightblueD;
+        }
+
+        .section-title {
+            .cmp-title__text {
+                color: $neutral100;
+            }
+        }
+
+        .card-perks {
+            background-color: #555;
+        }
+
+        .cl-accordion {
+            background: $blakish;
+            .cmp-accordion__item
+            {
+                background: #1b1b1b;
+            }
+            .accordion-content .accord-subtitle,
+            .cmp-accordion__item .cmp-accordion__button .accordion-title,
+            .cmp-accordion__item .cmp-accordion__button .cmp-accordion__icon:after {
+                color: $neutral100;
+            }
+            .cmp-accordion__header
+            {
+                background: #1b1b1b;
+            }
+            .cmp-accordion__header .cmp-accordion__title {
+                color: $neutral100;
+                
+            }
+
+            .cmp-accordion__item .cmp-accordion__button.active {
+                background: #1b1b1b;
+            }
+
+            .cmp-accordion__panel {
+                background: #1b1b1b;
+                border-radius: 0rem;
+            }
+
+            .data-content_wrap .accord-content_box>.cmp-teaser span.icon-box {
+                background: #1b1b1b;
+            }
+        }
+        .accordian-padding.cl-accordion{
+            .accordion-content{
+                >.cmp-container {
+                    padding-left: 20px;
+                    padding-right: 20px;
+                    @include respond-to(medium){
+                        padding-left: 10px;
+                        padding-right: 10px;
+                    }
+                }
+            }
+            .cmp-accordion__panel {
+                .box-container{
+                    >.cmp-container{
+                        @include respond-to(medium){
+                            padding-left: unset;
+                            padding-right: unset;
+                        }
+                    }
+                }
+                .dropdown-filter-pdf{
+                    .cmp-text.sub-title{
+                        margin-bottom: unset;
+                        .sub-title{
+                            margin-bottom: unset;
+                        }  
+                    }
+                }
+            }
+            .cmp-accordion__panel.active {
+                padding-bottom: 1.25rem;
+                border-radius: 0.5rem;
+            }
+            .accordion-content.news-pdf-section{
+                .text-center{
+                    .cmp-text.sub-title{
+                        margin-bottom: unset;
+                        .sub-title{
+                            margin-bottom: unset;
+                        }
+                    }
+                }
+            } 
+        }
+
+        .cmp-accordion__button,
+        .cl-accordion .accordion-content {
+            background: #1b1b1b;
+        }
+
+
+        .data-content_wrap .accord-content_box {
+            background: #0d0d0d;
+
+            .cmp-teaser {
+
+                .sub-title,
+                .accordion-description,
+                span.icon-box {
+                    color: $neutral100;
+                }
+            }
+        }
+
+        .data-content_wrap .accord-content_box span.icon-box {
+            background-color: #1b1b1b;
+            color: $neutral100;
+            border: 1px solid rgba($color: $white, $alpha: 0.6);
+        }
+
+        .cp-content_wrap .cp-content_title,
+        .cp-content_wrap .cp_description,
+        .accordion-title {
+            color: $neutral100;
+        }
+
+        .cp-content_wrap .btn {
+            background: $lightblueD;
+
+            .icon-right {
+                color: $colorgray;
+            }
+        }
+    }
+}
+
+body.darkscreen{
+    .detailed-accordion{
+        .accordion-content{
+            >.cmp-container{
+                .fdAmount-tablewrap{
+                    table{
+                        thead{
+                            tr{
+                                &:last-child{
+                                    th{
+                                        background: #a3baf9;
+                                        color: #292929;
+                                    }
+                                }
+                                th{
+                                    background: #a3baf9;
+                                    color: #292929;
+                                    &:first-child{
+                                        background: #a3baf9;
+                                        color: #292929;
+                                    }
+                                    &:last-child{
+                                        background: #a3baf9;
+                                        color: #292929;
+                                    }
+                                }
+                            }
+                        }
+                        tbody{
+                            tr{
+                                td{
+                                    background: #1b1b1b;
+                                    color: #fff;
+                                }
+                                .bgcolor01{
+                                    background-color: #2d2d2d;
+                                    color: #fff;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+
+}
+

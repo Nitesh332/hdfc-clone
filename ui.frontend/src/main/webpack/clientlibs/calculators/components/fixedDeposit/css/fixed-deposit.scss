@@ -1,0 +1,1650 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+body .flatpickr-calendar.open.animate
+{
+    z-index: 1;
+}
+.deposit-calculator {
+    // .section-title {
+    //     @include respond-to(medium) {
+    //         font-size: 24px;
+    //     }
+    // }
+
+    // .sub-title {
+    //     @include respond-to(large) {
+    //         margin-bottom: 22px;
+    //     }
+
+    //     @include respond-to(medium) {
+    //         font-size: 14px;
+    //     }
+
+    // }
+
+    // .deposit_booking .tooltip {
+    //     position: absolute;
+    //     top: 52px;
+
+    //     @include respond-to(large) {
+    //         right: 0;
+    //         left: unset;
+    //     }
+
+    //     @include respond-to(medium) {
+    //         font-size: 12px;
+    //         left: 0;
+    //     }
+    // }
+
+    // .deposit_booking .tooltip::after {
+    //     @include respond-to(medium) {
+    //         left: 5px;
+    //     }
+    // }
+
+    .selector-wraplist {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        position: relative;
+        width: 208px;
+        margin-bottom: 0;
+        cursor: pointer;
+
+        @include respond-to(mdlaptop) {
+            width: 190px;
+        }
+
+        @include respond-to(extralarge) {
+            width: 170px;
+        }
+
+        @include respond-to(medium) {
+            width: 100%;
+        }
+
+        .fixed-select-btn {
+            font-family: $font-opensemibold;
+            font-size: 1rem;
+            position: relative;
+            padding: 12.5px 20px;
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 76, 143, 0.1);
+            background: $white;
+
+
+            @include respond-to(large) {
+                max-width: 100%;
+                width: auto;
+            }
+
+            @include respond-to(medium) {
+                padding: 12.5px 10px;
+            }
+        }
+    }
+
+    .selector-wraplist .options .select-option {
+        cursor: pointer;
+        padding: 12.5px 20px;
+        -webkit-border-radius: .5rem;
+        border-radius: .5rem;
+        font-size: .875rem;
+        line-height: normal;
+        text-align: left;
+
+        .option-text {
+            display: block;
+            color: $colorgray;
+
+            &:hover {
+                background: $grey100;
+            }
+        }
+    }
+
+    .options {
+        padding: 0;
+        color: $colorBlue;
+        background: $white;
+        text-align: center;
+        font-family: $font-opensemibold;
+        font-size: 1rem;
+        line-height: normal;
+        top: 40px;
+        width: 100%;
+        -webkit-border-radius: 5px;
+        border-radius: 5px;
+        max-height: -webkit-max-content;
+        max-height: -moz-max-content;
+        max-height: max-content;
+    }
+
+    .selector-wraplist.active .options {
+        display: block;
+        opacity: 0;
+        z-index: 8;
+        padding: .25rem 0;
+        -o-animation-name: fadeInUp;
+        animation-name: fadeInUp;
+        -webkit-animation-name: fadeInUp;
+        -o-animation-duration: .4s;
+        animation-duration: .4s;
+        -o-animation-fill-mode: both;
+        animation-fill-mode: both;
+        -webkit-animation-duration: .4s;
+        -webkit-animation-fill-mode: both;
+        pointer-events: all;
+        max-height: 14rem;
+        overflow-y: auto;
+        margin-top: 8px;
+        border-radius: .5rem;
+        box-shadow: 0 0 .625rem rgba(0, 0, 0, .1);
+    }
+
+    .selector-wraplist .options {
+        position: absolute;
+        width: 100%;
+        margin-top: -1px;
+        -webkit-border-radius: .5rem;
+        border-radius: .5rem;
+        background: $white;
+        -webkit-box-shadow: 0 0 .625rem rgba(0, 0, 0, .1);
+        box-shadow: 0 0 .625rem rgba(0, 0, 0, .1);
+        -o-animation-name: fadeInDown;
+        animation-name: fadeInDown;
+        -webkit-animation-name: fadeInDown;
+        -o-animation-duration: .35s;
+        animation-duration: .35s;
+        -o-animation-fill-mode: both;
+        animation-fill-mode: both;
+        -webkit-animation-duration: .35s;
+        -webkit-animation-fill-mode: both;
+        pointer-events: none;
+        display: none;
+    }
+
+    .fixed-select-btn:before {
+        right: 8px;
+    }
+
+    .sBtn-text {
+        font-size: 0.875rem;
+        color: $colorgray;
+        text-align: left;
+
+        @include respond-to(large) {
+            font-size: 0.75rem;
+        }
+    }
+
+    .selector-wraplist.active .fixed-select-btn:before {
+        -webkit-transform: rotate(180deg);
+        -ms-transform: rotate(180deg);
+        -o-transform: rotate(180deg);
+        transform: rotate(180deg);
+    }
+
+    .selector-wraplist .fixed-select-btn:before {
+        position: absolute;
+        right: .9063rem;
+        top: 0;
+        bottom: 0;
+        margin: auto;
+        height: 10px;
+        font-size: .6563rem;
+        color: $colorgray;
+        cursor: pointer;
+        content: "";
+        font-family: "icomoon",sans-serif;
+        -webkit-transition: all .3s ease;
+        -o-transition: all .3s ease;
+        transition: all .3s ease;
+    }
+
+    .deposit_customer_deposit_block {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+
+        @include respond-to(large) {
+            flex-direction: row;
+            align-items: center;
+        }
+
+        @include respond-to(medium) {
+            flex-direction: column;
+        }
+    }
+
+    .form-group.radioWrap {
+        display: flex;
+        width: calc(100% - 203px);
+        margin-bottom: 0;
+        margin-left: 14px;
+        justify-content: flex-end;
+
+        @include respond-to(mdlaptop) {
+            width: calc(100% - 180px);
+        }
+
+        @include respond-to(extralarge) {
+            width: calc(100% - 160px);
+        }
+
+        @include respond-to(large) {
+            width: 50%;
+            align-items: flex-start;
+            align-items: center;
+            margin-top: 0;
+            justify-content: flex-end;
+        }
+
+        @include respond-to(medium) {
+            width: 100%;
+            align-items: flex-start;
+            align-items: center;
+            margin-top: 24px;
+            justify-content: flex-start;
+        }
+
+        label span {
+            font-size: unset !important;
+        }
+    }
+    
+
+    .calc_form_wrap {
+        position: relative;
+
+        @include respond-to(large) {
+            margin-bottom: 29px;
+        }
+
+        @include respond-to(smdesktop) {
+            padding: 16px;
+
+        }
+
+        @include respond-to(medium) {
+            margin-bottom: 20px;
+        }
+
+    }
+
+    .graph_wrap {
+        @include respond-to(smdesktop) {
+            padding: 16px;
+
+        }
+    }
+
+    .calc_form_wrap label {
+        font-size: 14px;
+        text-align: left;
+
+        @include respond-to(extralarge) {
+            font-size: 12px;
+        }
+    }
+
+    .form-group .fieldset {
+        align-items: flex-start;
+
+        @include respond-to(extralarge) {
+            margin-right: 12px;
+        }
+    }
+
+    .fieldset span {
+        margin-left: 10px;
+        display: block;
+
+        @include respond-to(large) {
+            font-size: 12px;
+        }
+    }
+
+    .form-group .heading {
+        font-size: 14px;
+        margin-right: 12px;
+        text-align: left;
+
+        @include respond-to(extralarge) {
+            font-size: 12px;
+        }
+    }
+
+    .form-group label {
+        padding-left: 12px;
+        ::before{
+
+        }
+    }
+
+    .calc_form_wrap .frequency {
+        align-items: flex-start;
+        flex-direction: column;
+
+        .heading {
+            margin-bottom: 18px;
+            font-size: 14px;
+
+            @include respond-to(large) {
+                font-size: 12px;
+            }
+
+            @include respond-to(medium) {
+                margin-bottom: 10px;
+            }
+        }
+
+        @include respond-to(large) {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            overflow-x: hidden;
+        }
+    }
+
+    .frequency .quick-selection-flags {
+        display: flex;
+        overflow-x: auto;
+        scrollbar-width: none;
+        position: relative;
+        width: 100%;
+
+        .fieldset {
+            margin-right: 8px;
+        }
+    }
+
+    .deposit-input:first-child {
+        margin-top: 0 !important;
+    }
+
+    .deposit-input.inner_form_wrap {
+        margin-top: 48px;
+        margin-bottom: 0;
+
+        @include respond-to(smdesktop) {
+            margin-top: 32px;
+        }
+
+        @include respond-to(large) {
+            margin-top: 24px;
+        }
+    }
+
+    .emi_amt span {
+        font-size: 36px;
+
+        @include respond-to(medium) {
+            font-size: 24px;
+        }
+    }
+
+    .inner_form_wrap.date_interest_block {
+        @include respond-to(large) {
+            margin-bottom: 39px;
+        }
+    }
+
+    .calc_form_wrap .input_wrap input,
+    .calc_form_wrap .input_wrap .rupee {
+        font-size: 12px;
+        font-family: $font-openbold;
+        color: $colorgray;
+        font-weight: 600;
+    }
+
+    .calc_form_wrap .amount_wrap input {
+        width: 5.5rem;
+    }
+
+    .calc_form_wrap .min_amt,
+    .calc_form_wrap .max_amt {
+        color: $colorgray;
+        font-size: 13px;
+        font-family: $font-openregular;
+        font-weight: 400;
+    }
+
+    .calc_form_wrap input.flatpickr-input {
+        padding: 14px 16px;
+        border-radius: 8px;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        font-family: $font-opensemibold;
+        color: #111928;
+        cursor: pointer;
+        background-image: url("/content/dam/hdfcbankpws/in/en/personal-banking/calculators/calculator-common-icon/datepicker-icon1.jpg");
+        background-size: 16px;
+        background-repeat: no-repeat;
+        background-position: calc(90%) calc(50%);
+        width: 100%;
+    }
+
+    .date_interest_block .deposit_booking label {
+        margin-right: 14px;
+    }
+
+    // .calc_form_wrap .month_year_wrap span:first-of-type {
+    //     margin-left: 12px;
+    // }
+
+    .deposit-input {
+        // .month_year_wrap {
+        //     margin-top: 16px;
+        // }
+
+        .month_year_wrap span {
+            font-size: 12px;
+            color: #9B9B9B;
+            margin-left: 12px;
+            margin-right: 12px;
+
+            @include respond-to(medium) {
+                margin-left: 8px;
+                margin-right: 8px;
+            }
+        }
+
+
+
+        .interest_rate {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .form_control {
+                margin-bottom: 0;
+                display: flex;
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .label {
+                position: absolute;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                img {
+                    width: 352px;
+
+                    @include respond-to(medium) {
+                        width: 200px;
+                    }
+                }
+
+                p {
+                    position: absolute;
+                    font-family: $font-openbold;
+                    font-size: 20px;
+                    color: white;
+
+                    @include respond-to(medium) {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+
+
+    }
+
+    .deposit_booking label,
+    .depositTensure .form_control .tenureinput {
+        margin-bottom: 16px;
+    }
+
+    .date_interest_block {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        @include respond-to(large) {
+            flex-direction: row;
+            margin-top: 0 !important
+        }
+
+        @include respond-to(medium) {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .interest_rate,
+        .deposit_booking {
+            display: flex;
+            align-items: center;
+            align-items: flex-start;
+            flex-direction: column;
+
+            @include respond-to(large) {
+                margin-top: 24px;
+            }
+        }
+
+        .depositTensure {
+            @include respond-to(medium) {
+                margin-top: 24px;
+            }
+        }
+
+        .blue-value-box {
+            border: 1px solid rgba(0, 76, 143, 0.10);
+            background: $primary75;
+            padding: 12px 14px;
+            margin-left: 12px;
+            border-radius: 8px;
+
+            @include respond-to(large) {
+                padding: 8px;
+            }
+
+            input,
+            span {
+                color: $colorPrimary;
+                text-align: right;
+                font-family: $font-openbold;
+                font-size: 14px;
+            }
+        }
+    }
+
+    .graph_wrap .int_prin .text_cont,
+    .graph_wrap .int_prin .amount span {
+        font-size: 14px;
+    }
+
+    .graph_wrap .int_prin .amount #dueDate {
+        font-size: 14px;
+        color: $colorgray;
+        font-family: $font-opensemibold;
+        line-height: 1.5rem;
+    }
+
+    .graph_wrap .int_prin {
+        padding-bottom: 13px;
+
+        @include respond-to(smdesktop) {
+            padding-bottom: 16px;
+        }
+
+        @include respond-to(medium) {
+            padding-bottom: 12px !important;
+        }
+    }
+
+    .graph_wrap .int_prin.interest_wrap {
+        margin-bottom: 16px;
+    }
+
+    button.interest_calc_detail {
+        appearance: none;
+        outline: none;
+        border: none;
+        background: transparent;
+        text-align: left;
+        color: $colorPrimary;
+        font-family: $font-openbold;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        text-decoration-line: underline;
+        margin-bottom: 16px;
+        cursor: pointer;
+
+        @include respond-to(large) {
+            margin-bottom: 0;
+        }
+        &:hover {
+                color: #1C64F2;   
+        }
+    }
+
+    .disclaimerText {
+        margin-top: 10px;
+
+        @include respond-to(large) {
+            margin-top: 12px !important;
+        }
+
+        @include respond-to(medium) {
+            margin-top: 16px;
+        }
+
+        strong {
+            margin-right: 2px;
+        }
+
+        p {
+            text-align: center;
+        }
+    }
+
+    .graph_wrap .main_emi_amt_wrap {
+        order: inherit
+    }
+
+    // .fd-calculator.deposit-calculator .calc_wrap .graph_wrap .btn_wrap .btn {
+    //     height: 100%;
+    //     border-radius: 8px;
+    //     display: inline-flex;
+    //     font-family: $font-opensemibold;
+    //     font-size: 1rem;
+    //     justify-content: center;
+    //     line-height: 1.5rem;
+    //     padding: .775rem 1rem;
+    //     position: relative;
+    //     text-align: center;
+    // }
+
+    // .graph_wrap .btn_wrap {
+    //     @include respond-to(large) {
+    //         order: inherit;
+    //     }
+
+    //     .btn {
+    //         @include respond-to(large) {
+    //             width: 100%;
+    //         }
+    //     }
+    // }
+
+    // @include respond-to(small) {
+    //     .fd-calculator.deposit-calculator .calc_wrap .graph_wrap .btn_wrap .btn {
+    //         font-size: .8125rem;
+    //     }
+    // }
+
+    // @include respond-to(defaulttab) {
+    //     .fd-calculator.deposit-calculator .calc_wrap .graph_wrap .btn_wrap .btn {
+    //         font-size: .875rem;
+    //         line-height: 1.3125rem;
+    //         padding: .6rem 1.125rem;
+    //     }
+    // }
+
+    // .graph_wrap .btn_wrap .calcTabs .panelcontainer,
+    // .calcTabs .cmp-tabs__tabpanel--active {
+    //     padding-bottom: 0;
+    // }
+
+    .calcTabs .panelcontainer {
+        @include respond-to(smdesktop) {
+            padding-bottom: 0;
+        }
+    }
+
+    .selector-wraplist .options .select-option .option-text:hover {
+        background: none;
+        color: $colorPrimary;
+    }
+
+    //gradient border animation
+    .graph_wrap .emi_amt_wrap {
+        width: 100%;
+        padding: 3px;
+        margin-bottom: 13px;
+        border-radius: 8px;
+        background: $primary75;
+        position: relative;
+        overflow: hidden;
+
+        @include respond-to(laptop) {
+            height: 93px;
+        }
+
+        @include respond-to(smdesktop) {
+            margin-bottom: 16px;
+        }
+    }
+
+    .graph_wrap .emi_amt_wrap::before {
+        content: "";
+        display: block;
+        // background: linear-gradient(87deg, #C9E0F7 10%, #0080ff 51%, #0080ff 3%, #C9E0F7 94%);
+        background: conic-gradient(rgba(0, 0, 0, 0), #0080ff, rgba(0, 0, 0, 0) 25%);
+        height: 999px;
+        width: 999px;
+        // height: 365px;
+        // width: 20%;
+        transform: translate(-50%, -50%) rotate(0deg);
+        position: absolute;
+        animation: rotate2 2s linear forwards infinite;
+        z-index: 0;
+        top: 50%;
+        left: 50%;
+        // transform-origin: center top;
+
+        @include respond-to(large) {
+            // height: 492px;
+            // width: 10%;
+            height: 999px;
+            width: 999px;
+        }
+    }
+
+    .graph_wrap .amt_txt_wrap {
+        background: $primary75;
+        padding: 14px 16px;
+        border-radius: 8px;
+        margin: 0px;
+        z-index: 4;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        @include respond-to(laptop) {
+            height: 100%;
+            padding: 6px 16px;
+        }
+    }
+
+
+
+    //common datepicker
+    .datepicker {
+        position: relative;
+    }
+
+    // .datepicker:before {
+    //     position: absolute;
+    //     right: .9063rem;
+    //     top: 0;
+    //     bottom: 0;
+    //     margin: auto;
+    //     height: 16px;
+    //     font-size: 16px;
+    //     color: $colorPrimary;
+    //     content: "";
+    //     font-family: "icomoon";
+    //     -webkit-transition: all .3s ease;
+    //     -o-transition: all .3s ease;
+    //     transition: all .3s ease;
+    //     cursor: pointer;
+    // }
+
+    .flatpickr-day {
+        border-radius: 8px;
+    }
+
+    .flatpickr-day.selected {
+        background: $colorPrimary;
+        border-color: $colorPrimary;
+    }
+
+    span.flatpickr-weekday {
+        color: #6B7280;
+
+    }
+
+    .flatpickr-calendar.open {
+        padding: 16px;
+    }
+
+    .best_interest_block {
+        padding: 8px 16px;
+
+        @include respond-to(smdesktop) {
+            margin-top: 24px;
+        }
+
+    }
+
+    .date_interest_block .depositTensure .form_control .tenureinput {
+        line-height: 0;
+    }
+
+    .calc_form_wrap .tensure-IR-section {
+        display: flex;
+        position: absolute;
+        bottom: 16px;
+        left: 0%;
+        justify-content: center;
+
+        .input_wrap.duplicate {
+            display: none;
+        }
+
+        .depositTensure {
+            margin-right: 18px;
+            padding: 16px;
+
+            .form_control {
+                margin-bottom: 0;
+            }
+        }
+
+        .interest-img {
+            border-right: 1px solid rgba(0, 76, 143, 0.20);
+            margin-right: 16px;
+
+            img {
+                width: 79px;
+                height: 76px;
+            }
+        }
+
+        label.interestLabel {
+            font-size: 20px;
+            color: white;
+            font-family: $font-openbold;
+            margin-right: 4px;
+        }
+
+        input.transNumbox,
+        span.years {
+            font-size: 20px;
+            color: white;
+        }
+
+        .input_wrap {
+            background: transparent;
+            border: none;
+            padding: 0;
+            display: flex;
+            justify-content: flex-start;
+            width: 100%;
+        }
+
+        .month_year_wrap input {
+            background: white;
+            border-radius: 4px;
+            padding: 4px 14px;
+            width: 100%;
+        }
+
+        .month_year_wrap span {
+            margin: 0 10px;
+        }
+
+        // .input_wrap.days_deposit .tooltip:after {
+        //     left: 46%;
+
+        //     @include respond-to(medium) {
+        //         left: 35%;
+        //     }
+        // }
+
+
+        .month_year_wrap span:first-of-type {
+            margin-left: inherit;
+        }
+
+        .month_year_wrap span:first-child {
+            margin: 0 10px 0 0;
+        }
+
+        @include respond-to(medium) {
+            bottom: 10px;
+        }
+    }
+
+    .calc_form_wrap .depositTensure .month_year_wrap .input_wrap input {
+        max-width: 44px;
+        width: auto;
+        height: 44px;
+        border-radius: 8px;
+    }
+
+    .calc_form_wrap .depositTensure .form_control {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .amt_wrap button#showFDInterestCalc {
+        margin-bottom: 12px;
+
+        @include respond-to(laptop) {
+            margin-bottom: 8px;
+        }
+    }
+
+    .disabled-btn span {
+        color: $grey400 !important;
+        cursor: not-allowed;
+    }
+
+    button:disabled {
+        color: $grey400;
+        cursor: not-allowed;
+    }
+
+    .calc_form_wrap .frequency input[type=radio]:checked+label {
+        font-size: 16px;
+    }
+
+    .calc_form_wrap .frequency label {
+        font-size: 14px;
+    }
+
+    .month_year_wrap .input_wrap {
+        border-radius: 0;
+        background: none;
+        border: 0 !important;
+        margin-right: 24px;
+
+        &:last-child {
+            margin-right: 0;
+        }
+
+        @include respond-to(medium) {
+            margin-right: 16px;
+        }
+    }
+
+    .month_year_wrap .input_wrap input {
+        background: #fff;
+        border-radius: 4px;
+        border: 1px solid rgba(0, 76, 143, 0.1);
+    }
+
+    .month_year_wrap .input_wrap.out-of-bounds input {
+        border: 1px solid #ff0000 !important;
+    }
+
+    // .month_year_wrap .input_wrap span.tooltip {
+    //     display: none;
+    //     font-size: 14px;
+    //     font-weight: 400;
+    //     font-family: $font-openregular;
+    //     color: rgba(255, 0, 0, 0.7);
+    //     top: 50px;
+    //     left: 80px;
+    //     margin: 0;
+
+    //     @include respond-to(large) {
+    //         right: 0;
+    //         left: unset;
+    //     }
+
+    //     @include respond-to(medium) {
+    //         font-size: 12px;
+    //         left: 0;
+    //         right: 0;
+    //         width: 200px;
+    //     }
+    // }
+
+    // .month_year_wrap .input_wrap span.tooltip::after {
+    //     left: 50%;
+    //     right: 50%;
+
+    //     @include respond-to(large) {
+    //         right: 14px;
+    //     }
+
+    //     @include respond-to(medium) {
+    //         left: 35%;
+    //     }
+    // }
+
+    // .month_year_wrap .input_wrap.days_deposit span.tooltip {
+    //     left: 75%;
+    //     right: 75%;
+
+    //     @include respond-to(medium) {
+    //         left: 0;
+    //         right: 0;
+    //     }
+    // }
+
+    // .month_year_wrap .input_wrap.out-of-bounds span.tooltip {
+    //     display: block;
+    // }
+
+    /* Keyframes for the moving gradient effect */
+    @keyframes rotate {
+        from {
+            transform: rotate(0);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes rotate2 {
+        100% {
+            transform: translate(-50%, -50%) rotate(1turn);
+        }
+    }
+
+
+}
+.fd-calculator.deposit-calculator .calc_form_wrap{
+    justify-content: unset;
+}
+.fd-calculator.deposit-calculator.calculator-wrp>.cmp-container .calc_wrap{
+    padding-bottom: .75rem;
+    text-align: center;
+    @include respond-to(medium){
+        padding-bottom: 0;
+    }
+}
+.fd-calculator.deposit-calculator .calc_wrap .form-group .fieldset  label:before{
+    @include respond-to(defaulttab){
+        top: 11px;
+    }
+}
+.fd-calculator.deposit-calculator .calc_wrap .form-group .fieldset  label:after{
+    @include respond-to(defaulttab){
+        bottom: 0;
+    }
+}
+.fd-calculator.deposit-calculator  .calc_form_wrap .deposit_wrap .input_wrap .tooltip{
+    top: 35px;
+}
+.fd-calculator.deposit-calculator{
+    .deposit_customer_deposit_block {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        margin-bottom: 16px !important;
+
+        @include respond-to(medium) {
+            flex-direction: column;
+            align-items: flex-start;
+            margin-bottom: 24px !important;
+        }
+
+        label {
+            margin-right: 16px;
+            @include respond-to(medium){
+                margin-bottom: 10px;
+            }
+        }
+    }
+    .deposit_wrap.deposit-amt {
+        margin-top: 16px !important;
+        @include respond-to(medium){
+            margin-top: 24px !important;
+        }
+    }
+    .deposit-input.inner_form_wrap{
+        margin-top:32px; 
+        @include respond-to(medium){
+            margin-top:24px;
+        }
+    }
+    .calc_wrap .form-group.radioWrap {
+        justify-content: flex-start;
+        margin-left: 0;
+    }
+    .link{
+        text-align: left;
+        width: fit-content;
+    }
+}
+.fd-calculator.deposit-calculator .deposit-input .month_year_wrap span {
+    margin-left: 0;
+}
+
+
+
+// .fd-calculator.deposit-calculator .deposit-input.range_main_wrap.deposit_wrap .range_wrap .noUi-connects {
+
+//     left: -8px;
+//     width: calc(100% + 1pc);
+// }
+
+// .fd-calculator.deposit-calculator .range_wrap .noUi-target {
+//     padding: 0px 8px;
+// }
+
+
+
+
+// @import "../calc_table_block.scss";
+// @import "./calc_best_interest_block.scss";
+
+// .days_deposit .tooltip::after {
+//     left: 42%;
+
+//     @include respond-to(large) {
+//         right: 15px;
+//         left: auto;
+//     }
+
+//     @include respond-to(medium) {
+//         left: 25% !important;
+//     }
+// }
+
+
+.calculatorsWrapper .section-title {
+    // @include respond-to(laptop) {
+    //     margin-bottom: 8px;
+    // }
+}
+
+.calculatorsWrapper .sub-title {
+    // @include respond-to(laptop) {
+    //     margin-bottom: 20px;
+    // }
+}
+
+.deposit-calculator .deposit-input.inner_form_wrap {
+    @include respond-to(laptop) {
+        margin-top: 32px;
+    }
+}
+
+.deposit-calculator .graph_wrap .emi_amt_wrap {
+    @include respond-to(laptop) {
+        margin-bottom: 12px;
+    }
+}
+
+.deposit-calculator .graph_wrap .int_prin {
+    @include respond-to(laptop) {
+        padding-bottom: 12px;
+    }
+}
+
+.deposit-calculator .graph_wrap .int_prin.interest_wrap {
+    @include respond-to(laptop) {
+        padding: 0;
+    }
+}
+
+.deposit-calculator .best_interest_block .interest-block-heading {
+    @include respond-to(laptop) {
+        font-size: 14px;
+    }
+
+}
+
+.deposit-calculator .best_interest_block {
+    @include respond-to(laptop) {
+        padding: 8px .875rem 10px .875rem;
+        margin-top: 12px;
+    }
+}
+
+
+.calculatorsWrapper .calc_form_wrap .deposit_wrap .input_wrap {
+    padding: 10px 11px;
+}
+
+// .calculatorsWrapper .calc_form_wrap .deposit_wrap .input_wrap .tooltip {
+//     top: 50px;
+// }
+.fd-calculator .calculate-table .table-header {
+    text-align: center;
+}
+
+
+body.darkscreen .fd-calculator.deposit-calculator>.cmp-container {
+
+    .selector-wraplist {
+        .fixed-select-btn {
+            border: 1px solid hsla(0, 0%, 100%, .1);
+            background: $textblack;
+        }
+
+        .options {
+            .select-option:hover {
+                background: $lightblueD;
+                border-radius: 0;
+
+                .option-text {
+                    color: $colorgray;
+                }
+            }
+        }
+    }
+
+    input#fdDateValue:focus-visible,
+    .input_wrap:focus-visible,
+    .input_wrap:focus-within,
+    .depositTensure .input_wrap input:focus-within {
+        outline: none !important;
+    }
+
+    input:focus-visible {
+        outline: none;
+    }
+
+    // .calc_form_wrap .input_wrap span.tooltip {
+    //     color: rgba(255, 0, 0, .7);
+    // }
+
+    .calc_form_wrap input.flatpickr-input {
+        background-color: #313131;
+        background-image: url("/content/dam/hdfcbankpws/calculator/datepicker-icon-bg.svg");
+        background-size: 16px;
+        background-repeat: no-repeat;
+        background-position: 90% 50%;
+
+        border-radius: 5px;
+    }
+
+    .calc_form_wrap .depositTensure .input_wrap {
+        background: none;
+    }
+
+    .calc_form_wrap .depositTensure .input_wrap input {
+        // background: white;
+        // color: #292929;
+        background: #1b1b1b;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #fff;
+    }
+    .calculatorsWrapper.calc-rd .form-group.radioWrap label::before {
+        top:11px;
+        bottom: -5px;
+        height: 14px;
+        left: 0;
+    }
+    .fixed-select-btn:before,
+    .sBtn-text,
+    .calc_form_wrap .input_wrap span,
+    .calc_form_wrap input,
+    .selector-wraplist .options .select-option .option-text,
+    button.interest_calc_detail {
+        color: $white;
+    }
+
+    .best_interest_block {
+        color: $white;
+        background-color: $black700;
+        border: 1px solid hsla(0, 0%, 100%, .1);
+    }
+
+
+
+    .date_interest_block .blue-value-box {
+        border: 1px solid rgba(0, 76, 143, .1);
+        background: $lightblueD;
+
+        input,
+        span {
+            color: $colorgray;
+            background: transparent;
+        }
+    }
+
+    .form-group.frequency input[type=radio]:checked+label {
+        border-color: #a3baf9;
+        color: #a3baf9;
+    }
+
+    .graph_wrap {
+        background: #303030;
+
+        .amt_txt_wrap {
+            background: $black700;
+        }
+
+        .emi_amt_wrap::before {
+            background: conic-gradient(rgba(0, 0, 0, 0), #A020F0, rgba(0, 0, 0, 0) 25%);
+        }
+
+        .main_emi_amt_wrap .emi_amt_wrap {
+            background: $lightPurple;
+
+            .emi_amt_text,
+            .emi_note,
+            .emi_amt {
+                color: $white;
+            }
+        }
+    }
+
+    .fd-intrest-table {
+        .table-header {
+            color: $colorgray;
+            background: $lightblueD;
+        }
+
+        .deposit-table {
+
+            .table-body-row:nth-child(even),
+            .table-head-data {
+                background: $colorgray;
+                color: $white;
+            }
+        }
+    }
+
+
+
+    .depositTensure .form_control {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    .fd-intrest-table .deposit-table .table-body-data,
+    .graph_wrap .int_prin .amount #dueDate {
+        color: $white;
+    }
+
+    .table-body-row:nth-child(odd) {
+        background: #303030;
+    }
+
+    .radioWrap.form-group label::after {
+        background-color: $lightblueD;
+    }
+
+    .radioWrap.form-group input[type=radio]:checked+label::before {
+        border-color: #d1d5db;
+        background-color: #373737;
+    }
+
+    .fd-intrest-table .table-pagination span,
+    .datepicker:before {
+        color: $lightblueD;
+    }
+
+    .calc_form_wrap {
+        .tensure-IR-section {
+
+            .interest-sec,
+            .depositTensure {
+                border: 1px solid rgba(0, 0, 0, .1);
+                background: #303030;
+            }
+
+            .month_year_wrap input {
+                border: 1px solid rgba(0, 76, 143, 0.10);
+                background: #1B1B1B;
+
+            }
+
+            label.interestLabel,
+            input.transNumbox,
+            span.years {
+                color: white;
+            }
+
+            .interest-img {
+                border-right: 1px solid #ffffff47;
+            }
+        }
+    }
+
+    .fd-intrest-table .table-pagination button.table-prev span,
+    .fd-intrest-table .table-pagination button.table-next span {
+        color: #a3baf9;
+    }
+}
+
+.darkscreen .deposit-calculator .best_interest_block .interest-block-heading {
+    color: white;
+}
+
+//media query
+
+@-moz-document url-prefix() {
+
+    /* This targets Firefox browsers */
+    @media (min-width: 1092px) and (max-width: 1093px) {
+
+        .deposit-calculator .form-group.radioWrap,
+        .deposit-calculator .depositTensure,
+        .calc-rd .date-selector .sectionDowns {
+            margin-left: 16px;
+        }
+
+        .calc-rd .form-group.radioWrap {
+            margin-left: 0px;
+        }
+
+        .deposit-calculator .calc_form_wrap label {
+            font-size: 12px;
+        }
+
+        .deposit-calculator .form-group .heading {
+            font-size: 12px;
+        }
+    }
+
+    @media only screen and (max-width: 1366px) {
+        .deposit-calculator .selector-wraplist {
+            width: 165px;
+        }
+
+        .deposit-calculator .form-group.radioWrap {
+            width: calc(100% - 165px);
+        }
+    }
+    @media only screen and (max-width: 1366px) {
+        .fd-calculator.deposit-calculator .selector-wraplist {
+            width: 165px;
+        }
+
+        .fd-calculator.deposit-calculator .form-group.radioWrap {
+            width: calc(100% - 165px);
+        }
+    }
+
+}
+
+// zoom
+
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+
+    @media screen and (device-width: 1280px) {
+        .deposit-calculator .calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .range_main_wrap {
+            zoom: 85%;
+        }
+
+        .deposit-calculator .deposit-input.inner_form_wrap {
+
+            margin-bottom: 24px;
+        }
+        .fd-calculator.deposit-calculator .calc_wrap .calc_form_wrap .radioWrap.form-group{
+            zoom: 100%;
+        }
+        .fd-calculator.deposit-calculator .deposit-input.inner_form_wrap .radioWrap {
+
+            margin-bottom: 0;
+        }
+
+        .fd-calculator .deposit-input.inner_form_wrap.deposit_customer_deposit_block {
+            zoom: 80%;
+        }
+
+        .fd-calculator.deposit-calculator .deposit-input.inner_form_wrap.frequency {
+            zoom: 100%;
+            margin-bottom: 24px;
+            margin-top: 1pc;
+        }
+        .fd-calculator.deposit-calculator .deposit-input.inner_form_wrap.frequency .heading{
+            zoom: 80%
+        }
+        .fd-calculator.deposit-calculator .deposit-input.inner_form_wrap.frequency .fieldset {
+            zoom: 80%;
+        }
+        .fd-calculator.deposit-calculator .calc_wrap .form-group .fieldset  label:before{
+            bottom: -5px;
+            height: 14px;
+            left: 0;
+            top: 11px;
+        }
+        .fd-calculator.deposit-calculator .calc_form_wrap label:before {
+            bottom: -5px;
+            top: 11px;
+        }
+        .fd-calculator.deposit-calculator .radioWrap.form-group label:after {
+            bottom: -6px;
+            top: 2px;
+        }
+        // .fd-calculator.deposit-calculator .calc_wrap .form-group .fieldset input[type=radio]:checked+label:after {
+        //     bottom: -5px;
+        //     top: 3px;
+        // }
+        .fd-calculator.deposit-calculator .calc_form_wrap .inner_form_wrap.date_interest_block{
+            zoom: 80%;
+            margin-top: 16px;
+            margin-bottom: 24px;
+            .deposit_booking{
+                .datepicker{
+                    zoom: 108%;
+                    width: 186px;
+                }
+            }
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .range_main_wrap.tensure-IR-section .interest-sec{
+            zoom: 90%;
+            .interest_rate{
+                .label{
+                    bottom: -30px;
+                }
+            }
+        }
+
+        // .fd-calculator.deposit-calculator .calc_wrap .graph_wrap .btn_wrap .btn {
+        //     font-size: .8rem;
+        // }
+
+        .fd-calculator.deposit-calculator .calculate-table.show-calculate-table {
+            zoom: 70%;
+        }
+
+    }
+
+    // 1366 x 100%
+    @media (max-width: 1366px){
+        .fd-calculator.deposit-calculator .calc_wrap .form-group.radioWrap{
+            zoom: 90%;
+        }
+        // .fd-calculator.deposit-calculator .deposit-input.inner_form_wrap {
+        //     margin-top: 24px;
+        // }
+        .fd-calculator.deposit-calculator .calc_wrap .form-group .fieldset  label:before{
+            top: 11px;
+        }
+        .fd-calculator.deposit-calculator .calc_wrap .form-group .fieldset input[type=radio]:checked+label:after {
+            bottom: -5px;
+            top: 3px;
+        }
+        .fd-calculator.deposit-calculator .deposit-input.inner_form_wrap:nth-child(2) {
+            margin-top: 26px;
+        }
+
+         .fd-calculator.deposit-calculator  .calc_form_wrap .noUi-target {
+            height: 0.55rem;
+         }
+
+        
+ 
+    }
+
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .deposit-calculator {
+            &.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap {
+                margin-top: 5px;
+            }
+
+            .interest-sec {
+                zoom: 60%;
+            }
+
+            .interest_rate {
+                .label {
+                    bottom: -41px;
+                }
+            }
+        }
+
+        .deposit-calculator .date_interest_block .deposit_booking {
+            zoom: 70%;
+        }
+
+        .deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .radioWrap {
+            margin-bottom: 0;
+        }
+        .fd-calculator.deposit-calculator .calc_wrap .form-group.radioWrap{
+            zoom: 100% !important;
+            margin-bottom: 0 !important;
+        }
+        .fd-calculator.deposit-calculator .calc_form_wrap{
+            justify-content: center;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap {
+            padding: 0;
+            margin-top: 20px;
+            // margin-bottom: 20px;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .frequency.inner_form_wrap{
+            margin-bottom: 20px;
+            margin-top: 0;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .deposit-input.inner_form_wrap.date_interest_block{
+            margin-top: 0;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp> .cmp-container .deposit-input .selector-wraplist .fixed-select-btn:before{
+            // left: 9.313rem;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap .range_wrap .noUi-target .noUi-handle {
+            // right: -8px;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp .calc_wrap .calc_form_wrap .radioWrap label:before {
+            height: 15px;
+            top: 9pt;
+            width: 15px;
+        }
+        .fd-calculator.deposit-calculator.calculator-wrp  .calc_wrap .calc_form_wrap .radioWrap label:after{
+            top: 3px;
+            bottom: -6px;
+        }
+        .deposit-calculator.fd-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .radioWrap .fieldset label {
+            zoom: 100%;
+            span{
+                zoom : 70%;
+            }
+        }
+
+        .deposit-calculator.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap {
+            margin-top: 5px;
+        }
+
+        .deposit-calculator .calc_form_wrap .frequency .heading {
+            zoom: 70%;
+        }
+
+        .deposit-calculator .calc_form_wrap .frequency label {
+            zoom: 70%;
+        }
+
+        // .fd-calculator.deposit-calculator .calc_wrap .graph_wrap .btn_wrap .btn {
+        //     font-size: .8rem;
+        // }
+
+        .flatpickr-calendar.animate.open {
+            max-width: 200px;
+            max-height: 640px;
+        }
+
+        .flatpickr-calendar .flatpickr-innerContainer,
+        .flatpickr-calendar .flatpickr-months {
+            zoom: 70%;
+        }
+
+        .deposit-calculator .selector-wraplist {
+            zoom: 70%;
+        }
+
+    }
+
+}

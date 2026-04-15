@@ -1,0 +1,82 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.calc_details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    @include respond-to(medium){
+      margin-top: 24px;
+    }
+    h3 {
+      font-size: 0.875rem;
+      font-family: 'OpenSans_Bold';
+      margin-bottom: 1rem;
+    }
+    ol {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      list-style: auto;
+      padding: 0 0.875rem;
+      li {
+        font-size: 0.75rem;
+        margin-bottom: 0.5rem;
+        font-family: 'OpenSans_Regular';
+      }
+    }
+}
+
+.processingC{
+    position: relative;
+  }
+
+  .tooltip{   
+    @include respond-to(large){      
+      left: unset;      
+    }
+    @include respond-to(medium){
+      top:30px;
+      width: 185px;
+    }
+  }
+  .tooltip::after {    
+    @include respond-to(medium){
+      left: unset;
+      right: 25px;
+    }
+  }
+
+  .calc_apr.calculatorsWrapper .tooltip{
+  top: -46px;
+}
+.calc_apr.calculatorsWrapper .tooltip::after {
+  top: 28px;
+  border-right: 1px solid rgba(224, 36, 36, 0.2);
+  border-bottom: 1px solid rgba(224, 36, 36, 0.2);
+  border-left: 0;
+  border-top: 0;
+  @include respond-to(smdesktop){
+    top: 26px;
+  }
+}
+
+@media screen and (device-width: 1366px) {
+  .calc_apr.calculatorsWrapper .tooltip{
+    top: -47px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .calc_apr.calculatorsWrapper .tooltip::after {
+    top: 24px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .calc_apr.calculatorsWrapper .tooltip{
+    top: -62px;
+  }
+  .calc_apr.calculatorsWrapper .tooltip::after {
+    top: 44px;
+  }
+}

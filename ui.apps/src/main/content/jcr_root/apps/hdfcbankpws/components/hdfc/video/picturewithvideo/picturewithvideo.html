@@ -1,0 +1,143 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.extendedImage="${caConfig.getCAProperties}">
+<div
+  id="${image.id}"
+  data-aos="${extendedImage.aosEffect @ context='attribute'}"
+  data-aos-duration="${extendedImage.aosDuration @ context='attribute'}"
+  data-aos-delay="${extendedImage.aosDelay @ context='attribute'}"
+  data-aos-offset="${extendedImage.aosOffset @ context='attribute'}"
+  data-aos-anchor="${extendedImage.aosAnchor @ context='attribute'}"
+  data-aos-anchor-placement="${extendedImage.aosAnchorPlacement @ context='attribute'}"
+  jsname="aosInit"
+  data-delaystep="${extendedImage.aosDelayStep @ context='attribute'}"
+  data-durationstep="${extendedImage.aosDurationStep @ context='attribute'}"
+  data-onparent="${extendedImage.listApplyParent @context='text'}"
+  data-cmp-hook-image="imageV3"
+  class="cmp-image ${!wcmmode.disabled ? ' cq-dd-image' : ''}"
+  itemscope
+  itemtype="http://schema.org/ImageObject"
+  data-cmp-dmimage="${image.dmImage @context='text'}"
+  data-cmp-src="${image.srcUriTemplate ? image.srcUriTemplate : image.src @context='text'}"
+  data-asset-id="${image.uuid @context='text'}"
+
+  data-sly-use.image="com.adobe.cq.wcm.core.components.models.Image"
+  data-sly-use.templates="core/wcm/components/commons/v1/templates.html"
+  data-sly-test="${image.src || extendedImage.fileReferenceVideo || extendedImage.youtubeUrl}"
+>
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input
+            type="hidden"
+            data-aoselements="${childAosItems.aosChildElementName @ context='text'}"
+            data-multiple="${childAosItems.applyOnMultiple @ context='text'}"
+          />
+        </sly>
+      </sly>
+    </sly>
+
+    <video
+      width="${properties.width @ context='html'}"
+      height="${properties.height @ context='html'}"
+      poster="${properties.posterImage @ context='text'}"
+      data-sly-attribute.loop="${properties.vdLoop}"
+      data-sly-test="${properties.fileReferenceVideo}"
+      data-sly-attribute.controls="${properties.vdControls}"
+      data-sly-attribute.autoplay="${properties.vdAutoplay}"
+      data-sly-attribute.muted="${properties.vdMuted}"
+    >
+      <source
+        src="${properties.fileReferenceVideo @ context='text'}"
+        type="${properties.type @ context='html'}"
+      />
+    </video>
+    <iframe
+      width="${properties.width @ context='html'}"
+      height="${properties.height @ context='html'}"
+      src="${properties.youtubeUrl @ context='text'}"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+      "
+      allowfullscreen
+      data-sly-test="${properties.youtubeUrl}"
+    >
+    </iframe>
+
+    <picture
+      class="cmp-image__picture"
+      data-aos="${extendedImage.aosEffect @ context='attribute'}"
+      data-aos-delay="${extendedImage.aosDelay @ context='attribute'}"
+      data-aos-duration="${extendedImage.aosDuration @ context='attribute'}"
+      data-aos-offset="${extendedImage.aosOffset @ context='attribute'}"
+      data-anchor="${extendedImage.aosAnchor @ context='attribute'}"
+      data-anchor-placement="${extendedImage.aosAnchorPlacement @ context='attribute'}"
+      data-sly-test="${properties.fileReference}"
+    >
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'sourceImageField'}">
+          <sly data-sly-list.sourceImage="${caData.children}">
+            <sly data-sly-set.mediaAttr="" />
+            <sly data-sly-test="${sourceImage.breakpoint}">
+              <sly
+                data-sly-set.mediaAttr="(max-width:${sourceImage.breakpoint})"
+              />
+            </sly>
+            <sly
+              data-sly-use.dmServiceMobile="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=sourceImage.imageURL, imageFormat=extendedImage.dmPreset}"
+            />
+            <source
+              type="image/webp"
+              media="${mediaAttr ? mediaAttr : ''}"
+              data-srcset="${dmServiceMobile.getDMURL @context='text'}"
+            />
+          </sly>
+        </sly>
+      </sly>
+      <sly
+        data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=image.fileReference, imageFormat=extendedImage.dmPreset}"
+      />
+      <img
+        class="${!extendedImage.icon && extendedImage.link ? 'videoSlider__playIcon' : ''} ${extendedImage.disableLazyLoading ? '' : 'lozad'} cmp-image__image"
+        itemprop="contentUrl"
+        width="${extendedImage.customWidth ? extendedImage.customWidth : image.width}"
+        height="${extendedImage.customHeight ? extendedImage.customHeight : image.height}"
+        sizes="${image.sizes}"
+        alt="${extendedImage.alt || true}"
+        title="${extendedImage.title}"
+        data-href="${!extendedImage.icon && extendedImage.link @ context='html'}"
+        data-sly-attribute.data-src="${image.lazyEnabled ? dmService.getDMURL : ''}"
+        data-sly-attribute.src="${image.lazyEnabled ? '/content/dam/hdfcbankpws/in/en/preview-img.png' : dmService.getDMURL}"
+      />
+    </picture>
+
+    <button
+      title="${extendedImage.buttonTitle}"
+      data-href="${extendedImage.icon && extendedImage.link @ context='html'}"
+      class="${extendedImage.icon ? 'videoSlider__playIcon' : ''} ${extendedImage.icon}"
+      data-sly-attribute.data-brightcove="${extendedImage.enableBrightcove @ context='attribute'}"
+      data-sly-unwrap="${!extendedImage.link @ context='html'}"
+    ></button>
+    <span
+      class="cmp-image__title"
+      itemprop="caption"
+      data-sly-test.displayPopupObj="${!image.displayPopupTitle && image.title}"
+      >${image.title}</span
+    >
+    <meta
+      itemprop="caption"
+      content="${image.title}"
+      data-sly-test="${!displayPopupObj}"
+    />
+  </div>
+
+  <sly
+    data-sly-call="${templates.placeholder @ isEmpty = !image.src, classAppend = 'cmp-image cq-dd-image'}"
+  ></sly>
+</sly>

@@ -1,0 +1,52 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.breadCrumbObj="${caConfig.getCAProperties}">
+
+    <nav class="cmp-breadcrumb" aria-label="Breadcrumb">
+        <ol class="cmp-breadcrumb__list" itemscope>
+
+            <li class="cmp-breadcrumb__item ${currentStyle.listIcon ? '' : 'breadcrumbItemNoIcon'}">
+
+                <a class="cmp-breadcrumb__item-link" href="${currentStyle.homeIconLink}" itemprop="item">
+                    <span class="${currentStyle.rootIcon}" itemprop="name" aria-label="HDFC Bank Homepage"></span>
+                </a>
+
+                <span class="icon-breadcrumb ${currentStyle.listIcon}"
+                    data-sly-test="${currentStyle.listIcon}"></span>
+                <meta itemprop="position" content="1" />
+            </li>
+            <li class="cmp-breadcrumb__item ${currentStyle.listIcon ? '' : 'breadcrumbItemNoIcon'}"
+                aria-current="${currentStyle.locateUsText ? 'page' : false}" itemprop="itemListElement" itemscope
+                itemtype="http://schema.org/ListItem">
+                <a class="cmp-breadcrumb__item-link" href="${currentStyle.locateUsLink}" itemprop="item">
+                    <span data-labeltext="${currentStyle.locateUsText @ context='text'}"
+                        itemprop="name">${currentStyle.locateUsText}</span>
+                </a>
+                <span class="icon-breadcrumb ${currentStyle.listIcon}"
+                    data-sly-test="${currentStyle.listIcon}"></span>
+                <meta itemprop="position" content="1" />
+            </li>
+             <li class="cmp-breadcrumb__item ${currentStyle.ifscText ? '' : 'cmp-breadcrumb__item--active'} ${currentStyle.listIcon ? '' : 'breadcrumbItemNoIcon'}"
+                aria-current="${pageProperties.branchLocation ? 'page' : false}" itemprop="itemListElement" itemscope
+                itemtype="http://schema.org/ListItem">
+                <a class="cmp-breadcrumb__item-link" href="${pageProperties.branchDetailURL}" itemprop="item" data-sly-unwrap="${!currentStyle.ifscText}">
+                    <span data-labeltext="${pageProperties.branchLocation @ context='text'}"
+                        itemprop="name">${pageProperties.branchLocation}</span>
+                </a>
+                <span class="icon-breadcrumb ${currentStyle.listIcon}"
+                    data-sly-test="${currentStyle.listIcon}"></span>
+                <meta itemprop="position" content="1" />
+            </li>
+            <li class="cmp-breadcrumb__item cmp-breadcrumb__item--active" itemprop="itemListElement" itemscope
+                itemtype="http://schema.org/ListItem"  aria-current="${currentStyle.ifscText ? 'page' : false}" data-sly-test="${currentStyle.ifscText}">
+
+                <span data-labeltext="${currentStyle.ifscText @ context='text'}"
+                    itemprop="name">${currentStyle.ifscText}</span>
+
+                <span class="icon-breadcrumb ${currentStyle.listIcon}"
+                    data-sly-test="${currentStyle.listIcon}"></span>
+                <meta itemprop="position" content="2" />
+            
+            </li>
+        </ol>
+    </nav>
+</sly>

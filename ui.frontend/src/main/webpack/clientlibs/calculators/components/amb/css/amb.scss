@@ -1,0 +1,1199 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.calculatorsWrapper.ambCalc{
+    .container {
+        @include respond-to(mdlaptop){
+            max-width: 991px;            
+        }
+    }
+    .calc_wrap{
+        border: none;
+        justify-content: center;
+        @include respond-to(laptop){
+            zoom: 80%;
+        }
+        @include respond-to(mdlaptop){
+            zoom: 90%;
+        }
+        @include respond-to(large){
+            margin: 0 32px;
+        }
+        @include respond-to(medium){
+            margin: 0;
+        }
+    }
+
+    .left_partition{
+        width: 100%;        
+        height: 618px;
+        margin-right: 16px;      
+        @include respond-to(laptop){
+            max-width: 706px;
+        }
+        @include respond-to(mdlaptop){
+            max-height: 100%;
+            zoom: 80%;
+        }  
+        @include respond-to(smdesktop){
+            zoom:90%;
+        }
+        @include respond-to(large){
+            width: 100%;
+            max-width: 100%;
+            margin-right: 0; 
+            display: flex;
+            align-items: center;
+            max-height: 100%;
+        }
+    }
+    .fc-view-harness {
+        height: 500px !important;
+        // @include respond-to(mdlaptop){
+        //     height: 430px !important;
+        // }
+    }
+    .right_partition {
+        width: 100%;
+        max-width: 549px;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .calc_form_wrap{
+            width: 100%;
+            flex-grow: 1;
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            @include respond-to(medium){
+                padding: 16px 12px;
+            }
+        }
+
+        @include respond-to(mdlaptop){
+            zoom:80%;
+        }
+        @include respond-to(smdesktop){
+            zoom:90%;
+        }
+        @include respond-to(large){
+            max-width: 100%;
+        }
+    }
+    .right_partition .calc_form_wrap.ambs {
+        @include respond-to(medium){
+            height: 304px;
+        }       
+    }
+    .calc_form_wrap {
+        border: 1px solid #d4e5f4;       
+        border-radius: 10px;
+        overflow: hidden;
+        position: relative;
+    }
+    .amb-input-fields {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+        margin-bottom: 24px;
+        @include respond-to(laptop){
+            margin-bottom: 22px;
+        }
+        @include respond-to(mdlaptop){
+            margin-bottom: 24px;
+            zoom:80%;
+        }
+        @include respond-to(smdesktop){
+            zoom:90%;
+        }
+        @include respond-to(medium){
+            flex-direction: column;
+            margin-bottom:12px;
+        }
+    }
+    .amb-input-fields .select-btn {
+        color: #292929;
+        font-family: $font-opensemibold;        
+        display: flex;
+        border-radius: 8px;
+        border: 1px solid #E5E7EB;
+        position: relative;
+        &:before{
+            color:#233876;
+        }      
+        @include respond-to(medium){
+            padding: .675rem 20px;
+        }
+    }
+    
+    .account-type-select{
+        width:100%;
+        max-width: 270px;      
+        @include respond-to(medium){
+            max-width: 100% !important;
+        }
+        .select-btn{
+            width: 270px;   
+            @include respond-to(medium){
+                width: 100% !important;
+            }        
+        }
+    }
+    .location-select{
+        width:100%;
+        max-width: 205px;
+        @include respond-to(medium){
+            max-width: 100% !important;
+        }
+    }
+    .selector-wraplist {
+        margin-right: 36px; 
+        margin-bottom: 0;
+        position: relative;
+        
+        @include respond-to(medium){
+            margin-bottom: 12px;            
+        }
+        @include respond-to(small){
+            margin-bottom: 0;
+        }
+        
+    }
+    .tooltip{
+        right: 0;
+        top:45px;
+        font-size: 14px;
+        @include respond-to(medium){
+            width: unset;
+            font-size: 12px;
+        }
+    }
+    .calander-dropdowns .selector-wraplist.active .options {
+        left: 0;
+        top: 35px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        .select-option{
+            text-align: left;
+            border-radius: 0;
+
+            @include respond-to(medium){
+                padding:8px;
+            }
+        }
+
+        
+    }
+    .options .select-option.active {
+        color: #004c8f;
+    }
+    .calander-dropdowns .selector-wraplist.active .select-btn:before {        
+        margin-bottom: 6px;
+        @include respond-to(medium){
+            margin-bottom: 0;
+        }
+    }
+    .selector-wraplist.active .options{
+        text-align: left;
+        left: 0;
+        margin-top: 13px;
+        padding: 0;
+    }
+    .fc-scrollgrid {
+        margin-top: 0px;
+        border:none;
+        // @include respond-to(medium){
+        //     margin-top: 4px;
+        // }
+        // @include respond-to(small){
+        //     margin-top: 0px;
+        // }
+        table{
+            border-left-style: none;
+            border-right-style: none;
+            border-bottom-style: none;
+        }
+    }
+    .awb-required {
+        display: flex;
+        align-items: center;
+        align-content: center;
+        span {
+            font-size: 16px;
+            font-family: $font-opensemibold;
+            color: #292929;
+            margin-right: 12px;
+            @include respond-to(medium){
+                display: none;
+            }
+        } 
+        .text-input-box{
+            max-width: 101px;
+            width: auto;
+            @include respond-to(iostab){
+                padding: 11px 20px !important;
+            }
+        }
+
+        @include respond-to(medium){
+            align-items: flex-start;   
+            align-content: center;
+            flex-direction: column;
+            max-width: 100%;
+            width: 100%;
+        }
+    }    
+    .awb-required,.accountBal-input {
+        .text-input-box{
+            display: flex;
+            align-items: center;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 76, 143, .1);            
+            padding: 11px 6px;   
+            @include respond-to(medium){
+                padding: 8px;
+            }         
+            span{
+                margin-right: 0;
+            }
+            input {            
+                text-align: center;
+                font-size: 16px;    
+                width: 100%;
+                background: transparent;
+                font-family: $font-openregular;
+            }
+
+            @include respond-to(medium){
+                max-width: 100%;
+                width: 100%;
+            }
+        }
+    }
+    .accountBal-input {
+        width: 100%;
+        display: flex;
+        align-items: stretch;
+        margin-top: 24px;
+        justify-content: space-between;
+        .text-input-box{
+            max-width: 160px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            background: white;
+            input{
+                max-width: 7rem;
+                width: 100%;
+                color: #292929;              
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 600;
+                @include respond-to(medium){
+                    max-width: 6rem;
+                    font-size: 16px;
+                }
+            }
+            span,.rupee{
+                color: #292929;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 600;
+            }
+            .rupee{
+                @include respond-to(large){
+                    width: fit-content;
+                    margin-bottom: 0;
+                }
+                @include respond-to(medium){                   
+                    font-size: 16px;                                    
+                }
+            }
+
+            @include respond-to(iosipadpro){
+                max-width: 186px;
+                margin-bottom: 24px;
+            }
+            @include respond-to(large){
+                margin-bottom: 0;
+            }
+            @include respond-to(iostab){
+                font-size: 16px;
+                margin-bottom: 18px;
+                max-width: 150px;
+            }
+        }
+        .other-buttons .btn {
+            margin-right: 9px;
+            @include respond-to(iostab){
+                font-size: 12px;
+                margin-right: 16px;
+            }
+            @include respond-to(small){
+                padding: 10px 12px;
+                width: auto;
+            }
+            
+        }
+        .other-buttons .btn .icon-right:before {
+            @include respond-to(medium){
+                font-size: 12px;
+            }
+            
+        }
+        .other-buttons .btn:last-child {
+            margin-right: 0;
+            display: flex;
+            flex-direction: row;
+            align-items: baseline;
+        }
+        .btn_outline {
+            border-color: #004c8f;
+            color: #004C8F;
+            &:hover{
+                color: white;
+            }
+        }
+
+        @include respond-to(iosipadpro){
+            flex-direction: column;
+            align-items: center;
+        }
+        @include respond-to(large){
+            flex-direction: row;
+            justify-content: space-evenly;
+            margin-top: 0;
+        }
+        @include respond-to(iostab){
+            flex-direction: column;
+        }
+    }
+
+    .accountBal-input .text-input-box input:focus-visible {
+        outline: none;
+    }
+
+    .awb-required .text-input-box input{
+        @include respond-to(medium){
+            text-align: left;
+            font-size: 14px;
+            font-family: $font-opensemibold;
+            font-weight: 700;
+        }
+    }
+    .awb-required span{  
+        font-size: 16px;
+        font-family: $font-openregular;
+        color: #292929;
+        margin-right: 12px;
+        @include respond-to(medium){
+            font-size: 14px;
+        }
+    }
+    // .calc_form_wrap.ambs {height: auto;max-height: 454px;}
+    .ambs {
+        // height: 100%;
+        // max-height: 454px;
+        display: flex;
+        justify-content: flex-start;
+    }
+    // .calc_form_wrap.account-balance {max-height: 148px;height: auto;margin-bottom: 16px;padding: 22px;}
+    .calc_form_wrap.account-balance {
+        margin-bottom: 16px;
+        padding: 24px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        max-height: 160px;
+
+        @include respond-to(iosipadpro){
+            display: flex;
+            align-items: center;
+            justify-content: center;            
+            max-height: fit-content;
+        }
+        @include respond-to(large){           
+            flex-direction: column;
+            align-items: center;
+        }
+        @include respond-to(medium){
+            flex-direction: column;
+            padding: 16px 24px;
+            margin-bottom: 12px;
+        }
+        span {
+            font-size: 16px;
+            @include respond-to(large){
+                width: 60%;
+                text-align: center;
+                margin-bottom: 14px;
+            }
+            @include respond-to(iostab){
+                width:100%;
+                margin-bottom: 14px;
+                font-size: 14px;
+                text-align: center;
+            }
+        }
+
+    }
+    span.icon.icon-reset.icon-right{
+        @include respond-to(iostab){
+            margin-bottom: 0 !important;
+        }
+    }
+    .calc_form_wrap.ambs{
+        h2 {
+            color: #004C8F;
+            text-align: center;
+            font-family: $font-openbold;
+            font-size: 24px;
+            font-style: normal;       
+            line-height: normal;
+
+            @include respond-to(mdlaptop){
+                font-size: 20px;
+            }
+            @include respond-to(large){
+                font-size: 24px;
+            }
+            @include respond-to(medium){
+                font-size: 16px;
+            }
+        }
+    }
+    .balance-status-sec {
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        align-items: center;
+        width: 100%;
+       
+        img.calendar-gif {
+            width: 120px;
+            height: 120px;           
+            @include respond-to(mdlaptop){
+                width: 107px;
+                height: 107px;               
+            }
+            @include respond-to(large){
+                width: 160px;
+                height: 160px;
+            }
+            @include respond-to(medium){
+                width: 120px;
+                height: 120px;
+            }            
+        }
+    }
+
+    .ambs {
+        .month-balance {           
+            visibility: hidden;
+            margin-top: -60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            border-radius: 10px;
+            background-color: #C9E0F7;
+            padding: 12px 0;
+
+            span {
+                font-size: 16px;
+                font-style: normal;
+                line-height: normal;
+                font-family: $font-openregular;
+                color:#004C8F;
+                @include respond-to(laptop){
+                    font-size: 16px;
+                }
+                @include respond-to(mdlaptop){
+                    font-size: 14px;
+                }                
+                @include respond-to(medium){
+                    font-size: 14px;
+                }
+            }
+            p.amount-wrap span {
+                font-size: 36px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: normal;
+                font-family: $font-openbold;
+                @include respond-to(mdlaptop){
+                    font-size: 24px !important;
+                }
+                @include respond-to(large){
+                    font-size: 36px !important;
+                }
+                @include respond-to(medium){
+                    font-size: 24px !important;
+                }
+            }
+            span.rupee {
+                margin-right: 10px;
+            }
+        }
+        .green{
+            background-color: #BCF0DA;
+            border: 1px solid rgba(5, 122, 85, 0.2);
+            span{
+                color: #057A55;
+
+            }
+        }
+        .red{
+            background-color: #FDE7E7;
+            border: 1px solid rgba(211, 60, 60, 0.2);
+            span{
+                color:#D33C3C;
+            }
+        }
+    }
+    div#calander-container {
+        position: relative;
+        height: 100%;
+        .calander-dropdowns {
+                z-index: 2;
+                position: relative;
+            .selector-wraplist {                
+                background: transparent;
+                width: auto;
+                margin-right: 0;
+            }
+            .selector-wraplist.month-dropdown {
+                margin-right: 20px;
+                max-width: 136px;
+                width: 100%;
+                @include respond-to(medium){
+                    max-width: 110px;
+                    margin-right: 15px;
+                }
+            }
+            .select-btn{
+                border: none;
+                background: transparent;
+
+                &::before{
+                    color:#004c8f;
+                    right: 0px;
+                    font-size: 14px;
+                }
+            }
+            .sBtn-text{
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: normal;
+                font-family: $font-opensemibold;
+                text-align: left;
+                margin-right: 4px;
+                @include respond-to(medium){
+                    font-size: 14px;
+                }
+            }
+        }
+        .fc .fc-toolbar.fc-header-toolbar {
+            margin-bottom: 12px;
+            height: 27px;
+            @include respond-to(small){
+                margin-bottom: 12px;
+                height: 20px;
+            }
+        }
+
+        @include respond-to(large){
+            width: 634px;
+        }
+        @include respond-to(medium){
+            width:100%;
+        }
+    }
+    div#calendar {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+
+        .fc-toolbar-chunk {
+            z-index: 3;
+        } 
+        @include respond-to(mdlaptop){
+            top:0px;
+        }
+        @include respond-to(smdesktop){
+            top: 4px;
+        } 
+        @include respond-to(iostab){
+            top:2px;
+        }
+        @include respond-to(medium){
+            top:-4px;
+        }
+        @include respond-to(small){
+            top:0;
+        }
+
+        span.fc-icon.fc-icon-chevron-left {
+            transform: rotate(90deg);
+        }
+        span.fc-icon.fc-icon-chevron-right {
+            transform: rotate(270deg);
+        }
+        .fc-icon-chevron-left::before,
+        .fc-icon-chevron-right::before {           
+            content: "";
+            font-family: "icomoon";
+        }
+        .fc .fc-button .fc-icon {
+            font-size: 14px;
+            font-weight: bold;
+        }
+    }
+    .fc-daygrid-day-frame{
+        flex-direction: column;
+        padding: 0px 8px;
+        @include respond-to(mdlaptop){
+            padding: 11px 4px;
+        }
+        @include respond-to(medium){
+            padding: 5px;
+        }
+    }
+    .checkbox-container p {
+        font-size: 12px;
+        color: #004C8F;
+        font-family: $font-opensemibold;
+        font-style: normal;
+        word-break: break-all;        
+        @include respond-to(small){
+            font-size: 8px !important;
+        }
+    }
+    .checkbox-container input {
+        position: absolute;
+        top: 0;
+        right: 0;
+        margin: 8px 8px 0 0;
+    }
+    .fc .fc-daygrid-body-unbalanced .fc-daygrid-day-events {
+        min-height: auto;
+    }
+    .fc .fc-button-primary:hover {
+        background-color: transparent !important;
+        border-color: transparent !important;
+        color: #004c8f !important;
+    }
+    .fc .fc-scroller-liquid-absolute,
+    .fc .fc-scroller{
+        overflow: hidden !important;
+    }
+    table.fc-col-header,
+    .fc .fc-daygrid-body,
+    table.fc-scrollgrid-sync-table {
+        width: 100% !important;
+        height: 100% !important;
+    }
+    .fc .fc-button{
+        padding: 0 ;
+        box-shadow: none !important;
+    }
+    .fc .fc-col-header-cell-cushion::after {
+        padding: 13px 20px;
+        color: #fff;
+        font-size: 16px;
+        font-style: normal;
+        font-family: $font-opensemibold;
+        @include respond-to(mdlaptop){
+            font-size: 12px;
+        }
+        @include respond-to(medium){
+            padding: 10px;
+            font-size: 14px;
+        }
+    }
+    .fc .fc-col-header-cell-cushion
+    {
+        font-size: 0 !important;
+        padding: 12px 0px;
+    }
+    .fc .fc-daygrid-day-number{
+        font-size: 16px;
+        font-family: $font-openregular;
+        font-weight: 400;
+        font-style: normal;
+        @include respond-to(small){
+            font-size: 12px;
+        }
+    }
+    .fc-daygrid-day {
+        width:100%;
+        @include respond-to(smallDesktop){
+            height: 62px;
+        }
+    }
+    .calander-dropdowns {
+        display: flex;
+        justify-content: center;
+    }
+    .calculate-table {
+        display: none;
+        // margin:0 5px;
+        @include respond-to(laptop){
+            max-width: 1270px;
+            margin: auto;
+            zoom: 80%;
+        }
+        @include respond-to(mdlaptop){
+            max-width: 1310px;
+            width: 100%;
+            margin: auto;
+            zoom: 70%;
+        }
+        @include respond-to(smdesktop){
+            max-width: 1300px;
+            zoom: 80%;
+        }
+        @include respond-to(large) {
+            margin: auto;
+            max-width: 93%;
+            zoom: 100%;
+        }
+        @include respond-to(medium) {
+            margin: 0;
+            max-width:100%;
+        }
+    }
+    .table-container {
+        @include respond-to(medium){
+            overflow-x: scroll;
+        }        
+    }
+    div#calander-container .calander-dropdowns .selector-wraplist .select-btn {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    .fc .fc-daygrid-body {
+        border: 1px solid #d3e4f4;
+    }
+    label span.bold,
+    label a {      
+        font-size: 14px;
+    }
+    /* Base Checkbox Styles */
+    input[type="checkbox"] {
+        -webkit-appearance: none;
+        appearance: none;
+        accent-color: #004C8F;
+        border: 1px solid #004C8F;
+        width: 14px;
+        height: 14px; /* Ensure explicit height */
+        cursor: pointer;
+        display: inline-block;
+        background-color: white;
+        border-radius: 2px;
+        
+        @include respond-to(mdlaptop) {
+            width: 10px;
+            height: 10px;
+        }
+        @include respond-to(small) {
+            width: 12px;
+            height: 12px; /* Explicit height for small screens */
+        }
+    }
+
+    /* Checked State */
+    input[type="checkbox"]:checked {
+        -webkit-appearance: checkbox;  /* Safari-friendly */
+        appearance: checkbox;
+        background-color: #004C8F;
+        border: 1px solid #004C8F;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Ensure Styling Works on Safari */
+    @supports (-webkit-appearance: none) {
+        input[type="checkbox"] {
+            -webkit-appearance: none;
+            min-width: 12px; /* Ensure checkbox doesn't disappear */
+            min-height: 12px;
+        }
+    }
+
+    span.text-danger {
+        color: #F33737 !important;
+        font-size: 12px !important;
+        margin-top: 12px ;        
+    }
+    .calc_form_wrap.account-balance span.text-danger {
+        @include respond-to(large){
+            text-align: center;
+            width: 100%;
+        }
+    }
+
+    .fc .fc-daygrid-body,
+    .fc .fc-scrollgrid-section-liquid > td {
+        border: none;
+    }
+    .awb-required label {
+        font-size: 16px;
+        margin-right: 12px;
+        color:#292929;
+        font-family: $font-opensemibold;
+        @include respond-to(medium){
+            display: none;
+        }
+    }
+    .awb-required input::placeholder {
+        visibility: hidden;
+        color:#292929;
+        @include respond-to(medium){
+            visibility: visible;
+        }
+    }
+    .account-balance .inner-wrapp {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        @include respond-to(iosipadpro){
+            align-items: center;
+        }
+        @include respond-to(large){
+            flex-direction: row;
+        }
+        @include respond-to(iostab){
+            flex-direction: column;
+        }
+    }
+   
+    .fc-day-sun a.fc-col-header-cell-cushion:after { content: "Su"; }
+    .fc-day-mon a.fc-col-header-cell-cushion:after { content: "Mo"; }
+    .fc-day-tue a.fc-col-header-cell-cushion:after { content: "Tu"; }        
+    .fc-day-wed a.fc-col-header-cell-cushion:after { content: "We"; }
+    .fc-day-thu a.fc-col-header-cell-cushion:after { content: "Th"; }
+    .fc-day-fri a.fc-col-header-cell-cushion:after { content: "Fr"; }
+    .fc-day-sat a.fc-col-header-cell-cushion:after { content: "Sa"; }
+    .calculate-table .table-header{
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .cmp-tabs__tabpanel--active {
+        padding-bottom: 16px;
+    }
+
+    .btn .icon-reset{
+        margin-left: 12px;
+        display: flex;
+        align-items: center;
+    }
+    .icon-reset:before {
+        content: "";
+        font-size: 12px;
+    }
+    .other-buttons{
+        display: flex;
+    }
+    .fc-day-other {
+        background: #d9ebfd;
+        opacity: 1;
+        height: calc(477px / 6);
+    }
+    .disabled {
+        pointer-events: none;
+        cursor: not-allowed;
+        .sBtn-text, input, .select-btn:before {
+            opacity: .4;
+        }
+    }
+    
+
+    //fontsizes
+    .selector-wraplist .sbtn-label,
+    .select-btn a.option-text {
+        font-size: 14px;
+    }
+
+
+    //dropdown center
+    .selector-wraplist.month-dropdown,.selector-wraplist.year-dropdown{ 
+        .select-btn {
+            margin-left: 0;
+            padding-left: 0;
+        }
+    }
+
+    // .calc_wrap, .calc_wrap *,
+    // .amb-input-fields, .amb-input-fields *{
+    //     @include respond-to(iosipadpro){
+    //         font-size: initial !important;
+    //     }
+    //     @include respond-to(medium){
+    //         font-size: inherit !important;
+    //     }
+    // }
+    .amb-input-fields .selector-wraplist {
+        @include respond-to(medium){
+            margin-bottom: 16px;
+        }
+        
+    }
+
+    //css rule for firefox specifically
+    @supports (-moz-appearance: none) {
+        .fc-daygrid-day {
+            vertical-align: middle;
+        }
+        div#calander-container .fc .fc-toolbar.fc-header-toolbar {
+            @include respond-to(smdesktop){
+                height: 22px;
+            }                       
+        }
+    }
+
+    //on A+ the header of calendar spacing code 
+    .fc-scrollgrid{
+        thead,
+        .fc-scrollgrid-section-header,
+        th,
+        .fc-scroller-harness,
+        .fc-scroller,
+        .fc-col-header 
+        .fc-scrollgrid-sync-inner,
+        th.fc-col-header-cell.fc-day
+        {
+            font-size: unset !important;
+        }
+    }
+    
+
+}
+
+
+.location-select .select-btn.disabled {
+    pointer-events: none; /* Disable click events */
+    opacity: 0.5; /* Make the button appear disabled */
+    cursor: not-allowed; /* Change the cursor to indicate it's disabled */
+}
+
+
+
+
+//darkmode
+
+body.darkscreen .calculatorsWrapper.ambCalc {
+    .awb-required span,
+    .balance-status-sec h2,
+    .ambs h2,
+    form.calc_form_wrap.account-balance span,
+    // div#calander-container .calander-dropdowns .sBtn-text,
+    div#calander-container .calander-dropdowns .select-btn::before,
+    .fc .fc-button-primary,
+    .fc .fc-day-other .fc-daygrid-day-top, .fc-day-future,
+    .fc .fc-daygrid-day-top,
+    .checkbox-container .value-selected,
+    .awb-required label,
+    .text-input-box input,
+    .select-btn:before
+    {
+        color:white;
+    }   
+    .calc_wrap{
+        border:none;        
+    }
+    .account-balance,.ambs,table.fc-col-header,.fc-day-other {
+        background: #303030;
+    }
+    .fc .fc-daygrid-day.fc-day-today {
+        background-color: #1b1b1b;
+    }
+    .fc .fc-daygrid-day-top{
+      a{
+        color: #fff;
+      }
+
+    }
+    .accountBal-input .btn_outline {
+        border-color: white;
+        color: white;
+    }
+    .fc-theme-standard td, .fc-theme-standard .fc-scrollgrid {
+        border: 1px solid rgba(255, 255, 255, 0.10);
+    }
+    .text-input-box span,
+    .accountBal-input .text-input-box span{
+        color:#292929
+    }
+    input[type=checkbox]{
+        accent-color: white;
+        border: 1px solid white;
+        background-color: #fff;
+        border-radius: 2px;
+    }
+    input[type=checkbox]:checked {
+        background: black;
+        accent-color: white;
+        border: 1px solid white;
+    }
+    .fc .fc-daygrid-body {
+        border-color: transparent;
+    }
+    .amb-input-fields .select-btn {
+        color: white;       
+        border: 1px solid #e5e7eb;
+        background: #313131;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .text-input-box {
+        background: #313131;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .accountBal-input .btn_outline:hover{
+        color: #292929;
+        border-color: #a3baf9;
+        .icon-reset{
+            color: #292929;
+        }
+    }
+    .options .select-option:hover {
+        background: #a3baf9;
+    }
+    .selector-wraplist .select_carat{
+        color: #fff;
+    }
+    .selector-wraplist .options .select-option .option-text{
+        color: #fff;
+    }
+    .selector-wraplist .options .select-option:hover .option-text {
+        color: #292929;
+    } 
+    .fc .fc-button-primary:hover{
+        color:white !important;
+    }
+
+
+    .selector-wraplist .options{
+        background: #313131;
+        li.select-option.active {
+            background: #a3baf9;
+            border-radius: 0;
+            a{
+                color: #292929;
+            }
+        }
+    }
+}   
+
+
+
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2), 
+only screen and (-min--moz-device-pixel-ratio: 2), 
+only screen and (-o-min-device-pixel-ratio: 2/1), 
+only screen and (min-device-pixel-ratio: 2) and (width: 1010px) and (orientation: landscape) {
+    .calculatorsWrapper.ambCalc .account-type-select .select-btn {
+        width: 100%;
+    }
+    .calculatorsWrapper.ambCalc .account-type-select {
+        width: 100%;
+        max-width: 300px;
+    }
+    .calculatorsWrapper.ambCalc .checkbox-container p {
+        font-size: 10px !important;
+    }
+    .calculatorsWrapper.ambCalc .location-select {
+        max-width: 268px;
+    }
+}
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2), 
+only screen and (-min--moz-device-pixel-ratio: 2), 
+only screen and (-o-min-device-pixel-ratio: 2/1), 
+only screen and (min-device-pixel-ratio: 2) and (width: 500px) and (orientation: landscape) {
+    .calculatorsWrapper.ambCalc .checkbox-container p {
+        font-size: 8px !important;
+    }
+}
+
+
+@supports (-webkit-touch-callout: none) and (not (hover: none)){
+@media only screen and (-webkit-min-device-pixel-ratio: 2), 
+only screen and (-min--moz-device-pixel-ratio: 2), 
+only screen and (-o-min-device-pixel-ratio: 2/1), 
+only screen and (min-device-pixel-ratio: 2) and (width: 1292px) and (orientation: landscape) {
+    .calculatorsWrapper.ambCalc .account-balance .inner-wrapp {        
+        align-items: center;
+        flex-direction: column;
+    }
+    .calculatorsWrapper.ambCalc .accountBal-input {       
+        flex-direction: column;      
+        align-items: center;
+    }
+    .calculatorsWrapper.ambCalc .calc_form_wrap.account-balance{
+        display: flex;
+        align-items: center;
+        justify-content: center;            
+        max-height: fit-content;
+    }  
+    .calculatorsWrapper.ambCalc .accountBal-input .text-input-box {
+        max-width: 186px;
+        margin-bottom: 24px;
+    } 
+    .calculatorsWrapper.ambCalc{
+        .calc_wrap, .calc_wrap *,
+        .amb-input-fields, .amb-input-fields *,
+        .calculate-table, .calculate-table * {       
+            font-size: initial !important;        
+        }
+    }
+}
+}
+@media screen and (width: 1010px) and (height: 810px) and (orientation: landscape) {
+    /* styles for landscape mode */
+    .calculatorsWrapper.ambCalc .checkbox-container p {
+        font-size: 10px;
+    }
+  }  
+
+  @media screen and (width: 1292px) and (height: 1024px) and (orientation: landscape) {
+    /* styles for landscape mode */
+    .calculatorsWrapper.ambCalc .checkbox-container p {
+        font-size: 10px;
+    }  
+  }
+
+  @media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+
+    @media screen and (device-width: 1280px) {
+    }
+   
+    // 1366 x 100%
+    @media (max-width: 1366px){
+        .calculatorsWrapper.ambCalc >.cmp-container{
+            zoom: 100%;
+        }
+ 
+    }
+
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .calculatorsWrapper.ambCalc .calc_form_wrap{
+            padding: 30px !important;
+        }
+        .calculatorsWrapper.ambCalc .checkbox-container p{
+            font-size: 10px;
+        }
+    }
+}

@@ -1,0 +1,511 @@
+// @import "../../../../global/css/mixins" ,  "../../../../global/css/variables";
+
+// body.darkscreen {
+//   .calculatorsWrapper {
+//     background: #161616;
+
+//     .sub-title,
+//     .section-title,
+//     .section-title {
+//       color: $white;
+//     }
+
+//     // .calculator-bottom .btn_wrap .btn .icon {
+//     //   color: #fff;
+//     // }
+//   }
+
+//   .calculator-tab-item,
+//   .calculator-tab-item .icon {
+//     color: $white;
+//   }
+
+//   .calculator-tab-item {
+//     &::after {
+//       background-color: #a3baf9;
+//     }
+
+//     &:hover {
+//       color: #a3baf9;
+
+//       &::after {
+//         background-color: #a3baf9;
+//       }
+
+//       .icon {
+//         color: #a3baf9;
+//       }
+//     }
+
+//     &.cmp-tabs__tab--active {
+//       color: #a3baf9;
+
+//       .icon {
+//         color: #a3baf9;
+//       }
+
+//       &::after {
+//         background-color: #a3baf9;
+//       }
+//     }
+//   }
+
+//   .calc_form_wrap {
+//     background: #1b1b1b;
+//     border: 1px solid rgba($color: $white, $alpha: 20%);
+
+//     label {
+//       color: $white;
+//     }
+
+//     .min_amt,
+//     .max_amt {
+//       color: $white;
+//     }
+
+//     .input_wrap::after {
+//       border-bottom: 2px solid $white;
+//     }
+
+//     .input_wrap {
+//       color: $white;
+//       // background: $white;
+//       background-color: #313131;
+//       border: 1px solid hsla(0, 0%, 100%, .1);
+
+//       &::after {
+//         border-color: #fff;
+//       }
+//     }
+//   }
+
+//   .graph_wrap {
+//     background: #1b1b1b;
+//     border: 1px solid rgba($color: $white, $alpha: 20%);
+
+//     .graph_panel {
+//       background: rgba($color: $white, $alpha: 10%);
+
+//       .amt_text {
+//         color: rgba($color: $white, $alpha: 80%);
+//       }
+
+//       .pay_amt {
+//         color: $white;
+
+//         .rupee {
+//           color: $white;
+//         }
+//       }
+//     }
+
+//     .emi_amt_wrap {
+//       // background: #313131;// this was wongly changed by Nninad
+//       background: #a3baf9;
+
+//       .emi_amt_text,
+//       .emi_note,
+//       .emi_amt {
+//         color: #292929;
+//       }
+//     }
+
+//     .int_prin {
+
+//       .text_cont,
+//       .amount {
+//         color: $neutral100;
+//       }
+//     }
+
+//     // .btn_wrap {
+//     //   .btn_blue {
+//     //     background: #a3baf9;
+//     //     color: rgba(41, 41, 41, 1);
+//     //     border-color: #a3baf9;
+
+//     //     &:hover {
+//     //       border: 1px solid transparent;
+//     //     }
+//     //   }
+
+//     //   .btn_outline {
+//     //     color: white;
+//     //     border: 1px solid $white;
+
+//     //     // &:hover {
+//     //     //     background-color: $lightblueD;
+//     //     //     color: $colorgray;
+//     //     //     border: 1px solid transparent;
+
+//     //     //     .icon {
+//     //     //         color: $colorgray;
+//     //     //     }
+//     //     // }
+
+//     //     .icon {
+//     //       color: $white;
+
+//     //       &:hover {
+//     //         color: rgba(41, 41, 41, 1);
+//     //       }
+//     //     }
+//     //   }
+//     // }
+//   }
+
+//   // .noUi-connects {
+//   //   background: #363636;
+//   // }
+
+//   // .noUi-target {
+//   //   color: rgba($color: $white, $alpha: 20%);
+//   //   background: $black;
+
+//   //   .noUi-connect {
+//   //     background: $lightblueD;
+//   //   }
+//   // }
+
+//   // .noUi-horizontal .noUi-handle {
+//   //   background: $white;
+//   //   border-color: rgba(41, 41, 41, 1);
+//   // }
+
+//   input[type="date"]::-webkit-calendar-picker-indicator {
+//     filter: contrast(0);
+//   }
+
+//   .selector-wraplist .options {
+//     background: #313131;
+//     color: #fff;
+//   }
+
+//   .selector-wraplist .options .select-option:hover {
+//     color: $neutral100;
+//   }
+
+//   .calculatorsWrapper.type2 .select-block .sr-only {
+//     color: $white;
+//     background: #1b1b1b;
+//   }
+
+//   .calculatorsWrapper .calculator-bottom {
+//     background: #1b1b1b;
+//     border: 1px solid rgba(255, 255, 255, 0.2);
+
+//     .amt,
+//     .years {
+//       &:after {
+//         background: $white;
+//       }
+//     }
+
+//     .borrowText,
+//     .amountText,
+//     .edit-details {
+//       color: $white;
+//     }
+
+//     .btn {
+//       color: $white;
+//       border: 1px solid $white;
+
+//       &:hover {
+//         &:hover {
+//           border: 1px solid transparent;
+//           background: #a3baf9;
+//           color: rgba(41, 41, 41, 1);
+//         }
+//       }
+//     }
+//   }
+
+//   .form-group .heading {
+//     .form-group .heading {
+//       color: $white;
+//     }
+//   }
+
+//   // .calculatorsWrapper .calculator-bottom .btn_wrap .btn .icon {
+//   //   .calculatorsWrapper .calculator-bottom .btn_wrap .btn .icon {
+//   //     color: $white;
+//   //   }
+//   // }
+
+//   .calculatorsWrapper .calc_form_wrap .form-group input[type="radio"]:checked+label {
+//     // color: #a3baf9;
+//     color: $white;
+//     // border-color: #a3baf9;
+//   }
+
+//   // .calculatorsWrapper .graph_wrap .btn_wrap .btn_blue:hover {
+//   //   background-color: #a3baf9;
+//   // }
+
+//   // .calculatorsWrapper .graph_wrap .btn_wrap .btn_outline:hover {
+//   //   background-color: #a3baf9;
+//   //   border-color: transparent;
+//   //   color: rgba(41, 41, 41, 1);
+//   // }
+
+//   // .calculatorsWrapper .graph_wrap .btn_wrap .btn_outline:hover .icon {
+//   //   color: rgba(41, 41, 41, 1);
+//   // }
+
+//   // .calculatorsWrapper .calculator-bottom .btn_wrap .btn:hover .icon {
+//   //   color: rgba(41, 41, 41, 1);
+//   // }
+
+//   // .calculatorsWrapper .calculator-bottom .btn_wrap .btn:hover .icon {
+//   //   color: rgba(41, 41, 41, 1);
+//   // }
+
+//   .calculatorsWrapper .calc_form_wrap .month_year_wrap span {
+//     color: $white;
+//   }
+
+//   #eligibility-calc-goldLoan.calculatorsWrapper .calc_form_wrap .frequency.form-group .heading,
+//   #eligibility-calc-goldLoan .title-wrap .eligibility-sub-title,
+//   #eligibility-calc-goldLoan .title-wrap .eligibility-title {
+//     color: $white;
+//   }
+
+//   .calculatorsWrapper .calc_form_wrap .frequency.form-group .heading {
+//     color: $white;
+//   }
+
+//   .calculatorsWrapper .form-group .heading {
+//     color: $white;
+//   }
+
+//   .calculatorsWrapper .calc_form_wrap .frequency.form-group label {
+//     border: 1px solid rgba(255, 255, 255, 0.2);
+//   }
+
+//   .calculatorsWrapper .calc_form_wrap .frequency.form-group input[type="radio"]:checked+label {
+//     border-color: #a3baf9;
+//     color: #a3baf9;
+//   }
+
+//   // .calculatorsWrapper .calc_form_wrap .frequency label{
+//   //     border: 1px solid rgba(255, 255, 255, 0.2);
+//   // }
+
+//   .calculatorsWrapper .form-group input[type="radio"]:checked+label::before {
+//     border-color: $white;
+//   }
+
+//   // .calculatorsWrapper .form-group label::after {
+//   //     background: #a3baf9;
+//   // }
+
+//   // newcss
+//   #eligibility-calc-goldLoan .table-bg {
+//     background: transparent;
+
+//     .option-text {
+//       color: #fff;
+//     }
+//   }
+
+//   #eligibility-calc-goldLoan .table-bg th {
+//     background: #313131;
+//   }
+
+//   #eligibility-calc-goldLoan .table-bg th,
+//   #eligibility-calc-goldLoan .add-btn {
+//     color: #fff;
+//   }
+
+//   #eligibility-calc-goldLoan .add-btn {
+//     border: 1px solid rgba(255, 255, 255, 1);
+
+//     &:disabled {
+//       border: 1px solid rgba(255, 255, 255, 0.1);
+//     }
+//   }
+
+//   #eligibility-calc-goldLoan .icon-delete {
+//     border: 1px solid rgba(255, 255, 255, 1);
+
+//     // &:hover {
+//     //     border: 1px solid #fff;
+//     // }
+//   }
+
+//   // #eligibility-calc-goldLoan .graph_wrap .emi_amt_wrap .emi_amt_text,
+//   #eligibility-calc-goldLoan .calGLoanSection td,
+//   #eligibility-calc-goldLoan .selector-wraplist .select-btn:before,
+//   #eligibility-calc-goldLoan #input-amt {
+//     color: #fff;
+//   }
+
+//   #eligibility-calc-goldLoan .selector-wraplist .options .select-option .option-text:hover {
+//     background: #a3baf9;
+//     color: #292929;
+//   }
+
+//   #eligibility-calc-goldLoan .selector-wraplist .select-btn,
+//   .calculatorsWrapper .calc_form_wrap input {
+//     background: #313131;
+//     border-radius: 5px;
+//   }
+
+//   #eligibility-calc-goldLoan .graph_wrap .int_prin .text_cont {
+//     color: $white;
+//     opacity: 1;
+//   }
+
+//   #eligibility-calc-goldLoan .graph_wrap .rupee {
+//     color: $white;
+//   }
+
+//   #eligibility-calc-goldLoan .graph_wrap .emi_amt_wrap .emi_amt_tex {
+//     color: $black;
+//   }
+
+//   #eligibility-calc-goldLoan #removeBtn {
+//     border: 1px solid rgba(255, 255, 255, 0.1);
+//     color: $white;
+//   }
+
+//   #eligibility-calc-goldLoan #removeBtn:hover {
+//     border: 1px solid $white;
+//   }
+
+//   // #eligibility-calc-goldLoan #removeBtn {
+//   //     border: 1px solid rgba(255, 255, 255, 0.1);
+//   // }
+
+//   // #eligibility-calc-goldLoan #removeBtn:hover {
+//   //     border: 1px solid rgba(255, 255, 255, 1);
+//   // }
+
+//   #eligibility-calc-goldLoan .graph_wrap .emi_amt_wrap .emi_amt_text {
+//     color: $white;
+//   }
+
+//   #eligibility-calc-goldLoan .selector-wraplist .select-btn,
+//   #eligibility-calc-goldLoan .calculatorsWrapper .calc_form_wrap input {
+//     border: 1px solid rgba(255, 255, 255, 0.1);
+//   }
+
+//   #eligibility-calc-goldLoan .sBtn-text {
+//     color: $white;
+//   }
+
+//   #eligibility-calc-goldLoan .gold-eligibility input {
+//     border: 1px solid rgba(255, 255, 255, 0.1);
+//     color: $white;
+//   }
+
+//   #eligibility-calc-goldLoan .selector-wraplist .options .select-option .option-text {
+//     color: $white;
+//   }
+
+//   // #eligibility-calc-goldLoan .tooltip {
+//   //     background-color: #5F5F5F;
+//   //     color: #FFFFFF;
+//   // }
+
+//   // #eligibility-calc-goldLoan .tooltip::after {
+//   //     border-color: #5F5F5F transparent transparent transparent;
+//   // }
+
+//   // #eligibility-calc-goldLoan .graph_wrap .emi_amt_wrap {
+//   //     background: #313131;
+//   // }
+//   // .sip-calc .tooltip,
+//   // .personal-loan-calc .tooltip {
+//   //     background: #373737;
+//   //     border-color: #373737;
+//   //     color: $white;
+//   // }
+
+//   // .sip-calc .tooltip::after,
+//   // .personal-loan-calc .tooltip::after {
+//   //     background: #373737;
+//   //     border-color: rgba(0, 0, 0, 0.10);
+//   // }
+
+//   // .tooltip {
+//   //     background: #373737;
+//   //     border-color: #373737;
+//   //     color: $white;
+
+//   //     &::after {
+//   //         background: #373737;
+//   //         border-color: rgba(0, 0, 0, 0.10);
+//   //     }
+//   // }
+//   .calculatorsWrapper .form-group label::before {
+//     border-color: $white;
+//   }
+
+//   .calculatorsWrapper .graph_wrap .int_prin .text_cont {
+//     opacity: 1;
+//   }
+
+//   .calculatorsWrapper .calc_form_wrap .input_wrap:focus-within {
+//     outline: 1px solid $white;
+//   }
+
+//   .calculatorsWrapper .calc_form_wrap .input_wrap input:focus-visible {
+//     outline: none;
+//   }
+
+//   #eligibility-calc-goldLoan .graph_wrap .int_prin {
+//     background: #313131;
+//   }
+
+//   .businessLoanEligibility .calculatorsWrapper .title-text {
+//     color: $white;
+//   }
+
+//   .homeLoanEligibility .visit-link .popup .inner-wrap {
+//     border: 1px solid rgba(255, 255, 255, 0.2);
+//   }
+
+//   .home-loan-refinance.calculatorsWrapper .heading {
+//     color: #a3baf9;
+//   }
+
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap {
+//     background: #1b1b1b;
+//     border: 1px solid rgba(255, 255, 255, 0.1);
+//   }
+
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap {
+//     background: #161616;
+//     border: 1px solid rgba(255, 255, 255, 0.1);
+//   }
+
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap .range_icon-left .right-icon {
+//     background: #303030;
+//     border: 1px solid rgba(255, 255, 255, 0.1);
+//   }
+
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap .range_inner_right .min_amt,
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap .range_inner_right .max_amt {
+//     color: #fff;
+//   }
+
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap .range_inner_right .input_wrap input,
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap .range_inner_right .rupee,
+//   .electric-vehicle-calc .calc_content_wrap .calc_form_wrap .range_main_wrap.electric_vehicle_wrap.inner_form_wrap .range_inner_right .years {
+//     color: #fff;
+//   }
+
+//   .gold-loan-emi-calculator .graph_wrap {
+//     background: #303030;
+
+//     .borrow-wrapp p {
+//       color: #fff;
+//     }
+//   }
+
+//   .gold-loan-emi-calculator .graph_wrap .borrow-wrapp p span.underline:before {
+//     background: #fff;
+//   }
+// }

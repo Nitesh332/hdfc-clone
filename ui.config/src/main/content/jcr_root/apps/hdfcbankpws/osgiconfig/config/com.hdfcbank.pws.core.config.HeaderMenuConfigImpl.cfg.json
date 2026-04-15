@@ -1,0 +1,16 @@
+{
+  "setHeaderRootPath":"/content/dam/hdfcbankpws/in/en/content-fragments/header/header-listing",
+  "setFooterRootPath":"/content/dam/hdfcbankpws/in/en/content-fragments/footer/footer",
+  "setCfPath": [
+    "/content/dam/hdfcbankpws/in/en/content-fragments/header",
+    "/content/dam/hdfcbankpws/in/en/content-fragments/footer",
+    "/content/dam/hdfcbankpws/bh/en/header",
+    "/content/dam/hdfcbankpws/di/en/header",
+    "/content/dam/hdfcbankpws/gc/en/header",
+    "/content/dam/hdfcbankpws/hk/en/header",
+    "/content/dam/hdfcbankpws/bh/en/footer",
+    "/content/dam/hdfcbankpws/di/en/footer",
+    "/content/dam/hdfcbankpws/gc/en/footer",
+    "/content/dam/hdfcbankpws/hk/en/footer"
+  ]
+}

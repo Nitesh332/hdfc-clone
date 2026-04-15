@@ -1,0 +1,1625 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.section-title {
+  font-family: $font-openbold;
+  font-size: 3rem;
+  line-height: normal;
+  color: $colorgray;
+
+  @include respond-to(laptop) {
+    font-size: 2.375rem;
+  }
+
+  @include respond-to(large) {
+    font-size: 1.5rem;
+  }
+
+  @include respond-to(defaulttab) {
+    font-size: 1.75rem;
+  }
+
+  @include respond-to(xssmall) {
+    font-size: 1.5rem;
+  }
+}
+
+/* scrollbar */
+
+.pd-quickList-wrap>.cmp-container::-webkit-scrollbar {
+  width: 0.375rem;
+  height: 0.3125rem;
+  height: 6.125rem;
+}
+
+.pd-quickList-wrap>.cmp-container::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 0.375rem rgba(0, 0, 0, 0.3);
+  -webkit-border-radius: 0.625rem;
+  border-radius: 0.625rem;
+}
+
+.pd-quickList-wrap>.cmp-container::-webkit-scrollbar-thumb {
+  border-radius: 0.625rem;
+  height: 6.125rem;
+}
+
+.pd-benefits_cardouter {
+  .pd-benefits_container {
+    >.cmp-container {
+      padding-left: 4.0625rem;
+      padding-right: 4.0625rem;
+
+      @include respond-to(mdlaptop) {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+      }
+
+      @include respond-to(large) {
+        flex-direction: column;
+      }
+    }
+  }
+}
+
+.pd-benefits_cardouter.pd-cc_application {
+  .pd-benefits_container {
+    >.cmp-container {
+      .brightcoveplayer {
+        max-width: 35rem;
+        flex: 0 0 50%;
+        width: 100%;
+        height: 100%;
+        border-radius: 0.5rem;
+
+        @include respond-to(mdlaptop) {
+          max-width: 49%;
+        }
+
+        @include respond-to(medium) {
+          display: none;
+        }
+
+        .brc-align-center {
+          width: 100%;
+          padding: 1.125rem 0 0 1.125rem;
+          display: block;
+          position: relative;
+          align-items: center;
+          height: 100%;
+          margin-bottom: 1.125rem;
+
+          .drop-target-player {
+            --border-width: 0.1875rem;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            -webkit-border-radius: .5rem;
+            border-radius: .5rem;
+
+            &::after {
+              right: 0.92rem;
+              border-radius: 0.8125rem;
+              content: "";
+              position: absolute;
+              width: 100%;
+              height: calc(100% + 1.4175rem);
+              right: 0.9375rem;
+              background: #fff;
+            }
+
+            img,
+            video {
+              height: 100%;
+              width: 100%;
+              position: relative;
+              z-index: 4;
+
+            }
+
+            picture {
+              position: relative;
+              z-index: 1;
+            }
+
+            &::before {
+              right: 0.72rem;
+              position: absolute;
+              content: "";
+              z-index: 0;
+              width: calc(100% + var(--border-width)* 2);
+              background: linear-gradient(122deg, rgba(237, 34, 36, 0.64), rgba(237, 35, 42, 0.28), rgb(0, 76, 143));
+              background-size: 300% 300%;
+              background-position: 0 50%;
+              animation: moveGradient 4s alternate infinite;
+              top: -15px;
+              // top: -12px;
+              border-radius: 1rem;
+              height: calc(100% + 1.825rem);
+            }
+          }
+        }
+
+        .bc-player-6i7LJqjEj_default .vjs-title-bar {
+          width: 90%;
+        }
+
+        .bc-player-6i7LJqjEj_default.vjs-hide-controls.vjs-has-started.vjs-paused.vjs-user-inactive .vjs-control-bar:not(.vjs-focus-within):not(.vjs-control-bar-visible) {
+          width: 90%;
+        }
+
+        .brightcove_player.md-dropzone-video.drop-target-player .player-embed-wrap .brightcove-container .video-js {
+          border-radius: 0.5rem;
+          background-color: #fff;
+        }
+
+        .vjs-big-play-button {
+          z-index: 4;
+        }
+
+        .vjs-control-bar {
+          z-index: 6;
+        }
+
+        .brightcove_player.md-dropzone-video.drop-target-player .player-embed-wrap .brightcove-container {
+          margin: 3px 0 !important;
+        }
+
+      }
+    }
+  }
+}
+
+
+.pd-beneftis_contentwrap {
+  flex: 0 0 50%;
+  max-width: 34.375rem;
+
+  @include respond-to(laptop) {
+    flex: 0 0 49%;
+  }
+
+  @include respond-to(large) {
+    width: 100%;
+    padding-top: 1.5rem;
+    padding-top: 2.75rem;
+    max-width: 100%;
+  }
+
+  @include respond-to(medium) {
+    padding-top: 24px;
+  }
+
+  .section-title {
+    display: block;
+  }
+}
+
+.quick-benefit_list.pd-beneftis_contentwrap {
+  @include respond-to(defaulttab) {
+    // padding-top: unset;
+  }
+}
+
+.pd-quickList-wrap {
+  >.cmp-container {
+    max-height: 27.6875rem;
+    overflow-y: auto;
+    padding-right: 0.9375rem;
+    padding-bottom: 0.0625rem;
+
+    &.left_to_right {
+      padding-right: 0;
+      padding-left: 0.9375rem;
+    }
+
+    @include respond-to(laptop) {
+      max-height: 27.875rem;
+    }
+
+    @include respond-to(mdlaptop) {
+      max-height: 27.4375rem;
+    }
+
+    @include respond-to(large) {
+      max-height: none;
+      overflow-y: unset;
+      padding-right: 0;
+    }
+
+    @include respond-to(extralarge) {
+      max-height: 23.25rem;
+    }
+
+    @include respond-to(smdesktop) {
+      max-height: 21.6875rem;
+    }
+
+    @include respond-to(medium) {
+      max-height: none;
+      overflow-y: unset;
+      padding-right: 0;
+    }
+
+    @include respond-to(tabonly) {
+      max-height: none;
+    }
+  }
+}
+
+.personal-loan-category.plc-pd-cc-application {
+
+  .cmp-teaser {
+    .cmp-teaser__content {
+
+      .sub-title {
+        padding-bottom: .5rem;
+        line-height: 1.875rem;
+
+        @include respond-to(large) {
+          line-height: normal;
+          padding-bottom: 0;
+        }
+      }
+
+      .cmp-teaser__action-container {
+        .pl-readmorelink {
+          padding-top: 0;
+          display: inline-block;
+        }
+      }
+    }
+  }
+}
+
+.pl-benefits-wrapp {
+  @include respond-to(large) {
+    .pd-beneftis_contentwrap {
+      padding-top: 0;
+    }
+
+
+    .cmp-link {
+      padding-bottom: 1.5rem;
+    }
+  }
+
+  .pl-readmorelink {
+    color: $colorPrimary;
+    font-size: 1.25rem;
+    line-height: 1.25rem;
+    padding-top: 0.75rem;
+
+    @include respond-to(large) {
+      font-size: 1rem;
+      line-height: 1.5rem;
+      display: block;
+      padding-top: 0;
+      margin-bottom: 1.5rem;
+    }
+  }
+}
+
+.pd-benefits_cardouter {
+  .housing-benefits {
+    color: $colorPrimary;
+
+    .cmp-link__anchor {
+      font-size: 1.25rem;
+      line-height: 1.875rem;
+    }
+  }
+
+  .breakline {
+    display: inline;
+
+    @include respond-to(large) {
+      display: block;
+    }
+  }
+
+  .type-2 {
+    .pd-benefits {
+      padding: 0;
+    }
+  }
+
+  .pd-benefits {
+    &.flex-reverse {
+      >.cmp-container {
+        @include respond-to(large) {
+          flex-direction: column;
+        }
+      }
+    }
+
+    >.cmp-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      @include respond-to(large) {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+    }
+
+    &.type-3 {
+      >.cmp-container {
+        align-items: flex-start;
+
+        .pd-beneftis_imgwrapp {
+          .cmp-image {
+            margin-bottom: 1.25rem;
+          }
+        }
+
+        .pd-beneftis_contentwrap {
+          padding-top: 0;
+        }
+      }
+    }
+  }
+
+  .hl-type-3 {
+    .breakLine {
+      display: block;
+    }
+  }
+
+  .description {
+    color: $colorgray;
+    line-height: 1.875rem;
+    display: block;
+
+    @include respond-to(large) {
+      line-height: normal;
+    }
+  }
+
+  .pd-beneftis_imgwrapp {
+    position: relative;
+    flex: 0 0 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.125rem 0 0 1.125rem;
+    max-width: 35rem;
+    margin-bottom: 1.125rem;
+
+    @include respond-to(laptop) {
+      flex: 0 0 49%;
+    }
+
+    @include respond-to(large) {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    @include respond-to(medium) {
+      padding-bottom: 1rem;
+    }
+
+    &.mobile-hide {
+      @include respond-to(medium) {
+        width: 100%;
+        display: none;
+      }
+    }
+
+    img {
+      display: block;
+    }
+
+    >.cmp-image {
+      --border-width: 0.1875rem;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      border-radius: 0.5rem;
+
+      &:after {
+        border-radius: 0.8125rem;
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: calc(100% + 1.875rem);
+        right: 0.9375rem;
+        background: $white;
+
+        @include respond-to(large) {
+          height: calc(100% + 1.5rem);
+          right: 0.6875rem;
+        }
+      }
+
+      &:before {
+        position: absolute;
+        content: "";
+        z-index: 0;
+        width: calc(100% + var(--border-width) * 2);
+        background: linear-gradient(122deg,
+            rgba(237, 34, 36, 0.64),
+            rgba(237, 35, 42, 0.28),
+            rgb(0, 76, 143));
+        background-size: 300% 300%;
+        background-position: 0 50%;
+        border-radius: calc(2 * var(--border-width));
+        -webkit-animation: moveGradient 4s alternate infinite;
+        animation: moveGradient 4s alternate infinite;
+        top: -18px;
+        height: calc(100% + 2.25rem);
+        right: 0.75rem;
+        border-radius: 1rem;
+
+        @include respond-to(large) {
+          height: calc(100% + 1.875rem);
+          right: 0.5rem;
+          top: -15px;
+        }
+      }
+
+      @keyframes moveGradient {
+        50% {
+          background-position: 100% 50%;
+        }
+      }
+    }
+
+    &.manage-line {
+      >.cmp-image {
+        &:before {
+          right: 0.72rem;
+        }
+
+        &:after {
+          right: 0.92rem;
+        }
+      }
+    }
+
+    &.type1 {
+      .cmp-image {
+        &::before {
+          height: calc(100% - 10px);
+          top: -18px;
+          right: 12px;
+        }
+
+        &::after {
+          right: 14px;
+          height: calc(100% - 19px);
+          top: -14px;
+        }
+      }
+    }
+
+    img {
+      border-radius: 0.5rem;
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+  }
+
+  .gr-benefits-content {
+    @include respond-to(defaulttab) {
+      padding-bottom: 24px;
+    }
+
+    .cmp-teaser__content {
+      .cmp-teaser__description {
+        .slide-card-title {
+          font-size: 16px;
+
+          a {
+            font-size: 18px;
+            font-weight: 600;
+            font-family: OpenSans_Semibold;
+          }
+        }
+      }
+    }
+  }
+
+  .pd-beneftis_imgwrapp {
+    position: relative;
+    flex: 0 0 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.125rem 0 0 1.125rem;
+
+    max-width: 35rem;
+
+    @include respond-to(laptop) {
+      flex: 0 0 49%;
+    }
+
+    @include respond-to(large) {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    @include respond-to(medium) {
+      padding-bottom: 1rem;
+    }
+
+    img {
+      display: block;
+    }
+
+    >.cmp-image {
+      --border-width: 0.1875rem;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      border-radius: 0.5rem;
+      width: 100%;
+
+      .cmp-image__picture {
+        width: 100%;
+      }
+
+      &:after {
+        border-radius: 0.8125rem;
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: calc(100% + 1.875rem);
+        right: 0.9375rem;
+        background: $white;
+
+        @include respond-to(large) {
+          height: calc(100% + 1.5rem);
+          right: 0.6875rem;
+        }
+      }
+
+      &:before {
+        position: absolute;
+        content: "";
+        z-index: 0;
+        width: calc(100% + var(--border-width) * 2);
+        background: linear-gradient(122deg,
+            rgba(237, 34, 36, 0.64),
+            rgba(237, 35, 42, 0.28),
+            rgb(0, 76, 143));
+        background-size: 300% 300%;
+        background-position: 0 50%;
+        border-radius: calc(2 * var(--border-width));
+        -webkit-animation: moveGradient 4s alternate infinite;
+        animation: moveGradient 4s alternate infinite;
+        top: -18px;
+        height: calc(100% + 2.25rem);
+        right: 0.75rem;
+        border-radius: 1rem;
+
+        @include respond-to(large) {
+          height: calc(100% + 1.875rem);
+          right: 0.5rem;
+          top: -15px;
+        }
+      }
+
+      @keyframes moveGradient {
+        50% {
+          background-position: 100% 50%;
+        }
+      }
+    }
+
+    &.type1 {
+      .cmp-image {
+        &::before {
+          height: calc(100% - 10px);
+          top: -17px;
+          right: 12px;
+        }
+
+        &::after {
+          right: 14px;
+          height: calc(100% - 19px);
+          top: -14px;
+        }
+      }
+    }
+
+    img {
+      border-radius: 0.5rem;
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+  }
+
+  .quick-benefit_list {
+    .cmp-teaser__description {
+      .item-text {
+        display: block;
+        font-size: initial;
+        color: #292929;
+        font-family: $font-openregular;
+        line-height: 1.5rem;
+        font-style: italic;
+        margin-top: 0.5rem;
+      }
+
+      ul {
+        list-style-type: none;
+        padding-bottom: 2rem;
+
+        li {
+          .pd-beneftis_title {
+            display: inline-block;
+            font-size: 1rem;
+            color: #292929;
+            font-family: $font-openregular;
+            line-height: 1.31rem;
+
+            b {
+              font-family: $font-opensemibold;
+            }
+          }
+        }
+      }
+
+      .pd-beneftis_title {
+        display: inline-block;
+        font-size: 1rem;
+        color: #292929;
+        font-family: $font-openregular;
+        line-height: 1.31rem;
+      }
+    }
+  }
+
+  .videoSlider__playIcon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 1);
+    width: 3.125rem;
+    height: 3.125rem;
+    border-radius: 50%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.375rem;
+    cursor: pointer;
+    z-index: 2;
+    color: $lightblue;
+
+    @include respond-to(large) {
+      height: 2.375rem;
+      width: 2.375rem;
+    }
+
+    &:before {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      left: 50%;
+      top: 50%;
+      transform: translateX(-50%) translateY(-50%);
+      display: block;
+      width: 3.125rem;
+      height: 3.125rem;
+      background: $white;
+      border-radius: 50%;
+      animation: pulse-border 1500ms ease-out infinite;
+
+      @include respond-to(small) {
+        animation: none;
+        height: 2.375rem;
+        width: 2.375rem;
+      }
+    }
+
+    &:after {
+      content: "\e91e";
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      top: 50%;
+      transform: translateX(-50%) translateY(-50%);
+      display: block;
+      border-radius: 50%;
+      transition: all 200ms;
+      transition: all 0.55s cubic-bezier(0.645, 0.045, 0.355, 1);
+
+      @include respond-to(large) {
+        font-size: initial;
+      }
+    }
+
+    &:hover {
+      &:after {
+        transition: all 0.55s cubic-bezier(0.645, 0.045, 0.355, 1);
+      }
+    }
+  }
+
+  @keyframes pulse-border {
+    0% {
+      transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.5);
+      opacity: 0;
+    }
+  }
+
+  .teaser {
+    .cmp-teaser__description {
+      li {
+        font-size: 1rem;
+        padding-bottom: 0.875rem;
+        position: relative;
+        display: flex;
+        align-items: flex-start;
+
+        @include respond-to(large) {
+          padding-bottom: 0.75rem;
+        }
+
+        .icon {
+          color: #31c48d;
+          display: inline-block;
+          padding-right: 0.5rem;
+          line-height: 1.5rem;
+        }
+
+        &:last-child {
+          padding-bottom: 0;
+        }
+      }
+
+      .item-heading {
+        display: inline-block;
+        font-size: 1rem;
+        color: $colorgray;
+        font-family: $font-openregular;
+        line-height: 1.5rem;
+
+        b {
+          display: contents;
+          font-size: .95;
+        }
+
+        @include respond-to(large) {
+          font-size: 0.87rem;
+          line-height: 1.31rem;
+        }
+
+        .whiteSpace {
+          white-space: nowrap;
+        }
+      }
+    }
+  }
+
+  .pd-millennia_cashback {
+    .teaser {
+      .cmp-teaser__description {
+        li {
+
+          p,
+          h1,
+          h2,
+          h3,
+          h4,
+          h5,
+          h6 {
+            display: flex;
+
+            .icon {
+              color: $colorPrimary;
+            }
+          }
+
+          .item-heading {
+            font-size: 0.875rem;
+            line-height: 1.375rem;
+            display: block;
+
+            a {
+              color: $colorPrimary;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .pd-beneftis_imgwrapp {
+      max-width: 424px;
+      height: 439px;
+      flex: none;
+
+      @include respond-to(laptop) {
+        max-width: 100%;
+        width: calc(41% - 41px);
+      }
+
+      @include respond-to(large) {
+        display: none;
+      }
+
+      &.type1 {
+        top: 15px;
+      }
+    }
+  }
+}
+
+.pd-cc_application {
+  .reverse-btn {
+    flex-direction: row-reverse;
+  }
+
+}
+
+// quick eligibility Check
+.quick-eligibility_List {
+  margin-bottom: 1.375rem;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  >.cmp-teaser {
+    border-radius: 0.5rem;
+    border: 0.0625rem solid rgba(0, 0, 0, 0.1);
+    padding: 1.25rem;
+
+    @include respond-to(large) {
+      padding: 0.75rem;
+    }
+  }
+
+  .teaser {
+    .cmp-teaser__description {
+      ul {
+        padding: 1.125rem 0 0 0.5rem;
+
+        li {
+          @include respond-to(large) {
+            padding-bottom: 1rem;
+          }
+        }
+      }
+
+      .item-heading {
+        font-size: 1rem;
+
+        span {
+          font-family: $font-opensemibold;
+        }
+      }
+    }
+  }
+
+  .quick-eligibility_heading {
+    color: $colorgray;
+    font-family: $font-opensemibold;
+    font-size: 1.125rem;
+    padding-bottom: 0.75rem;
+    position: relative;
+    border-bottom: rgba(219, 220, 221, 0.4) 0.125rem solid;
+    display: flex;
+    align-items: center;
+
+    @include respond-to(large) {
+      padding-bottom: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .icon {
+      height: 2.25rem;
+      width: 2.25rem;
+      background: $primary50;
+      border-radius: 0.2189rem;
+      margin-right: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-evenly;
+      color: $colorPrimary;
+      min-width: 2.3rem;
+
+      &:before {
+        @include respond-to(large) {
+          font-size: 1.5rem;
+        }
+      }
+    }
+
+    b {
+      font-family: $font-openbold;
+    }
+  }
+
+  .cmp-teaser__description {
+    li {
+      @include respond-to(large) {
+        padding-bottom: 1rem;
+      }
+
+      .icon {
+        color: $colorPrimary;
+      }
+    }
+  }
+}
+
+.pd-quick_eligibility {
+  @include respond-to(large) {
+    background: $neutral100;
+  }
+
+  .text-center {
+    .sub-title {
+      display: flow;
+
+      @include respond-to(large) {
+        text-align: left;
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .buttonwithcolors {
+    text-align: center;
+
+    .cmp-button-cta {
+      align-items: baseline;
+
+      .cmp-button-cta__text {
+        line-height: 1.5rem;
+        font-size: 1.0625rem;
+      }
+
+      .cmp-button__icon {
+        margin-left: 0.625rem;
+        font-size: 0.75rem;
+      }
+    }
+  }
+
+  .pd-beneftis_imgwrapp {
+    position: relative;
+    flex: 0 0 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.125rem 0 0 1.125rem;
+    max-width: 35rem;
+
+    @include respond-to(laptop) {
+      flex: 0 0 49%;
+    }
+
+    @include respond-to(large) {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    @include respond-to(large) {
+      display: none;
+      width: 100%;
+    }
+  }
+
+  .pd-benefits {
+    >.cmp-container {
+      padding-bottom: 2.25rem;
+
+      @include respond-to(large) {
+        padding-bottom: 1.5rem;
+      }
+    }
+  }
+
+  // changed due to sub-title added
+  .description {
+    display: block;
+    line-height: normal;
+  }
+
+  .quick-benefit_list {
+    .cmp-teaser__description {
+      ul {
+        padding: 1.125rem 0 0 0.5rem;
+        list-style: none;
+        list-style-type: none;
+
+        @include respond-to(large) {
+          padding-top: 0.75rem;
+        }
+
+        li {
+          font-size: 1rem;
+          padding-bottom: 0.875rem;
+          position: relative;
+          display: flex;
+          align-items: flex-start;
+
+          .description {
+            display: flex;
+            align-self: flex-start;
+            // Flex wrap removed because when there is more content the page was breaking
+            flex-wrap: wrap;
+          }
+
+          .pd-beneftis_title {
+            font-size: 1rem;
+            display: inline-block;
+            color: #292929;
+            font-family: OpenSans_Regular;
+            line-height: 1.5rem;
+
+            @include respond-to(small) {
+              width: 90%;
+              ;
+            }
+
+            b {
+              font-family: $font-opensemibold;
+            }
+          }
+
+          .icon {
+            color: #004c8f;
+          }
+
+          ul {
+            padding-left: 1.5rem;
+          }
+        }
+      }
+    }
+  }
+
+  .card-subtitle {
+    text-align: center;
+    display: block;
+    margin-bottom: 1.375rem;
+
+    @include respond-to(small) {
+      text-align: left;
+    }
+  }
+
+  .description {
+    text-align: center;
+
+    @include respond-to(small) {
+      text-align: left;
+    }
+  }
+}
+
+.pd-quickkyc_outer {
+  >.cmp-container {
+    @include respond-to(large) {
+      background: $bgGrey1;
+    }
+  }
+
+  .quick-benefit_list {
+    .cmp-teaser__description {
+      ul {
+        @include respond-to(large) {
+          padding-bottom: 1.5rem;
+        }
+      }
+    }
+  }
+
+  .video-quickkyc {
+    display: none;
+
+    @include respond-to(large) {
+      display: block;
+    }
+  }
+}
+
+// FOr Housing loan page css changes
+.housing-loans {
+  &.pd-cc_application {
+    &.bg-colorGrey {
+      background: #f8f8f8;
+    }
+  }
+
+  .pd-benefits_cardouter.pd-quickkyc_outer.bg-clrWhite {
+    background: $white;
+  }
+}
+
+.pd-benefits_cardouter .sub-title {
+  display: block;
+  font-weight: 500;
+}
+
+.kyc-section-padding {
+  background: #f7f7f9;
+  margin-top: 2.5rem;
+
+  @include respond-to(medium) {
+    padding: 30px 0;
+  }
+
+  >.cmp-container {
+    padding: 2.5rem 0;
+
+    @include respond-to(large) {
+      background: #f7f7f9;
+    }
+
+    @include respond-to(medium) {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+
+    .box-container {
+      >.cmp-container {
+        flex-direction: row-reverse;
+
+        @include respond-to(large) {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .pd-beneftis_contentwrap {
+          @include respond-to(large) {
+            text-align: center;
+            padding-bottom: 30px;
+            margin-bottom: 1rem;
+            padding-top: unset;
+          }
+
+          @include respond-to(medium) {
+            padding-bottom: unset;
+          }
+
+          .cmp-teaser__description {
+            h2 {
+              margin-bottom: 1.375rem;
+
+              .card-subtitle {
+                @include respond-to(laptop) {
+                  font-size: 2.375rem;
+                }
+
+                @include respond-to(large) {
+                  font-size: 1.75rem;
+                }
+
+                @include respond-to(xssmall) {
+                  font-size: 1.5rem;
+                }
+              }
+            }
+
+            .description {
+              font-size: 1.25rem;
+              margin-bottom: 1.375rem;
+
+              @include respond-to(large) {
+                font-size: 1rem;
+                line-height: normal;
+              }
+            }
+          }
+
+          .description {
+            font-size: 1.25rem;
+            margin-bottom: 1.375rem;
+
+            @include respond-to(large) {
+              font-size: 1rem;
+            }
+          }
+        }
+
+        .pd-beneftis_imgwrapp {
+          .cmp-image__picture {
+            .cmp-image__image {
+              transform: unset;
+              top: unset;
+              left: unset;
+              height: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.housing-loans {
+  .pd-beneftis_contentwrap {
+    .cmp-teaser__content {
+      .cmp-teaser__description {
+        .description {
+          color: #292929;
+          line-height: 1.875rem;
+          padding-bottom: 1.5rem;
+        }
+      }
+
+      .cmp-teaser__action-container {
+        .pl-readmorelink {
+          color: $colorPrimary;
+          font-size: 1.25rem;
+          line-height: 1.25rem;
+          padding-top: 0.75rem;
+
+          @include respond-to(large) {
+            font-size: 1rem;
+            line-height: 1.5rem;
+          }
+        }
+      }
+    }
+  }
+
+  .quick-eligibility_List .quick-eligibility_heading {
+    @include respond-to(medium) {
+      display: flex;
+    }
+  }
+
+  .pd-cc_application {
+    .pd-benefits_container.type-1 {
+      >.cmp-container {
+        @include respond-to(medium) {
+          flex-direction: column;
+        }
+      }
+
+      .pd-beneftis_contentwrap {
+        >.cmp-teaser {
+          max-width: 30.0625rem;
+
+          .breakline {
+            display: inline;
+
+            @include respond-to(defaulttab) {
+              display: block;
+            }
+          }
+
+          .pd-benefits_cardouter.sub-title {
+            @include respond-to(defaulttab) {
+              margin-bottom: 0;
+            }
+          }
+        }
+
+      }
+    }
+  }
+}
+
+.pd-beneftis_contentwrap {
+  .cmp-teaser__content {
+    .cmp-teaser__description {
+      .description {
+        color: #292929;
+        line-height: 1.875rem;
+        font-size: 16px;
+      }
+    }
+
+    .cmp-teaser__action-container {
+      .pl-readmorelink {
+        color: $colorPrimary;
+        font-size: 1.25rem;
+        line-height: 1.25rem;
+        padding-top: 0.75rem;
+
+        @include respond-to(large) {
+          font-size: 1rem;
+          line-height: 1.5rem;
+        }
+      }
+    }
+  }
+}
+
+.pd-benefits_cardouter .pd-benefits.type-3>.cmp-container .pd-beneftis_contentwrap {
+
+  @include respond-to(laptop) {
+    max-height: 27.875rem;
+  }
+
+  @include respond-to(mdlaptop) {
+    max-height: 27.4375rem;
+  }
+
+  &::-webkit-scrollbar {
+    width: 0.375rem;
+    height: 0.3125rem;
+    height: 0.375rem;
+  }
+
+  &.no-mh-mobile {
+    @include respond-to(large) {
+      max-height: 100%;
+    }
+  }
+
+}
+
+.pd-benefits_cardouter {
+  &.pd-cc_application .pd-benefits .pd-beneftis_contentwrap {
+    padding-top: 0;
+  }
+
+  .pd-benefits_cardouter .description {
+    padding-bottom: 0;
+  }
+}
+
+.pd-benefits_cardouter {
+  >.cmp-container {
+
+    .pd-millennia_cashback.pd-benefits {
+      @include respond-to(small) {
+        margin: 0 16px;
+      }
+
+      >.cmp-container {
+        @include respond-to(large) {
+          padding: 30px 0;
+        }
+
+        @include respond-to(small) {
+          margin: 0 auto;
+        }
+      }
+    }
+  }
+}
+
+.personal-loan-category {
+  &.pd-cc_application {
+    >.cmp-container {
+      .pd-beneftis_contentwrap {
+        .card-title {
+          max-width: 30.0625rem;
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+.extendedTeaserWithPicture.quick-eligibility_List {
+  .cmp-teaser {
+    border-radius: 0.5rem;
+    border: 0.0625rem solid rgba(0, 0, 0, 0.1);
+    padding: 1.25rem;
+
+    @include respond-to(large) {
+      padding: 0.75rem;
+    }
+
+    .cmp-teaser__description {
+      ul {
+        li {
+          .pd-beneftis_title {
+            @include respond-to(large) {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+body.darkscreen {
+  .pd-quickkyc_outer.kyc-section-padding {
+    background: #161616 !important;
+  }
+
+  .tab-item-component.pd-benefits_cardouter {
+    .teaser {
+      .cmp-teaser__description {
+        li {
+          .pd-beneftis_title {
+            @include respond-to(large) {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .pd-quickkyc_outer.kyc-section-padding {
+    background: #161616 !important;
+  }
+
+  .tab-item-component.pd-benefits_cardouter {
+    .teaser {
+      .cmp-teaser__description {
+        li {
+          color: #a3baf9;
+
+          .icon {
+            color: #a3baf9
+          }
+        }
+      }
+    }
+  }
+
+  .pd-benefits_cardouter.pd-cc_application .pd-benefits_container>.cmp-container .brightcoveplayer .brc-align-center .drop-target-player::after {
+    background: #161616;
+  }
+
+  .pd-benefits_cardouter.pd-cc_application .pd-benefits_container>.cmp-container .brightcoveplayer .brc-align-center .drop-target-player video {
+    background-color: #161616;
+  }
+
+  .pd-benefits_cardouter.pd-cc_application .pd-benefits_container>.cmp-container .brightcoveplayer .brc-align-center .brightcove_player .brightcove-container .video-js .vjs-big-play-button .vjs-icon-placeholder:before {
+    color: #a3baf9;
+  }
+}
+
+// blue icons
+.tab-item-component.pd-benefits_cardouter {
+  .teaser {
+    .cmp-teaser__description {
+      li {
+        color: #004c8f;
+
+        .icon {
+          color: #004c8f
+        }
+      }
+    }
+  }
+}
+
+.branch-benefits_cardouter {
+  >.cmp-container {
+    position: relative;
+  }
+
+  .branchIfscCard {
+    position: relative;
+    z-index: 2;
+  }
+
+  .pd-beneftis_imgwrapp {
+    margin-right: 43px;
+  }
+
+  .label {
+    font-family: $font-opensemibold;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .branch-image {
+    opacity: 0.45;
+    position: absolute;
+    left: 0;
+    right: 0;
+  }
+
+  .pd-millennia_cashback {
+    >.cmp-container {
+      position: relative;
+    }
+  }
+
+  .ifsc-icon {
+    display: inline-block;
+    font-size: 0.875rem;
+    margin-right: 4px;
+    margin-left: 0;
+    padding-top: 4px;
+    color: #F33737;
+    transition: all 0.3s ease-in;
+  }
+
+  .pd-millennia_cashback .pd-beneftis_contentwrap {
+    @include respond-to(large) {
+      border: none;
+      padding: 0;
+    }
+  }
+
+  &.pd-benefits_cardouter {
+
+    .pd-millennia_cashback .pd-beneftis_imgwrapp {
+      @include respond-to(large) {
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin-bottom: 24px;
+      }
+
+    }
+
+    >.cmp-container .pd-millennia_cashback.pd-benefits>.cmp-container {
+      @include respond-to(large) {
+        // padding-left: 16px;
+        // padding-right: 16px;
+        // border: 1px solid rgba(0, 0, 0, 0.1);
+        // border-radius: 10px;
+      }
+    }
+
+  }
+
+  .pd-millennia_cashback .pd-millennia_title {
+    margin-bottom: 15px;
+
+    @include respond-to(medium) {
+      margin-bottom: 24px;
+    }
+  }
+
+  .ifsc-content {
+    .details-list {
+      padding-top: 1.5rem;
+
+      li {
+        margin-bottom: 14px;
+        display: flex;
+        gap: 4px;
+      }
+    }
+  }
+
+  .label-text {
+    font-family: $font-openregular;
+    font-size: 16px;
+    line-height: 22px;
+  }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1280px) {
+    .branchIfscCard {
+      zoom: 90%;
+    }
+  }
+
+  @media screen and (device-width: 1366px) {
+    .branchIfscCard {
+      zoom: 92%;
+    }
+  }
+
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .branchIfscCard {
+      zoom: 82%;
+    }
+  }
+}
+
+// @import "../home/home-howToSlider-videopopup";
+@import "pd-benefits-card-darkmode";

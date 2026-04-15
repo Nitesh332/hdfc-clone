@@ -1,0 +1,23 @@
+{
+  "pid": "com.example.config",
+  "not-found.behavior": "respond-with-404",
+  "vanity.dispatch.enabled": true,
+  "cache.ttl": 300,
+  "enabled": true,
+  "error-images.extensions": [
+    "png",
+    "jpeg",
+    "jpg",
+    "gif"
+  ],
+  "error-page.extension": "html",
+  "error-images.path": ".img.png",
+  "error-images.enabled": false,
+  "cache.serve-authenticated": true,
+  "not-found.exclusion-path-patterns": "",
+  "error-page.fallback-name": "500",
+  "error-page.system-path": "",
+  "paths": [
+    ""
+  ]
+}

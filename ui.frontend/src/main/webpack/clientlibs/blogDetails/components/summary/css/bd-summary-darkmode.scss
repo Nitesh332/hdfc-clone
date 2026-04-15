@@ -1,0 +1,18 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+body.darkscreen {
+.summary-wrapper{
+    background: $black700 !important;
+    .summary-title{ 
+        color: $white;
+    }
+    .summary-desc , p{ 
+        color: $white; 
+    }
+    li{ 
+        color: $white; 
+        &::before{  
+            background: $white;
+        }
+    }
+}
+}

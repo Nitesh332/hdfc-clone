@@ -1,0 +1,26 @@
+<sly data-sly-use.instanceType="${'com.hdfcbank.pws.core.models.InstanceTypeModel'}" />
+<sly data-sly-test="${!properties.disablesearchconsole && instanceType.isPublisher}">
+  ${inheritedPageProperties.searchconsole @ context='scriptComment'}
+</sly>
+
+<script>
+(function () {
+  const origReplaceState = history.replaceState;
+  history.replaceState = function (state, title, url) {
+    if (url && url.indexOf("#") === -1) {
+      // Block hash removal
+      return;
+    }
+    return origReplaceState.apply(this, arguments);
+  };
+})();
+</script>
+
+<sly data-sly-use.clientlib="core/wcm/components/commons/v1/templates/clientlib.html">
+  <sly data-sly-call="${clientlib.js @ categories='hdfcbankpws.base', defer=true}" />
+</sly>
+<sly data-sly-include="categories-js.html"></sly>
+
+<sly data-sly-test="${!properties.accessibilityClientlib}">
+  <script defer src="/etc.clientlibs/hdfcbankpws/clientlibs/clientlib-accessibility.js"></script>
+</sly>

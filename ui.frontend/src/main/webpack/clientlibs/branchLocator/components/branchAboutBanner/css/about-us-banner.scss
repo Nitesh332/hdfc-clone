@@ -1,0 +1,71 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.branch-about-banner {
+    >.cmp-teaser {
+        position: relative;
+    }
+
+    .cmp-teaser__content {
+        padding: 60px;
+        position: absolute;
+        width: 100%;
+        display: flex;
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+
+        @include respond-to(large) {
+            padding: 40px 16px;
+        }
+    }
+
+    .section-title {
+        font-family: $font-openbold;
+        font-size: 38px;
+        text-align: center;
+        margin-bottom: 33px;
+        color: #fff;
+
+        @include respond-to(large) {
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+    }
+
+    .cmp-image__image {
+        width: 100%;
+    }
+
+    .banner-text {
+        color: #fff;
+        font-family: $font-openregular;
+        font-size: 20px;
+        display: inline-flex;
+        text-align: center;
+        vertical-align: middle;
+
+        @include respond-to(large) {
+            font-size: 14px;
+        }
+
+    }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        .branch-about-banner {
+            zoom: 80%;
+        }
+    }
+      @media screen and (device-width: 1366px) {
+        .branch-about-banner{
+            zoom:92%;
+        }
+  }
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .branch-about-banner {
+            zoom: 70%;
+        }
+    }
+}

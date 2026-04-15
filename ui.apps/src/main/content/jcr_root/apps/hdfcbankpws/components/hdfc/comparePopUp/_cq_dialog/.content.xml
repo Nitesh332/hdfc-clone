@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Compare Pop Up"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/comparePopUp"
+    title="Compare Pop Up">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <clearAllCta
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Enter CTA label for clear all"
+                        fieldLabel="Clear CTA"
+                        name="./clearAllCta"/>
+                    <compareCta
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Enter CTA label for compare"
+                        fieldLabel="Compare CTA"
+                        name="./compareCta"/>
+                    <compareCtaLink
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                        fieldLabel="Compare CTA Link"
+                        name="./compareCtaLink"
+                        rootPath="/content/hdfcbankpws"
+                        useFixedInlineToolbar="{Boolean}true"/>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

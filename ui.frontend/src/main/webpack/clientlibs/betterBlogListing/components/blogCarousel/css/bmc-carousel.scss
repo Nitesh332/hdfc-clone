@@ -1,0 +1,370 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.bmc-carousel-section {
+  // display: block !important;
+  position: relative;
+  overflow: hidden;
+
+  *:focus-visible,
+  *[tabindex]:focus-visible,
+  button:focus-visible,
+  a:focus-visible {
+    outline-color: #FFFFFF;
+  }
+
+  .badge {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    font-size: 0.875rem;
+    line-height: 1.3125rem;
+    border-radius: 0.375rem;
+    padding: 0.125rem 0.5rem;
+    color: $colorPrimary;
+    background-color: $primary50;
+
+    @include respond-to(large) {
+      font-size: 0.75rem;
+    }
+  }
+
+  .btn-secondary {
+    color: $colorPrimary;
+  }
+}
+
+#bmcCarousel {
+  .carousel-slide {
+    position: relative;
+
+    .container {
+      position: absolute;
+      color: $neutral100;
+      top: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+      padding-top: 5rem;
+
+      .content-wrap {
+        // max-width: 28.125rem;
+        max-width: 36rem;
+      }
+
+      @include respond-to(medium) {
+        padding-top: 3.375rem;
+      }
+    }
+
+    .slide-title {
+      font-size: 2.25rem;
+      line-height: 3.0625rem;
+      margin-bottom: 1.5rem;
+
+      @include respond-to(large) {
+        font-size: 1.5rem;
+        line-height: 2.0425rem;
+        margin-bottom: 1rem;
+      }
+    }
+
+    .slide-desc {
+      margin-bottom: 0.75rem;
+      font-size: 16px;
+
+      @include respond-to(large) {
+        font-size: 0.75rem;
+        line-height: 1.0212rem;
+      }
+    }
+
+    .list-inline {
+      list-style: none;
+      margin-bottom: 2rem;
+
+      @include respond-to(large) {
+        margin-bottom: 1rem;
+      }
+
+      li {
+        display: inline-block;
+        font-size: 0.875rem;
+        line-height: 1.3125rem;
+
+        @include respond-to(large) {
+          font-size: 0.75rem;
+        }
+
+        .icon-view {
+          margin-right: 0.3rem;
+          &::before {
+            font-size: 10px;
+          }
+        }
+
+        &:not(:last-child) {
+          margin-right: 0.75rem;
+        }
+
+        .date {
+          position: relative;
+          padding-right: 0.375rem;
+          margin-right: 0.375rem;
+
+          &:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -4px;
+            bottom: 0;
+            margin: auto;
+            width: 3px;
+            height: 3px;
+            border-radius: 100%;
+            background-color: $neutral100;
+          }
+        }
+      }
+    }
+
+    img {
+      width: 100%;
+      height: 38.75rem;
+      object-fit: cover;
+      display: block;
+
+      @include respond-to(large) {
+        height: 33.125rem
+      }
+    }
+  }
+}
+
+#bmcCarouselThumbs {
+  :root {
+    --swiper-image-ratio: 33.3%;
+    /* ratio 16:9 = 56.25% */
+    --swiper-width: 423px;
+    --swiper-inactive-scale: .85;
+    /* makes the other slide smaller */
+    /* responsive settings */
+    --swiper-mobile-width: 90%;
+    --swiper-mobile-inactive-scale: .95;
+  }
+
+  max-width: 51.875rem;
+  position: absolute;
+  bottom: 3.75rem;
+  right: -6rem;
+
+  @include respond-to(large) {
+    // max-width: 100%;
+    left: 8px;
+    right: 0;
+    max-width: 37.5rem;
+    // .swiper-wrapper {
+    //     justify-content: center;
+    // }
+  }
+
+  @include respond-to(small) {
+    left: 0;
+  }
+
+  &+.swiper-btn-wrap {
+    display: none;
+  }
+
+  .thumb-slide {
+    background: transparent;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    transition: all .5s linear;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transform: scale(0.85);
+
+    @include respond-to(large) {
+      transform: scale(1);
+    }
+
+    .thumb-pic {
+      flex: 0 0 9.375rem;
+      max-width: 9.375rem;
+      position: relative;
+
+      img {
+        display: block;
+        min-height: 108px;
+
+        @include respond-to(large){
+          min-height: unset;
+        }
+      }
+
+      .icon {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 2rem;
+        height: 2rem;
+        border-radius: 100%;
+        margin: auto;
+        color: $lightblue;
+        background-color: $white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @include respond-to(large) {
+          width: 1.75rem;
+          height: 1.75rem;
+          font-size: 0.75rem;
+        }
+
+        @include respond-to(small) {
+          width: 1.25rem;
+          height: 1.25rem;
+          font-size: 0.5rem;
+        }
+      }
+
+      @include respond-to(large) {
+        flex: 0 0 3.75rem;
+        max-width: 3.75rem;
+      }
+    }
+
+    .content-wrap {
+      display: none;
+      width: 0;
+      visibility: hidden;
+      opacity: 0;
+      transition: width .5s ease-in, opacity .5s ease-in-out;
+      flex: 0 0 calc(100% - 10.75rem);
+      max-width: calc(100% - 10.75rem);
+
+      @include respond-to(large) {
+        flex: 0 0 calc(100% - 4.25rem);
+        max-width: calc(100% - 4.25rem);
+      }
+    }
+
+    &.swiper-slide-thumb-active {
+      background: linear-gradient(96.25deg, #FFFFFF 0%, rgba(255, 255, 255, 0.74) 51.5%, #FFFFFF 100%);
+      padding: 1rem;
+      transform: scale(1);
+      justify-content: space-between;
+
+      // width: auto !important;
+      @include respond-to(large) {
+        padding: 0.25rem 0.375rem;
+      }
+
+      .content-wrap {
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        width: 14.375rem;
+
+        .badge {
+          font-size: 0.75rem;
+          line-height: 1rem;
+          padding: 0.125rem 0.375rem;
+        }
+
+        @include respond-to(large) {
+          width: 134px;
+
+          .badge {
+            display: none;
+          }
+
+          .btn-link {
+            font-size: 0.75rem;
+          }
+        }
+
+        .btn-link {
+          color: inherit;
+        }
+      }
+    }
+
+    &.swiper-slide-prev,
+    &.swiper-slide-prev~.swiper-slide {
+      justify-content: flex-end;
+    }
+
+    &.swiper-slide-prev~.swiper-slide.swiper-slide-thumb-active,
+    &.swiper-slide.swiper-slide-next,
+    &.swiper-slide.swiper-slide-next+.swiper-slide {
+      justify-content: space-between;
+    }
+
+    .slide-title {
+      font-size: 1.125rem;
+      line-height: 1.5319rem;
+      font-family: $font-opensemibold;
+      margin-bottom: 0.5rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+
+      @include respond-to(large) {
+        font-size: 0.75rem;
+        line-height: 1.0212rem;
+        margin-bottom: 0;
+      }
+    }
+
+    &.swiper-slide-next {
+      .thumb-pic::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(270deg, #000000 4.62%, rgba(0, 0, 0, 0) 110.14%);
+
+        @include respond-to(large) {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .swiper {
+    position: relative;
+    width: 100%;
+    height: calc(var(--swiper-width) * var(--swiper-image-ratio) / 100%);
+    overflow: hidden;
+  }
+
+  .swiper-slide {
+    position: relative;
+    width: var(--swiper-width);
+    height: 8.75rem;
+    //   width: 160px !important;
+    transition: all 300ms linear;
+    overflow: hidden;
+    border-radius: 0.4285rem;
+    cursor: pointer;
+
+    @include respond-to(large) {
+      height: 4.375rem;
+    }
+
+    @include respond-to(small) {
+      height: 3.625rem;
+    }
+  }
+}
+
+@import "bmc-carousel-darkmode"

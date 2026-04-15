@@ -1,0 +1,197 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.contactUs-hni {
+    background: linear-gradient(210deg, #AFECEF 49.69%, #64BCC0 88.38%);
+    padding-bottom: 0;
+    padding-top: 40px;
+
+    .cmp-teaser {
+        display: flex;
+        justify-content: flex-end;
+        flex-direction: row-reverse;
+
+        @include respond-to(medium) {
+            flex-direction: column;
+        }
+    }
+
+    .cmp-teaser__content {
+        max-width: 782px;
+        margin-top: 2.1rem;
+
+        @include respond-to(medium) {
+            margin-top: 0;
+        }
+    }
+
+    .cmp-teaser__image {
+        max-width: 485px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        width: 485px;
+
+        @include respond-to(medium) {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .contactUs-hni--img {
+            display: block;
+        }
+    }
+
+    .section-title {
+        display: block;
+        font-family: $font-openbold;
+        font-size: 3rem;
+        line-height: normal;
+        color: #292929;
+        letter-spacing: -0.48px;
+        margin-bottom: 1rem;
+
+        @include respond-to(medium) {
+            font-size: 24px;
+            letter-spacing: -0.24px;
+            margin-bottom: 12px;
+        }
+    }
+
+    .subtitle {
+        display: block;
+        color: #292929;
+        font-family: $font-openregular;
+        font-size: 1.25rem;
+        line-height: normal;
+        margin-bottom: 36px;
+        max-width: 537px;
+
+        @include respond-to(medium) {
+            font-size: 16px;
+            margin-bottom: 24px;
+        }
+    }
+
+    .cmp-teaser__callus {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+
+        @include respond-to(medium) {
+            flex-direction: column;
+            margin-bottom: 24px;
+        }
+
+        .cmp-teaser__description {
+            margin-right: 12px;
+
+            @include respond-to(medium) {
+                margin-right: 0;
+                margin-bottom: 12px;
+            }
+
+            &:last-child {
+                margin-right: 0;
+                margin-bottom: 0;
+            }
+        }
+
+        .callUs-wrap {
+            padding: 1rem 12px;
+            border-radius: 8px;
+            background: #FFF;
+            max-width: 24.1875rem;
+            display: flex;
+
+            @include respond-to(mdlaptop) {
+                height: 102px;
+            }
+
+            @include respond-to(large) {
+                height: auto;
+            }
+
+            @include respond-to(medium) {
+                display: flex;
+                // margin-right: 0;
+                margin-bottom: 12px;
+            }
+
+            &:last-child {
+                margin-right: 0;
+
+                @include respond-to(medium) {
+                    margin-bottom: 0;
+                }
+            }
+
+            .phone-fill {
+                color: #004C8F;
+                font-size: 1rem;
+                margin-right: 6px;
+                margin-top: 0.2rem;
+            }
+
+            .callUs-link {
+                color: #292929;
+                font-family: $font-opensemibold;
+                font-size: 16px;
+                line-height: normal;
+
+                @include respond-to(large) {
+                    font-size: 12px;
+                }
+            }
+
+            .callLink {
+                color: #004C8F;
+                font-size: 18px;
+
+                @include respond-to(mdlaptop) {
+                    white-space: nowrap;
+                }
+
+                @include respond-to(large) {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}
+
+.contactUs-hni-overwrite.contactUs-hni{
+    @include respond-to(large){
+        padding-top: 30px;
+    }
+    >.cmp-container{
+        padding-top: unset;
+        padding-bottom: unset;
+
+        .contactUs-hni-area{
+            >.cmp-container{
+                @include respond-to(medium){
+                    padding-left: unset;
+                    padding-right: unset;
+                }
+                @include respond-to(small){
+                    padding-left: 16px;
+                    padding-right: 16px;
+                }
+                .cmp-teaser{
+                    justify-content: flex-start;
+                    @include respond-to(small){
+                        padding: unset;
+                    }
+                    .cmp-image__image{
+                        display: block;
+                        @include respond-to(medium){
+                            height: 402px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@import "hni-contactUs-darkmode.scss";

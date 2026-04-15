@@ -1,0 +1,44 @@
+<style data-sly-test="${wcmmode.edit}">
+  .accordion .cmp-accordion .cmp-accordion__item {
+    display: block !important;
+  }
+</style>
+
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.accordionCustom="${caConfig.getCAProperties}">
+<div data-accordion-checkbox="${accordionCustom.openById=='true' ? 'true' : 'false'}" data-panelcontainer="${wcmmode.edit && 'accordion' @ context='text'}"
+     id="${accordion.id}"
+     class="cmp-accordion ${accordionCustom.enableMouseEvent ? 'accOptimize' : ' '}"
+     data-cmp-is="accordion"
+     data-cmp-single-expansion="${accordion.singleExpansion @ context='text'}"
+     data-placeholder-text="${wcmmode.edit && 'Please drag Accordion item components here' @ i18n}"
+     data-sly-use.accordion="com.adobe.cq.wcm.core.components.models.Accordion">
+    <div class="cmp-accordion__item"
+         data-cmp-hook-accordion="item"
+         id="${item.id}"
+         data-cmp-expanded="${item.name in accordion.expandedItems @ context='text'}"
+         data-sly-set.items="${accordion.children || accordion.items}"
+         data-sly-test="${items.size > 0}"
+         data-sly-repeat.item="${items}"
+         >
+        <h3 class="cmp-accordion__header" data-sly-element="${accordion.headingElement @ context='elementName'}">
+            <button id="${item.id}-button"
+                    class="cmp-accordion__button${item.name in accordion.expandedItems ? ' cmp-accordion__button--expanded' : ''}"
+                    type="button"
+                    aria-controls="${item.id}-panel"
+                    data-cmp-hook-accordion="button">
+                <span class="cmp-accordion__title">${item.title}</span>
+                <span class="cmp-accordion__icon"></span>
+            </button>
+        </h3>
+        <div data-cmp-hook-accordion="panel"
+             id="${item.id}-panel"
+             class="cmp-accordion__panel${item.name in accordion.expandedItems ? ' cmp-accordion__panel--expanded' : ' cmp-accordion__panel--hidden'}"
+             role="region"
+             aria-labelledby="${item.id}-button"
+             data-sly-resource="${item.resource @ decorationTagName='div'}"></div>
+    </div>
+    <sly data-sly-resource="${resource.path @ resourceType='wcm/foundation/components/parsys/newpar', appendPath='/*', decorationTagName='div', cssClassName='new section aem-Grid-newComponent'}"
+         data-sly-test="${(wcmmode.edit || wcmmode.preview) && items.size < 1}"></sly>
+</div>
+</sly>

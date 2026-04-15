@@ -1,0 +1,367 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+    <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @context='text'}">
+        <div class="tabs panelcontainer">
+            <div data-cmp-data-layer="{&quot;tabs-calculator&quot;:{&quot;shownItems&quot;:[&quot;tabs-calculator-item-b1519842b7cmp&quot;],&quot;@type&quot;:&quot;core-components-examples/components/tabs&quot;}}"
+                data-placeholder-text="false" class="cmp-tabs">
+                <div data-cmp-data-layer="{&quot;tabs-choice-item-c2ef7f1373&quot;:{&quot;@type&quot;:&quot;core-components-examples/components/tabs/item&quot;,&quot;dc:title&quot;:&quot;FixedDeposit&quot;}}"
+                    data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-hidden="true"
+                    aria-labelledby="tabs-calculator-item-b1519842b7-tab"
+                    class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+                    <div class="calc_wrap">
+                        <form autocomplete="off" class="calc_form_wrap">
+                            <h3 class="rangeMainTitle" data-sly-element="${calcValues.inputHeading}">
+                                ${calcValues.title}</h3>
+                            <div class="range_container">
+
+                                <div class="cc_range_wrap inner_form_wrap">
+                                    <div class="range_inner_left">
+                                        <div class="${calcValues.iconClassBooking} slider-icon">
+                                            <img src="${calcValues.fileReferenceBooking}" alt="train" width="45"
+                                                height="12" data-sly-test="${calcValues.fileReferenceBooking}">
+                                        </div>
+                                    </div>
+                                    <div class="range_inner_right">
+                                        <div class="form_control">
+                                            <label for="irctc-Smartbuy" >${calcValues.loanAmountLabelBooking
+                                                @context='html'}</label>
+                                            <div class="input_wrap amount_wrap"><span
+                                                    class="rupee">${calcValues.currencySymbolBooking}</span>
+                                                <input id="irctc-Smartbuy" name="irctc-Smartbuy" type="text"
+                                                    placeholder="${calcValues.placeholderAmountBooking}"
+                                                    value="${calcValues.defaultAmountBooking}"
+                                                    maxlength="${calcValues.maxLengthBooking}" class="numericOnly"><span
+                                                    style="display:none;"
+                                                    class="tooltip">${calcValues.messageBooking}</span>
+                                            </div>
+                                        </div>
+                                        <div class="range_wrap">
+                                            <div id="irctc-SmartbuyRange" name="irctc_Smartbuy" type="range" aria-label="${calcValues.loanAmountLabelBooking
+                                                @context='text'}" min="${calcValues.minLoanSliderAmtBooking}"
+                                                max="${calcValues.maxLoanSliderAmtBooking}"
+                                                step="${calcValues.rangeSliderStepBooking}"
+                                                value="${calcValues.defaultAmountBooking}" class="slider"></div>
+                                        </div>
+                                        <div class="number_wrap"><span
+                                                class="min_amt">${calcValues.currencySymbolBooking}
+                                                ${calcValues.minLoanSliderAmtBooking}</span><span
+                                                class="max_amt">${calcValues.currencySymbolBooking}
+                                                ${calcValues.maxLoanSliderAmtBooking}</span></div>
+                                    </div>
+                                </div>
+                                <div class="cc_range_wrap inner_form_wrap">
+                                    <div class="range_inner_left">
+                                        <div class="${calcValues.iconClassFuel} slider-icon">
+                                            <img src="${calcValues.fileReferenceFuel}" alt="train" width="45"
+                                                height="12" data-sly-test="${calcValues.fileReferenceFuel}">
+                                        </div>
+                                    </div>
+                                    <div class="range_inner_right">
+                                        <div class="form_control">
+                                            <label for="irctc-fuelSpend" >${calcValues.loanAmountLabelFuel
+                                                @context='html'}</label>
+                                            <div class="input_wrap amount_wrap"><span
+                                                    class="rupee">${calcValues.currencySymbolBooking}</span>
+                                                <input id="irctc-fuelSpend-Amt" name="irctc-fuelSpend" type="text"
+                                                    placeholder="${calcValues.placeholderAmountFuel}"
+                                                    value="${calcValues.defaultAmountFuel}"
+                                                    maxlength="${calcValues.maxLengthFuel}" class="numericOnly"><span
+                                                    style="display:none;"
+                                                    class="tooltip">${calcValues.messageFuel}</span>
+                                            </div>
+                                        </div>
+                                        <div class="range_wrap">
+                                            <div id="irctc-fuelSpend" name="irctc_fuelSpend" type="range"
+                                                min="${calcValues.minLoanSliderAmtFuel}"
+                                                aria-label="${calcValues.loanAmountLabelFuel @context='text'}"
+                                                max="${calcValues.maxLoanSliderAmtFuel}"
+                                                step="${calcValues.rangeSliderStepFuel}"
+                                                value="${calcValues.defaultAmountFuel}" class="slider"></div>
+                                        </div>
+                                        <div class="number_wrap"><span
+                                                class="min_amt">${calcValues.currencySymbolBooking}
+                                                ${calcValues.minLoanSliderAmtFuel}</span><span
+                                                class="max_amt">${calcValues.currencySymbolBooking}
+                                                ${calcValues.maxLoanSliderAmtFuel}</span></div>
+                                    </div>
+                                </div>
+                                <div class="cc_range_wrap inner_form_wrap">
+                                    <div class="range_inner_left">
+                                        <div class="${calcValues.iconClassOthers} slider-icon">
+                                            <img src="${calcValues.fileReferenceOthers}" alt="train" width="45"
+                                                height="12" data-sly-test="${calcValues.fileReferenceOthers}">
+                                        </div>
+                                    </div>
+                                    <div class="range_inner_right">
+                                        <div class="form_control">
+                                            <label for="irctcOtherSpend" >${calcValues.loanAmountLabelOthers
+                                                @context='html'}</label>
+                                            <div class="input_wrap amount_wrap">
+                                                <span class="rupee">${calcValues.currencySymbolBooking}</span>
+                                                <input id="irctcOtherSpend-Amt" name="irctcOtherSpend" type="text"
+                                                    placeholder="${calcValues.placeholderAmountOthers}"
+                                                    value="${calcValues.defaultAmountOthers}"
+                                                    maxlength="${calcValues.maxLengthOthers}" class="numericOnly">
+                                                <span style="display:none;"
+                                                    class="tooltip">${calcValues.messageOthers}</span>
+                                            </div>
+                                        </div>
+                                        <div class="range_wrap">
+                                            <div id="irctcOtherSpend" name="irctcOtherSpend_slider" type="range"
+                                                min="${calcValues.minLoanSliderAmtOthers}"
+                                                aria-label="${calcValues.loanAmountLabelOthers @context='text'}"
+                                                max="${calcValues.maxLoanSliderAmtOthers}"
+                                                step="${calcValues.rangeSliderStepOthers}"
+                                                value="${calcValues.defaultAmountOthers}" class="slider"></div>
+                                        </div>
+                                        <div class="number_wrap">
+                                            <span class="min_amt">${calcValues.currencySymbolBooking}
+                                                ${calcValues.minLoanSliderAmtOthers}</span>
+                                            <span class="max_amt">${calcValues.currencySymbolBooking}
+                                                ${calcValues.maxLoanSliderAmtOthers}</span>
+                                        </div>
+                                    </div>
+                                    <div id="irctcBenifit" other-category-spend="${calcValues.otherCategorySpend}"
+                                        fuel-spend-dataReward-value="${calcValues.fuelSpendDataRewardValue}"
+                                        data-maxRewardAmount="${calcValues.maxRewardAmount @context='text'}"
+                                        data-hdfcSmartBuy-value1="${calcValues.hdfcSmartBuyValue1 @context='text'}"
+                                        data-hdfcSmartBuy-value2="${calcValues.hdfcSmartBuyValue2 @context='text'}"
+                                        data-maxfuelrewas="${calcValues.maxfuelrewas @context='text'}"
+                                        data-totalMilestonebeniftsValue1="${calcValues.totalMilestonebeniftsValue1 @context='text'}"
+                                        data-totalMilestonebeniftsValue2="${calcValues.totalMilestonebeniftsValue2 @context='text'}"
+                                        data-totalMilestonebeniftsValue3="${calcValues.totalMilestonebeniftsValue3 @context='text'}"
+                                        data-welcomeVoucher="${calcValues.welcomeVoucher @context='text'}"
+                                        data-travelVoucher="${calcValues.travelVoucher @context='text'}"
+                                        data-annualFeeWaiverValue1="${calcValues.annualFeeWaiverValue1 @context='text'}"
+                                        data-annualFeeWaiverValue2="${calcValues.annualFeeWaiverValue2 @context='text'}"
+                                        class="inner-content">
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="secndClm" class="graph_wrap">
+                            <div id="total-mSpend-section" class="total-mSpend-section">
+                                <img src="${calcValues.fileReferenceLevelOne}" alt="${calcValues.levelOneAlt}" width=""
+                                    height="" loading="lazy" class="creditCard-img">
+                                <div class="totalcalc-card">
+                                    <div class="calc-title" aria-live="polite" role="status">
+                                        <span aria-label="Your total monthly spends are"
+                                            class="emi_amt_text">${calcValues.labelTitle}</span>
+                                        <p  aria-label="10,747" class="emi_amt">
+                                            <span class="rupee">${calcValues.currencySymbolBooking}</span>
+                                            <span id="irctcResult">3,20,000</span>
+                                        </p>
+                                    </div>
+                                    <div class="btn-wrap">
+                                        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                            <sly data-sly-test="${caData.name == 'actions'}">
+                                                <sly data-sly-list.action="${caData.children}">
+                                                    <button class="cmp-teaser__action-link ${action.ctaClassName}"
+                                                        href="${action.link}" target='${action.linkTarget}'
+                                                        id='${action.idAction}'
+                                                        title="${action.linkAltText ? action.linkAltText : action.text}"
+                                                        rel="${action.enableNofollow}"
+                                                        data-textcolor='${action.textColor @context="text"}'
+                                                        data-bgcolor='${action.bgColor @context="text"}'
+                                                        data-bordercolor='${action.borderColor @context="text"}'
+                                                        data-hoverbgcolor='${action.hoverBgColor @context="text"}'
+                                                        data-hovertextcolor='${action.hoverTextColor @context="text"}'
+                                                        data-iconcolor="${action.iconColor @context='text'}"
+                                                        data-iconcolorhover="${action.iconColorHover @context='text'}"
+                                                        data-labeltext="${action.text @context='text'}"
+                                                        data-sly-element="${action.link ? 'a' : 'button'}"
+                                                        data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                                        <span
+                                                            class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                                            data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                                                    </button>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                    </div>
+                                    <div id="errorMessageIfZero">${calcValues.levelOneErrorMessage}</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="anuallSaving" class="graph_wrap">
+                            <div id="saving-calc-section" class="saving-calc-section compactContainerWidth">
+                                <div class="main_emi_amt_wrap">
+                                    <div class="emi_amt_wrap">
+                                        <div class="amt_txt_wrap" aria-live="polite" role="status">
+                                            <span  aria-label="You can save up to"
+                                                class="emi_amt_text">${calcValues.leveltwoTitle}</span>
+                                            <p  aria-label="10,747" class="emi_amt">
+                                                <span class="rupee">${calcValues.currencySymbolBooking}</span>
+                                                <span id="irctcAnnualBenifit">3,20,000</span>
+                                                <span aria-label="Annually"
+                                                    class="emi_amt_text">${calcValues.leveltwoSubTitle}</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="btn_wrap">
+                                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                        <sly data-sly-test="${caData.name == 'actionsLevelTwo'}">
+                                            <sly data-sly-list.action="${caData.children}">
+                                                <button class="cmp-teaser__action-link ${action.ctaClassName}"
+                                                    href="${action.link}" target='${action.linkTarget}'
+                                                    rel="${action.enableNofollow}"
+                                                    title="${action.linkAltText ? action.linkAltText : action.text}"
+                                                    data-textcolor='${action.textColor @context="text"}'
+                                                    id='${action.idAction}'
+                                                    data-bgcolor='${action.bgColor @context="text"}'
+                                                    data-bordercolor='${action.borderColor @context="text"}'
+                                                    data-hoverbgcolor='${action.hoverBgColor @context="text"}'
+                                                    data-hovertextcolor='${action.hoverTextColor @context="text"}'
+                                                    data-iconcolor="${action.iconColor @context='text'}"
+                                                    data-iconcolorhover="${action.iconColorHover @context='text'}"
+                                                    data-labeltext="${action.text @context='text'}"
+                                                    data-sly-element="${action.link ? 'a' : 'button'}"
+                                                    data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                                    <span
+                                                        class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                                        data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                                                </button>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+                                <div class="disclaimerText">
+                                    <p>${calcValues.levelTwoDisclaimer}</p>
+                                </div>
+                                <div class="left-animate gif-animation">
+                                    <img src="${calcValues.gifAnimationReference}" temp-img="" alt="One-time GIF"
+                                        width="" height="" loading="lazy" class="one-time-gif">
+                                </div>
+                                <div class="right-animate gif-animation">
+                                    <img src="${calcValues.gifAnimationReferenceTwo}" temp-img="" alt="One-time GIF"
+                                        width="" height="" loading="lazy" class="one-time-gif">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="thirdClm" class="graph_wrap aos-init aos-animate">
+                            <div id="saving-detailed-section" class="saving-detailed-section active">
+                                <h3 >${calcValues.levelThreeTitle}</h3>
+                                <div class="amt_wrap" aria-live="polite" role="status">
+                                    <div class="int_prin amount_wrap">
+                                        <div class="listleft subpoints">
+                                            <div class="detail-title-text"><span
+                                                    class="${calcValues.levelThreeIconClassname}"></span>
+
+                                                ${calcValues.textOfLevelThreeOutput @context='html'}
+                                            </div>
+                                            <ul>
+                                                <li>
+                                                    <p class="subtext">${calcValues.levelThreeListItemOne}</p>
+                                                    <p  class="amount"><span
+                                                            class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                            id="irctc_5pct" data-reward-percent='5'
+                                                            class="addCommaDefault">0 </span></p>
+                                                </li>
+                                                <li>
+                                                    <p class="subtext">${calcValues.levelThreeListItemTwo}</p>
+                                                    <p  class="amount"><span
+                                                            class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                            id="irctc_1pct" data-reward-percent='1'
+                                                            class="addCommaDefault">0 </span></p>
+                                                </li>
+                                                <li>
+                                                    <p class="subtext">${calcValues.levelThreeListItemThree}</p>
+                                                    <p  class="amount"><span
+                                                            class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                            id="hdfcSmartBuy" class="addCommaDefault">0</span></p>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="int_prin principal_wrap">
+                                        <div class="listleft"><span
+                                                class="${calcValues.levelThreeIconClassnameTwo}"></span>
+
+                                            ${calcValues.textOfLevelThreeOutputTwo @context='html'}
+
+                                        </div>
+                                        <p  class="amount"><span
+                                                class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                id="monthlyRewardforFuel" class="addCommaDefault">0</span></p>
+                                    </div>
+                                    <div class="int_prin principal_wrap">
+                                        <div class="listleft"><span
+                                                class="${calcValues.levelThreeIconClassnameThree}"></span>
+                                            ${calcValues.textOfLevelThreeOutputThree @context='html'}
+                                        </div>
+                                        <p  class="amount"><span
+                                                class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                id="annualsavingOnotherCategory" class="addCommaDefault">0</span></p>
+                                    </div>
+                                    <div class="int_prin principal_wrap">
+                                        <div class="listleft"><span class="icon icon-right-tick2 icon-right"></span>
+                                            ${calcValues.textOfLevelThreeOutputFour @context='html'}
+                                        </div>
+                                        <p class="amount"><span
+                                                class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                id="totalMilestonebenifts" class="addCommaDefault">0</span></p>
+                                    </div>
+                                    <div class="int_prin principal_wrap">
+                                        <div class="listleft"><span class="icon icon-right-tick2 icon-right"></span>
+                                            ${calcValues.textOfLevelThreeOutputFive @context='html'}
+                                        </div>
+                                        <p  class="amount"><span
+                                                class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                id="welcomeVoucher" class="addCommaDefault">0</span></p>
+                                    </div>
+                                    <div class="int_prin principal_wrap">
+                                        <div class="listleft"><span class="icon icon-right-tick2 icon-right"></span>
+                                            ${calcValues.textOfLevelThreeOutputSix @context='html'}
+                                        </div>
+                                        <p  class="amount"><span
+                                                class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                id="travelVoucher" class="addCommaDefault">0</span></p>
+                                    </div>
+                                    <div class="int_prin principal_wrap">
+                                        <div class="listleft"><span class="icon icon-right-tick2 icon-right"></span>
+                                            ${calcValues.textOfLevelThreeOutputSeven @context='html'}
+                                        </div>
+                                        <p  class="amount"><span
+                                                class="rupee">${calcValues.currencySymbolBooking}</span><span
+                                                id="annualFeeWaiver" class="addCommaDefault">0/span></p>
+                                    </div>
+                                </div>
+
+                                <div class="btn_wrap">
+                                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                        <sly data-sly-test="${caData.name == 'actionsLevelThree'}">
+                                            <sly data-sly-list.action="${caData.children}">
+                                                <button class="cmp-teaser__action-link ${action.ctaClassName}"
+                                                    href="${action.link}" target='${action.linkTarget}'
+                                                    title="${action.linkAltText ? action.linkAltText : action.text}"
+                                                    data-textcolor='${action.textColor @context="text"}'
+                                                    id='${action.idAction}'
+                                                    data-bgcolor='${action.bgColor @context="text"}'
+                                                    data-bordercolor='${action.borderColor @context="text"}'
+                                                    data-hoverbgcolor='${action.hoverBgColor @context="text"}'
+                                                    rel="${action.enableNofollow}"
+                                                    data-hovertextcolor='${action.hoverTextColor @context="text"}'
+                                                    data-iconcolor="${action.iconColor @context='text'}"
+                                                    data-iconcolorhover="${action.iconColorHover @context='text'}"
+                                                    data-labeltext="${action.text @context='text'}"
+                                                    data-sly-element="${action.link ? 'a' : 'button'}"
+                                                    data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                                    <span
+                                                        class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                                        data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                                                </button>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</sly>

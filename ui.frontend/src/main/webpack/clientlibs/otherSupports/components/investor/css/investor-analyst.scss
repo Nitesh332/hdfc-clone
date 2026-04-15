@@ -1,0 +1,1172 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+// News coverage pdf ---------------------------------
+.investor {
+    .sub-title {
+        margin-bottom: 2rem;
+
+        @include respond-to(large) {
+            margin-bottom: 1.5rem;
+        }
+    }
+
+    .dropdown-up .options {
+        bottom: 100%;
+        top: auto;
+    }
+
+    .dropdown-down .options {
+        top: 100%;
+        bottom: auto;
+    }
+}
+
+.news-pdf-section {
+    position: relative;
+    &.container {
+        padding: 0;
+    }
+    >.cmp-container {
+        padding: 40px 0;
+    }
+
+    .investor-analyst-bg {
+        
+        img {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            height: 100%;
+            width: 100%;
+        }
+    }
+
+    .container {
+        position: relative;
+    }
+
+    .section-title {
+        .breakline {
+            @include respond-to(medium) {
+                display: inline;
+            }
+        }
+    }
+
+    .p-40 {
+        @include respond-to(medium) {
+            padding-top: 2.5rem;
+        }
+    }
+
+    .news-pdf-row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -1.5rem;
+        z-index: 3;
+        position: relative;
+
+        .news-pdf-box {
+            display: flex;
+            justify-content: space-between;
+            width: calc(50% - 3rem);
+            margin: 1rem 1.5rem;
+            background: $white;
+
+            @include respond-to(large) {
+                width: 100%;
+                margin: 6px 0;
+            }
+        }
+
+        @include respond-to(large) {
+            width: 100%;
+            margin: 1.5rem 0 0 0;
+        }
+    }
+
+    .date-box {
+        width: 6.625rem;
+        background: #004079;
+        border-radius: 0.4375rem 0 0 0.4375rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .news-month {
+            font-size: 0.875rem;
+            font-family: $font-opensemibold;
+            text-transform: uppercase;
+
+            @include respond-to(medium) {
+                font-size: 0.625rem;
+            }
+        }
+
+        .news-date {
+            font-size: 2rem;
+            font-family: $font-openbold;
+            margin-right: 8px;
+
+            @include respond-to(medium) {
+                font-size: 1.125rem;
+            }
+        }
+
+        .news-year {
+            font-size: 0.75rem;
+            font-family: $font-openbold;
+
+            @include respond-to(medium) {
+                font-size: 0.625rem;
+            }
+        }
+
+        @include respond-to(medium) {
+            width: 4.625rem;
+            background: $primary800;
+            padding: 0 6px;
+        }
+    }
+
+    .news-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: calc(100% - 6.625rem);
+        border: 1px solid rgba(41, 41, 41, 0.10);
+        border-radius: 0 0.5rem 0.5rem 0;
+        padding: 1.9375rem 1.5625rem 1.9375rem 1rem;
+        background: $white;
+
+        .view-pdf {
+            font-size: 0.875rem;
+            line-height: 1.3125rem;
+            color: #004C8F;
+            font-family: $font-opensemibold;
+            display: flex;
+            align-items: center;
+            width: 5.1875rem;
+        }
+
+        .pr-15 {
+            padding-right: 0.9375rem;
+            width: calc(100% - 5.1875rem);
+
+            @include respond-to(medium) {
+                width: 100%;
+                padding: 0 0.3125rem 0 0;
+            }
+            .news-text{
+                @include respond-to(medium){
+                    word-break: break-word;
+                }
+            }
+        }
+
+        .icon-arrow-right-bold {
+            color: #ED232A;
+            margin-left: 0.5rem;
+        }
+
+        @include respond-to(medium) {
+            width: calc(100% - 4.625rem);
+            padding: 1.125rem 0.75rem;
+        }
+    }
+
+    .news-text {
+        color: #292929;
+        font-size: 0.875rem;
+        font-family: $font-opensemibold;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        width: 100%;
+
+        @include respond-to(medium) {
+            line-height: 1rem;
+            font-size: 0.75rem;
+        }
+        > p{
+            font-size: inherit;
+            @include respond-to(medium) {
+                line-height: 1rem;
+                font-size: inherit;
+            }
+        }
+    }
+
+    .source {
+        font-size: 0.75rem;
+        color: #292929;
+        margin-top: 0.5rem;
+        display: -webkit-box;
+
+        @include respond-to(medium) {
+            font-size: 0.625rem;
+            margin-top: 0.25rem;
+            -webkit-line-clamp: 1;
+        }
+    }
+
+    .btn-primary.btn {
+        margin-top: 1.0625rem;
+    }
+
+    .sub-title {
+
+        @include respond-to(large) {
+            padding: 0 16px;
+        }
+
+        .breakline {
+            @include respond-to(medium) {
+                display: inline;
+            }
+        }
+
+        .block-text {
+            display: block;
+
+            @include respond-to(medium) {
+                display: inline-block;
+            }
+        }
+    }
+
+    .selector-wraplist {
+        position: relative;
+        width: 15rem;
+        margin-bottom: 0.5075rem;
+        z-index: 4;
+
+        @include respond-to(medium) {
+            width: 100%;
+        }
+
+        &.w-100 {
+            width: 100%;
+        }
+    }
+
+    &.investor-selector {
+
+        .news-pdf-row {
+            .news-pdf-box {
+                background: inherit;
+            }
+        }
+        
+        .selector-wraplist {
+            margin: 0rem 0 1.0625rem 0;
+            z-index: 10;
+    
+            @include respond-to(medium) {
+                margin: 0;
+            }
+        }
+
+        .news-pdf-row {
+            .news-content {
+                padding: 1.9375rem 1.5625rem 1.9375rem 1rem;
+                @include respond-to(defaulttab) {
+                    width: calc(100% - 4.625rem);
+                    padding: 1.125rem .75rem;
+                }
+            }
+        }
+
+    }
+
+    .selector-wraplist .select-btn {
+        align-self: stretch;
+        border-radius: 0.384rem;
+        border: 0.048rem solid #d0d5dd;
+        background: #f9fafb;
+        width: 100%;
+        -moz-appearance: none;
+        -webkit-appearance: none;
+        appearance: none;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        cursor: pointer;
+        position: relative;
+        padding: 0.675rem 0.9063rem;
+
+        &:before {
+            position: absolute;
+            right: 0.9063rem;
+            top: 0;
+            bottom: 0;
+            margin: auto;
+            height: 10px;
+            font-size: 14px;
+            color: #292929;
+            cursor: pointer;
+            content: "\e941";
+            font-family: "icomoon", sans-serif;
+            transition: all 0.3s ease;
+            font-weight: 700;
+        }
+    }
+
+    .selector-wraplist.active .select-btn:before {
+        transform: rotate(180deg);
+    }
+
+    .selector-wraplist .options {
+        position: absolute;
+        width: 100%;
+        margin-top: 0;
+        border-radius: 0.5rem;
+        background: #fff;
+        box-shadow: 0 0 0.625rem rgba(0, 0, 0, 0.1);
+        animation-name: fadeInDown;
+        -webkit-animation-name: fadeInDown;
+        animation-duration: 0.35s;
+        animation-fill-mode: both;
+        -webkit-animation-duration: 0.35s;
+        -webkit-animation-fill-mode: both;
+        pointer-events: none;
+        display: none;
+    }
+
+    .selector-wraplist .options .select-option {
+        cursor: pointer;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        font-size: 0.875rem;
+        line-height: normal;
+    }
+
+    .selector-wraplist .options .select-option:hover {
+        color: $colorPrimary;
+    }
+
+    .selector-wraplist.active .options {
+        display: block;
+        opacity: 0;
+        z-index: 5;
+        padding: 0.25rem 0;
+        animation-name: fadeInUp;
+        -webkit-animation-name: fadeInUp;
+        animation-duration: 0.4s;
+        animation-fill-mode: both;
+        -webkit-animation-duration: 0.4s;
+        -webkit-animation-fill-mode: both;
+        pointer-events: all;
+        max-height: 14rem;
+        overflow-y: auto;
+        margin-top: -1px;
+        @include respond-to(mdlaptop) {
+            margin-top: 0;
+        }
+        &.dd-openUpward {
+            @include respond-to(large) {
+                bottom: 2.875rem;
+            }
+        }
+    }
+
+    .selector-wraplist.active .options::-webkit-scrollbar {
+        width: 0.375rem;
+        height: 0.375rem;
+    }
+
+    // btn-box
+    .btn-box {
+        position: relative;
+        display: flex;
+
+        .all-btn {
+            transition: ease-in-out 0.3s all;
+            margin-left: 0.5rem;
+            background: transparent;
+            cursor: pointer;
+
+            &:hover {
+                background: $primary50;
+            }
+
+            &:first-child {
+                margin-left: 0;
+            }
+
+            &[disabled] {
+                cursor: not-allowed;
+                pointer-events: none;
+                opacity: .65;
+                background: lightgray;
+            }
+        }
+
+        .view-report {
+            background: $colorPrimary;
+            padding: 0.375rem 0.625rem;
+            border-radius: 0.25rem;
+            display: flex;
+            align-items: center;
+
+            &:first-child {
+                margin: 0;
+            }
+
+            p {
+                font-size: 0.875rem;
+                color: $white;
+                font-family: $font-opensemibold;
+                width: calc(100% - 1.0625rem);
+
+                @include respond-to(medium) {
+                    font-size: 0.75rem;
+                    width: calc(100% - 0.625rem);
+                }
+            }
+
+            .report-icon {
+                width: 0.8125rem;
+                height: 0.8125rem;
+                margin-left: 0.3125rem;
+                display: inline-block;
+                color: $white;
+                font-size: 0.875rem;
+
+                @include respond-to(medium) {
+                    width: 0.625rem;
+                    height: 0.625rem;
+                }
+            }
+        }
+
+        .download-btn {
+            border-radius: 0.25rem;
+            padding: 0.4375rem;
+            width: 2.0625rem;
+            height: 2.0625rem;
+            text-align: center;
+            color: $colorPrimary;
+            border: 1px solid $primary50;
+            transition: ease-in-out 0.3s all;
+            font-size: 14px;
+
+            @include respond-to(medium) {
+                width: 1.875rem;
+                height: 1.875rem;
+                font-size: 0.875rem;
+            }
+        }
+
+        .share-box {
+            border-radius: 0.25rem;
+            padding: 0.4375rem;
+            width: 2.0625rem;
+            height: 2.0625rem;
+            text-align: center;
+            color: $colorPrimary;
+            border: 1px solid $primary50;
+            transition: ease-in-out 0.3s all;
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+
+            @include respond-to(medium) {
+                width: 1.875rem;
+                height: 1.875rem;
+                font-size: 0.875rem;
+            }
+
+            span {
+                @include respond-to(medium) {
+                    display: block;
+                }
+            }
+        }
+
+        .sharedropdown {
+            position: absolute;
+            top: 130%;
+            right: 30px;
+            background-color: $white;
+            border-radius: 0.375rem;
+            box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            z-index: 3;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s ease-in-out;
+
+            .list-share {
+                display: flex;
+
+                li {
+                    margin-right: 10px;
+
+                    &:last-child {
+                        margin-right: 0;
+                    }
+
+                    a {
+                        border: 1px solid rgba(0, 0, 0, 0.1);
+                        border-radius: 0.375rem;
+                        width: 32px;
+                        height: 32px;
+                        color: inherit;
+                        padding: 6px;
+                        display: flex;
+                        -webkit-box-align: center;
+                        -moz-box-align: center;
+                        -ms-flex-align: center;
+                        align-items: center;
+                        -webkit-box-pack: center;
+                        justify-content: center;
+                        transition: all 0.2s ease-in-out;
+                        font-size: 16px;
+
+                        &:hover {
+                            color: #004c8f;
+                            border-color: #004c8f;
+                        }
+
+                        .icon{
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                top: -10px;
+                left: auto;
+                right: 16px;
+                margin: auto;
+                width: 0;
+                border-bottom: 12px solid $white;
+                border-right: 12px solid transparent;
+                border-left: 12px solid transparent;
+                filter: drop-shadow(4px -2px 2px rgba(0, 0, 0, 0.1));
+            }
+        }
+
+        .sharedropdown.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .social-share-wrapper {
+            position: relative;
+            font-size: 1rem;
+        }
+    }
+
+    .d-flex-box {
+        display: flex;
+    }
+
+    .general-body-tab {
+        .tab-header {
+
+            &::-webkit-scrollbar {
+                width: 0;
+                height: 0;
+            }
+
+            @include respond-to(medium) {
+                overflow: auto;
+                margin-bottom: 15px;
+            }
+        }
+
+        .tab-header ul {
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+
+            @include respond-to(medium) {
+                width: max-content;
+                margin: 0 auto 15px auto;
+            }
+
+            li {
+                color: #535353;
+                border-bottom: 1px solid #a5a6a7;
+                padding: 4px 17px;
+                font-size: 16px;
+                font-family: $font-openregular;
+                text-align: center;
+                cursor: pointer;
+
+                &.active {
+                    color: #004c8f;
+                    border-bottom: 1px solid #004c8f;
+                    font-family: $font-opensemibold;
+                }
+
+                @include respond-to(medium) {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .tab-box {
+            display: none;
+
+            &.active {
+                display: block;
+            } 
+        }
+    }
+}
+
+.support-pdfsection {
+    .cmp-tabs__tablist {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        margin-bottom: 1.375rem;
+
+        @include respond-to(defaulttab) {
+            margin-bottom: 0;
+        }
+
+        .cmp-tabs__tab {
+            cursor: pointer;
+            position: relative;
+            padding: 0 1.25rem .25rem;
+            text-align: center;
+            border-bottom: .0625rem solid #a5a6a7;
+            font-size: 1rem;
+            line-height: normal;
+            font-family: "OpenSans_Semibold", sans-serif;
+            white-space: nowrap;
+            color: #535353;
+
+            @include respond-to(medium) {
+                font-size: 0.875rem;
+                padding: 0 1rem 0.25rem 1rem;
+
+                &.cmp-tabs__tab--active {
+                    font-size: 0.875rem;
+                }
+            }
+
+            .cmp-tabs__tab-tile {
+                font-size: inherit;
+                line-height: inherit;
+            }
+        }
+    }
+
+    &.banking-product {
+        .cmp-tabs {
+            .cmp-tabs__tabpanel {
+                margin-bottom: 1.0625rem;
+
+                @include respond-to(defaulttab) {
+                    padding: 0;
+                }
+            }
+            .cmp-tabs__tablist {
+                display: flex;
+                justify-content: flex-start;
+                max-width: fit-content;
+            }
+        }
+    }
+
+
+    .news-pdf-section {
+        text-align: left;
+        >.cmp-container {
+            padding: 0;
+
+            .pdf-board {
+                .news-pdf-row {
+                    @include respond-to(large) {
+                        margin: 1.5rem 0 0 0;
+                    }
+                    .news-pdf-box {
+                        margin: 1rem 1.5rem;
+    
+                        @include respond-to(small) {
+                            margin: 6px 0;
+                        }
+                        .news-content{
+                            padding: 23px 16px;
+                            .source-desc{
+                                margin-top: 0;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &.general-body {
+            background-color: unset;
+            .cmp-container {
+                @include respond-to(small) {
+                    padding: 0;
+                }
+    
+                .pdf-board {
+                    .news-pdf-row {
+                        @include respond-to(large) {
+                            margin: 1.5rem 0 0 0;
+                        }
+
+                        .news-pdf-box {
+                            margin: 1rem 1.5rem;
+                            @include respond-to(small) {
+                                margin: 6px 0;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .viewall-wrapp {
+        @include respond-to(medium) {
+            position: relative;
+            z-index: -1;
+        }
+    }
+}
+
+.news-pdf-section .date-box .news-month,
+.news-pdf-section .date-box .news-date,
+.news-pdf-section .date-box .news-year {
+    color: #ffffff;
+    display: block;
+}
+
+.media-room {
+    .news-pdf-section .selector-wraplist .select-btn:before {
+        color: #233876;
+    }
+
+    .news-pdf-section .news-content {
+        border-radius: 0;
+    }
+
+    .sBtn-text {
+        @include respond-to(smdesktop) {
+            font-family: $font-openregular;
+            font-size: 0.875rem;
+        }
+    }
+}
+
+.media-room {
+    .news-pdf-section {
+        .news-content {
+            .pr-15 {
+                @include respond-to(smdesktop) {
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+
+.news-pdf-section .btn-box .sharedropdown {
+    right: 30px;
+    @include respond-to(medium){
+        right: 24px;
+    }
+}
+
+.news-pdf-section .news-content .pr-15 {
+    width: calc(100% - 7.1875rem);
+}
+
+
+.investor .news-pdf-section .news-pdf-row{
+    z-index: 0;
+}
+
+.investor .news-pdf-section .selector-wraplist.active .options{
+    margin-top: 0;
+}
+
+
+.investor .news-pdf-section .news-pdf-row .news-pdf-box:last-of-type{
+    @include respond-to(large) {
+        .btn-box .sharedropdown{
+            top: -65px;
+            &::after{
+                filter: drop-shadow(4px 2px 2px rgba(0, 0, 0, 0.1));
+                top: 52px;
+                border-top: 12px solid #FFF;
+                border-bottom: 0;
+            }
+        }
+    }
+}
+
+.investor .news-pdf-section .btn-box .sharedropdown{
+    right: 30px;
+}
+
+.investor.lh-unset{
+    .agri-kisanDhan .grid-left .text p{
+        line-height: unset;
+    }
+}
+
+body.darkscreen {
+    .investor .news-pdf-section .news-pdf-row .news-pdf-box:last-of-type{
+        .btn-box .sharedropdown{
+            &::after{
+                
+                border-bottom: 12px solid #292929;
+                border-top: 0;
+                @include respond-to(large) {
+                    border-top: 12px solid #292929;
+                border-bottom: 0;
+                }
+            }
+        }
+    }
+}
+
+body.darkscreen {
+    .banking-product.support-pdfsection .product-tab-item .cmp-tabs__tablist .cmp-tabs__tab.cmp-tabs__tab--active
+    {
+        @include respond-to(medium)
+        {
+            font-size: .875rem;;
+        }
+    }
+    .support-home {
+        .hoverUnderline li.cmp-tabs__tab {
+            color: $white;
+
+            &.cmp-tabs__tab--active {
+                color: #a3baf9;
+
+                &:after {
+                    background: #a3baf9;
+                }
+            }
+
+            &:hover {
+                &:after {
+                    background: #a3baf9;
+                }
+            }
+        }
+    }
+}
+
+
+.investor {
+    .agri-kisanDhan .kisan-dhan-btns .kd-tab-link {
+        padding: 0.375rem 0.375rem 0.4375rem 0.375rem;
+        font-size: 0.875rem;
+        border-radius: 8px;
+
+        &:focus-visible {
+            border-radius: 8px;
+            border: 1px solid rgba(0, 76, 143, 0.4);
+            background: #eff4ff;
+            color: #004079;
+        }
+
+        @include respond-to(large) {
+            padding: 0.25rem 0.875rem;
+        }
+    }
+
+    .kisan-dhan-btns.type6 {
+        margin-bottom: 0;
+
+        .swiper-slide {
+            display: flex;
+        }
+    }
+
+    .bg-tabwrap {
+        padding: 29px 22px;
+        margin: 0 auto;
+        position: relative;
+        background: #f9f9f9;
+
+        @include respond-to(medium) {
+            background: #fff;
+            padding: 24px 0;
+        }
+    }
+
+    .no-bg {
+        background: transparent;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap {
+        max-width: 59.9375rem;
+    }
+
+    .agri-kisanDhan .grid-left .text {
+        margin-bottom: 1.5rem;
+    }
+
+    .agri-kisanDhan .kisan-dhan-btns .kd-tab-link.cmp-tabs__tab--active {
+        border-radius: 8px;
+        border: 1px solid rgba(0, 76, 143, 0.4);
+        background: #eff4ff;
+        color: #004079;
+    }
+}
+
+.stakeholder {
+    .agri-tabs-wrap .kisan-dhan-btns .kd-tab-link {
+        padding: 0.375rem 0.375rem 0.4375rem 0.375rem;
+        font-size: 0.875rem;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        background: transparent;
+        color: #292929;
+        width: 100%;
+        line-height: 1.5rem;
+
+        &:focus-visible {
+            border-radius: 8px;
+            border: 1px solid rgba(0, 76, 143, 0.4);
+            background: #eff4ff;
+            color: #004079;
+        }
+
+        @include respond-to(large) {
+            padding: 0.25rem 0.875rem;
+        }
+    }
+
+    .kisan-dhan-btns.type6 {
+        margin-bottom: 0;
+        padding-bottom: 1px;
+
+        .swiper-slide {
+            display: flex;
+        }
+    }
+
+    .bg-tabwrap {
+        padding: 29px 22px;
+        margin: 0 auto;
+        position: relative;
+
+        @include respond-to(medium) {
+            padding: 24px 0;
+        }
+    }
+
+    .no-bg {
+        background: transparent;
+    }
+
+    .agri-tabs-wrap {
+        max-width: 59.9375rem;
+    }
+
+    .agri-tabs-wrap .grid-left .text {
+        margin-bottom: 1.5rem;
+    }
+
+    .agri-tabs-wrap .kisan-dhan-btns {
+
+        .swiper-slide {
+            .kd-tab-link {
+                &.cmp-tabs__tab--active {
+
+                    border-radius: 8px;
+                    border: 1px solid rgba(0, 76, 143, 0.4);
+                    background: #eff4ff;
+                    color: #004079;
+                }
+
+                &:hover{
+                    cursor: pointer;
+                }
+            }
+        }
+
+    }
+
+    .agri-tabs-wrap .swiper-button-next::after,
+    .agri-tabs-wrap .swiper-button-prev::after {
+        font-size: 12px;
+        color: #004c8f;
+        font-weight: 700;
+    
+    }
+
+    .agri-tabs-wrap {
+
+        .swiper-button-next, .swiper-button-prev {
+            border-radius: 0;
+            background: 0 0;
+            width: 1rem;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            padding: 0 .375rem;
+        }
+    
+        .swiper-button-next {
+            right: 0;
+            justify-content: flex-end;
+            &.swiper-button-disabled::after {
+                color: rgba(29, 29, 29, .3);
+                background: 0 0;
+            }
+        }
+        .swiper-button-prev {
+            left: 0;
+            justify-content: flex-start;
+            &.swiper-button-disabled::after {
+                color: rgba(29, 29, 29, .3);
+                background: 0 0;
+            }
+        }
+    }
+
+}
+
+.support-pdfsection.support-pdfsection-overwrite{
+    .cmp-tabs__tablist .cmp-tabs__tab.cmp-tabs__tab--active{
+      border-bottom: 0.0625rem solid #004c8f;
+    }
+    > .cmp-container{
+      .pdf-board {
+          .news-pdf-row {
+           .news-pdf-box{
+              .news-content{  
+                  padding: 1.9375rem 1.5625rem 1.9375rem 1rem;
+              }
+           }
+          }
+      }
+  } 
+  }
+
+.banking-product.support-pdfsection.support-pdfsection-two{
+    .breakline-set{
+      p{
+        .breakline{
+          display: block;
+        }
+      }
+    }
+    > .cmp-container{
+        .pdf-board {
+            .news-pdf-row {
+             .news-pdf-box{
+                .news-content{  
+                    padding: 1.9375rem 1.5625rem 1.9375rem 1rem;
+                }
+             }
+            }
+        }
+    } 
+  }
+
+  .news-pdf-section.regulatorydisclosures.disclosure-table{
+    .p-40-unset{
+        .dropdown-filter-pdf{
+            .p-40{
+                @include respond-to(medium){
+                    padding: unset;
+                }
+            }
+        }
+    }
+}
+.news-pdf-section.general-body.investor-selector{
+    .p-40-unset{
+        .dropdown-filter-pdf{
+            .p-40{
+                @include respond-to(medium){
+                    padding: unset;
+                }
+            }
+        }
+    }
+}
+
+  body.darkscreen{
+    .support-pdfsection-two.support-pdfsection.banking-product{
+        .news-pdf-section{
+            .news-pdf-row{
+                .news-pdf-box .news-content .btn-box .all-btn{
+                    background: #1b1b1b;
+                    &:hover{
+                        background: #2D2D2D;
+                    }
+                }
+            } 
+        }
+    }
+  }
+
+//Zoom
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        section.box-container.investor-sign-up {
+            padding-bottom: 0;
+
+            >.cmp-container {
+                padding-bottom: 4.75rem;
+            }
+        }
+
+        .support-pdfsection.banking-product .section-title .breakline  {
+            display: block;
+        } 
+    }
+
+    // 1366 x 100%
+    @media (max-width: 1366px) {
+        .support-pdfsection .news-pdf-section > .cmp-container .pdf-board .news-pdf-row .news-pdf-box .news-content {
+            padding: 1.9375rem 1.5625rem 1.9375rem 1rem;            ;
+        }
+    }
+
+    // 1366 x 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .news-pdf-section .box-container >.cmp-container {
+            max-width: 1070px;
+        }
+
+                                section.box-container.investor-sign-up {
+                                    padding-bottom: 0;
+                
+                                    >.cmp-container {
+                                        padding-bottom: 5.75rem;
+                                    }
+                                }
+            .support-pdfsection.banking-product .section-title .breakline  {
+                display: block;
+            }                  
+    }
+}
+
+.btn-box.social-content-wrapper {
+    .all-btn {
+        &[disabled] {
+            cursor: not-allowed;
+            pointer-events: none;
+            opacity: .65;
+            background: lightgray;
+        }
+    }
+}
+
+
+
+@import "./investor-analyst-darkmode.scss";

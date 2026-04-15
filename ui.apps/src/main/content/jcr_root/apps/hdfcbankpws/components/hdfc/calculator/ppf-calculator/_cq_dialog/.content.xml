@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="PPF calculator Component"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <calculatorValues
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <inputTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Input Tabs"
+                                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <depositYear
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="DepositTabs"
+                                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <properties
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Properties"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container"
+                                                margin="{Boolean}true">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <columns
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                                        margin="{Boolean}true">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <column
+                                                                granite:class="cq-RichText-FixedColumn-column"
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                                <items jcr:primaryType="nt:unstructured">
+                                                                    <depositYearValue
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                                        fieldLabel="Enter  label"
+                                                                        name="./depositYearValue"/>
+                                                                    <depositLabelValue
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                                        fieldLabel="Enter Default Value For Dropdown"
+                                                                        name="./depositLabelValue"/>
+                                                                    <menu
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                                        composite="{Boolean}true"
+                                                                        fieldLabel="Add Investment">
+                                                                        <field
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                                            name="./yearList">
+                                                                            <items jcr:primaryType="nt:unstructured">
+                                                                                <depositLabelText
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                                                    fieldDescription="The property specifies the display behavior (the type of rendering box) of an element."
+                                                                                    fieldLabel="Deposit Label Text"
+                                                                                    name="./depositLabelText"/>
+                                                                                <depositLabelValue
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                                                    fieldDescription="The property specifies the display behavior (the type of rendering box) of an element."
+                                                                                    fieldLabel="Deposit Label Value"
+                                                                                    name="./depositLabelValue"/>
+                                                                                <depositMaxLabel
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                                                    fieldDescription="The property specifies the display behavior (the type of rendering box) of an element."
+                                                                                    fieldLabel="Deposit Max Label "
+                                                                                    name="./depositMaxLabel"/>
+                                                                            </items>
+                                                                        </field>
+                                                                    </menu>
+                                                                </items>
+                                                            </column>
+                                                        </items>
+                                                    </columns>
+                                                </items>
+                                            </properties>
+                                        </items>
+                                    </depositYear>
+                                    <depositAmount
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Deposit Amount"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <fieldLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter field label"
+                                                name="./fieldLabel"/>
+                                            <defaultAmount
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Default Deposit Amount"
+                                                name="./defaultDepositAmount"/>
+                                            <symbolField
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the deposit symbol"
+                                                name="./depositSymbol"/>
+                                            <amountMaxLength
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the max length for loan amount"
+                                                name="./amountMaxLength"/>
+                                            <stepsForLoanAmount
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the steps for loan amount"
+                                                name="./steps"/>
+                                            <onlyPlaceholder
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the placeholder"
+                                                name="./placeholder"/>
+                                            <maxSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for loan amount range slider"
+                                                name="./maxSliderAmt"/>
+                                            <minSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for loan amount range slider"
+                                                name="./minSliderAmt"/>
+                                            <errorMessage
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter errorMessage"
+                                                name="./errorMessage"/>
+                                        </items>
+                                    </depositAmount>
+                                    <interestRate
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Interest Rate"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <interestLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Interest Amount Label"
+                                                name="./interestAmounttLabel"/>
+                                            <onlyPlaceholder
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the placeholder"
+                                                name="./interestPlaceholder"/>
+                                            <interestValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Interestt Value"
+                                                name="./interestValue"/>
+                                            <interestMaxLength
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Interest Max Length"
+                                                name="./interestMaxLength"/>
+                                            <interestsymbolField
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the interest rate symbol"
+                                                name="./interestsymbolField"/>
+                                        </items>
+                                    </interestRate>
+                                    <totalTenure
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Total Tenure"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <tenureHeading
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Total Tenure heading"
+                                                name="./tenureHeading"/>
+                                            <menu
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldLabel="Add Total Tenure">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./totalTenureList">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <tenureId
+                                                            granite:class="core-title-sizes-default"
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                            fieldDescription="Select Tenure ID"
+                                                            fieldLabel="Tenure ID"
+                                                            name="./tenureId">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <value1
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="value 1"
+                                                                    value="value1"/>
+                                                                <value2
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="value 2"
+                                                                    value="value2"/>
+                                                                <value3
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="value 3"
+                                                                    value="value3"/>
+                                                            </items>
+                                                        </tenureId>
+                                                        <tenureValue
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Tenure Value"
+                                                            name="./tenureValue"/>
+                                                        <tenureDataValue
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Tenure Data Value"
+                                                            name="./tenureDataValue"/>
+                                                        <tenureLabel
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Tenure Label"
+                                                            name="./tenureLabel"/>
+                                                        <target
+                                                            granite:class="cmp-teaser__editor-actionField-linkTarget"
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            fieldDescription="If checked the radio button will be active"
+                                                            fieldLabel="Checked Radio Button"
+                                                            name="./checkRadioButton"
+                                                            uncheckedValue="false"
+                                                            value="true">
+                                                            <granite:data
+                                                                jcr:primaryType="nt:unstructured"
+                                                                cmp-teaser-v2-dialog-edit-hook="actionTarget"/>
+                                                        </target>
+                                                    </items>
+                                                </field>
+                                            </menu>
+                                        </items>
+                                    </totalTenure>
+                                    <table
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Table"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <tableTopHeading
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Top Level Heading"
+                                                name="./tableTopHeading"/>
+                                            <tableHeadingOne
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Table heading One"
+                                                name="./tableHeadingOne"/>
+                                            <tableHeadingTwo
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Table heading Two"
+                                                name="./tableHeadingTwo"/>
+                                            <tableHeadingThree
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Table heading Three"
+                                                name="./tableHeadingThree"/>
+                                            <tableHeadingFour
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Table heading Four"
+                                                name="./tableHeadingFour"/>
+                                        </items>
+                                    </table>
+                                </items>
+                            </inputTab>
+                            <outputTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Output Tabs"
+                                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <viewInterestOutput
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Level Two"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <viewinterestTitle
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Title"
+                                                name="./viewinterestTitle"/>
+                                            <maturityValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Maturity Value"
+                                                name="./maturityValue"/>
+                                            <maturitysymbolField
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maturity rate symbol"
+                                                name="./maturitysymbolField"/>
+                                            <totalDepositAmount
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Deposit Amount"
+                                                name="./totalDepositAmount"/>
+                                            <totalInterest
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Total Interest"
+                                                name="./totalInterest"/>
+                                            <summary
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Summary"
+                                                name="./summary"/>
+                                            <summaryId
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Summary Id"
+                                                name="./summaryId"/>
+                                            <applyAndDetailCta
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Apply and  Details"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <redirection
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <heading
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/text"
+                                                                text="Action Buttons"/>
+                                                            <actions
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                                composite="{Boolean}true"
+                                                                fieldDescription="Allows to link the teaser to multiple destinations. The page linked in the first call to action is used when inheriting the teaser title, description or image.">
+                                                                <field
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                                    name="./actionsLtwo">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <text
+                                                                            granite:class="cmp-teaser__editor-actionField-linkText"
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            emptyText="Text"
+                                                                            fieldDescription="Text to be displayed on CTA"
+                                                                            fieldLabel="Text"
+                                                                            name="./textLtwo">
+                                                                            <granite:data
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                cmp-teaser-v2-dialog-edit-hook="actionTitle"/>
+                                                                        </text>
+                                                                        <id
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            fieldDescription="The Id For the CTA"
+                                                                            fieldLabel="ID"
+                                                                            name="./idActionLtwo"/>
+                                                                        <AlternativeText
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            fieldDescription="The Class Name For the CTA"
+                                                                            fieldLabel="Alternative Text"
+                                                                            name="./linkAltTextLtwo"/>
+                                                                        <link
+                                                                            granite:class="cmp-teaser__editor-actionField-linkUrl"
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                                                            emptyText="Link"
+                                                                            fieldDescription="Redirection Link"
+                                                                            fieldLabel="Link"
+                                                                            name="./linkLtwo"
+                                                                            rootPath="/content">
+                                                                            <granite:data
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                cmp-teaser-v2-dialog-edit-hook="actionLink"/>
+                                                                        </link>
+                                                                        <target
+                                                                            granite:class="cmp-teaser__editor-actionField-linkTarget"
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                            fieldDescription="If checked the link will be opened in a new browser tab."
+                                                                            fieldLabel="Target"
+                                                                            name="./linkTargetLtwo"
+                                                                            text="Open in New Tab"
+                                                                            uncheckedValue="_self"
+                                                                            value="_blank">
+                                                                            <granite:data
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                cmp-teaser-v2-dialog-edit-hook="actionTarget"/>
+                                                                        </target>
+                                                                        <nofollow
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                            fieldDescription="indicates that the link within the anchor tag must not be followed by the search engines."
+                                                                            name="./enableNofollowLtwo"
+                                                                            text="Enable No Follow"
+                                                                            uncheckedValue=""
+                                                                            value="nofollow"/>
+                                                                        <downloadassets
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                            fieldDescription="If checked any link provided will be downloaded."
+                                                                            name="./downloadAssetsLtwo"
+                                                                            text="Enable Download Assets"
+                                                                            uncheckedValue="{Boolean}false"
+                                                                            value="{Boolean}true"/>
+                                                                        <textcolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The text color to apply on the button."
+                                                                            fieldLabel="Text Color"
+                                                                            name="./textColorLtwo"/>
+                                                                        <bgcolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The button background color to apply on the button."
+                                                                            fieldLabel="Background Color"
+                                                                            name="./bgColorLtwo"/>
+                                                                        <checkforcode
+                                                                            granite:class="cq-dialog-checkbox-showhide"
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                            name="./checkForCodeLtwo"
+                                                                            text="Check to add icon unicode"
+                                                                            value="{Boolean}true">
+                                                                            <granite:data
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                cq-dialog-checkbox-showhide-target=".toggleArrow"/>
+                                                                        </checkforcode>
+                                                                        <unicode-cnt
+                                                                            granite:class="toggleArrow"
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                                            <items jcr:primaryType="nt:unstructured">
+                                                                                <arrowcode
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                                    fieldDescription="Uni-code to add icon with the text. Note : prefix &amp;#x - code. Eg: &amp;#xe928"
+                                                                                    fieldLabel="Enter icon Unicode"
+                                                                                    name="./unicodeLtwo"/>
+                                                                            </items>
+                                                                        </unicode-cnt>
+                                                                        <hoverbgcolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The Background Color of anchor tag on hover"
+                                                                            fieldLabel="Background Color on Hover"
+                                                                            name="./hoverBgColorLtwo"/>
+                                                                        <hovertextcolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The text color to apply on the button on Hover"
+                                                                            fieldLabel="Hover Text Color"
+                                                                            name="./hoverTextColorLtwo"/>
+                                                                        <classname
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            fieldDescription="The Class Name For the CTA"
+                                                                            fieldLabel="Classname"
+                                                                            name="./ctaClassNameLtwo"/>
+                                                                        <bordercolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The button background color to apply on the button."
+                                                                            fieldLabel="Border Color"
+                                                                            name="./borderColorLtwo"/>
+                                                                        <iconClassname
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            fieldDescription="Provide Classname to Display Icon"
+                                                                            fieldLabel="Icon Classname"
+                                                                            name="./iconClassNameLtwo"/>
+                                                                        <iconcolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The Icon color to apply on the button's Icon.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                                            fieldLabel="Icon Color"
+                                                                            name="./iconColorLtwo"/>
+                                                                        <iconhovercolor
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                            fieldDescription="The Icon Hover color to apply on the button's Icon.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                                            fieldLabel="Icon Hover Color"
+                                                                            name="./iconColorHoverLtwo"/>
+                                                                    </items>
+                                                                </field>
+                                                            </actions>
+                                                        </items>
+                                                    </redirection>
+                                                </items>
+                                            </applyAndDetailCta>
+                                            <disclaimerText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Disclaimer Text"
+                                                name="./disclamier"/>
+                                        </items>
+                                    </viewInterestOutput>
+
+
+                                    <previousAndNextButtons
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Prev and Next Buttons"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <prevButtonText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Previous Button Text"
+                                                name="./prevButtonText"/>
+                                            <nextButtonText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Next Button Text"
+                                                name="./nextButtonText"/>
+                                        </items>
+                                    </previousAndNextButtons>
+                                </items>
+                            </outputTab>
+                            <properties
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Properties"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <lazyLoad
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Lazy Loading"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured"/>
+                                    </lazyLoad>
+                                    <checkforcode
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                        name="./disableLazyLoadingCalc"
+                                        text="Check To Disable Lazy Loading"
+                                        value="{Boolean}true"/>
+                                </items>
+                            </properties>
+                        </items>
+                    </calculatorValues>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

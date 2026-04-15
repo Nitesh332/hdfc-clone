@@ -1,0 +1,39 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+    .bank-house-img {
+        .house-img-box {
+            border: 1px solid rgba(255, 255, 255, 0.20);
+        }
+        .logo-title {
+            color: #fff;
+        }
+        .stickyWrapper {
+            .hni-navigation {
+                .tab-container {
+                    .tab-box {
+                        .house-img-row {
+                            .house-img-box {
+                                .icon-download2 {
+                                    background: #A3BAF9;
+                                    color: #000;
+                                }
+                            }
+                        }
+                    }
+                }
+                .hni-navigationWrap {
+                    .hni-nav {
+                        .hni-navList {
+                            color: #fff;
+                            &.active {
+                                background: #A3BAF9;
+                                color: #000;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

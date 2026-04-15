@@ -1,0 +1,50 @@
+body.darkscreen {
+  .faq-accordion {
+    .section-title {
+      .cmp-title__text {
+        color: #fff;
+      }
+    }
+
+    .cmp-accordion {
+      background: #292929 !important;
+    }
+
+    .cmp-accordion__header {
+      .cmp-accordion__button {
+        border-top: 1px solid rgba(65, 69, 73, 0.4);
+
+        .cmp-accordion__title {
+          color: #fff;
+        }
+      }
+    }
+
+    .cmp-accordion__header .cmp-accordion__button:after,
+    .cmp-accordion__header .cmp-accordion__button:before,
+    .accordion-faq-block.is-open .cmp-accordion__header .cmp-accordion__button::after,
+    .accordion-faq_content .accordion-faq_description,
+    .accordion-faq-block.active .cmp-accordion__header .cmp-accordion__button::after,
+    .accordion-faq_content ol,
+    .accordion-faq_content ul,
+    .accordion-faq_content ul li,
+    .accordion-faq_content .accrd-list {
+      color: #fff;
+    }
+  }
+
+  .faq-accordion {
+    &.type2 {
+      background: #0d0d0d;
+    }
+  }
+
+  .mediaWrapper .cmp-teaser__image .playManual {
+    background: #a3baf9;
+    color: #292929;
+  }
+
+  .faq-accordion .cmp-accordion__header.active .cmp-accordion__button.active:after {
+    color: #fff;
+  }
+}

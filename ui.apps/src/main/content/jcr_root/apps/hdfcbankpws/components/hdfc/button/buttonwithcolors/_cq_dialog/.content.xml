@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Extended CTA Button"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.button.v2.editor,hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/button/buttonwithcolors"
+    trackingFeature="core-components:button:v2">
+    <content
+        granite:class="cmp-button__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <AlternativeText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="The Class Name For the CTA"
+                                                fieldLabel="Alternative Text"
+                                                name="./linkAltText" />
+                                            <nofollow
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Indicates that the link within the anchor tag must not be followed by the search engines."
+                                                name="./enableNofollow"
+                                                text="Enable nofollow for Link"
+                                                value="{Boolean}true"/>
+                                            <enabledownload
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Enables the Feature of Download."
+                                                name="./enableDownload"
+                                                text="Enable download for Link"
+                                                value="{Boolean}true"/>
+                                            <id
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ID attribute to apply to the component."
+                                                fieldLabel="ID"
+                                                name="./id"
+                                                validation="html-unique-id-validator"/>
+                                            <classname
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Apply the given class to the button"
+                                                fieldLabel="Class name"
+                                                name="./classname"/>
+                                            <bgcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The button background color to apply on the button.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Background Color"
+                                                name="./backgroundColor"/>
+                                            <textcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The text color to apply on the button."
+                                                fieldLabel="Text Color"
+                                                name="./textColor"/>
+                                            <bordercolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The border color to apply on the button."
+                                                fieldLabel="Border Color"
+                                                name="./borderColor"/>
+                                            <icon
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Icon identifier for displaying an icon in the button."
+                                                fieldLabel="Icon ClassName"
+                                                name="./icon"/>
+                                            <iconcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The Icon color to apply on the button's Icon.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Icon Color"
+                                                name="./iconColor"/>
+                                            <iconPath
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <iconimg
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                        fieldDescription="Select icon image path if required Button with icon"
+                                                        fieldLabel="Icon Image Path"
+                                                        fileReferenceParameter="./iconImg"
+                                                        mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml]"
+                                                        name="./iconImgName"/>
+                                                    <alt
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Textual alternative of the meaning or function of the image, for visually impaired readers."
+                                                        fieldLabel="Alternative Text"
+                                                        name="./alt"/>
+                                                    <dmpreset
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="Image Format"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        margin="{Boolean}true"
+                                                        path="/apps/hdfcbankpws/components/hdfc/image/defaultimage/cq:dialog/content/items/tabs/items/properties/items/columns/items/column/items/dmpreset"/>
+                                                </items>
+                                            </iconPath>
+                                            <checkforcode
+                                                granite:class="cq-dialog-checkbox-showhide"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Check if icon required using css on the button"
+                                                name="./checkForIconCode"
+                                                text="Check to add icon"
+                                                value="{Boolean}true">
+                                                <granite:data
+                                                    jcr:primaryType="nt:unstructured"
+                                                    cq-dialog-checkbox-showhide-target=".toggleArrowIcon"/>
+                                            </checkforcode>
+                                            <unicode-cnt
+                                                granite:class="toggleArrowIcon"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <unicode
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Uni-code to add icon with the text. Note : prefix &amp;#x - code. Eg: &amp;#xe928"
+                                                        fieldLabel="Icon unicode"
+                                                        name="./unicode"/>
+                                                </items>
+                                            </unicode-cnt>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <hover
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Hover"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <hoverbgcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The Background colour of button on hover effect.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Backgound color"
+                                                name="./hoverBackgroundColor"/>
+                                            <hovertextcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The text colour of button on hover effect"
+                                                fieldLabel="Text Color"
+                                                name="./hoverTextColor"/>
+                                            <iconhovercolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The Icon Hover color to apply on the button's Icon.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Icon Color"
+                                                name="./iconColorHover"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </hover>
+                    <aos
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Animate On Scroll"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        margin="{Boolean}true"
+                        path="hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/aos"/>
+                     <childAos
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/childaos"/>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

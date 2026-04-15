@@ -1,0 +1,396 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.faq-accordion {
+  &.faq-accordion-cf {
+    padding-bottom: 40px;
+    padding-top: 40px;
+
+    @include respond-to(medium) {
+      padding: 2.5rem 0;
+    }
+
+    &.support-faq {
+      .select-wrap {
+        display: flex;
+        justify-content: center;
+        padding-bottom: 1.5rem;
+
+        @include respond-to(medium) {
+          flex-direction: column;
+        }
+      }
+
+      .selector-wraplist .options .select-option {
+        position: relative;
+      }
+
+      .selector-wraplist .options .select-option:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        -webkit-transform: translate(-50%, 0);
+        -ms-transform: translate(-50%, 0);
+        -o-transform: translate(-50%, 0);
+        transform: translate(-50%, 0);
+        background: rgba(229, 231, 235, .5);
+        width: 90%;
+        height: .8px;
+      }
+
+      .support-selector {
+        width: 240px;
+
+        @include respond-to(medium) {
+          width: 100%;
+        }
+
+        .selector-wraplist {
+          width: 100%;
+        }
+
+        &:not(:last-child) {
+          margin-right: 1.25rem;
+        }
+      }
+    }
+
+    .selector-wraplist.active .options {
+      z-index: 1;
+      margin-top: 0;
+    }
+
+    .cmp-accordion__panel--hidden {
+      display: block;
+    }
+
+    >.cmp-container {
+      padding: 0 1rem;
+    }
+
+    .accordion {
+      padding: 0 5.125rem;
+
+      @include respond-to(laptop) {
+        padding: 0 146px;
+      }
+
+      @include respond-to(large) {
+        padding: 0;
+      }
+    }
+
+    .section-title {
+      text-align: center;
+      color: $colorgray;
+    }
+
+    .cmp-accordion {
+      @include rounded(1rem);
+      border: 0.0625rem solid rgba(0, 0, 0, 0.1);
+      background: #fff;
+      padding: 2.125rem;
+      margin-bottom: 2rem;
+
+      @include respond-to(laptop) {
+        padding: 1.5rem;
+      }
+
+      @include respond-to(medium) {
+        padding: 0.625rem 0.75rem;
+      }
+
+      @include respond-to(small) {
+        margin-bottom: 1.125rem;
+      }
+
+      .cmp-accordion__item {
+        &:first-child {
+          .cmp-accordion__button {
+            border-top: none;
+          }
+        }
+      }
+    }
+
+    .cmp-accordion__button {
+      border: none;
+      padding: 1.25rem 0;
+      cursor: pointer;
+      position: relative;
+      margin: 0;
+      width: 100%;
+      outline: none;
+      display: flex;
+      align-items: flex-start;
+      background: transparent;
+      border-top: 0.0625rem solid rgba(219, 220, 221, 0.4);
+
+      @include respond-to(laptop) {
+        padding: 0.75rem 1.625rem 0.75rem 0;
+      }
+
+      &.active {
+
+        p,
+        .cmp-accordion__title {
+          color: #004c8f;
+        }
+      }
+
+      &:before {
+        font-family: "icomoon", sans-serif;
+        left: 0;
+        color: $colorGreylight;
+        margin-right: 0.5rem;
+        font-size: 1rem;
+
+        @include respond-to(laptop) {
+          font-size: 12px;
+          position: relative;
+          top: 3px;
+        }
+      }
+
+      &::after {
+        content: none;
+      }
+
+      .cmp-accordion__icon::before {
+        position: absolute;
+        right: 0.9063rem;
+        top: 40%;
+        font-size: 0.75rem;
+        color: #6b7280;
+        cursor: pointer;
+        font-family: "icomoon", sans-serif;
+        transition: all 0.3s ease;
+
+
+        @include respond-to(laptop) {
+          font-size: 0.625rem;
+        }
+
+        @include respond-to(small) {
+          right: 0;
+        }
+
+        &:focus-visible {
+          outline: 0.0625rem solid #000;
+        }
+
+        &.text-indent {
+          ul {
+            margin-left: 1%;
+
+            li::marker {
+              font-size: 11px;
+            }
+
+            .sub-sec-heading {
+              font-size: 1rem;
+              margin-bottom: 1rem;
+              padding-left: 1rem;
+              list-style-type: disc;
+
+              .sub-sec-heading {
+                display: flex;
+                align-items: center;
+              }
+            }
+
+            .accrd-list {
+              font-family: $font-openregular;
+              font-size: 1rem;
+              line-height: 1.6rem;
+              margin-bottom: 1rem;
+            }
+          }
+        }
+
+        .accordion-faq_description {
+          display: block;
+          padding-bottom: 1rem;
+          font-family: $font-openregular;
+          font-size: 1rem;
+          line-height: 150%;
+          color: #292929;
+
+          @include respond-to(laptop) {
+            font-size: 0.875rem;
+          }
+        }
+
+        ol {
+          margin-bottom: 1rem;
+          padding-left: 1rem;
+          font-size: 1rem;
+        }
+
+        ul {
+          font-size: 1rem;
+          margin-bottom: 1rem;
+          padding-left: 1rem;
+          list-style-type: disc;
+        }
+
+        .accrd-list {
+          font-family: $font-openregular;
+          font-size: 1rem;
+          color: #292929;
+
+          @include respond-to(laptop) {
+            font-size: 0.875rem;
+          }
+        }
+
+        &.type-a ol {
+          list-style-type: lower-alpha;
+        }
+
+        &.type-A ol {
+          list-style-type: upper-alpha;
+        }
+
+        &.type-i ol {
+          list-style-type: lower-roman;
+        }
+
+        &.type-I ol {
+          list-style-type: upper-roman;
+        }
+
+        @include respond-to(small) {
+          right: 0;
+        }
+      }
+
+      .cmp-accordion__icon {
+        &.undefined {
+          &::before {
+            content: "\e941";
+          }
+        }
+      }
+
+      p,
+      .cmp-accordion__title {
+        font-family: $font-opensemibold;
+        font-size: 1rem;
+        color: $colorgray;
+        line-height: 1.125rem;
+        width: 94%;
+        @include respond-to(laptop) {
+          font-size: 0.875rem;
+        }
+
+        @include respond-to(medium) {
+          font-size: 0.875rem;
+          text-align: left;
+          padding-right: 2rem;
+        }
+      }
+    }
+
+    .cmp-accordion__header.active .cmp-accordion__button .cmp-accordion__icon::before {
+      transform: rotate(180deg);
+      color: $colorPrimary;
+    }
+
+    .cmp-accordion__header.active .cmp-accordion__button .cmp-accordion__icon[data-accordicon]::before {
+      color: inherit;
+    }
+
+    .accordion-faq_content {
+      padding-left: 1.5rem;
+
+      &:focus-visible {
+        outline: 0.0625rem solid #000;
+      }
+
+      .accordion-faq_description {
+        p {
+          display: block;
+          padding-bottom: 1rem;
+          font-family: $font-openregular;
+          font-size: 1rem;
+          line-height: 150%;
+          color: #292929;
+
+          @include respond-to(laptop) {
+            font-size: 0.875rem;
+          }
+        }
+      }
+
+      ol {
+        margin-bottom: 1rem;
+        padding-left: 1rem;
+        font-size: 1rem;
+      }
+
+      ul {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+        padding-left: 1rem;
+        list-style-type: disc;
+      }
+
+      .accrd-list {
+        font-family: $font-openregular;
+        font-size: 1rem;
+        color: #292929;
+
+        @include respond-to(laptop) {
+          font-size: 0.875rem;
+        }
+      }
+
+      &.type-a ol {
+        list-style-type: lower-alpha;
+      }
+
+      &.type-A ol {
+        list-style-type: upper-alpha;
+      }
+
+      &.type-i ol {
+        list-style-type: lower-roman;
+      }
+
+      &.type-I ol {
+        list-style-type: upper-roman;
+      }
+    }
+
+    .btn-viewmore {
+      text-align: center;
+    }
+
+    .cmp-accordion__panel {
+      overflow: hidden;
+      transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      transition-property: opacity, height;
+      will-change: opacity, contents;
+    }
+
+    .cmp-accordion__panel:not(.active) {
+      height: 0;
+      opacity: 0;
+    }
+  }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .faq-accordion.faq-accordion-cf .cmp-accordion__button p {
+      font-size: .75rem !important;
+    }
+
+    .faq-accordion.faq-accordion-cf .accordion-faq_content .accordion-faq_description p {
+      font-size: .75rem !important;
+    }
+  }
+}
+
+@import "category-faq-darkmode.scss";

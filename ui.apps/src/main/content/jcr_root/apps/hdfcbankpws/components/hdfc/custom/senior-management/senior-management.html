@@ -1,0 +1,27 @@
+<sly data-sly-use.boardOfDirector="com.hdfcbank.pws.core.models.ProfileDetailsModel">
+    <sly data-sly-test.directorObjCfData="${boardOfDirector.getProfileDetailsData}" />
+
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.bodProps="${caConfig.getCAProperties}">
+        <sly data-sly-list.detailEntry="${directorObjCfData.keySet}">
+            <div class="team-row">
+                <sly data-sly-list.detailData="${directorObjCfData[detailEntry]}">
+                    <a href="${detailData.link}" class="teaser teaser-box">
+                        <div class="cmp-teaser__content">
+                            <h3 tabindex="0" class="cmp-teaser__title" data-labeltext="${detailData.name @context='text'}">${detailData.name}</h3>
+                            <span class="know-more">Know
+                                More</span>
+                            <span tabindex="0" class="cmp-teaser__pretitle" data-labeltext="${detailData.designation @context='text'}">${detailData.designation}</span>
+                        </div>
+                        <div class="cmp-teaser__image">
+                            <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePicture, imageFormat=detailData.dmPreset}" />
+                            <img data-src="${dmService.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                alt="${detailData.backgroundImageAlternativeText }" width="302px" height="292px"
+                                tabindex="0" class="cmp-image__image lozad">
+                        </div>
+                    </a>
+                </sly>
+            </div>
+        </sly>
+    </sly>
+</sly>

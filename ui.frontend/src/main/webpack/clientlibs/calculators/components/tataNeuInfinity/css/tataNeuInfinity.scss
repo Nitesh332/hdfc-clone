@@ -1,0 +1,49 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.cc_wraper.calculatorsWrapper.tataNeuInfinityCalc {
+  >.cmp-container {
+    #secndClm {
+      .total-mSpend-section {
+        .totalcalc-card {
+          position: relative;
+          padding-top: 26px;
+
+          @include respond-to(large) {
+            padding-top: 35px;
+          }
+        }
+
+        .offer_label {
+          .label {
+            position: absolute;
+            top: -6px;
+            left: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            @include respond-to(extralarge) {
+              left: 50%;
+              transform: translateX(-50%);
+            }
+
+            p {
+              position: absolute;
+              font-family: $font-openbold;
+              font-size: 12px;
+            }
+          }
+        }
+      }
+    }
+
+    #annualBenefits {
+      .annualBenifitDetails-section {
+        >h3 {
+          text-align: center;
+        }
+      }
+    }
+  }
+}

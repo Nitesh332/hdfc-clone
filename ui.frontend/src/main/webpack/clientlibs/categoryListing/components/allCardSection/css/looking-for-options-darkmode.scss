@@ -1,0 +1,10 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+    .looking-options_wrapper {
+        .section-title,
+        .subtitle {
+            color: $white;
+        }
+    }
+}

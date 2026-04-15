@@ -1,0 +1,621 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.blog-listing {
+
+  .disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: .65;
+    filter: alpha(opacity=65);
+    -webkit-box-shadow: none;
+    box-shadow: none;
+  }
+
+  .bmc-category-slider {
+    // box-shadow: 8px 8px 26px 4px rgba(137, 143, 150, 0.2);
+  }
+
+  // .bmc-banner {
+  //   background-color: $white;
+  // }
+
+  .section-title {
+    padding: 0;
+  }
+
+  .bmc-newsletter-sec {
+    &.bl-news {
+
+      padding: 2.5rem 0;
+
+      @include respond-to(medium) {
+        padding: 0 0 2.5rem;
+      }
+    }
+  }
+}
+
+.bl-money-choices {
+  padding: 2.625rem 0 2.625rem;
+
+  @include respond-to(medium) {
+    padding: 2.5rem 0;
+  }
+
+  &>.container:not(:first-child) {
+    margin-top: 5rem;
+
+    @include respond-to(medium) {
+      margin-top: 2.75rem;
+    }
+  }
+
+  .teaser {
+    .cmp-teaser {
+
+      .bottom-info {
+
+        .icon-clock {
+          &.manual {
+            @include respond-to(large) {
+              font-size: .875rem;
+            }
+          }
+        }
+      }
+    }
+
+  }
+
+  .pagination-wrapper {
+    text-align: center;
+    margin-top: 0.625rem;
+
+    @include respond-to(medium) {
+      margin-top: 0;
+    }
+
+    .next-item{
+      a {
+        &:hover {
+          border-top-right-radius: 0.375rem;
+          border-bottom-right-radius: 0.375rem;
+        }
+      }
+    }
+    .prev-item {
+      a {
+        &:hover {
+          border-top-left-radius: 0.375rem;
+          border-bottom-left-radius: 0.375rem;
+        }
+      }
+    }
+  }
+
+  .bl-title {
+    font-size: 2.375rem;
+    line-height: 3.0644rem;
+    margin-bottom: 1rem;
+
+    @include respond-to(medium) {
+      font-size: 1.25rem;
+      line-height: 1.7025rem;
+    }
+  }
+
+  .btn {
+    .icon {
+      padding-top: 3px;
+
+      @include respond-to(medium) {
+        padding-top: 0;
+      }
+    }
+  }
+
+  .money-container {
+    padding: 0;
+
+    @include respond-to(small) {
+      padding: 0 1rem;
+    }
+  }
+
+  .section-title {
+    text-align: center;
+    color: $colorDarkGrey;
+    margin-bottom: 1.1875rem;
+
+    @include respond-to(medium) {
+      margin-bottom: 1rem;
+    }
+
+    @include respond-to(xssmall) {
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .smalltext {
+      color: $black;
+      font-family: $font-openregular;
+      font-size: 0.875rem;
+      line-height: normal;
+      text-transform: capitalize;
+      padding: 0 0.375rem;
+      border-radius: 50%;
+      border: 0.075rem solid $black;
+      margin-left: 0.375rem;
+      position: relative;
+      top: -0.6875rem;
+
+      @include respond-to(medium) {
+        top: -0.1875rem;
+        margin-left: 0;
+      }
+
+      @include respond-to(small) {
+        top: -0.0875rem;
+        margin-left: 0;
+        font-size: 0.5rem;
+        padding: 0 0.1875rem;
+      }
+    }
+  }
+
+  .sub-title {
+    color: $colorgray;
+    font-family: $font-openregular;
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+
+    @include respond-to(medium) {
+      font-size: 1rem;
+      line-height: 1.5rem;
+      padding: 0 0.625rem;
+    }
+
+    @include respond-to(small) {
+      margin-bottom: 2rem;
+    }
+  }
+
+  .btn-wrapper {
+    text-align: center;
+    margin-top: 1.5rem;
+    justify-content: center;
+  }
+
+  .btn-icon {
+    margin-left: 0.5rem;
+  }
+
+  .mc-tab-content-block {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+
+    @include respond-to(large) {
+      flex-direction: column;
+    }
+
+    .cmp-teaser {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+  }
+
+  .box-container {
+    .cmp-container {
+
+
+      .mc-card {
+        border-radius: 0.5rem;
+        background: $white;
+        box-shadow:
+          0rem 0.0625rem 0.125rem -0.0625rem rgba(0, 0, 0, 0.1),
+          0rem 0.0625rem 0.1875rem 0rem rgba(0, 0, 0, 0.1);
+        padding: 1rem 1rem 1.125rem;
+        flex: 0 0 32.5%;
+        // max-width: 26rem;
+        margin-right: 1rem;
+        margin-bottom: 1.875rem;
+        border: none;
+
+        &:nth-child(3n),
+        &:last-of-type {
+          margin-right: 0;
+        }
+
+        &.hideCard {
+          display: none;
+        }
+
+        @include respond-to(laptop) {
+          flex: 0 0 32%;
+        }
+
+        @include respond-to(large) {
+          width: 100%;
+          max-width: 100%;
+          flex: 1;
+          padding: 1rem 0.625rem;
+          margin-right: 0;
+          margin-bottom: 1rem;
+        }
+
+        @include respond-to(small) {
+          margin-bottom: 0.75rem;
+        }
+
+        .imgBadge {
+          font-size: 0.75rem;
+          line-height: 1.25rem;
+          color: $colorPrimary;
+          border-radius: 1.5rem;
+          border: 1px solid #D4DFFD;
+          background: #F2F5FE;
+          padding: 0.0625rem 1rem;
+          position: absolute;
+          top: 0.625rem;
+          left: 0.6875rem;
+          z-index: 1;
+
+          @include respond-to(small) {
+            left: 0.3125rem;
+            top: 0.4375rem;
+            padding: 0.0625rem 0.5rem;
+          }
+        }
+
+        .cmp-teaser__image {
+          position: relative;
+
+          @include respond-to(large) {
+            width: unset;
+            flex: inherit;
+          }
+
+          .playManual {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 50%;
+            -ms-transform: translateY(-50%);
+            transform: translateY(-50%);
+            text-align: center;
+            width: 2.875rem;
+            height: 2.875rem;
+            background: #fff;
+            border-radius: 50%;
+            margin: 0 auto;
+            font-size: 1.25rem;
+            line-height: 2.75rem;
+            color: #1c64f2;
+            cursor: pointer;
+
+            @include respond-to(extralarge) {
+              width: 2.5rem;
+              height: 2.5rem;
+              font-size: 1rem;
+              line-height: 2.375rem;
+            }
+
+            @include respond-to(small) {
+              width: 2rem;
+              height: 2rem;
+              font-size: 0.875rem;
+              line-height: 1.9375rem;
+            }
+
+            &:before {
+              position: relative;
+              top: 0;
+            }
+
+            &.icon-podcast {
+              font-size: 1.125rem;
+
+              &:before {
+                top: 0;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .cmp-image {
+    position: relative;
+    width: 100%;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+
+    @include respond-to(large) {
+      width: 160px;
+      margin-right: 1rem;
+      margin-bottom: 0;
+    }
+
+    @include respond-to(small) {
+      width: 125px;
+      margin-right: 0.625rem;
+    }
+  }
+
+  .cmp-teaser__content {
+    @include respond-to(large) {
+      width: calc(100% - 11rem);
+    }
+
+    @include respond-to(small) {
+      width: calc(100% - 8.5rem);
+      ;
+    }
+  }
+
+  .card-img {
+    width: 100%;
+    border-radius: 0.5rem;
+
+    @include respond-to(small) {
+      // height: 12rem;
+      object-fit: cover;
+      border-radius: 0.25rem;
+    }
+  }
+
+  .mainbadge-area {
+    margin-bottom: 0.875rem;
+
+    @include respond-to(large) {
+      margin-bottom: 0.5625rem;
+    }
+
+    .mcbadge {
+      border-radius: 0.375rem;
+      background: #e1effe;
+      color: #1e429f;
+      text-align: center;
+      font-family: $font-openregular;
+      font-size: 0.75rem;
+      line-height: 1.125rem;
+      padding: 0.125rem 0.375rem;
+      margin-right: 0.2rem !important;
+      display: inline-flex;
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      @include respond-to(small) {
+        font-size: 0.75rem;
+      }
+
+      @include respond-to(xssmall) {
+        padding: 0.125rem 0.225rem;
+      }
+    }
+  }
+
+  .bottom-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+    @include respond-to(large) {
+      flex: 0 0 100%;
+      margin-top: 0.875rem;
+    }
+
+    .card-view {
+      .viewIcon {
+        color: #535353;
+        font-size: 0.625rem;
+        margin-right: 0.25rem;
+      }
+
+      span {
+        color: #6b7280;
+        font-size: 0.875rem;
+        line-height: 150%;
+        font-family: $font-openregular;
+
+        @include respond-to(small) {
+          font-size: 12px;
+          line-height: normal;
+        }
+      }
+    }
+  }
+
+  .card-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .icon-clock {
+      &.manual {
+        margin-right: 0.25rem;
+        color: #535353;
+        font-size: 1rem;
+      }
+    }
+  }
+
+  .card-time {
+    font-family: $font-opensemibold;
+    font-size: 0.875rem;
+    line-height: 150%;
+    color: $colorMidGrey;
+
+    @include respond-to(small) {
+      font-size: 0.75rem;
+      line-height: normal;
+    }
+  }
+
+  .card-date {
+    position: relative;
+    color: #4b5563;
+    font-family: $font-opensemibold;
+    font-size: 0.875rem;
+    margin-right: 0.75rem;
+
+    @include respond-to(small) {
+      font-size: 0.75rem;
+      line-height: normal;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 0.125rem;
+      height: 0.125rem;
+      background-color: $colorMidGrey;
+      border-radius: 50%;
+      top: 0.625rem;
+      right: -0.4375rem;
+      -ms-transform: translateY(-50%);
+      transform: translateY(-50%);
+    }
+
+    &.empty-content {
+      &::after {
+        content: unset;
+      }
+    }
+  }
+
+  .cmp-teaser__title {
+    color: #292929;
+    font-family: $font-openbold;
+    font-size: 1.375rem;
+    line-height: normal;
+    margin-bottom: 0.3rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    transition: all 0.3s ease;
+
+    @include respond-to(extralarge) {
+      font-size: 1.25rem;
+    }
+
+    @include respond-to(small) {
+      font-size: 14px;
+      margin-bottom: 0.25rem;
+    }
+
+    &:hover {
+      color: $colorPrimary;
+    }
+  }
+
+  .cmp-teaser__description p {
+    color: #535353;
+    font-family: $font-openregular;
+    font-size: 1rem;
+    line-height: normal;
+    margin-bottom: 2.25rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    @include respond-to(extralarge) {
+      margin-bottom: 1.5rem;
+    }
+
+    @include respond-to(large) {
+      margin-bottom: 0;
+    }
+
+    @include respond-to(small) {
+      font-size: 0.75rem;
+    }
+  }
+
+  .mc-card-btn {
+    border-radius: 0.5rem;
+    border: 0.0625rem solid #e5e7eb;
+    padding: 0.875rem 1rem;
+    color: $colorPrimary;
+    font-family: $font-opensemibold;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    display: inline-block;
+    transition: all 0.3s ease-in;
+
+    @include respond-to(small) {
+      padding: 0.625rem 1rem;
+    }
+
+    &:hover {
+      background-color: $colorPrimary;
+      color: $white;
+    }
+  }
+
+  .mc-card {
+    .mc-card-img-wrap {
+      overflow: hidden;
+      border-radius: 0.5rem;
+    }
+
+    .cmp-teaser__image {
+      a {
+        display: block;
+        max-height: 12.0625rem;
+        border: 0.0625rem solid transparent;
+
+        &:focus-visible {
+          .cmp-image__image {
+            outline: 0.0625rem solid $black;
+          }
+        }
+      }
+    }
+
+    .cmp-image__image {
+      transition: all 0.4s ease;
+    }
+
+    &:hover {
+      .cmp-image__image {
+        transform: scale(1.1);
+      }
+    }
+  }
+
+  &.type2 {
+    .btns {
+      @include respond-to(small) {
+        padding: 0.625rem 1rem;
+      }
+
+      @include respond-to(xssmall) {
+        padding: 0.625rem 0.75rem;
+      }
+
+      &.mr-28 {
+        @include respond-to(small) {
+          margin-right: 1rem;
+        }
+
+        @include respond-to(xssmall) {
+          margin-right: 0.625rem;
+        }
+      }
+    }
+  }
+}
+
+@import "bl-blog-cards-darkmode"

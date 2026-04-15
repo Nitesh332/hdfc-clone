@@ -1,0 +1,9 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.home-banner.usersegment-banner .banner_wrapper .banner-text_wrap {
+    @include respond-to(small) {
+        width: 80%;
+    }
+}
+
+

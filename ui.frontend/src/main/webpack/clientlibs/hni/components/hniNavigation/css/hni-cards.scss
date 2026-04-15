@@ -1,0 +1,1082 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.service-box {
+    position: relative;
+    text-align: left;
+
+    @media (max-width: 767px) {
+        flex-direction: column;
+    }
+}
+
+.services-area {
+    position: absolute;
+    left: 2.5rem;
+
+    &.pos01 {
+        top: 0.625rem;
+    }
+
+    &.pos02 {
+        top: 8.75rem;
+    }
+
+    &.pos03 {
+        top: 21.25rem;
+    }
+}
+
+.service-card {
+    border-radius: 0.5rem;
+    // border: 0.0625rem solid rgba(255, 255, 255, 0.20);
+    // background: rgba(0, 0, 0, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    -webkit-backdrop-filter: blur(1.5625rem);
+    backdrop-filter: blur(1.5625rem);
+    -ms-backdrop-filter: blur(1.5625rem);
+    -moz-backdrop-filter: blur(1.5625rem);
+    -o-backdrop-filter: blur(1.5625rem);
+    padding: 16px;
+    max-width: 326px;
+    width: 326px;
+
+    @include respond-to(extralarge) {
+        max-width: 260px;
+        width: 260px;
+    }
+
+    @include respond-to(large) {
+        max-width: 100%;
+        margin-right: 0;
+        padding: 12px;
+    }
+
+    @include respond-to(medium) {
+        margin-right: 5px;
+        border-radius: 0.25rem;
+    }
+
+    @include respond-to(small) {
+        border-radius: 4px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.1);
+        -webkit-backdrop-filter: blur(25px);
+        backdrop-filter: blur(25px);
+    }
+
+    @media (max-width: 767px) {
+        margin-right: 0;
+        margin-bottom: 1rem;
+        width: 100%;
+    }
+
+    &:last-child {
+        margin-bottom: 0;
+
+        @include respond-to(medium) {
+            margin-right: 0;
+            margin-bottom: 1rem;
+        }
+    }
+
+    .service-head {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.9375rem;
+
+        @include respond-to(medium) {
+            margin-bottom: 8px;
+        }
+    }
+
+    .icon-service {
+        font-size: 1.875rem;
+        color: #f9fafb;
+        padding-right: 0.75rem;
+
+        @include respond-to(medium) {
+            font-size: 1rem;
+            padding-right: 8px;
+        }
+    }
+
+    .service-title {
+        color: #fff;
+        font-family: $font-opensemibold;
+        font-size: 16px;
+        line-height: normal;
+        letter-spacing: -0.01rem;
+
+        @include respond-to(medium) {
+            font-size: 12px;
+        }
+    }
+
+    .service-description {
+        color: #f9fafb;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        line-height: normal;
+
+        .breakLine {
+            @include respond-to(smdesktop) {
+                display: inline;
+            }
+        }
+
+        @include respond-to(medium) {
+            font-size: 12px;
+        }
+    }
+
+    &.type01 {
+        .service-head {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.9375rem;
+        }
+    }
+
+    &.type02 {
+        padding: 0.75rem;
+        max-width: 203px;
+
+        @media (max-width: 767px) {
+            max-width: 100%;
+        }
+
+        .service-head {
+            flex-direction: column;
+            align-items: baseline;
+            margin-bottom: 0.375rem;
+        }
+
+        .icon-service {
+            margin-bottom: 0.875rem;
+
+            @media (max-width: 767px) {
+                margin-bottom: 0;
+            }
+        }
+
+        .service-description {
+            max-width: 10.625rem;
+        }
+    }
+
+    // &.type03 {
+    //     display: flex;
+    //     align-items: center;
+    //     padding: 15px 18px 18px 18px;
+    //     .service-head {
+    //         margin-bottom: 0;
+    //     }
+    //     .icon-service {
+    //         padding-right: 1.0625rem;
+    //     }
+    // }
+}
+
+.banking-services-wrapper {
+    // padding-bottom: 0;
+    @include respond-to(mdlaptop){
+        padding-top: 40px;
+    }
+    @include respond-to(small){
+        padding-top: 30px;
+    }
+    // @include respond-to(medium){
+    //     padding-top: 30px;
+    // }
+      
+
+    // @include respond-to(medium) {
+    //     padding-top: 30px;
+    // }
+
+    .hnicardHeading {
+        text-align: center;
+        padding-bottom: 2rem;
+
+        @include respond-to(large) {
+            padding-bottom: 1.5rem;
+        }
+    }
+
+    >.cmp-container {
+        padding-top: 0;
+        padding-bottom: 0;
+
+        @include respond-to(medium) {
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+
+        padding-top: 40px;
+
+        @include respond-to(medium) {
+            padding-top: 30px;
+        }
+    }
+    // .cmp-image__picture{
+    //     .cmp-image__image
+    //     {
+    //         @include respond-to(medium){
+    //             min-height: 300px;
+    //         }
+    //     }
+    // }
+
+    .image {
+        img {
+            display: block;
+            width: 100%;
+        }
+
+    }
+
+
+    .cmp_teaser__image_desc {
+        >img {
+            @include respond-to(large) {
+                margin-bottom: 1rem;
+            }
+        }
+    }
+
+    .cmp_teaser__image_desc {
+        margin-bottom: 1rem;
+
+        @include respond-to(large) {
+            margin-bottom: 0.625rem;
+            max-width: 5.9375rem;
+            border-radius: 4px;
+        }
+    }
+
+    .cmp-teaser__description {
+        display: block;
+        font-size: 1.125rem;
+        color: $white;
+        font-family: $font-openregular;
+        // margin-bottom: 1rem;
+        line-height: 1.6875rem;
+
+        @include respond-to(large) {
+            font-size: 0.875rem;
+            line-height: 1.3125rem;
+            max-width: 350px;
+        }
+
+        @include respond-to(medium) {
+            width: 100%;
+        }
+    }
+
+    .services-teaserWrapp {
+
+        .cmp-teaser__content {
+            display: flex;
+            flex-direction: column;
+            align-items: baseline;
+        }
+
+        .cmp-teaser__description {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+    }
+
+    .cmp-teaser__action-container {
+        // margin-bottom: 1.5rem;
+        display: inline-block;
+        // @include respond-to(large) {
+        // margin-bottom: 0;
+        // }
+    }
+
+    .banking-serivice-item {
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+
+        @include respond-to(medium) {
+            border-radius: 8px;
+        }
+
+        .banking-contentwrapp {
+            position: absolute;
+            padding: 0 5.9375rem;
+            width: 100%;
+            top: 0;
+            height: 100%;
+
+            @include respond-to(extralarge) {
+                padding: 0 2rem;
+            }
+
+            @include respond-to(large) {
+                padding: 1.875rem 0.75rem;
+                height: auto;
+            }
+
+            >.cmp-container {
+                @include respond-to(medium) {
+                    width: 100%;
+                }
+            }
+
+            *:focus-visible,
+            *[tabindex]:focus-visible,
+            button:focus-visible,
+            a:focus-visible {
+                outline-color: #ffffff;
+            }
+
+            .cmp-teaser__action-container {
+                .explore-now-btn {
+                    color: $white;
+                }
+            }
+
+            .teaser {
+                // flex: 0 0 50%;
+                width: 100%;
+                // @include respond-to(large) {
+                //     flex: 0 0 100%;
+                // }
+            }
+
+            .cmp-image {
+                margin-bottom: 1rem;
+            }
+        }
+
+        &.type1 {
+            .banking-contentwrapp {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                @include respond-to(large) {
+                    align-items: flex-start;
+                    flex-direction: column;
+                }
+
+                .cmp-teaser__content {
+                    max-width: 325px;
+
+                    @include respond-to(large) {
+                        max-width: 100%;
+                        display: flex;
+                        flex-direction: column;
+                    }
+                }
+            }
+
+            .service-box {
+                flex: 0 0 405px;
+                display: inline-flex;
+                flex-direction: column;
+                max-width: 405px;
+                width: 100%;
+                position: absolute;
+                right: 95px;
+                top: 50%;
+                transform: translateY(-50%);
+                text-align: left;
+
+                @include respond-to(extralarge) {
+                    flex: 0 0 338px;
+                    //  align-items: flex-end;
+                    max-width: 338px;
+                }
+
+                @include respond-to(large) {
+                    flex: 0 0 100%;
+                    width: 100%;
+                    max-width: 100%;
+                    display: flex;
+                    flex-direction: row;
+                    align-items: flex-start;
+                    transform: none;
+                    right: auto;
+                    left: 0;
+                    top: 0;
+                    order: 4;
+                    position: relative;
+                    margin-top: 30px;
+                    margin-bottom: 10px;
+                }
+
+                @include respond-to(defaulttab) {
+                    flex-direction: row;
+                }
+
+                @media (max-width: 767px) {
+                    flex-direction: column;
+                    margin-top: 24px;
+                    margin-bottom: 0;
+                }
+            }
+
+            .service-card {
+                margin-bottom: 20px;
+
+                @include respond-to(large) {
+                    margin-right: 10px;
+                    margin-bottom: 0;
+                }
+
+                @include respond-to(large) {
+                    margin-bottom: 1rem;
+                }
+
+                &:nth-of-type(odd) {
+                    margin-left: auto;
+                    // @include respond-to(extralarge) {
+                    //     margin-left: 0;
+                    // }
+                }
+
+                &:last-child {
+                    margin-bottom: 0;
+
+                    @include respond-to(medium) {
+                        margin-right: 0;
+                        margin-bottom: 1rem;
+                    }
+                }
+            }
+
+            // .cmp-teaser__action-container {
+            // @include respond-to(medium) {
+            //     margin-bottom: 1.5rem;
+            // }
+            // }
+        }
+
+        &.type2 {
+            .cmp-teaser__content {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .service-box {
+                display: flex;
+                margin-top: 50px;
+                margin-bottom: 20px;
+                text-align: left;
+
+                @include respond-to(large) {
+                    margin-top: 30px;
+                    margin-bottom: 10px;
+                }
+
+                @include respond-to(medium) {
+                    margin-top: 24px;
+                    margin-bottom: 0;
+                    width: 100%;
+                }
+
+                &.order1 {
+                    order: 1;
+                }
+
+                &.order2 {
+                    order: 2;
+                }
+
+                &.order3 {
+                    order: 3;
+                }
+
+                &.order4 {
+                    order: 4;
+                }
+
+                // margin-top: 32px;
+                // @include respond-to(large) {
+                //     margin-top: 0;
+                // }
+            }
+
+            .cmp_teaser__image_desc {
+
+                // padding: 6px 14px;
+                @include respond-to(large) {
+                    border-radius: 4px;
+                    // padding: 2px 14px;
+                }
+            }
+
+            .cmp-teaser__description {
+                @include respond-to(medium) {
+                    max-width: 100%;
+                }
+            }
+
+            .breakLine {
+                @include respond-to(large) {
+                    display: inline;
+                }
+            }
+
+            .service-card .service-description {
+                max-width: 95%;
+            }
+
+            .service-card {
+                margin-right: 1rem;
+                margin-left: 0;
+
+                &:last-child {
+                    margin-right: 0;
+                }
+
+                @include respond-to(large) {
+                    margin-right: 10px;
+                }
+
+                @media (max-width: 767px) {
+                    margin-right: 0;
+                    max-width: 100%;
+                    width: 100%;
+                }
+            }
+
+            .banking-contentwrapp {
+                padding: 0;
+                height: 100%;
+                position: absolute;
+                // top: 50%;
+                // transform: translateY(-50%);
+                left: 5.9375rem;
+                width: calc(100% - 5.9375rem);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+
+                @include respond-to(extralarge) {
+                    width: 100%;
+                    left: 0;
+                    padding: 1.875rem 2rem;
+                }
+
+                @include respond-to(large) {
+                    padding: 1.875rem 0.75rem;
+                    justify-content: flex-start;
+                }
+            }
+        }
+
+        &.type3 {
+            .cmp_teaser__image_desc {
+                @include respond-to(large) {
+                    border-radius: 4px;
+                }
+            }
+
+            // .explore-now-btn {
+            //     margin-top: 2rem;
+            //     @include respond-to(medium) {
+            //         margin-top: 0;
+            //     }
+            // }
+            .service-card.type02 {
+                .service-head {
+                    @media (max-width: 767px) {
+                        flex-direction: row;
+                    }
+                }
+
+                .service-card.type02 .icon-service {
+                    @media (max-width: 767px) {
+                        margin-bottom: 0;
+                    }
+                }
+            }
+
+            .banking-contentwrapp {
+                @include respond-to(medium) {
+                    display: flex;
+                    flex-direction: column;
+                }
+            }
+
+            // .cmp-teaser__action-container {
+            //     @include respond-to(medium) {
+            //         order: 2;
+            //     }
+            // }
+            // .service-box {
+            //     @include respond-to(medium) {
+            //         order: 3;
+            //     }
+            // }
+            // .service-box {
+            // @include respond-to(medium) {
+            //     margin-top: 0;
+            // }
+            // }
+            // .cmp-teaser__action-container {
+            //     margin-bottom: 0;
+            //     @include respond-to(medium) {
+            //         margin-bottom: 1.5rem;
+            //     }
+            // }
+        }
+
+        &.type4 {
+            .cmp_teaser__image_desc {
+
+                // padding: 22px 12px;
+                @include respond-to(large) {
+                    // padding: 12px 8px;
+                    border-radius: 4px;
+                }
+            }
+        }
+    }
+
+    .breakLine {
+        display: block;
+
+        @include respond-to(large) {
+            display: inline;
+        }
+    }
+
+    &.infiniti {
+        // padding-top: 2rem;
+    }
+
+    >.cmp-container {
+        @include respond-to(small) {
+            padding: 0 16px;
+        }
+
+        .box-container {
+            >.cmp-container {
+                @include respond-to(small) {
+                    max-width: unset;
+                    padding: unset;
+                }
+            }
+        }
+    }
+}
+.banking-services-wrapper.image-margin{
+    .services-teaserWrapp{
+        .cmp_teaser__image_desc{
+            img{
+                margin-bottom: 1rem;
+            }
+        }   
+    }
+}
+
+.hni .pd-benefits_cardouter {
+    background: #f7f7f9;
+    margin-top: 2.5rem;
+
+    // @include respond-to(laptop) {
+    //     margin-top: 3.75rem;
+    // }
+    // @include respond-to(defaulttab) {
+    //     margin-top: 2.5rem;
+    // }
+    .pd-beneftis_contentwrap {
+        @include respond-to(large) {
+            padding-top: 0;
+            padding-bottom: 32px;
+            text-align: center;
+        }
+    }
+}
+
+.hniMainheading {
+    padding-top: 3.75rem;
+    padding-bottom: 2.5rem;
+
+    @include respond-to(defaulttab) {
+        // padding-top: 2.5rem;
+        padding-bottom: 1.5rem;
+    }
+}
+
+.stickyWrapper{
+    >.cmp-container{
+        .infiniti{
+            &:first-of-type{
+                padding-top:2rem;
+                >.cmp-container{
+                    padding-top: unset;
+                }
+            }
+        }
+    }
+}
+.hnicards-supporthome.banking-services-wrapper{
+    @include respond-to(mdlaptop)
+    {
+        padding-top:0;
+    }
+    @include respond-to(small)
+    {
+        padding-top:30px;
+    }
+    .banking-serivice-item.type1{
+        .banking-contentwrapp {
+            justify-content: end;
+            .cmp-teaser__content{
+                max-width: unset;
+                @include respond-to(medium){
+                    width: 100%;
+                     max-width: 100%;
+                }
+                .cmp-teaser__description{
+                    h2{
+                        font-size: 2.375rem;
+                        line-height: normal;
+                        font-family: $font-openbold;
+                        color: #fff;
+                        padding-bottom: 1rem;
+                        @include respond-to(medium){
+                            font-size: 1.5rem;
+                        }
+                    }
+                    p{
+                        .breakline{
+                            @include respond-to(medium){
+                                display: inline-block;
+                            }
+                        }
+                    }
+                    }
+                .cmp-teaser__action-container {
+                    .cmp-teaser__action-link{
+                        @include respond-to(medium){
+                            display: block;
+                            max-width: fit-content;
+                        }
+                        &:first-child{
+                            margin-right: 11px;
+                            @include respond-to(medium){
+                                margin-right: 0;
+                                margin-bottom: 12px;
+                            }
+                        }
+                    }
+                }
+                .service-box {
+                    right: auto;
+                    left: 95px;
+                    top: 50px;
+                    transform: unset;
+                    @include respond-to(medium){
+                        left: 0;
+                        top: 0;
+                    }
+                    .service-card {
+                        background: rgba(0, 0, 0, .2);
+                        width: 331px;
+                        max-width: 331px;
+                       
+                        @include respond-to(medium){
+                            margin-left: unset;
+                            max-width: 100%;
+                            width: 100%;
+                        }
+                        .service-description{
+                            font-size: .875rem;
+                            @include respond-to(medium){
+                                font-size: 12px;
+                            }
+                        }
+                    }
+                }
+                }
+            }
+        }
+    .banking-serivice-item.type2{
+        .services-teaserWrapp{
+            .cmp-teaser__description{
+                h2{
+                    font-size: 2.375rem;
+                    line-height: normal;
+                    font-family: $font-openbold;
+                    color: #fff;
+                    padding-bottom: 1rem;
+                    @include respond-to(medium){
+                        font-size: 1.5rem;
+                    }
+                }
+                p{
+                    .breakline{
+                        @include respond-to(medium){
+                            display: inline;
+                        }
+                    }
+                }
+            }
+        } 
+        .service-card{
+            max-width: 203px;
+            width: 203px;
+            padding: 12px;
+            background: rgba(0, 0, 0, .2);
+            @include respond-to(medium){
+                max-width: 100%;
+                width: 100%;
+            }
+            .service-head{
+                align-items: baseline;
+                margin-bottom: .375rem;
+                flex-direction: column;
+                @include respond-to(medium){
+                    flex-direction: row;
+                }
+                .icon-service{
+                    margin-bottom: .875rem;
+                    @include respond-to(medium){
+                        margin-bottom: unset;
+                    }
+                }
+            }
+            .knowmore-link{
+                font-size: .875rem;
+                line-height: 1.3125rem;
+                font-family: $font-opensemibold;
+                color: #fff;
+                padding-top: 12px;
+                display: block;
+                &:hover{
+                    .icon-right{
+                        transform: translateX(6px);
+                    }
+                }
+                .icon-right{
+                    transition: all .3s ease-in;
+                    display: inline-block;
+                    font-size: .75rem;
+                    margin-left: 3px;
+                    line-height: 1;
+                    color: #fff;
+                }
+                &:hover{
+                    .icon-right{
+                        transform: translateX(6px);
+                    }
+                }
+            }
+        }
+    }
+    }
+// .hnicards-supporthome.banking-services-wrapper{
+//     .banking-serivice-item.type2{
+//         .services-teaserWrapp{
+//             .cmp-teaser__description{
+//                 h2{
+//                     font-size: 2.375rem;
+//                     line-height: normal;
+//                     font-family: $font-openbold;
+//                     color: #fff;
+//                     padding-bottom: 1rem;
+//                 }
+//             }
+//         } 
+//         .service-card{
+//             max-width: 203px;
+//             width: 203px;
+//             padding: 12px;
+//             background: rgba(0, 0, 0, .2);
+//             .service-head{
+//                 align-items: baseline;
+//                 margin-bottom: .375rem;
+//                 flex-direction: column;
+//                 .icon-service{
+//                     margin-bottom: .875rem;
+//                 }
+//             }
+//             .knowmore-link{
+//                 font-size: .875rem;
+//                 line-height: 1.3125rem;
+//                 font-family: $font-opensemibold;
+//                 color: #fff;
+//                 padding-top: 12px;
+//                 display: block;
+//                 .icon-right{
+//                     transition: all .3s ease-in;
+//                     display: inline-block;
+//                     font-size: .75rem;
+//                     margin-left: 3px;
+//                     line-height: 1;
+//                     color: #fff;
+//                 }
+//             }
+//         }
+//     }
+// }
+.hnicards-supporthome2.banking-services-wrapper{
+    @include respond-to(mdlaptop)
+    {
+        padding-top:0;
+    }
+    @include respond-to(small)
+    {
+        padding-top:30px;
+    }
+    >.cmp-container{
+        padding-bottom: 40px;
+        @include respond-to(medium)
+        {
+            padding-bottom:30px;
+        }
+    }
+    .banking-serivice-item.type1{
+        .banking-contentwrapp{
+            .cmp-teaser__content{
+                max-width: 437px;
+                @include respond-to(medium){
+                    width: 100%;
+                     max-width: 100%;
+                }
+                .cmp-teaser__description{
+                    h2{
+                        font-size: 2.375rem;
+                        line-height: normal;
+                        font-family: $font-openbold;
+                        color: #fff;
+                        padding-bottom: 1rem;
+                        @include respond-to(medium){
+                            font-size: 1.5rem;
+                        }
+                    }
+                }
+            }
+        } 
+        .service-box {
+            position: absolute;
+            right: 95px;
+            top: 50px;
+            transform: unset;
+            @include respond-to(large){
+                margin-top: 15px;
+                width: 100%;
+                max-width: 100%;
+                display: flex;
+                align-items: flex-start;
+                flex: 0 0 100%;
+                right: auto;
+                left: 0;
+                top: 0;
+                order: 4;
+                position: relative;
+                transform: none;
+            }
+            @include respond-to(medium){
+                flex-direction: column;
+                margin-top: 15px;
+                margin-bottom: 0;
+            }
+            .service-card{
+                background: rgba(0, 0, 0, .2);
+                width: 331px;
+                max-width: 331px;
+                @include respond-to(medium){
+                    max-width: 100%;
+                    width: 100%;
+                }
+                .service-head{
+                    margin-bottom: unset;
+                    align-items: flex-start;
+                    @include respond-to(medium){
+                        margin-left: unset;
+                        width: 100%;
+                        max-width: 100%;
+                    }
+                    h4{
+                        color: #f9fafb;
+                        font-family: $font-openregular;
+                        font-size: .875rem;
+                        line-height: normal;
+                        padding-bottom: 0;
+                        font-weight: unset;
+                        @include respond-to(medium){
+                            font-size: 12px;
+                        }
+                    }
+                }
+            }
+        }
+        .cmp-teaser__action-container {
+            .cmp-teaser__action-link{
+                margin-bottom: 12px;
+                margin-right: 12px;
+                @include respond-to(medium){
+                    display: block;
+                    min-width: 140px;;
+                    &:last-child{
+                        margin-bottom: unset;
+                    }
+                }
+            }
+        }
+    } 
+}
+
+//zoom
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px){
+        .hnicards-supporthome.banking-services-wrapper{
+            .banking-serivice-item.type1{
+                .image.zoomset-image{
+                    .cmp-image__image{
+                        min-height: 500px;
+                    }
+                }
+            }
+        }
+        .container.hnicards-supporthome2.banking-services-wrapper{
+            padding-bottom: 40px;
+            >.cmp-container{
+                padding-bottom: 0px;
+            }
+        }
+    }
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .hnicards-supporthome.banking-services-wrapper{
+            .banking-serivice-item.type1{
+                .image.zoomset-image{
+                    .cmp-image__image{
+                        min-height: 500px;
+                    }
+                }
+            }
+        }
+        .container.hnicards-supporthome2.banking-services-wrapper{
+            padding-bottom: 40px;
+            >.cmp-container{
+                padding-bottom: 0px;
+            }
+        }
+    }
+}
+    
+body.darkscreen {
+    .banking-services-wrapper {
+        .cmp-title__text {
+            color: $white;
+        }
+    }
+
+    .section-title {
+        color: $white;
+    }
+
+    .banking-services-wrapper .banking-serivice-item .banking-contentwrapp .cmp-teaser__action-container .explore-now-btn:hover {
+        color: #292929;
+    }
+}

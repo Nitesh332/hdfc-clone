@@ -1,0 +1,2340 @@
+@import "../../global/css/mixins", "../../global/css/variables";
+
+.cc_wraper.calculatorsWrapper {
+
+    &::-webkit-scrollbar {
+        width: 4px;
+        height: 10px;
+    }
+
+    .sec-description {
+        display: block;
+        font-size: 12px;
+        opacity: .7;
+        font-family: $font-openregular;
+
+        a {
+            color: $colorPrimary;
+            text-decoration: underline;
+            font-family: $font-opensemibold;
+            font-size: 12px;
+            line-height: 12px;
+
+
+            &:hover {
+                color: $colorPrimary;
+            }
+        }
+    }
+
+    .range_container {
+        width: 100%;
+        max-height: 400px;
+        overflow-y: auto;
+        padding-right: 14px;
+
+        @include respond-to(large) {
+            max-height: 100%;
+            padding-right: 0;
+        }
+
+        @include respond-to(medium) {
+            padding-right: 0;
+            overflow-x: hidden;
+        }
+    }
+
+    h3.rangeMainTitle {
+        color: #0F0F0F;
+        margin-bottom: 20px;
+        font-size: 16px;
+        font-family: $font-openbold;
+    }
+
+    .calc_form_wrap,
+    .graph_wrap {
+        width: 50%;
+        max-width: 100%;
+        border: none;
+        border-radius: 0;
+        margin: 0;
+        padding: 30px;
+
+
+        @include respond-to(smdesktop) {
+            padding: 26px;
+        }
+
+        @include respond-to(large) {
+            width: 100%;
+            border-radius: 10px;
+            background: $grey100;
+            border: 1px solid rgba(0, 76, 143, 0.10);
+            margin-bottom: 12px;
+            padding: 16px 12px;
+        }
+    }
+
+    .graph_wrap {
+        background-color: #F5FAFF;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px;
+        max-height: 100% !important;
+
+        @include respond-to(laptop) {
+            padding: 30px 24px;
+        }
+
+        @include respond-to(extralarge) {
+            padding: 30px 10px;
+        }
+
+        @include respond-to(large) {
+            padding: 16px 10px;
+        }
+
+        .rupee {
+            padding-right: 5px;
+        }
+
+        .icon-pointers {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding-right: 10px;
+        }
+
+        p.text-detail {
+            text-align: left;
+            font-size: 12px;
+            line-height: 18px;
+            color: $colorgray;
+            opacity: 1;
+            font-family: $font-openregular;
+        }
+
+        .text-detail {
+            text-align: left;
+            font-size: 12px;
+            line-height: 14px;
+            color: $colorgray;
+            opacity: 1;
+            font-family: $font-openregular;
+            display: block;
+        }
+
+        .btn_wrap {
+            .btn-outline {
+                .icon {
+                    color: #ed2024;
+                    transition: all .3s ease
+                }
+            }
+        }
+
+    }
+
+    .calc_wrap {
+        border: 1px solid #D4E5F4;
+        border-radius: 10px;
+        overflow: hidden;
+        position: relative;
+
+        @include respond-to(large) {
+            border: none;
+            border-radius: none;
+            background: none;
+        }
+    }
+
+    .slider-icon {
+        @include slider-inner-icon;
+
+        @include respond-to(medium) {
+            font-size: 24px;
+            width: 44px;
+            height: 44px;
+        }
+
+        img {
+            @include respond-to(large) {
+                width: 32px;
+            }
+        }
+    }
+
+    .cc_range_wrap {
+        @include slider-inner-card;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        .range_inner_left {
+            margin-right: 16px;
+
+            @include respond-to(medium) {
+                margin-right: 12px;
+            }
+        }
+
+        .range_inner_right {
+            width: 100%;
+
+            .input_wrap input,
+            .rupee,
+            .years {
+                font-size: 12px;
+                line-height: 16px;
+                color: $colorgray;
+                font-family: $font-openbold;
+            }
+
+            label {
+                font-size: 0.875rem;
+                font-family: $font-openregular;
+                text-align: left;
+                width: calc(100% - 110px);
+                display: block;
+
+                @include respond-to(smdesktop) {
+                    font-size: 12px;
+                }
+
+                @include respond-to(medium) {
+                    max-width: 65%;
+                    width: calc(100% - 80px);
+                    padding-right: 5px;
+                }
+
+                p,
+                b,
+                span {
+                    font-size: 0.875rem;
+                    word-wrap: break-word;
+
+                    @include respond-to(smdesktop) {
+                        font-size: 12px;
+                    }
+
+                    b {
+                        font-family: "OpenSans_Semibold", sans-serif;
+
+                        span.description {
+                            font-family: "OpenSans_Semibold", sans-serif;
+                            font-size: 12px;
+                        }
+                    }
+                }
+
+                .dblock {
+                    display: block;
+                    font-size: 12px;
+                    opacity: .7;
+                }
+            }
+
+            .amount_wrap {
+                @include respond-to(medium) {
+                    max-width: 80px;
+                }
+
+                .rupee {
+                    @include respond-to(medium) {
+                        left: 0.5rem;
+                    }
+                }
+            }
+
+            .amount_wrap input {
+                width: 100%;
+                max-width: 80px;
+
+                @include respond-to(medium) {
+                    max-width: inherit;
+                    width: 100%;
+                    padding: 4px 0;
+                }
+            }
+
+            .year_wrap input {
+                width: 25px;
+            }
+
+            .min_amt,
+            .max_amt {
+                font-family: $font-openregular;
+                color: $colorgray;
+                font-size: 0.75rem;
+                font-weight: 400;
+            }
+
+            .form_control {
+                margin-bottom: 0;
+
+                @include respond-to(large) {
+                    margin-bottom: 5px;
+                }
+            }
+
+            .number_wrap {
+                margin-top: 4px;
+                line-height: 12px;
+
+                @include respond-to(large) {
+                    margin-top: 0.75rem;
+                }
+            }
+
+            .range_wrap {
+                margin: 16px 0;
+            }
+        }
+
+    }
+
+    .calc_form_wrap .input_wrap {
+        background: $grey100;
+        border: 1px solid rgba(0, 76, 143, .2);
+    }
+
+    .calc_form_wrap .input_wrap.amount_wrap {
+        width: 100%;
+        max-width: 90px;
+        padding: 2px 8px;
+
+        @include respond-to(medium) {
+            max-width: 80px;
+        }
+    }
+
+    .total-mSpend-section {
+        width: 100%;
+        text-align: center;
+
+        .totalcalc-card {
+            background: $colorPrimary;
+            -webkit-border-radius: 8px;
+            border-radius: 8px;
+            padding: 18px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 22px;
+            flex-wrap: wrap;
+
+            @include respond-to(laptop) {
+                padding: 18px;
+            }
+
+            @include respond-to(extralarge) {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            @include respond-to(smdesktop) {
+                flex-direction: column;
+                margin-top: 0;
+                padding: 16px;
+            }
+
+            @include respond-to(medium) {
+                padding: 16px 5px;
+            }
+
+            .btn_outline {
+                color: white;
+                border: 1px solid white;
+            }
+
+            .btn_outline:hover {
+                border: 1px solid white;
+            }
+
+            .btn-wrap {
+                display: flex;
+                flex-direction: row;
+            }
+
+            .btn-wrap .btn {
+                margin-left: 12px;
+                padding: 10px;
+                min-width: 110px;
+                font-size: 14px;
+
+                @include respond-to(md-laptop) {
+                    margin-left: 10px;
+                    padding: 10px 8px;
+                }
+
+                @include respond-to(mdlaptop) {
+                    &:first-of-type {
+                        margin-left: 5px;
+                    }
+                }
+
+                @include respond-to(extralarge) {
+                    font-size: 14px;
+                }
+
+                @include respond-to(smdesktop) {
+                    padding: 9px 8px;
+                }
+
+                @include respond-to(medium) {
+                    &::first-child {
+                        padding: 9px 20px;
+                        margin-left: 0;
+                    }
+
+                    &:hover {
+                        .icon-right {
+                            transform: none;
+                        }
+                    }
+                }
+
+                &:not(:last-child) {
+                    margin-right: 0;
+                }
+
+            }
+
+            #calculate-savings {
+                @include respond-to(smdesktop) {
+                    margin-left: 0;
+                }
+            }
+
+        }
+
+        .calc-title {
+            text-align: left;
+
+            @include respond-to(extralarge) {
+                text-align: center;
+                margin-bottom: 9px;
+            }
+
+            @include respond-to(smdesktop) {
+                text-align: center;
+            }
+
+            @include respond-to(medium) {
+                margin-bottom: 24px;
+            }
+        }
+
+        .emi_amt_text {
+            font-family: $font-openregular;
+            font-size: 14px;
+            line-height: 1.3125rem;
+            text-align: left;
+            display: flex;
+            // width:200px;
+
+            @include respond-to(laptop) {
+                font-size: 12px;
+                line-height: 16px;
+            }
+
+            @include respond-to(large) {
+                font-size: 14px;
+                line-height: 16px;
+                margin-bottom: 5px;
+            }
+
+            @include respond-to(medium) {
+                text-align: center;
+                width: 100%;
+            }
+        }
+
+        @include respond-to(large) {
+            img.creditCard-img {
+                display: none;
+            }
+        }
+    }
+
+    .btn_outline {
+        // color: white;
+        // border: 1px solid white;
+    }
+
+    .saving-calc-section {
+
+        .btn_wrap {
+            position: relative;
+            z-index: 2;
+
+            .btn {
+                width: 50%;
+            }
+        }
+    }
+
+    .btn_outline:hover {
+        border: 1px solid white;
+    }
+
+    .btn_wrap {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .btn_wrap .btn {
+
+
+        @include respond-to(md-laptop) {
+            margin-left: 10px;
+            padding: 10px 8px;
+        }
+
+        @include respond-to(mdlaptop) {
+            &:first-of-type {
+                margin-left: 0;
+            }
+        }
+
+        @include respond-to(extralarge) {
+            font-size: 14px;
+        }
+
+        @include respond-to(smdesktop) {
+            padding: 9px 8px;
+        }
+
+        @include respond-to(medium) {
+            margin-left: 12px;
+            padding: 10px;
+            min-width: 110px;
+            font-size: 13px;
+
+            &::first-child {
+                padding: 9px 20px;
+                margin-left: 0;
+            }
+
+            &:hover {
+                .icon-right {
+                    transform: none;
+                }
+            }
+
+        }
+
+        &:not(:last-child) {
+            margin-right: 0;
+        }
+
+    }
+
+    .saving-calc-section {
+        .btn_wrap {
+            .btn {
+                @include respond-to(mdlaptop) {
+                    margin-left: 0;
+                }
+            }
+        }
+    }
+
+    .saving-calc-section,
+    .ppf-calc-section,
+    .ssy-calc-section {
+        width: 100%;
+        position: relative;
+
+        @include respond-to(extralarge) {
+            width: 100%;
+        }
+
+        .btn_wrap,
+        .disclaimerText {
+            width: 464px;
+            margin: auto;
+            margin-top: 24px;
+            text-align: center;
+
+            @include respond-to(smdesktop) {
+                width: 100%;
+            }
+        }
+
+        .gif-animation {
+            position: absolute;
+            bottom: 90px;
+            width: 220px;
+            z-index: 1;
+            // @include respond-to(laptop) {
+            //     bottom: 90px;
+            // }
+
+            @include respond-to(medium) {
+                bottom: 0;
+                width: 160px;
+            }
+        }
+
+        .left-animate {
+            left: 0;
+
+            // @include respond-to(laptop) {
+            //     left: -60px;
+            // }
+
+            // @include respond-to(extralarge) {
+            //     left: 0;
+            // }
+        }
+
+        .right-animate {
+            right: 0;
+            transform: scaleX(-1);
+
+            // @include respond-to(laptop) {
+            //     right: -60px;
+            // }
+
+            // @include respond-to(extralarge) {
+            //     right: 0;
+            // }
+        }
+
+        .one-time-gif {
+            display: block;
+        }
+
+        // .emi_amt_text {
+        // font-size: 16px;
+
+        //     @include respond-to(medium) {
+        //         font-size: 14px;
+        //     }
+        // }
+
+        .sm-text {
+            font-size: 14px;
+        }
+
+        p.emi_amt .emi_amt_text {
+            margin-left: 5px;
+        }
+
+        .amt_txt_wrap .rupee {
+            margin-right: 0;
+        }
+
+        @include respond-to(smdesktop) {
+            width: 400px;
+        }
+
+        @include respond-to(large) {
+            width: 100%;
+        }
+
+        @include respond-to(medium) {
+            overflow: visible;
+        }
+    }
+
+    .saving-detailed-section {
+        width: 100%;
+
+        .btn_blue {
+            height: 56px;
+            width: 224px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            margin-top: 36px;
+
+            @include respond-to(medium) {
+                font-size: 14px;
+                width: 173px;
+                height: 42px;
+                margin-top: 0;
+            }
+        }
+
+        h3 {
+            text-align: center;
+            font-family: $font-openbold;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            color: $colorPrimary;
+            margin-bottom: 35px;
+
+            @include respond-to(medium) {
+                font-size: 18px;
+                margin-bottom: 24px;
+            }
+        }
+
+        .int_prin {
+            padding: 24px 0;
+            border-bottom: 1px solid $colorPrimary;
+
+            .text_cont {
+                display: inline-block;
+                text-align: left;
+                font-size: 14px;
+                line-height: 18px;
+                // text-transform: capitalize;
+                color: $colorgray;
+                opacity: 1;
+                max-width: 435px;
+
+                @include respond-to(small) {
+                    max-width: 380px;
+                }
+
+                @include respond-to(xssmall) {
+                    max-width: 240px;
+                }
+
+                @include respond-to(large) {
+                    font-size: 14px;
+                }
+
+                @include respond-to(medium) {
+                    font-size: 12px;
+                }
+
+                span {
+                    // font-size: 14px;
+                    line-height: normal;
+                }
+            }
+
+            .icon-pointers {
+
+                .text_cont {
+                    @include respond-to(medium) {
+                        font-size: 14px;
+                    }
+                }
+            }
+
+            p {
+                >:has(.text_cont) {
+                    line-height: 0;
+                }
+            }
+
+            .amount {
+                color: $colorPrimary;
+                font-family: $font-openbold;
+                font-size: 16px;
+
+                @include respond-to(medium) {
+                    font-size: 14px;
+                }
+            }
+
+            .icon-right-tick2 {
+                font-size: 19px !important;
+            }
+
+            @include respond-to(medium) {
+                padding-bottom: 12px;
+                padding-top: 12px;
+                // align-items: flex-start;
+            }
+        }
+
+        .int_prin:first-child {
+            padding-top: 0;
+        }
+
+        .int_prin:last-child {
+            border: none;
+
+            @include respond-to(medium) {
+                padding-bottom: 0;
+            }
+        }
+
+        .int_prin.amount_wrap.annual-saving .amount {
+            color: $colorgray;
+        }
+
+        .amt_wrap {
+            max-height: 280px;
+            height: auto;
+            overflow-y: auto;
+            padding-right: 16px;
+            margin-bottom: 38px;
+            display: block;
+
+            @include respond-to(smdesktop) {}
+
+            @include respond-to(large) {
+                margin-bottom: 36px;
+                padding-right: 0;
+                // margin-bottom: 16px;
+                overflow: visible;
+                height: auto !important;
+                max-height: 100%;
+            }
+
+            .listleft {
+                display: flex;
+                align-items: flex-start;
+
+                span.icon {
+                    margin-right: 14px;
+                    color: $colorPrimary;
+                    position: relative;
+                    left: 5px;
+
+                    @include respond-to(large) {
+                        left: 0;
+                    }
+
+                    @include respond-to(medium) {
+                        margin-right: 8px;
+                    }
+                }
+            }
+
+
+        }
+    }
+
+    // .calculatorsWrapper .graph_wrap .int_prin .text_cont.benifit_sub_head {
+
+    //     opacity: 1;
+    //     color: $colorgray;
+    // }
+
+    p.tc-text {
+        text-align: right;
+        margin-top: 2px;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        text-decoration-line: underline;
+        color: $colorPrimary;
+        font-family: $font-openregular;
+
+        @include respond-to(large) {
+            text-align: center;
+            margin-top: 24px;
+        }
+    }
+
+    // .graph_wrap .btn_wrap .btn.cmp-teaser__action-link {
+    //     width: 50%;
+
+    //     @include respond-to(medium) {
+    //         font-size: 14px;
+    //         padding: .6rem 0.5rem;
+    //     }
+
+    //     @include respond-to(xssmall) {
+    //         // min-width: 110px;
+    //         min-width: 173px;
+    //     }
+
+
+    // }
+
+    #thirdClm.graph_wrap .btn_wrap .btn.cmp-teaser__action-link {
+        width: 224px;
+
+        @include respond-to(medium) {
+            font-size: 14px;
+            padding: .6rem 0.5rem;
+        }
+
+        @include respond-to(xssmall) {
+            min-width: 173px;
+        }
+    }
+
+    // #thirdClm.graph_wrap .btn_wrap .btn.cmp-teaser__action-link{
+    //     width: 224px;
+
+    //     @include respond-to(medium) {
+    //         font-size: 14px;
+    //         padding: .6rem 0.5rem;
+    //     }
+
+    //     @include respond-to(xssmall) {
+    //         min-width: 173px;
+    //     }
+    // }
+
+    .btn_wrap .btn:not(:last-child) {
+        margin-right: 16px;
+
+        @include respond-to(medium) {
+            margin-right: 12px;
+        }
+
+        @media screen and (max-width: 400px) {
+            margin-right: 8px;
+        }
+
+    }
+
+    .graph_wrap .emi_amt_wrap {
+        margin-bottom: 32px;
+        padding: 12px;
+
+        @include respond-to(medium) {
+            margin-bottom: 24px;
+        }
+
+        // @include respond-to(smdesktop) {
+        //     font-size: 36px;
+        // }
+    }
+
+    .tooltip {
+        position: absolute;
+        top: 30px;
+        left: auto;
+        margin-bottom: 8px;
+        padding: 6.77px 14px;
+        background-color: #ffecec;
+        color: rgba(255, 0, 0, .7);
+        text-align: center;
+        border: 1px solid rgba(224, 36, 36, .2);
+        border-radius: 4px;
+        z-index: 2;
+        white-space: nowrap;
+        display: none;
+        right: 0;
+        margin: 0;
+        transform: translateX(0);
+
+        @include respond-to(smdesktop) {
+            white-space: normal;
+            padding: 5px 8px;
+            left: auto;
+            right: -10px;
+            transform: translateX(0);
+            font-size: 0.75rem;
+            font-family: $font-openregular;
+        }
+
+        @include respond-to(xssmall) {
+            width: 185px;
+        }
+
+    }
+
+    .tooltip::after {
+
+        content: "";
+        position: absolute;
+        top: -7px;
+        // left: 50%;
+        left: auto;
+        right: 15px;
+        width: 12px;
+        height: 12px;
+        transform: translateX(-50%) rotate(45deg);
+        background: #ffecec;
+        border-top-left-radius: 4px;
+        border-left: 1px solid rgba(224, 36, 36, 0.2);
+        border-top: 1px solid rgba(224, 36, 36, 0.2);
+
+        @include respond-to(large) {
+            left: auto;
+            right: 25px;
+            transform: translateX(0) rotate(45deg);
+        }
+
+    }
+
+    // .noUi-target {
+    //     padding: 0 8px;
+    // }
+
+    .noUi-connects {
+        background: $grey100;
+        // width: calc(100% + 16px);
+        // left: -8px;
+    }
+
+    @include respond-to(smdesktop) {
+        .section-title {
+            font-size: 38px;
+        }
+
+        .sub-title {
+            font-size: 16px;
+            margin-bottom: 22px;
+        }
+    }
+
+    @include respond-to(large) {
+
+        .saving-calc-section,
+        .saving-detailed-section {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            display: block;
+        }
+
+        .saving-calc-section.active,
+        .saving-detailed-section.active {
+            /* Set this to a value that fits your content */
+            transition: max-height 0.5s ease-in;
+            /* Animate max-height */
+        }
+
+        .saving-calc-section.active {
+            max-height: 500px;
+            // margin-top: 16px;
+            width: 100%;
+        }
+
+        .saving-detailed-section.active {
+            max-height: 800px;
+        }
+
+        #secndClm.active {
+            position: sticky;
+            bottom: 0;
+            z-index: 1;
+            opacity: 1;
+            visibility: visible;
+        }
+
+        div#secndClm {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .calc_wrap {
+            overflow: unset;
+        }
+    }
+
+
+
+    // .icon-reset {
+    //     display: inline-block;
+    //     // &:hover{
+    //     //     animation: rotate 1s cubic-bezier(0.94, 0.16, 0.58, 1) infinite;
+    //     // }
+    //     @include respond-to(large) {
+    //         animation: rotate 1s cubic-bezier(0.94, 0.16, 0.58, 1) infinite;
+    //     }
+    // }
+
+    .resetBtn {
+        .icon-reset {
+            display: inline-block;
+            transition: transform 0.5s ease;
+        }
+
+        &:hover {
+            .icon-reset {
+                transform: rotate(360deg);
+
+                // @include respond-to(large) {
+                //     transform: none;
+                // }
+            }
+        }
+    }
+
+    @keyframes rotate {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+
+    @include respond-to(medium) {
+        .section-title {
+            font-size: 24px;
+        }
+
+        .calcTabs .panelcontainer {
+            text-align: center;
+            padding-bottom: 0;
+        }
+
+        .calcTabs .cmp-tabs__tabpanel--active {
+            padding-bottom: 0;
+        }
+
+        div#thirdClm {
+            padding: 24px 12px 16px;
+        }
+
+        .saving-calc-section {
+            width: 100%;
+        }
+
+    }
+
+    .saving-calc-section,
+    .saving-detailed-section,
+    #annualBenefits,
+    .graph_wrap#thirdClm,
+    #anuallSaving {
+        display: none;
+    }
+
+    .annualBenifitDetails-section {
+        h3 {
+            font-size: 16px;
+            color: $colorPrimary;
+            font-family: $font-openbold;
+            margin-bottom: 32px;
+
+            @include respond-to(medium) {
+                font-size: 12px;
+                margin-bottom: 21px;
+            }
+        }
+
+        .detail-outer-card {
+            border-radius: 12px;
+            background: $colorPrimary;
+            padding: 20px 16px;
+            margin-bottom: 32px;
+
+            @include respond-to(medium) {
+                margin-bottom: 12px;
+            }
+        }
+
+        .detail-inner-contain {
+            border-radius: 10px;
+            background: #F7F8FB;
+            padding: 24px 16px;
+
+            @include respond-to(large) {
+                padding: 16px;
+            }
+        }
+
+        div#saving-calc-section {
+            position: relative;
+            width: 100%;
+        }
+
+        .btn_wrap,
+        .calc_wrap .disclaimerText {
+            margin: auto;
+            width: 464px;
+            margin-top: 32px;
+
+        }
+
+        .int_prin.percent_wrap:last-child {
+            padding-bottom: 0;
+        }
+
+        .detail-header-title .text_cont .detail-header-title .text_cont {
+            color: $colorgray;
+        }
+
+        .detail-header-title .amount {
+            color: #002543;
+        }
+
+        .int_prin {
+            padding-bottom: 16px;
+        }
+
+        .annual-saving p,
+        .total-annual-saving p {
+            font-family: "OpenSans_Bold", sans-serif;
+        }
+
+        .total-annual-saving .amount {
+            color: #002543;
+        }
+
+        .listleft p,
+        .amount {
+            font-size: 14px !important;
+
+            @include respond-to(medium) {
+                font-size: 12px !important;
+            }
+        }
+
+        .detail-header-title {
+            border-bottom: 1px solid rgba(0, 76, 143, 0.16);
+            padding-bottom: 9px;
+            margin-bottom: 12px;
+        }
+    }
+
+    #anuallSaving h3 {
+        font-size: 16px;
+        color: $colorPrimary;
+        font-family: $font-openbold;
+        margin-bottom: 32px;
+
+        @include respond-to(medium) {
+            font-size: 12px;
+            margin-bottom: 21px;
+        }
+    }
+
+    .calc_wrap {
+        .graph_wrap {
+            .emi_amt {
+                display: flex;
+                align-items: baseline;
+
+                @include respond-to(smdesktop) {
+                    justify-content: center;
+                }
+
+                span {
+                    font-size: 36px;
+
+                    @include respond-to(laptop) {
+                        font-size: 28px;
+                    }
+
+                    @include respond-to(smdesktop) {
+                        font-size: 24px;
+                    }
+
+                    &.rupee {
+                        padding-right: .625rem;
+                    }
+
+                    &.emi_amt_text {
+                        font-size: .875rem;
+                        // margin-left: 0;
+                    }
+                }
+            }
+
+
+            .total-mSpend-section {
+                position: relative;
+
+                .totalcalc-card {
+                    .emi_amt {
+                        span {
+                            &.rupee {
+                                padding-right: 5px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .int_prin {
+                .amount {
+                    line-height: 1rem;
+                }
+            }
+
+            .upiAmtTxt {
+                display: inline-flex;
+                align-items: center;
+                -webkit-box-align: center;
+
+                >div {
+                    margin: 0 4px;
+                }
+            }
+        }
+
+    }
+
+    @include respond-to(large) {
+        .input_wrap .tooltip {
+            top: 36px;
+        }
+    }
+
+
+}
+
+// Changes
+.cc_wraper.calculatorsWrapper {
+    >.cmp-container {
+        #secndClm {
+            .totalcalc-card {
+                .btn-wrap {
+                    @include respond-to(medium) {
+                        flex-wrap: wrap;
+                        justify-content: center;
+                        gap: 12px;
+
+                        .btn {
+                            @include respond-to(medium) {
+                                margin-left: 0;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        #anuallSaving,
+        #annualBenefits {
+            .btn_wrap {
+                @include respond-to(medium) {
+                    // flex-wrap: wrap;
+                    // gap: 8px;
+                }
+            }
+        }
+
+        #thirdClm {
+            .saving-detailed-section {
+                .btn_wrap {
+                    display: flex;
+                    gap: 10px;
+                    justify-content: center;
+
+                    @include respond-to(medium) {
+                        flex-wrap: wrap;
+                    }
+
+                    .btn {
+                        margin: unset;
+                        width: 224px;
+
+                        @include respond-to(medium) {
+                            width: 173px;
+                        }
+                    }
+                }
+            }
+
+            // third colunm Tab
+            .detail-lables {
+                width: 100%;
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                margin-left: 0;
+
+                span {
+                    border-radius: 6px;
+                    background: #E1EFFE;
+                    padding: 4px 12px;
+                    margin-right: 16px;
+                    font-size: 12px;
+                    font-family: $font-opensemibold;
+                    color: #1E429F;
+                    text-align: left;
+                    margin: 4px 8px;
+
+                    @include respond-to(medium) {
+                        font-size: 10px;
+                        margin-right: 5px;
+                        margin-left: 0;
+                    }
+                }
+
+                @include respond-to(medium) {
+                    width: 90%;
+                    margin-left: 0px;
+                }
+            }
+        }
+    }
+}
+
+// Changes End
+
+.cc_wraper.calculatorsWrapper {
+    .compactContainerWidth {
+        width: 464px;
+        position: relative;
+
+        @include respond-to(smdesktop) {
+            width: 100%;
+        }
+
+        .gif-animation {
+            position: absolute;
+            bottom: 90px;
+            width: 220px;
+            z-index: 1;
+            // @include respond-to(laptop) {
+            //     bottom: 90px;
+            // }
+
+            @include respond-to(medium) {
+                bottom: 0;
+                width: 160px;
+            }
+        }
+
+        .left-animate {
+            left: -80px;
+
+            @include respond-to(laptop) {
+                left: -60px;
+            }
+
+            @include respond-to(extralarge) {
+                left: 0;
+            }
+        }
+
+        .right-animate {
+            right: -80px;
+            transform: scaleX(-1);
+
+            @include respond-to(laptop) {
+                right: -60px;
+            }
+
+            @include respond-to(extralarge) {
+                right: 0;
+            }
+        }
+    }
+}
+
+.cc_wraper.calculatorsWrapper.tataNeuPlusCalc .saving-calc-section .gif-animation,
+.cc_wraper.calculatorsWrapper.tataNeuInfinityCalc .saving-calc-section .gif-animation {
+    bottom: 170px;
+}
+
+.cc_wraper.calculatorsWrapper.tataNeuPlusCalc .saving-detailed-section .int_prin .text_cont,
+.cc_wraper.calculatorsWrapper.tataNeuInfinityCalc .saving-detailed-section .int_prin .text_cont {
+    @include respond-to(medium) {
+        font-size: 14px;
+    }
+}
+
+.regaliaGoldLoan .calc_wrap {
+    &::-webkit-scrollbar {
+        width: 4px !important;
+    }
+}
+
+.tataNeuPlusCalc .range_container {
+    &::-webkit-scrollbar {
+        width: 5px !important;
+    }
+}
+
+p.emi_amt {
+    font-family: "OpenSans_Bold", sans-serif;
+    line-height: 2rem;
+
+
+    span {
+        font-size: 30px;
+
+        @include respond-to(laptop) {
+            font-size: 28px;
+        }
+
+        @include respond-to(smdesktop) {
+            font-size: 24px;
+        }
+    }
+}
+
+
+
+.btn_white {
+    @include white-btn;
+}
+
+.btn_white:hover {
+    color: $colorPrimary;
+    border: 1px solid white;
+}
+
+.calc_wrap .disclaimerText {
+    display: flex;
+    width: 100%;
+    margin-top: 32px;
+    position: relative;
+    justify-content: center;
+
+    @include respond-to(large) {
+        margin-top: 16px !important;
+    }
+
+    p {
+        font-family: $font-openregular;
+        font-size: 12px;
+        color: #000;
+
+    }
+}
+
+#errorMessageIfZero {
+    position: absolute;
+    left: 15px;
+    line-height: 9px;
+    right: auto;
+    bottom: 6px;
+    margin: 0px;
+    font-family: $font-openregular;
+    color: #ff8f8f;
+    font-size: 12px;
+    display: none;
+
+    @include respond-to(large) {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        margin-top: 15px;
+    }
+
+    @include respond-to(smdesktop) {
+        line-height: 7px;
+    }
+
+    @include respond-to(large) {
+        line-height: 9px;
+    }
+}
+
+.swiggyCalculator {
+    .cc_wraper.calculatorsWrapper .saving-detailed-section .amt_wrap {
+        margin-bottom: 0;
+
+        @include respond-to(large) {
+            margin-bottom: 36px;
+        }
+    }
+}
+
+.tataNeuPlus,
+.tataNeuInfinityPlus {
+    .cc_wraper.calculatorsWrapper .saving-calc-section .btn_wrap {
+        margin-top: 12px;
+    }
+
+    .calculatorsWrapper .graph_wrap .int_prin .text_cont {
+        opacity: 1;
+    }
+}
+
+.saving-calc-section .amt_txt_wrap {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}
+
+// .regaliaCalc.calculator-wrp>.cmp-container {
+//     padding-bottom: 40px;
+
+//     @include respond-to(medium) {
+//         padding: 30px 16px;
+//     }
+
+//     .calc_wrap {
+//         padding-bottom: 0;
+
+//     }
+// }
+
+//dark mode regaliaGold calc
+body.darkscreen {
+    .cc_wraper.calculatorsWrapper {
+        background: #161616;
+    }
+
+    .cc_wraper {
+        .calc_form_wrap {
+            background: #1b1b1b;
+            border: 1px solid hsla(0, 0%, 100%, .1);
+        }
+
+        .slider-icon {
+            &::before {
+                color: white;
+            }
+        }
+
+        .calc_form_wrap .input_wrap {
+            background: #303030;
+            border: 0.0625rem solid #444444;
+            padding: 2px 5px;
+        }
+
+        .cc_range_wrap .range_inner_right {
+
+            .input_wrap input,
+            .rupee,
+            .years,
+            .min_amt,
+            .max_amt {
+                color: #fff;
+            }
+        }
+
+        h3.rangeMainTitle {
+            color: white;
+        }
+
+
+        .noUi-connects {
+            background: #373737;
+        }
+
+        .total-mSpend-section .totalcalc-card {
+            background: #161616;
+        }
+
+        .calculatorsWrapper .total-mSpend-section .totalcalc-card .btn_outline {
+            border: 1px solid #A3BAF9;
+            color: #A3BAF9;
+        }
+
+        .graph_wrap {
+            background-color: #303030;
+        }
+
+        .cc_range_wrap {
+            @include slider-inner-card-dark;
+        }
+
+
+        .saving-detailed-section .amt_wrap .listleft span.icon {
+            color: #a3baf9;
+        }
+
+        .saving-detailed-section .int_prin {
+            border-bottom: 1px solid #a3baf9;
+        }
+
+        .saving-detailed-section .int_prin .text_cont,
+        p.tc-text,
+        .saving-detailed-section h3,
+        .saving-detailed-section .int_prin .amount {
+            color: white;
+        }
+
+        .calc_wrap {
+            border: 1px solid #6D6D6D;
+
+            @include respond-to(large) {
+                border: none;
+            }
+        }
+
+        &.calculatorsWrapper {
+            .calcTabs {
+
+                .calc_form_wrap,
+                .graph_wrap {
+                    border: none;
+                }
+            }
+        }
+    }
+
+    .btn_white {
+        background: #A3BAF9;
+        color: $colorgray;
+        border-color: #A3BAF9;
+    }
+
+    .btn_blue {
+        border-color: #a3baf9;
+    }
+
+    .cc_wraper.calculatorsWrapper .slider-icon img {
+        filter: invert(100%) grayscale(1) contrast(5) brightness(100);
+    }
+
+    .calculator-wrp>.cmp-container .graph_wrap {
+        background-color: #303030;
+    }
+
+    .cc_wraper.calculatorsWrapper .total-mSpend-section .totalcalc-card .btn_outline:hover {
+        border: 1px solid #a3baf9;
+        color: $colorgray;
+    }
+
+    .cc_wraper.calculatorsWrapper .slider-icon {
+        background: #303030;
+        border: .0625rem solid #444;
+    }
+
+    .calculatorsWrapper .calc_form_wrap label .sec-description a {
+        color: #a3baf9;
+    }
+
+    .calc_wrap .disclaimerText p,
+    .cc_wraper.calculatorsWrapper .graph_wrap p.text-detail {
+        color: $white;
+    }
+
+    .cc_wraper.calculatorsWrapper .annualBenifitDetails-section {
+        h3 {
+            color: white;
+        }
+
+        .detail-outer-card {
+            background: #A3BAF9;
+        }
+
+        .detail-inner-contain {
+            background: #1B1B1B;
+        }
+
+        .detail-header-title {
+            border-bottom: 1px solid #A3BAF9;
+        }
+
+        .amount {
+            color: white;
+        }
+
+        .int_prin {
+            .text_cont {
+                color: #f9fafb;
+            }
+        }
+    }
+
+    .cc_wraper.calculatorsWrapper #anuallSaving h3 {
+        color: white;
+    }
+
+    .cc_wraper.calculatorsWrapper .saving-detailed-section .amt_wrap::-webkit-scrollbar-track {
+        background: #616161;
+    }
+
+    .cc_wraper.calculatorsWrapper {
+        .calc_form_wrap {
+            .inner_form_wrap {
+                .range_inner_right {
+                    .form_control p {
+                        color: #fff;
+                    }
+
+                    .range_wrap {
+                        .noUi-connect {
+                            background: #a3baf9;
+                        }
+
+                        .noUi-origin {
+                            .noUi-handle {
+                                border: 0.3125rem solid #292929;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .input_wrap {
+                font-family: OpenSans_Semibold, sans-serif;
+            }
+
+            .input_wrap:focus-within {
+                outline: 1px solid #fff;
+            }
+
+            .input_wrap:focus-visible {
+                outline: unset;
+            }
+
+            .input_wrap {
+                input {
+                    outline: unset;
+                }
+            }
+        }
+
+        >.cmp-container .graph_wrap {
+
+            .emi_amt_wrap {
+                background: #a3baf9;
+
+                .emi_amt_text {
+                    color: #292929;
+                }
+
+                .emi_amt {
+                    color: #292929;
+                }
+            }
+
+            .btn_wrap .btn_outline:hover {
+                background-color: #a3baf9;
+                border-color: transparent;
+                color: #292929;
+            }
+
+            .btn_wrap .btn_outline:hover .icon {
+                color: #292929;
+            }
+        }
+    }
+
+    .cc_wraper.calculatorsWrapper .calc_form_wrap .noUi-target {
+        background: #373737;
+    }
+
+    .cc_wraper.calculatorsWrapper {
+        #thirdClm {
+            .detail-lables {
+                span {
+                    color: #fff;
+                    background: #303030;
+                    border: .0625rem solid #444;
+                }
+            }
+        }
+    }
+}
+
+.cc_wraper.calculatorsWrapper .graph_wrap .btn_wrap .btn {
+    @media screen and (max-width: 400px) {
+        width: auto;
+        // padding: 0 15px;
+        min-width: 110px;
+    }
+}
+
+.calculatorsWrapper .graph_wrap .btn_wrap .btn_outline:hover {
+    @include respond-to(medium) {
+        &:hover {
+            background-color: #fff;
+            color: $colorPrimary;
+
+            .icon-right {
+                color: #ed2024;
+                transform: none;
+            }
+        }
+    }
+}
+
+.calculatorsWrapper .graph_wrap .btn_wrap .btn_blue:hover {
+    @include respond-to(medium) {
+        &:hover {
+            .icon-right {
+                transform: none;
+            }
+        }
+    }
+}
+
+.calculatorsWrapper .graph_wrap .int_prin .text_cont {
+    opacity: 1;
+}
+
+.cc_wraper.calculatorsWrapper .calc_form_wrap .healthcare .input_wrap.amount_wrap {
+    max-width: 90px;
+}
+
+.cc_wraper.calculatorsWrapper .cc_range_wrap .range_inner_right .healthcare label {
+    width: calc(100% - 90px);
+}
+
+.cc_wraper.calculatorsWrapper {
+
+    .calcTabs {
+        .panelcontainer {
+            padding-bottom: .75rem;
+
+            @include respond-to(defaulttab) {
+                padding-bottom: 0;
+            }
+
+            .cmp-tabs__tabpanel--active {
+                padding-bottom: 1.5625rem;
+
+                @include respond-to(large) {
+                    padding-bottom: .75rem;
+                }
+
+                @include respond-to(defaulttab) {
+                    padding-bottom: 0;
+                }
+            }
+        }
+    }
+
+    .calc_form_wrap {
+        .range_inner_right {
+            .input_wrap {
+                input {
+                    font-family: $font-opensemibold;
+                }
+            }
+
+            label {
+                .rm-para {
+                    font-family: $font-opensemibold;
+                }
+            }
+        }
+    }
+
+    .sec-description {
+        &.des-text {
+            opacity: 1;
+        }
+    }
+
+}
+
+// .regaliaCalc {
+//     #thirdClm .btn_wrap {
+//         display: block;
+
+//         .btn {
+//             width: 224px;
+
+//             @include respond-to(large) {
+//                 width: 173px;
+//             }
+//         }
+//     }
+// }
+
+
+@media screen and (device-width: 1280px) {
+    // .regaliaCalc.calculatorsWrapper .range_container {
+    //     max-height: 320px;
+    //     height: auto;
+    // }
+
+    // .regaliaCalc.cc_wraper.calculatorsWrapper .cc_range_wrap .range_inner_right label .rm-para {
+    //     zoom: 80%;
+    // }
+
+    // .regaliaCalc.calculator-wrp .cmp-container .calc_wrap .graph_wrap .btn_wrap {
+    //     margin-top: 0;
+
+    //     .btn {
+    //         font-size: 16px;
+    //     }
+    // }
+
+    .cc_wraper.calculatorsWrapper .inner_form_wrap {
+        zoom: 80%;
+    }
+
+    .cc_wraper.calculatorsWrapper>.cmp-container {
+        width: 74%;
+        zoom: 100%;
+
+        .section-title {
+            zoom: 80%;
+        }
+
+        .sub-title {
+            zoom: 80%;
+        }
+
+        .saving-detailed-section {
+            .int_prin .text_cont {
+                max-width: 430px;
+            }
+
+            #thirdClm .btn_blue.btn {
+                align-items: baseline;
+            }
+        }
+    }
+
+    .cc_wraper.calculatorsWrapper .graph_wrap {
+        zoom: 80%;
+    }
+
+    // .regaliaCalc.calculatorsWrapper .calc_form_wrap .inner_form_wrap {
+    //     margin-bottom: 15px;
+    // }
+
+    // .regaliaCalc.calculatorsWrapper .saving-calc-section .gif-animation {
+    //     bottom: 104px;
+    // }
+
+    // .regaliaCalc.calculatorsWrapper .saving-detailed-section .amt_wrap {
+    //     height: 300px;
+    // }
+    //   .regaliaCalc.calculatorsWrapper .saving-detailed-section .amt_wrap {
+    //     height: 300px;
+    //   }
+    .cc_wraper.calculatorsWrapper .cmp-container .calc_wrap .graph_wrap .btn_wrap {
+        margin-top: 0;
+
+        .btn .icon-right {
+            line-height: normal;
+        }
+    }
+
+    .cc_wraper.calculatorsWrapper #secndClm .calc-title .emi_amt span {
+        font-size: 28px;
+    }
+
+    .cc_wraper.calculatorsWrapper .range_container {
+        height: auto;
+        max-height: 20pc;
+    }
+
+    .cc_wraper.calculatorsWrapper .calc_form_wrap .range_container .range_inner_right .range_wrap {
+        zoom: 80%;
+    }
+
+    .cc_wraper.calculatorsWrapper .cmp-container .calc_wrap .calc_form_wrap .range_container .range_inner_right .range_wrap {
+        zoom: 80%;
+        margin: 9px 0px;
+    }
+
+    .cc_wraper.calculatorsWrapper>.cmp-container #thirdClm .detail-lables {
+        width: 95%;
+    }
+
+}
+
+@media screen and (device-width: 1366px) {
+    .cc_wraper.calculatorsWrapper>.cmp-container {
+        .calcTabs .panelcontainer {
+            padding-bottom: 1.2rem;
+        }
+
+        .calc_form_wrap .noUi-target {
+            height: 0.6rem;
+        }
+
+        #thirdClm .detail-lables {
+            width: 95%;
+        }
+
+        #thirdClm .btn_blue.btn {
+            align-items: baseline;
+        }
+    }
+}
+
+@media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .cc_wraper.calculatorsWrapper .graph_wrap {
+        zoom: 70%;
+    }
+
+    .cc_wraper.calculatorsWrapper {
+        >.cmp-container {
+            .saving-detailed-section {
+                .int_prin .text_cont {
+                    max-width: 370px;
+                }
+            } 
+            #thirdClm .btn_blue.btn{
+            align-items: baseline;
+        }
+        }
+    }
+
+    .cc_wraper.calculatorsWrapper>.cmp-container {
+        zoom: 100%;
+
+        #errorMessageIfZero {
+            left: 30px;
+        }
+
+        .section-title {
+            zoom: 70%;
+        }
+
+        .sub-title {
+            zoom: 88%;
+        }
+    }
+
+    .calculatorsWrapper.calculator-wrp>.cmp-container {
+        padding-bottom: 0;
+        width: 70%;
+
+        .calc_wrap {
+            .graph_wrap {
+
+                .int_prin {
+                    padding-bottom: 15px;
+                    padding-top: 15px;
+
+                    &:first-child {
+                        padding-top: 2px;
+                    }
+                }
+            }
+
+            .calc_form_wrap .inner_form_wrap .form_control label {
+                flex-direction: column;
+                align-items: baseline;
+            }
+        }
+
+    }
+
+    .calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap {
+        margin-bottom: 10px;
+        padding: 10px;
+    }
+
+    .cc_wraper.calculator-wrp .cmp-container .calc_wrap .calc_form_wrap {
+        padding: 20px;
+    }
+
+    .cc_wraper.calculatorsWrapper .saving-detailed-section .int_prin {
+        padding-bottom: 15px;
+    }
+
+    .cc_wraper.calculatorsWrapper .calc_form_wrap,
+    .cc_wraper.calculatorsWrapper .graph_wrap {
+        padding: 20px;
+    }
+
+    .cc_wraper.calculatorsWrapper .range_container {
+        max-height: 280px;
+        height: auto;
+    }
+
+    .cc_wraper.calculatorsWrapper .cc_range_wrap .range_inner_left,
+    .cc_wraper.calculatorsWrapper .cc_range_wrap .range_inner_right .range_wrap,
+    .cc_wraper.calculatorsWrapper .title,
+    .cc_wraper.calculatorsWrapper .text,
+    .cc_wraper.calculatorsWrapper .total-mSpend-section,
+    .cc_wraper.calculatorsWrapper h3.rangeMainTitle {
+        zoom: 80%;
+    }
+
+    .cc_wraper.calculatorsWrapper h3.rangeMainTitle {
+        margin-bottom: 15px;
+    }
+
+    .cc_wraper.calculatorsWrapper .total-mSpend-section .totalcalc-card {
+        padding: 18px 20px;
+        max-width: 600px;
+        margin: 0 auto;
+        flex-direction: row;
+
+        .calc-title {
+            margin-bottom: 0;
+            text-align: left;
+        }
+
+        .btn_wrap {
+            margin-top: 0;
+        }
+    }
+
+    .cc_wraper.calculatorsWrapper .cmp-container .calc_wrap .calc_form_wrap {
+        .range_container {
+            .range_inner_right {
+                .form_control {
+                    zoom: 70%;
+                }
+
+                .range_wrap {
+                    zoom: 70%;
+                }
+
+                .number_wrap {
+                    zoom: 70%;
+                }
+            }
+        }
+    }
+
+    .calculatorsWrapper .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap {
+        margin-bottom: 10px;
+        padding: 10px;
+    }
+
+    .cc_wraper.calculatorsWrapper .btn_wrap .btn {
+        font-size: 16px;
+
+        .icon-right {
+            line-height: normal;
+        }
+    }
+}
+
+.cc_wraper.calculatorsWrapper .range_container::-webkit-scrollbar,
+.cc_wraper.calculatorsWrapper .saving-detailed-section .amt_wrap::-webkit-scrollbar,
+.deposit-calculator .selector-wraplist.active .options::-webkit-scrollbar {
+    width: 5px;
+}
+
+.cc_wraper.calculatorsWrapper .range_container::-webkit-scrollbar-track,
+.cc_wraper.calculatorsWrapper .saving-detailed-section .amt_wrap::-webkit-scrollbar-track {
+    background: #CAE1F9;
+}
+
+body.darkscreen .cc_wraper.calculatorsWrapper .range_container::-webkit-scrollbar-track {
+    background: #303030;
+}
+
+.cc_wraper.calculatorsWrapper {
+    .graph_wrap .int_prin {
+        align-items: flex-start;
+    }
+
+    .saving-detailed-section .amt_wrap .listleft span.icon {
+        line-height: 22px;
+    }
+
+    // .graph_wrap .saving-detailed-section .int_prin p
+    .graph_wrap .saving-detailed-section .int_prin .listleft span.dblock {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .graph_wrap .saving-detailed-section .int_prin p.amount {
+        display: flex;
+    }
+
+    .saving-detailed-section .int_prin:first-child {
+        padding-top: 2px;
+    }
+
+    .saving-detailed-section .int_prin .text_cont {
+        line-height: normal;
+
+        b {
+            font-family: "OpenSans_Semibold";
+        }
+    }
+
+    .graph_wrap .text-detail {
+        line-height: 18px;
+    }
+
+    .cc_range_wrap .range_inner_right .input_wrap input {
+        font-family: $font-opensemibold;
+        line-height: 12px;
+    }
+
+    .saving-detailed-section .int_prin .text_cont {
+        b {
+            font-family: "OpenSans_Semibold", sans-serif;
+        }
+    }
+}
+
+.unwantedId {
+    display: none;
+}
+
+//Credit card and Debit card Easy EMI calculator
+
+.easy-emi-calc{
+    .interest_calc_detail {
+        margin-top: 18px;
+        margin-bottom: 0;
+        width:100%;
+        text-align: right;
+    }
+}
+.easy-emi-calc{
+    .calc_form_wrap .amount_wrap input{
+        @include respond-to(medium){
+            width: 5rem;
+        }
+    }
+    .percent_wrap input{
+        @include respond-to(medium){
+            width: 3rem;  
+        }
+    }
+    .graph_wrap .btn_wrap,
+    .main_emi_amt_wrap{
+        @include respond-to(medium){
+            order:unset;
+        }
+    }
+    .calc_form_wrap{
+        justify-content: center;
+    }
+    .calc_form_wrap .input_wrap span.tooltip{
+        @include respond-to(medium){
+            top: 30px;
+        }
+    }
+    .calc_form_wrap .percent_wrap.input_wrap span.tooltip{
+        @include respond-to(medium){
+            top: 32px;
+        }
+    }
+}
+
+.easyEmiDC,.easyEmiCC {
+  .calculator-wrp .calc_form_wrap .amount_wrap input {
+    width: 5.50rem;
+    @include respond-to(medium) {
+      width:5rem;
+    }
+  }
+  .calculator-wrp .calc_wrap .disclaimerText{
+    text-align: center;
+    margin-top: 16px;
+    .italic{
+        font-style: italic;
+        font-weight: 400;
+        line-height: normal;
+        font-family: $font-openregular;
+        font-size: 12px;
+    }
+}
+  .calculator-wrp .graph_wrap .btn_wrap .btn {
+    width: 100%;
+    font-size: 16px;
+    @include respond-to(medium) {
+      font-size: 14px;
+    }
+  }
+  .calculator-wrp .calc_form_wrap .year_wrap input {
+    width: 1.2rem;
+    @include respond-to(medium) {
+      width: 1rem;
+    } 
+  }
+  .calc_wrap .disclaimerText {    
+    order: 3;
+  }
+  .calc_wrap .disclaimerText p{
+    @include respond-to(large){
+      max-width: 100%;
+    }
+  }
+
+  .amt_txt_wrap{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .graph_wrap .amt_wrap{
+    @include respond-to(mdlaptop) {
+      margin-bottom: 0;
+    }
+  }
+  .graph_wrap .int_prin:last-child{
+        padding-bottom: 1.5rem;
+  }
+  
+}
+

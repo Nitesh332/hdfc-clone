@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Compare Main Card"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/comparecard"
+    title="Compare Card">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <title
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Title"
+                        fieldLabel="Title"
+                        name="./titleValue"/>
+                    <mainPopupTitle
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Popup Title"
+                        fieldLabel="Popup Title"
+                        name="./mainPopupTitle"/>
+                    <filterText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Filter Text"
+                        fieldLabel="Filter Text"
+                        name="./filterText"/>
+                    <proceedCta
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Proceed Text"
+                        fieldLabel="Proceed CTA"
+                        name="./proceedText"/>
+                    <downloadText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Download CTA"
+                        fieldLabel="Download Text"
+                        name="./downloadText"/>
+                    <iconfordownload
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldLabel="Download Icon"
+                        name="./downloadIconClassname">
+                        <items jcr:primaryType="nt:unstructured">
+                            <def
+                                jcr:primaryType="nt:unstructured"
+                                text="(default)"
+                                value=""/>
+                            <downloadicon
+                                jcr:primaryType="nt:unstructured"
+                                text="Download Icon"
+                                value="download-icon icon-download"/>
+                            <printicon
+                                jcr:primaryType="nt:unstructured"
+                                text="Print Icon"
+                                value="icon-print"/>
+                        </items>
+                    </iconfordownload>
+                    <iconforprint
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldLabel="Icon for Print"
+                        name="./printIconClassname">
+                        <items jcr:primaryType="nt:unstructured">
+                            <def
+                                jcr:primaryType="nt:unstructured"
+                                text="(default)"
+                                value=""/>
+                            <downloadicon
+                                jcr:primaryType="nt:unstructured"
+                                text="Download Icon"
+                                value="download-icon icon-download"/>
+                            <printicon
+                                jcr:primaryType="nt:unstructured"
+                                text="Print Icon"
+                                value="icon-print"/>
+                        </items>
+                    </iconforprint>
+                    <errorMessage
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Error Message For Compare Main Pop-Up"
+                        fieldLabel="Error Message"
+                        name="./errorMessage"/>
+                    <errorMessageOnZero
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Error Message For Compare Main Pop-Up If Zero or One Card Selected"
+                        fieldLabel="Error Message If Zero or One Card Selected"
+                        name="./errorMessageOnZeroOrOne"/>
+                    <iconimg
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                        fieldDescription="Select Logo image you want in the print pdf"
+                        fieldLabel="Print Logo Image"
+                        fileReferenceParameter="./printLogoImagefileReferenceParameters"
+                        mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml]"
+                        name="./printLogoImage"
+                        rootPath="/content/dam/hdfcbankpws"/>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

@@ -1,0 +1,243 @@
+<sly data-sly-use.offers="${'com.hdfcbank.pws.core.models.OffersTabModel'}">
+  <sly data-sly-test.offersCfData="${offers.getContentFragmentData}" />
+  <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.swiperList="${caConfig.getCAProperties}">
+    
+      
+      <div class="tabs panelcontainer never-tabs" jsname="aosInit" data-aos="${swiperList.aosEffect @context='attribute'}"
+        data-aos-duration="${swiperList.aosDuration @context='number'}" data-aos-delay="${swiperList.aosDelay @context='number'}"
+        data-aos-offset="${swiperList.aosOffset @context='number'}" data-aos-anchor="${swiperList.aosAnchor @context='attribute'}"
+        data-aos-anchor-placement="${swiperList.aosAnchorPlacement @context='attribute'}" data-delaystep="${swiperList.aosDelayStep @context='number'}"
+        data-onparent="${swiperList.listApplyParent @context='attribute'}"
+        data-durationstep="${swiperList.aosDurationStep @context='number'}">
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'childAosField'}">
+            <sly data-sly-list.childAosItems="${caData.children}">
+              <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @context='text'}"
+                data-multiple="${childAosItems.applyOnMultiple @context='text'}" />
+            </sly>
+          </sly>
+        </sly>
+
+        <div data-placeholder-text="false" class="cmp-tabs neverMiss-tab">
+          <div class="swiper nms-tab_slider"> <input type="hidden" data-delay="${swiperList.offersTabIsdelay @context='text'}"
+              data-pauseonmouseenter="${swiperList.offersTabIspauseOnMouseEnter @context='text'}"
+              data-disableoninteraction="${swiperList.offersTabIsdisableOnInteraction @context='text'}" jsname="offerTabSwiperList"
+              data-isdesktop="${swiperList.offerTabisDesktop @context='text'}" data-ismobile="${swiperList.offersTabisMobile @context='text'}"
+              data-breakpointmobile="${swiperList.offersTabBreakpointMobile @context='text'}"
+              data-arrows="${swiperList.offerTabSliderNavigation @context='text'}" data-dots="${swiperList.offerTabEnablePagination @context='text'}"
+              data-autoplay="${swiperList.offerListAutoPlay @context='text'}" data-spacebetween="${swiperList.offersTabSpaceBetween @context='text'}"
+              data-speed="${swiperList.offerTabIsspeed @context='text'}" data-slidesperview="${swiperList.offerTabSlidesPerView @context='text'}">
+            <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${caData.name == 'offersTabFieldSet'}">
+                <sly data-sly-list.responsiveList="${caData.children}"> <input type="hidden" jsname="multiResponsive"
+                    data-breakpoints="${responsiveList.breakpoints @context='text'}"
+                    data-sliderperview="${responsiveList.sliderperview @context='text'}"
+                    data-spaceBetween="${responsiveList.spaceBetween @context='text'}"
+                    data-isArrowMulti="${responsiveList.isArrowMulti @context='text'}" data-IsdotsMulti="${responsiveList.isDotMulti @context='text'}"
+                    data-direction="${responsiveList.directionResponsive @context='text'}"> </input> </sly>
+              </sly>
+            </sly>
+            <ul role="tablist" class="cmp-tabs__tablist neverMiss-tablist swiper-wrapper">
+              <sly data-sly-list.offerEntry="${offersCfData.keySet}">
+                <sly data-sly-list.offerData="${offersCfData[offerEntry]}">
+                  <li data-cmp-hook-tabs="tab" data-tabs=".${offerData.dataTab @context='text'}" role="group" aria-selected="true"
+                    tabindex="${offerDataList.index == 0 ? 0 : -1}"
+                    class="cmp-tabs__tab neverMiss-tabs swiper-slide ${offerDataList.index == 0 ? 'cmp-tabs__tab--active' : ''}">
+                    <span class="dealsIcon ${offerData.iconClassname}"></span>
+                    <img src="${offerData.iconImage}" alt="icon" data-sly-test="${offerData.iconImage}" />
+                    <h3 class="deal-tab-title">${offerData.text}</h3>
+                  </li>
+                </sly>
+              </sly>
+            </ul>
+            <div class="nms-tabList-swiper-pagination swiper-pagination" data-sly-test="${swiperList.offerTabEnablePagination  @context='html'}"></div>
+          </div>
+          <sly data-sly-test="${swiperList.offerTabSliderNavigation @context='html'}">
+            <div class="nms-swiper-prev swiper-button-prev" tabindex="0" role="button" aria-label="Previous slide"></div>
+            <div class="nms-swiper-next swiper-button-next" tabindex="0" role="button" aria-label="Next slide"></div>
+          </sly>
+          <sly data-sly-list.offerEntry="${offersCfData.keySet}">
+            <sly data-sly-list.offerData="${offersCfData[offerEntry]}">
+            
+              <div class="swiper cardSwiper">
+                <div role="tabpanel" tabindex="${offerDataList.index == 0 ? 0 : -1}"
+                  data-swiperContainerClass="${properties.swiperContainerClass @context='text'}"
+                  class="cmp-tabs__tabpanel ${offerData.dataTab} neverMiss-panel swiper-container ${offerDataList.index == 0 ? 'cmp-tabs__tabpanel--active' : ''}">
+                  <div class="input_get_div" data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                    data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                    data-infinite="${swiperModel.getInfinite @context='html'}"
+                    data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                    data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                    data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                    data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                    data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                    data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                    data-delay="${swiperModel.getIsdelay @context='html'}"
+                    data-speed="${swiperModel.getIsSpeed @context='html'}"
+                    data-direction="${swiperModel.getDirection @context='html'}"
+                    data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                    data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                    data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                    data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                    data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                    data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                    data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                    data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                    data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                    data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                    data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                    data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                    data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                    data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                    data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                    data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                    data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                    data-watchState="${swiperModel.getWatchState @context='html'}"
+                    data-enabled="${swiperModel.getEnabled @context='html'}"
+                    data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+                    data-key="${swiperModel.getKey @context='html'}" data-control="${swiperModel.getControl @context='text'}"
+                    data-inverse="${swiperModel.inverse @context='text'}"
+                    data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                    data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                    data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                    data-effectmobile="${properties.indicatoreffectsMobile @context='text'}"
+                    data-shadow="${swiperModel.getShadow @context='html'}"
+                    data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                    data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                    data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                    data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                    data-next="${swiperModel.getNext @context='html'}"
+                    data-prev="${swiperModel.getPrev @context='html'}"
+                    data-perspective="${swiperModel.getPerspective  @context='html'}"
+                    data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                    data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                    data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                    data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                    data-crossFade="${swiperModel.getCrossFade @context='html'}"
+                    data-depth="${swiperModel.getDepth  @context='html'}"
+                    data-modifier="${swiperModel.getModifier  @context='html'}"
+                    data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                    data-stretch="${swiperModel.getStretch @context='html'}"
+                    data-scale="${swiperModel.getScale @context='html'}"
+                    data-accessibility="${swiperModel.accessibility @context='text'}"
+                    data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                    data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                    data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                    data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                    data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                    data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                    data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                    data-root="${swiperModel.getRoot  @context='html'}"
+                    data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                    data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                    data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                    data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                    data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                    data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                    data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                    data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                    data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                    data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                    data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                    data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                    data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                    data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                    data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                    data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                    data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                    data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                    data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                    data-scaleMobile="${swiperModel.getScaleMobile @context='html'}"
+                    data-ismobilecheck="${properties.isMobile @context='text'}" data-isdesktop="${properties.isDesktop @context='text'}"
+                    data-breakpointmobile="${properties.breakpointMobile @context='text'}"
+                    data-enablePreLoad="${properties.enablePreLoad @context='text'}"
+                    data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @context='text'}"> </div>
+                  <div class="responsivegrid deal-tab-block swiper-wrapper ${offerData.cardVariant}">
+                    <sly data-sly-list.cardData="${offerData.innerData}">
+                      <div class="teaser deals-card swiper-slide ${cardData.classnameForCards}">
+                        <div class="cmp-teaser">
+                          <div class="cmp-teaser__image deals-card-img-wrap">
+                            <div class="cmp-image deal-image">
+                              <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=cardData.image, imageFormat=cardData.dmPreset}" />
+                              <sly data-sly-test="${cardData.imageSize}">
+                                <img data-src="${dmService.getDMURL @context='uri'}&wid=${cardData.imageSize @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                  title="${cardData.imageAltText}" alt="${cardData.imageAltText}" loading="lazy"
+                                  class="cmp-image__image deals-img lozad">
+                              </sly>
+                                <img data-src="${dmService.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                  title="${cardData.imageAltText}" alt="${cardData.imageAltText}" loading="lazy"
+                                  class="cmp-image__image deals-img lozad" data-sly-test="${!cardData.imageSize}">
+                            </div>
+                          </div>
+                          <div class="cmp-teaser__content deals-card-content">
+                            <div class="branch-logo_imgwrap"> 
+                              <sly data-sly-use.dmServiceLight="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=cardData.brandLogoLightTheme, imageFormat=cardData.dmPresetForBrandLogo}" />
+                              <img data-src="${dmServiceLight.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                title="${cardData.brandLogoAlt}" alt="${cardData.brandLogoAlt}" tabindex="0"
+                                class="cmp-image__image brand-img lozad normal"> 
+                                <sly data-sly-use.dmServiceDark="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=cardData.brandLogoDarkTheme, imageFormat=cardData.dmPresetForBrandLogo}" />
+                                <img data-src="${dmServiceDark.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="${cardData.brandLogoAlt}"
+                                alt="${cardData.brandLogoAlt}"  class="lozad dark"> 
+                              </div>
+                            <div class="cmp-teaser__description offer-description"> ${cardData.description @ context='html'} </div>
+                            <div class="cmp-teaser__action-container"> <a href="${cardData.linkPrimaryCta}"
+                                target="${cardData.targetPrimaryCta}"
+                                rel="${cardData.noFollowPrimaryCta ? 'nofollow' : ''}"
+                                data-bgcolor="${cardData.backgroundColor @context='attribute'}" data-textcolor="${cardData.textColor @context='attribute'}"
+                                data-bordercolor="${cardData.borderColor @context='attribute'}"
+                                data-hoverbgcolor="${cardData.backgroundColorOnHover @context='attribute'}"
+                                data-hovertextcolor="${cardData.textColorHover @context='attribute'}"
+                                data-borderhovercolor="${cardData.borderColorOnHover @context='attribute'}"
+                                data-labeltext="${cardData.primaryCta @context='attribute'}"
+                                class="cmp-button-cta cmp-teaser__action-link deals-card-btn">${cardData.primaryCta}</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </sly>
+                  </div>
+                  <div class="swiper-pagination ${properties.swiperContainerClass}-pagination ${offerData.textCta ? '' : 'no-btn-text'}"
+                    data-sly-test="${swiperModel.getEnablePagination  @context='html'}">
+                  </div>
+                  <div class="swiper-btn-wrap" data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+                    <div class="swiper-button-prev card-swiper-prev ${properties.swiperContainerClass}-prev"
+                      data-sly-test.swiperModelGetSliderNav="${swiperModel.getSliderNavigation  @context='html'}"> </div>
+                    <div class="swiper-button-next card-swiper-next ${properties.swiperContainerClass}-next"
+                      data-sly-test="${swiperModelGetSliderNav}"> </div>
+                  </div>
+                  <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                    <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @context='text'}"
+                      data-sliderperview="${responsiveList.sliderperview @context='text'}"
+                      data-spaceBetween="${responsiveList.spaceBetween @context='text'}"
+                      data-isArrowMulti="${responsiveList.isArrowMulti @context='text'}" data-IsdotsMulti="${responsiveList.isDotMulti @context='text'}"
+                      data-direction="${responsiveList.directionResponsive @context='text'}"> </div>
+                  </sly>
+                  <div class="cta-button"> 
+                    <button href="${offerData.link}" data-labeltext="${offerData.textCta @context='attribute'}"
+                      target="_${offerData.target}" data-bgcolor="${offerData.backgroundColor @context='attribute'}"
+                      data-textcolor="${offerData.textColor @context='attribute'}" data-bordercolor="${offerData.borderColor @context='attribute'}"
+                      data-hoverbgcolor="${offerData.backgroundHoverColor @context='attribute'}"
+                      data-hovertextcolor="${offerData.textHoverColor @context='attribute'}"
+                      data-hoverbordercolor="${offerData.borderHoverColor @context='attribute'}"
+                      data-iconcolor="${offerData.iconColor @context='attribute'}"
+                      data-iconcolorhover="${offerData.iconColorHover @context='attribute'}"
+                      rel="${offerData.enableNoFollowPrimaryCta ? 'nofollow' : ''}" type="button"
+                      class="btn cmp-button-cta cmp-button ${offerData.buttonClassname}"
+                      data-sly-test="${offerData.textCta}"
+                      data-sly-element="${offerData.link ? 'a' : 'button'}"
+                      > 
+                      <span
+                        class="cmp-button__text" data-labeltext="${offerData.textCta @context='attribute'}">${offerData.textCta}</span> <span
+                        class="cmp-button__icon ${offerData.iconClass}"></span> </button> </div>
+                </div>
+              </div>
+            </sly>
+          </sly>
+        </div>
+      </div>
+    </sly>
+  </sly>
+</sly>

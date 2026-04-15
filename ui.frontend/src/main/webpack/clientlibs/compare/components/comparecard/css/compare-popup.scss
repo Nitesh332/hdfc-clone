@@ -1,0 +1,516 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+.compare-popup {
+    opacity: 0;
+    visibility: hidden;
+    border-radius: 0.5rem;
+    background: $white;
+    width: 1028px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 5.25rem 3.125rem 5.625rem;
+    position: fixed;
+    top: -50%;
+    left: 0;
+    right: 0;
+    z-index: 99999;
+    overflow: hidden;
+    @include transition(all, 0.3s, ease-in-out);
+    transform: translateY(-50%);
+    @include respond-to(medium) {
+        padding: 2.75rem 0.75rem 0.75rem;
+        width: 100%;
+    }
+    &.popup-show {
+        visibility: visible;
+        opacity: 1;
+        // top: 1rem;
+        top: 50%;
+        @include respond-to(medium) {
+            top: 0;
+            height: 100vh;
+            bottom: 0;
+            transform: none;
+            @include rounded(0px);
+        }
+    }
+    .popup-close {
+        position: absolute;
+        right: 3.9375rem;
+        top: 1.9375rem;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        background-color: $white;
+        @include respond-to(medium) {
+            top: 0.75rem;
+            right: 0.75rem;
+        }
+        .icon-close {
+            font-size: 1.5rem;
+            color: #004c8f;
+            @include respond-to(medium) {
+                font-size: 1rem;
+            }
+        }
+    }
+    .head-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.25rem;
+        .heading {
+            font-size: 1.5rem;
+            line-height: 2.0425rem;
+            font-family: $font-openbold;
+            font-weight: 700;
+            @include respond-to(medium) {
+                font-size: 1rem;
+            }
+        }
+        .filter-container {
+            position: relative;
+        }
+        .filter-trigger {
+            margin-left: auto;
+            border: 1px solid #004C8F;
+            color: #004C8F;
+
+            &.active {
+                +.selection-filter {
+                    opacity: 1;
+                    visibility: visible;
+                    top: calc(100% + 0.4375rem);
+                }
+            }
+            &:hover {
+                color: $white;
+            }
+        }
+    }
+    .comparison-container {
+        max-height: 36.3125rem;
+        overflow-y: auto;
+        padding-right: 0.625rem;
+        height: -webkit-calc(100vh - 245px);
+        height: calc(100vh - 245px);
+        @include respond-to(medium) {
+            height: calc(100vh - 175px);
+        }
+        &::-webkit-scrollbar {
+            width: 0.125rem;
+        }
+        .title {
+            background-color: #E1EEFA;
+            border-radius: 0.25rem;
+            font-size: 1.125rem;
+            line-height: 1.5319rem;
+            padding: 0.5625rem 1rem;
+            margin-bottom: 1rem;
+            @include respond-to(medium) {
+                font-size: 0.875rem;
+            }
+        }
+    }
+    .compare-row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -0.3125rem 1.5625rem;
+        .column {
+            flex: 0 0 25%;
+            max-width: 25%;
+            padding: 0 0.3125rem;
+            margin-bottom: 0.625rem;
+            @include respond-to(medium) {
+                flex: 0 0 50%;
+                max-width: 50%;
+            }
+        }
+        .card {
+            padding: 0.9375rem 0.9375rem 1.125rem;
+            border: 1px solid rgba(41, 41, 41, 0.16);
+            background-color: $white;
+            border-radius: 0.25rem;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            .cc-title {
+                font-size: 1rem;
+                padding-bottom: 0.6875rem;
+                margin-bottom: 1rem;
+                border-bottom: 1px solid rgba(41, 41, 41, 0.16);
+                text-align: left;
+                font-family: $font-openregular;
+                font-weight: 400;
+                @include respond-to(medium) {
+                    font-size: 0.75rem;
+                }
+            }
+
+            .custom-check-comparepopup {
+                display: flex;
+                align-items: center;
+
+                input {
+                    // width: 0.875rem;
+                    // height: .875rem;
+                    margin-right: 7px;
+                    // display: block;
+                    // cursor: pointer;
+
+                    appearance: none;
+                    -webkit-appearance: none;
+                    -moz-appearance: none;
+                    /* optional: ensure it still looks clickable */
+                    cursor: pointer;
+    
+                    &[type="checkbox"]::before {
+                        content: '';
+                        width: 0.875rem;
+                        height: .875rem;
+                        // margin-right: 7px;
+                        display: block;
+                        cursor: pointer;
+    
+                        transition: .1s;
+                        border-radius: 3.154px;
+                        border: 1.5px solid #004083;
+                    }
+                    
+                    /* Style when checkbox is checked */
+                    &[type="checkbox"]:checked::before {
+                        background: #004083;
+                    }
+
+                    &[type="checkbox"]:checked + label::after {
+                        content: "";
+                        display: inline-block;
+                        width: 4px;
+                        height: 8px;
+                        border: solid #fff;
+                        border-width: 0 2px 2px 0;
+                        -o-transform: rotate(45deg);
+                        transform: rotate(45deg);
+                        -webkit-transform: rotate(45deg);
+                        -ms-transform: rotate(45deg);
+                        -webkit-border-radius: 0px;
+                        border-radius: 0px;
+                        left: -17.5px;
+                        position: absolute;
+                        top: 0;
+                    }
+                }
+                label {
+                    // color: #fff;
+                    font-family: $font-opensemibold;
+                    font-size: .6875rem;
+                    line-height: .75rem;
+                    text-transform: uppercase;
+                    cursor: pointer;
+                    position: relative;
+
+                    @media only screen 
+                    and (min-device-width: 428px) 
+                    and (max-device-width: 926px) 
+                    and (-webkit-min-device-pixel-ratio: 3) {
+                        & {
+                            margin-left: 7px;
+                        }
+                    }
+                }
+            }
+        }
+        .cc-img-wrap
+        {
+            img{
+                width: 125px;
+                height: auto;
+            }
+        }
+    }
+    .custom-check {
+        --normal-bg: #eee;
+        --hover-bg: #ddd;
+        --active-bg: #007bff;
+        label {
+            display: flex;
+            align-items: center;
+            color: #003462;
+            font-family: $font-opensemibold;
+            font-size: 0.6875rem;
+            line-height: 0.75rem;
+            text-transform: uppercase;
+            min-height: 1rem;
+            position: relative;
+            cursor: pointer;
+            &:before {
+                content: "";
+                display: block;
+                width: 0.875rem;
+                height: 0.875rem;
+                margin-right: 7px;
+                border-radius: 5px;
+                transition: 0.1s;
+                border-radius: 3.154px;
+                border: 1.5px solid #004083;
+            }
+            &:active {
+                &:before {
+                    transform: scale(0.9);
+                }
+            }
+        }
+        input {
+            display: none;
+            &:checked+label:before {
+                background: #004083;
+            }
+            &:checked+label:after {
+                content: "";
+                display: inline-block;
+                width: 4px;
+                height: 8px;
+                border: solid #fff;
+                border-width: 0 2px 2px 0;
+                -o-transform: rotate(45deg);
+                transform: rotate(45deg);
+                -webkit-transform: rotate(45deg);
+                -ms-transform: rotate(45deg);
+                -webkit-border-radius: 0px;
+                border-radius: 0px;
+                left: 5px;
+                position: absolute;
+                top: 2px;
+            }
+        }
+    }
+    .selection-filter {
+        opacity: 0;
+        visibility: hidden;
+        @include transition(all, 0.3s, ease-in-out);
+        position: absolute;
+        top: calc(100% + 1.25rem);
+        padding: 1rem;
+        right: 0;
+        z-index:2;
+        width: 9.375rem;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        background: #fff;
+        box-shadow: 0px 1.25rem 40.1px 0px rgba(0, 0, 0, 0.08);
+        @include respond-to(large) {
+            box-shadow: 0.5rem 0.5rem 1.625rem 4px rgba(137, 143, 150, 0.1);
+            background: $white;
+            border: 1px solid rgba(0, 76, 143, 0.1);
+            padding: 1.25rem 1rem 0.625rem;
+            @include rounded(0.5rem);
+        }
+        li:not(:last-child) {
+            margin-bottom: 0.875rem;
+        }
+
+        .custom-check-list {
+            --normal-bg: #eee;
+            --hover-bg: #ddd;
+            --active-bg: #007bff;
+            display: inline-flex;
+
+            input {
+                // width: 0.875rem;
+                // height: .875rem;
+                margin-right: 7px;
+                // display: block;
+                // cursor: pointer;
+
+
+                appearance: none;
+                -webkit-appearance: none;
+                -moz-appearance: none;
+                /* optional: ensure it still looks clickable */
+                cursor: pointer;
+
+                &[type="checkbox"]::before {
+                    content: '';
+                    width: 0.875rem;
+                    height: .875rem;
+                    // margin-right: 7px;
+                    display: block;
+                    cursor: pointer;
+
+                    transition: .1s;
+                    border-radius: 3.154px;
+                    border: 1.5px solid #004083;
+                }
+                
+                /* Style when checkbox is checked */
+                &[type="checkbox"]:checked::before {
+                    background: #004083;
+                }
+
+                &[type="checkbox"]:checked + label::after {
+                    content: "";
+                    display: inline-block;
+                    width: 4px;
+                    height: 8px;
+                    border: solid #fff;
+                    border-width: 0 2px 2px 0;
+                    -o-transform: rotate(45deg);
+                    transform: rotate(45deg);
+                    -webkit-transform: rotate(45deg);
+                    -ms-transform: rotate(45deg);
+                    -webkit-border-radius: 0px;
+                    border-radius: 0px;
+                    left: -17.5px;
+                    position: absolute;
+                    top: 2px;
+                }
+                
+            }
+
+
+            label {
+                display: flex;
+                align-items: center;
+                color: #003462;
+                font-family: $font-opensemibold;
+                font-size: .6875rem;
+                line-height: .75rem;
+                text-transform: uppercase;
+                min-height: 1rem;
+                cursor: pointer;
+                position: relative;
+
+                @media only screen 
+                    and (min-device-width: 428px) 
+                    and (max-device-width: 926px) 
+                    and (-webkit-min-device-pixel-ratio: 3) {
+                        & {
+                            margin-left: 7px;
+                        }
+                }
+            }
+        }
+    }
+
+    .btn-wrapper{
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        left: 0;
+        text-align: center;
+        background: #fff;
+        padding: 1.25rem;
+        box-shadow: 0px -18px 77.2px rgba(0, 0, 0, 0.10);
+
+        @include respond-to(medium){
+            padding: 0.9375rem;
+        }
+
+        .btn{
+            padding: 0.75rem 1.25rem;
+        }
+
+        .compare_error_message , .compare_error_message-zero-or-one{
+            color: #ed232a;
+            position: relative;
+            font-family: $font-openregular;
+            font-size: 0.8125rem;
+            line-height: 1rem;
+            margin: 0 0 0.75rem;
+            display: none;
+            left: auto;
+            right: auto;
+            bottom: auto;
+            @include respond-to(large) {
+                font-size: 0.75rem;
+                line-height: 0.9375rem;
+                width: 80%;
+                margin: 0 auto 0.75rem;
+            }
+
+            &.show {
+              display: block;
+            }
+        }
+    }
+}
+
+#pdfPreviewOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .pdf-popup {
+    background: #fff;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    &.no-iframe {
+      padding: 20px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .message-box {
+      padding: 20px;
+
+      .info-text {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .subtext {
+        font-size: 16px;
+        color: #555;
+      }
+    }
+
+    .download-bar {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 15px;
+      background: #f0f0f0;
+      border-top: 1px solid #ccc;
+      margin-right: 10px;
+
+      a,
+      .close-btn {
+        background: #007bff;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 16px;
+        cursor: pointer;
+
+        &:hover {
+          background: darken(#007bff, 10%);
+        }
+
+        @include respond-to(medium) {
+          font-size: 14px;
+        }
+      }
+      a{
+        margin-right: 10px;
+      }
+    }
+  }
+}
+
+
+@import "./compare-popup-darkmode.scss"

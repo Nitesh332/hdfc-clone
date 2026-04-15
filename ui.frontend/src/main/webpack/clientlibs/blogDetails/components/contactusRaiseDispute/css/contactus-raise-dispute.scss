@@ -1,0 +1,995 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.report-section {
+
+    @include respond-to(xssmall) {
+        padding-bottom: 0;
+    }
+
+    @include respond-to(medium) {
+        padding-bottom: 0;
+    }
+
+    &.support-serivce-card {
+
+        .breakLine {
+            display: block;
+        }
+
+        .boldpara {
+            color: rgba(41, 41, 41, 0.8);
+            font-size: 18px;
+            font-family: $font-openbold;
+            line-height: normal;
+        }
+
+        .report-box {
+            .cmp-teaser__content {
+                margin-right: 2.5em;
+            }
+        }
+    }
+
+    .report-row {
+        border-radius: 26px;
+
+        .cmp-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 0 auto;
+
+
+            @include respond-to(large) {
+                margin: 0 auto;
+            }
+
+            @include respond-to(medium) {
+                margin: 0 auto;
+            }
+
+            @include respond-to(xssmall) {
+                padding-bottom: 0;
+            }
+        }
+
+        // This is for the Background color Component cards only
+        &.raise-dispute-wrapp {
+            border-radius: 0;
+
+            >.cmp-container {
+                justify-content: space-between;
+
+                @include respond-to(large) {
+                    flex-direction: column;
+
+                }
+
+                @include respond-to(xssmall) {
+                    padding-bottom: 30px;
+                }
+
+                .dispute-card {
+                    flex: 0 0 50%;
+                    width: 100%;
+                    text-align: left;
+                    margin: 0;
+
+                    @include respond-to(medium) {
+                        max-width: 100%;
+                    }
+
+                    &:first-child {
+                        padding-left: 0;
+                        padding-right: 1rem;
+                    }
+
+                    &:last-child {
+                        padding-right: 0;
+                        padding-left: 1rem;
+                    }
+
+                    @include respond-to(large) {
+                        flex: 0 0 100%;
+                        margin-bottom: 1.5rem;
+
+                        &:first-child {
+                            padding-right: 0;
+                        }
+
+                        &:last-child {
+                            margin-bottom: 0;
+                            padding-left: 0
+                        }
+                    }
+
+                    >.cmp-teaser {
+                        padding: 2.25rem 3.5rem;
+                        border-radius: 8px;
+                        height: 100%;
+
+                        @include respond-to(medium) {
+                            padding: 1.5rem
+                        }
+
+                        .cmp-teaser__content {
+                            padding: 0;
+                            position: unset;
+                            margin-right: 0;
+                        }
+                    }
+
+                    &.type1 {
+                        >.cmp-teaser {
+                            background: $yellow;
+                        }
+                    }
+
+                    &.type2 {
+                        >.cmp-teaser {
+                            background: #DAE0FF;
+                        }
+                    }
+
+
+                    .cmp-teaser__description {
+                        .teaser-title {
+                            font-size: 1.75rem;
+                            line-height: 2.3831rem;
+                            padding-bottom: 0.375rem;
+                            display: block;
+                            letter-spacing: normal;
+                            margin-bottom: 0;
+
+                            @include respond-to(large) {
+                                font-size: 1.4375rem;
+                                line-height: normal;
+                                padding-bottom: 1rem;
+                            }
+                        }
+
+                        .description {
+                            font-size: 1.125rem;
+                            line-height: normal;
+                            padding-bottom: 1.25rem;
+                            margin-bottom: 0;
+                            font-family: $font-openregular;
+                            display: block;
+
+                            @include respond-to(large) {
+                                font-size: 0.875rem;
+                                padding-bottom: 1.5rem;
+                            }
+                        }
+                    }
+
+                    .cmp-teaser__interest {
+                        font-size: 2rem;
+                        background: $white;
+                        padding: 0.7813rem 0;
+                        font-family: $font-openbold;
+                        margin: 0 auto;
+                        border-radius: 0.5rem;
+                        color: $colorgray;
+                        max-width: 328px;
+                        margin-bottom: 1.25rem;
+
+                        @include respond-to(large) {
+                            max-width: 296px;
+                            margin-bottom: 0.75rem;
+                        }
+                    }
+                }
+            }
+
+        }
+
+        // End of the Background color Component card only
+
+        //For Three Cards - About Us Page 
+        &.aboutCards {
+            border-radius: 0;
+
+            .aboutUs-Card-wrap {
+                width: 100%;
+
+                >.cmp-container {
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: nowrap;
+
+                    @include respond-to(laptop) {
+                        margin: 0 -0.75rem;
+                    }
+
+                    @include respond-to(medium) {
+                        flex-wrap: wrap;
+                        justify-content: center;
+                        margin: 0 -0.4063rem;
+                    }
+
+                    @include respond-to(small) {
+                        margin: 0 15px;
+                    }
+
+                    @include respond-to(xssmall) {
+                        margin: 0;
+                    }
+                }
+
+                // for the other Two Cards Component in About Us Page
+                &.type2 {
+                    .aboutUs-cards {
+                        picture {
+                            img {
+                                @include respond-to(smdesktop) {
+                                    height: 260px;
+                                }
+
+                                @include respond-to(medium) {
+                                    height: auto;
+                                }
+                            }
+                        }
+
+                        &:first-child {
+
+                            .teaser-title,
+                            .description {
+                                color: #fff;
+                            }
+                        }
+
+                        &:last-child {
+                            .teaser-title {
+                                max-width: 265px;
+                            }
+                        }
+
+                        .cmp-teaser__content {
+                            top: 1.5rem;
+                            left: 1.5rem;
+                        }
+                    }
+
+                    .about-usBtn {
+                        &.reverse-btn {
+                            flex-direction: row-reverse;
+                        }
+
+                        @include respond-to(extralarge) {
+                            padding: 0.475rem 1rem;
+                        }
+
+                        @include respond-to(large) {
+                            padding: 0.6rem 1.125rem;
+                        }
+                    }
+                }
+
+                // End
+            }
+
+            >.cmp-container {
+                @include respond-to(xssmall) {
+                    padding-bottom: 30px;
+                }
+
+                .aboutUs-cards {
+                    width: calc(50% - 14px);
+                    margin-right: 25px;
+                    margin-left: 0;
+
+                    &:last-child {
+                        margin-right: 0;
+
+                        @include respond-to(medium) {
+                            margin-right: auto;
+                        }
+                    }
+
+                    .cmp-teaser__content {
+                        top: 1.625rem;
+                        left: 1.625rem;
+                        margin: 0;
+                        padding: 0;
+                        z-index: 1;
+
+                        @include respond-to(extralarge) {
+                            top: 0.8rem;
+                            left: 1rem;
+                        }
+
+                        @include respond-to(medium) {
+                            top: 1rem;
+                            left: 1.75rem;
+                        }
+
+                        .about-usBtn {
+                            @include respond-to(large) {
+                                padding: 0.6rem 1.125rem;
+                                font-size: 0.875rem;
+                            }
+
+                            @include respond-to(xssmall) {
+                                font-size: .8125rem;
+                            }
+                        }
+
+                    }
+
+                    .cmp-image__image {
+                        border-radius: 0;
+                    }
+
+                    .teaser-title {
+                        font-size: 22px;
+                        line-height: normal;
+                        margin-bottom: 0.75rem;
+                        letter-spacing: normal;
+                        display: block;
+
+                        @include respond-to(extralarge) {
+                            font-size: 1.125rem;
+                            margin-bottom: 0.35rem;
+                        }
+
+                        @include respond-to(large) {
+                            font-size: 1rem;
+                        }
+                    }
+
+                    .description {
+                        font-size: 0.875rem;
+                        line-height: normal;
+                        margin-bottom: 1rem;
+                        max-width: 23.125rem;
+
+                        @include respond-to(extralarge) {
+                            font-size: 0.875rem;
+                        }
+                    }
+
+                    @include respond-to(laptop) {
+                        margin: 0 0.75rem;
+                    }
+
+                    @include respond-to(medium) {
+                        margin: 0 auto 1.5rem;
+                        width: 100%;
+                        max-width: 328px;
+
+                        &:last-child {
+                            margin-bottom: 0;
+                        }
+                    }
+                }
+
+            }
+        }
+
+        //The End For Three Card Component  - About Us Page
+
+
+        // Logout Cards Component
+        &.logout-cards {
+            border-radius: 0;
+
+            >.cmp-container {
+                justify-content: space-evenly;
+
+                @include respond-to(medium) {
+                    flex-direction: row;
+                }
+
+                @include respond-to(small) {
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                @include respond-to(xssmall) {
+                    padding-bottom: 30px;
+                }
+            }
+
+            .report-box {
+                width: calc(50% - 26px);
+                margin: 0 13px;
+
+                .cmp-image__picture {
+                    display: inline-block;
+                }
+
+                .cmp-image__image {
+                    border-radius: .5rem;
+
+                }
+
+                @include respond-to(medium) {
+                    width: 100%;
+                    margin: 0;
+                    margin-bottom: 20px;
+                    max-width: 328px;
+                }
+
+                .about-usBtn {
+                    @include respond-to(xssmall) {
+                        font-size: .8125rem;
+                    }
+                }
+
+                &:last-child {
+                    margin-bottom: 10px;
+                }
+
+                &.reportbox-1 {
+                    .description {
+                        width: auto;
+
+                    }
+
+                }
+
+                &.reportbox-2 {
+                    .teaser-title {
+                        width: 60%;
+                        color: #fff;
+                        text-shadow: 0px 2px 2.5px rgba(0, 0, 0, 0.60);
+                        line-height: normal;
+                        margin-bottom: 17px;
+
+                        @include respond-to(medium) {
+                            width: 100%;
+                        }
+                    }
+
+                    .description {
+                        color: #fff;
+                    }
+
+                }
+
+                img {
+                    @include respond-to(large) {
+                        width: 100%;
+                    }
+                }
+
+
+                .teaser-title {
+                    font-size: 28px;
+                    font-weight: 700;
+                    font-family: $font-openbold;
+                    line-height: normal;
+                    margin-bottom: 5px;
+
+                    @include respond-to(extralarge) {
+                        font-size: 20px;
+                        line-height: normal;
+                        margin-bottom: 10px;
+                    }
+
+                    @include respond-to(medium) {
+                        font-size: 25px;
+                        width: 100% !important;
+                        line-height: normal;
+                    }
+
+
+                }
+
+                .description {
+                    font-size: 18px;
+                    font-weight: 400;
+                    font-family: $font-openregular;
+                    line-height: normal;
+                    color: #292929;
+                    margin-bottom: 18px;
+
+                    @include respond-to(extralarge) {
+                        font-size: 14px;
+                        line-height: normal;
+                    }
+                }
+
+                .btn-primary {
+                    @include respond-to(extralarge) {
+                        padding: 10px 16px;
+                    }
+                }
+
+            }
+
+            .report-row {
+                @include respond-to(large) {
+                    flex-direction: row;
+                }
+
+                @include respond-to(small) {
+                    flex-direction: column;
+                    align-items: center;
+                }
+            }
+
+
+            .report-box .cmp-teaser__content {
+                top: 3rem;
+                padding: 2rem;
+                transform: translate(0, -33%);
+                margin-right: 0;
+
+                @include respond-to(medium) {
+                    padding: 1.5rem;
+                }
+
+                @include respond-to(xssmall) {
+                    padding: 1rem;
+                }
+            }
+
+            .cmp-teaser {
+                @include respond-to(large) {
+                    width: 100%;
+                }
+            }
+        }
+
+        // End of Logout Component
+
+        //media room cards
+
+        &.media-room-cards {
+            border-radius: 0;
+
+            >.cmp-container {
+                display: block;
+            }
+
+            .btn {
+                @include respond-to(smdesktop) {
+                    padding: 0.775rem 1rem;
+                    font-size: 1rem;
+                }
+
+                @include respond-to(large) {
+                    padding: .6rem 1.125rem;
+                    font-size: .875rem;
+                    line-height: 1.3125rem;
+                }
+
+                @include respond-to(xssmall) {
+                    font-size: .8125rem;
+                }
+            }
+
+            .media-roomCardsWrap {
+                >.cmp-container {
+                    display: flex;
+                    justify-content: space-evenly;
+                    flex-wrap: wrap;
+                    margin: 0;
+
+                    @include respond-to(large) {
+                        flex-direction: column;
+                    }
+                }
+
+                .report-box {
+                    position: relative;
+                    width: calc(50% - 20px);
+                    margin: 10px;
+
+                    >.cmp-teaser {
+                        display: flex;
+                        flex-direction: column;
+                    }
+
+                    @include respond-to(large) {
+                        width: 100%;
+
+                        >.cmp-teaser {
+                            align-items: center;
+                        }
+
+                    }
+
+                    @include respond-to(medium) {
+                        max-width: 328px;
+                        margin: 10px auto 0;
+                    }
+
+                    .cmp-image__image {
+                        border-radius: 0.5rem;
+
+                        @include respond-to(medium) {
+                            width: 100%;
+                        }
+                    }
+
+                    .cmp-image__picture {
+                        display: inline-block;
+                    }
+
+                    .cmp-teaser__content {
+                        padding: 2rem;
+                        top: 50%;
+                        transform: translate(0, -50%);
+                        margin-right: 0;
+                        z-index: 1;
+
+                        @include respond-to(medium) {
+                            top: 0;
+                            transform: translate(0, 0);
+                            padding: 1.5rem;
+                        }
+
+                        @include respond-to(xssmall) {
+                            padding: 1rem;
+                        }
+
+                        .teaser-title {
+                            color: $colorgray;
+                            font-family: $font-openbold;
+                            font-size: 22px;
+                            line-height: 1;
+                            letter-spacing: -0.32px;
+                            margin-bottom: 15px;
+
+                            @include respond-to(smdesktop) {
+                                font-size: 20px;
+                            }
+
+                            @include respond-to(medium) {
+                                font-size: 16px;
+                            }
+
+                            @include respond-to(xssmall) {
+                                font-size: 16px;
+                            }
+                        }
+                    }
+
+                    .description {
+                        color: $neutral600;
+                        font-size: 14px;
+                        margin-bottom: 1rem;
+                        width: 60%;
+
+                        @include respond-to(medium) {
+                            width: 100%;
+                        }
+
+                        @include respond-to(xssmall) {
+                            width: 100%;
+                        }
+
+                        .call-link {
+                            font-weight: 600;
+                        }
+                    }
+                }
+            }
+        }
+
+        &.branch-locator-cards {
+            overflow: hidden;
+            border-radius: 0;
+
+            >.cmp-container {
+                display: block;
+            }
+
+            .branch-locator-swiper {
+                overflow: visible;
+            }
+
+            .branch-cards {
+                width: 100%;
+                margin: 0;
+                @include respond-to(medium)
+                {
+                    margin-bottom:25px;
+                }
+                &.color-one {
+                    >.cmp-teaser {
+                        background: #FBD5D5;
+                        border: 1px solid #fdcfcf;
+                    }
+                }
+
+                &.color-two {
+                    >.cmp-teaser {
+                        background: #B1D5F4;
+                        border: 1px solid #98c9f5;
+
+                    }
+                }
+
+                &.color-three {
+                    >.cmp-teaser {
+                        background: #FCD9BD;
+                        border: 1px solid #fdc496
+                    }
+                }
+
+                &.color-four {
+                    >.cmp-teaser {
+                        background: #83CCAAB2;
+                        border: 1px solid #67c69ab2
+                    }
+                }
+
+                >.cmp-teaser {
+                    min-height: 366px;
+                    padding: 24px 1rem;
+                    border-radius: 8px;
+
+                    @include respond-to(medium) {
+                        min-height: 282px;
+                    }
+
+                    .cmp-teaser__content {
+                        padding: 0;
+                        padding-top: 24px;
+                    }
+
+                    .description {
+                        margin-bottom: 1rem;
+                    }
+
+                    .teaser-title {
+                        margin-bottom: 12px;
+                        font-size: 20px;
+                        font-weight: 700;
+                        font-size: 20px;
+                        line-height: 150%;
+                        letter-spacing: 0%;
+
+                        @include respond-to(medium) {
+                            font-size: 14px;
+                            line-height: 100%;
+                            letter-spacing: 0%;
+                            margin-bottom: 4px;
+
+                        }
+
+                    }
+
+                    .description {
+                        font-weight: 400;
+                        font-size: 14px;
+                        line-height: 150%;
+                        letter-spacing: 0%;
+
+                        @include respond-to(medium) {
+                            font-weight: 400;
+                            font-size: 12px;
+                            margin-bottom: 12px;
+
+                        }
+                    }
+
+                    .cmp-image__image {
+                        position: absolute;
+                        bottom: -1px;
+                        right: 0;
+                        margin-right: 8px;
+                        @include respond-to(medium)
+                        {
+                            max-width: 171px;
+                        }
+                    }
+
+                    .branch-btn {
+                        padding: 9px 16px;
+                    }
+                }
+
+                .cmp-image__image {
+                    border-radius: 0;
+                }
+            }
+
+            .swiper-btn-wrap {
+                margin-top: 21px;
+
+                @include respond-to(medium) {
+                    display: none;
+                }
+            }
+
+            .swiper-pagination {
+                display: none;
+
+                @include respond-to(medium) {
+                    display: block;
+                    bottom: -4px;
+                }
+            }
+        }
+
+    }
+
+    .report-box {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: calc(50% - 26px);
+        margin: 0 10px;
+
+        @include respond-to(large) {
+            width: calc(50% - 20px);
+            margin: 0 10px;
+            height: auto;
+            // align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        @include respond-to(medium) {
+            width: 100%;
+            height: auto;
+
+        }
+
+        @include respond-to(small) {
+            margin: 0.875rem 0;
+        }
+
+        @include respond-to(xssmall) {
+            margin: 0.875rem 0;
+        }
+
+        .cmp-image__image {
+            border-radius: 26px;
+            display: block;
+
+            @include respond-to(large) {
+                width: 100%;
+                height: auto;
+            }
+
+            @include respond-to(small) {
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        .cmp-teaser__content {
+            position: absolute;
+            padding: 1.5rem;
+            margin-right: 2em;
+            top: 0;
+
+            @include respond-to(medium) {
+                margin-right: 0;
+                padding: 1rem;
+            }
+
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            h6,
+            p {
+                line-height: 0;
+            }
+
+            .teaser-title {
+                color: $colorgray;
+                font-family: $font-openbold;
+                font-size: 28px;
+                line-height: 42px;
+                letter-spacing: -0.32px;
+                margin-bottom: 15px;
+                display: inline-block;
+
+                @include respond-to(mdlaptop) {
+                    font-size: 28px;
+                    line-height: 40px;
+                }
+
+                @include respond-to(extralarge) {
+                    font-size: 24px;
+                    line-height: 30px;
+                }
+
+                @include respond-to(smdesktop) {
+                    font-size: 20px;
+                    line-height: 25px;
+                }
+
+                @include respond-to(large) {
+                    font-size: 18px;
+                    margin-bottom: 10px;
+                    line-height: normal;
+                }
+
+                @include respond-to(medium) {
+                    font-size: 25px;
+                    line-height: 35px;
+                }
+
+                @include respond-to(small) {
+                    font-size: 20px;
+                    line-height: normal;
+                }
+
+                @include respond-to(xssmall) {
+                    font-size: 19px;
+                    line-height: normal;
+                }
+            }
+        }
+
+        .description {
+            color: $colorgray;
+            font-size: 18px;
+            margin-bottom: 1.5rem;
+            display: block;
+
+            a {
+                color: #292929;
+                font-weight: 600;
+                display: inline-block;
+
+            }
+
+            @include respond-to(extralarge) {
+                font-size: 16px;
+            }
+
+            @include respond-to(large) {
+                font-size: 12px;
+                margin-bottom: 1rem;
+            }
+
+            @include respond-to(medium) {
+                font-size: 14px;
+            }
+
+            @include respond-to(small) {
+                font-size: 12px;
+            }
+        }
+
+        .btn-secondary {
+            @include respond-to(large) {
+                padding: 0.5rem 0.75rem;
+            }
+        }
+
+        .cmp-teaser {
+            position: relative;
+        }
+    }
+
+    .btn {
+        @include respond-to(smdesktop) {
+            padding: 8px 12px;
+            font-size: 14px;
+        }
+    }
+
+}
+
+//ZOOM
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        .report-section .report-row>.cmp-container {
+            zoom: 80%;
+        }
+    }
+
+}
+
+body.darkscreen {
+    .logout-cards {
+        background: #0d0d0d !important;
+    }
+
+    .raise-dispute-wrapp {
+        background: #1d1f1f;
+    }
+}

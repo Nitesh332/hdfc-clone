@@ -1,0 +1,267 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.calculate_interest {
+
+  &.agriCalculator {
+    background-color: #f8f8f8;
+  }
+
+  position: relative;
+  overflow: hidden;
+
+  @include respond-to(medium) {
+    background: $neutral100;
+  }
+
+  .image {
+    @include respond-to(laptop) {
+      display: none;
+    }
+
+    .cmp-image__image {
+      position: absolute;
+      right: 0;
+      top: 3.75rem;
+    }
+  }
+
+  .section-title {
+    text-align: center;
+
+    @include respond-to(medium) {
+      margin-bottom: 0.75rem;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      text-align: center;
+      color: $colorgray;
+
+      @include respond-to(laptop) {
+        font-size: 2.375rem;
+        line-height: 2.875rem;
+      }
+
+      @include respond-to(large) {
+        font-size: 1.75rem;
+        line-height: normal;
+      }
+
+      @include respond-to(xssmall) {
+        font-size: 1.5rem;
+      }
+    }
+
+    .breakline {
+      display: inline;
+
+      @include respond-to(medium) {
+        display: block;
+      }
+    }
+  }
+
+  .subtitle p {
+    font-size: 1.25rem;
+    font-family: $font-openregular;
+    line-height: normal;
+    color: $colorgray;
+    text-align: center;
+    display: block;
+
+    .breakline {
+      display: inline;
+
+      @include respond-to(medium) {
+        display: block;
+      }
+    }
+  }
+
+  .sub-title,
+  .subtitle {
+    text-align: center;
+  }
+}
+
+.calcTabs--content {
+  .tab-content {
+    opacity: 0;
+    visibility: hidden;
+    height: 0;
+    transition: none;
+
+    &.active {
+      opacity: 1;
+      visibility: visible;
+      height: auto;
+      transition: none;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+  }
+}
+
+.calc_container {
+  .panelcontainer {
+    text-align: center;
+  }
+
+  .cmp-tabs__tabpanel {
+    display: none;
+  }
+
+  .cmp-tabs__tabpanel--active {
+    display: block;
+  }
+}
+
+.calc-just-start {
+  .calculator-tablist {
+    .cmp-tabs__tablist {
+    @include respond-to(defaulttab) {
+      justify-content: start;
+    }
+    }
+  }
+}
+
+.calculator-tablist {
+  .cmp-tabs__tablist {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    margin-bottom: 1.375rem; //changes
+
+    @include respond-to(large) {
+      white-space: nowrap;
+      overflow-x: scroll;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      flex-wrap: nowrap;
+
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    @include respond-to(medium) {
+      display: flex;
+      overflow-x: auto;
+      margin-bottom: 1.25rem;
+      justify-content: center;
+    }
+
+    .cmp-tabs__tab {
+      list-style-type: none;
+      color: $neutral600;
+      text-align: center;
+      width: auto;
+      border-bottom: 1px solid #a5a6a7;
+      position: relative;
+      cursor: pointer;
+      padding: 0 1.25rem 0.3125rem;
+      margin-right: 0;
+      bottom: 1px;
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      @include respond-to(smdesktop) {
+        padding: 0 1rem 0.25px;
+      }
+
+      @include respond-to(large) {
+        padding: 0 0.75rem 0.25px;
+      }
+
+      @include respond-to(medium) {
+        flex-shrink: 0;
+        margin-right: 0;
+        padding-bottom: 0.25rem;
+      }
+
+      .tab-text {
+        font-family: $font-opensemibold;
+        font-size: 1rem;
+        line-height: normal;
+        display: flex;
+        align-items: center;
+
+        @include respond-to(large) {
+          flex-flow: nowrap;
+        }
+
+        @include respond-to(medium) {
+          flex-flow: nowrap;
+          line-height: 1.375rem;
+        }
+
+        @include respond-to(medium) {
+          font-size: 0.875rem;
+        }
+
+        .icon {
+          margin-right: 0.75rem;
+        }
+      }
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      &::after {
+        position: absolute;
+        content: "";
+        display: table;
+        clear: both;
+        bottom: -1px;
+        left: 50%;
+        width: 0;
+        height: 0.059rem;
+        background: #004c8f;
+        transition: width 0.5s ease, opacity 0.5s ease;
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+
+        @include respond-to(medium) {
+          height: 0.0625rem;
+          bottom: -1px;
+        }
+      }
+
+      &:hover,
+      &.cmp-tabs__tab--active {
+        color: $colorPrimary;
+        position: relative;
+        z-index: 1;
+        font-weight: 600;
+
+        .icon {
+          color: $colorSecondary;
+        }
+
+        &::after {
+          opacity: 1;
+          width: 100%;
+          background-color: $colorPrimary;
+        }
+      }
+    }
+  }
+}
+
+@import "./home-calulatorTabs-darkmode.scss";

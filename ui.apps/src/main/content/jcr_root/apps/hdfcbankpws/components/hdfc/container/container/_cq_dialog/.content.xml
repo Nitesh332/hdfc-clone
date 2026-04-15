@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Extended Container"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.container.v1.editor]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/container/container"
+    trackingFeature="core-components:container:v1">
+    <content
+        granite:class="cmp-container__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <hidecomponent
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="If checked The component will hide using query param (?hide=true)."
+                                                name="./hidecomponent"
+                                                text="Hide component"
+                                                uncheckedValue="{Boolean}false"
+                                                value="{Boolean}true"/>
+                                            <layout
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldLabel="Layout"
+                                                name="./layout">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(Default)"
+                                                        value=""/>
+                                                    <simple
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Simple"
+                                                        value="simple"/>
+                                                    <responsive
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Responsive Grid"
+                                                        value="responsiveGrid"/>
+                                                </items>
+                                                <granite:rendercondition
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/foundation/renderconditions/simple"
+                                                    expression="${!cqDesign.layoutDisabled}"/>
+                                            </layout>
+                                            <backgroundColor
+                                                granite:hide="${!cqDesign.backgroundColorEnabled || cqDesign.backgroundColorSwatchesOnly}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldLabel="Background Color"
+                                                name="./backgroundColor"
+                                                showDefaultColors="{Boolean}false"
+                                                showProperties="{Boolean}true"
+                                                showSwatches="{Boolean}true">
+                                                <datasource
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="core/wcm/components/commons/datasources/allowedcolorswatches/v1"/>
+                                            </backgroundColor>
+                                            <backgroundColorSwatchesOnly
+                                                granite:hide="${!cqDesign.backgroundColorEnabled || !cqDesign.backgroundColorSwatchesOnly}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldLabel="Background Color"
+                                                name="./backgroundColor"
+                                                showDefaultColors="{Boolean}false"
+                                                showProperties="{Boolean}false"
+                                                showSwatches="{Boolean}true"
+                                                variant="swatch">
+                                                <datasource
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="core/wcm/components/commons/datasources/allowedcolorswatches/v1"/>
+                                                <granite:data
+                                                    jcr:primaryType="nt:unstructured"
+                                                    cmp-container-v1-dialog-edit-hook="backgroundColorSwatchesOnly"/>
+                                            </backgroundColorSwatchesOnly>
+                                            <noBackgroundOnDarkMode
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="If checked The Background will not get apply on darkmode."
+                                                name="./removeBackgroundOnDark"
+                                                text="Disable Background Color On dark mode"
+                                                uncheckedValue="{Boolean}false"
+                                                value="{Boolean}true"/>
+                                            <backgroundImageAsset
+                                                granite:hide="${!cqDesign.backgroundImageEnabled}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                allowUpload="{Boolean}false"
+                                                class="cq-droptarget"
+                                                fieldDescription="Background image for the container. For accessibility purposes use images that provide adequate contrast with the text"
+                                                fieldLabel="Background Image"
+                                                fileNameParameter="./fileName"
+                                                fileReferenceParameter="./backgroundImageReference"
+                                                mimeTypes="[image/gif,image/jpeg,image/png,image/tiff]"
+                                                name="./file"/>
+                                            <backgroundImageAssetDarkTheme
+                                                granite:hide="${!cqDesign.backgroundImageEnabled}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                allowUpload="{Boolean}false"
+                                                class="cq-droptarget"
+                                                fieldDescription="Background image for the Dark Theme."
+                                                fieldLabel="Background Image For Dark Theme"
+                                                fileNameParameter="./backgroundImageDark"
+                                                fileReferenceParameter="./backgroundImageReferenceDark"
+                                                mimeTypes="[image/gif,image/jpeg,image/png,image/tiff]"
+                                                name="./file"/>
+                                            <classname
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="ClassName attribute to apply to the cmp-container. "
+                                                fieldLabel="ClassName"
+                                                name="./containerV2ClassName"/>
+                                            <id
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ID attribute to apply to the component."
+                                                fieldLabel="ID"
+                                                name="./id"/>
+                                            <accessibilityLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Value of an aria-label attribute for the container, which describes the container content."
+                                                fieldLabel="Label"
+                                                name="./accessibilityLabel"
+                                                value=""/>
+                                            <roleAttribute
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ROLE attribute to apply to the component."
+                                                fieldLabel="Role"
+                                                name="./roleAttribute"
+                                                value=""/>
+                                            <stickyBar
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="if the field is empty then the sticky bar will be visible after the third fold and if you want the stickybar on load then author 0 in the field."
+                                                fieldLabel="Enter the number of pixels after how much scroll the sticky bar should visible"
+                                                name="./stickybarDelay"
+                                                />
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <cq:styles
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/mnt/overlay/cq/gui/components/authoring/dialog/style/tab_edit/styletab"/>
+                    <aos
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Animate On Scroll"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <enableAos
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="If checked AOS Will get enabled.."
+                                                name="./enableAos"
+                                                text="Enable AOS"
+                                                uncheckedValue="{Boolean}false"
+                                                value="{Boolean}true"/>
+                                            <type
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The property specifies the display behavior (the type of rendering box) of an element."
+                                                fieldLabel="Scroll Animation type"
+                                                name="./aosEffect">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(Default)"
+                                                        value=""/>
+                                                    <fade-up
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Up"
+                                                        value="fade-up"/>
+                                                    <fade-down
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Down"
+                                                        value="fade-down"/>
+                                                    <fade-right
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Right"
+                                                        value="fade-right"/>
+                                                    <fade-left
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Left"
+                                                        value="fade-left"/>
+                                                    <fade-up-right
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Up Right"
+                                                        value="fade-up-right"/>
+                                                    <fade-up-left
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Up Left"
+                                                        value="fade-up-left"/>
+                                                    <fade-down-right
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Down Right"
+                                                        value="fade-down-right"/>
+                                                    <fade-down-left
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Down Left"
+                                                        value="fade-down-left"/>
+                                                </items>
+                                            </type>
+                                            <duration
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Duration sets the speed of the animation, deciding how fast or slow the image moves or changes."
+                                                fieldLabel="Duration"
+                                                name="./aosDuration"/>
+                                            <offset
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Offset determines when the animation begins based on how far down the page you've scrolled. It's like saying, &quot;Start the animation when the image is this far from the top of the screen."
+                                                fieldLabel="Offset"
+                                                name="./aosOffset"/>
+                                            <delay
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Delay controls how long the image waits after it appears on the screen before starting to animate. It's like a pause before the action begins."
+                                                fieldLabel="Delay"
+                                                name="./aosDelay"/>
+                                            <anchor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="AOS Anchor determines where the animation begins in relation to the element. It's like setting a starting point for the action. It is to where the animation should be applied.&#xa;For classes you give value like .classname&#xa;For Id you give value like  #idname"
+                                                fieldLabel="Anchor Value"
+                                                name="./aosAnchor"/>
+                                            <anchorplacement
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="AOS Anchor Placement decides whether the animation starts above, below, or exactly where the anchor point is located."
+                                                fieldLabel="Anchor placement"
+                                                name="./aosAnchorPlacement">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(Default)"
+                                                        value=""/>
+                                                    <top-bottom
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Top Bottom"
+                                                        value="top-bottom"/>
+                                                    <center-bottom
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Center Bottom"
+                                                        value="center-bottom"/>
+                                                    <bottom-bottom
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Bottom Bottom"
+                                                        value="bottom-bottom"/>
+                                                    <top-center
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Top Center"
+                                                        value="top-center"/>
+                                                    <center-center
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Center Center"
+                                                        value="center-center"/>
+                                                    <bottom-center
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Bottom Center"
+                                                        value="bottom-center"/>
+                                                </items>
+                                            </anchorplacement>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </aos>
+                     <childaos
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Child Aos"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <delaystep
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Mention Step that increase Delay by In Each Element of the Component. In Case of Manual Animation If you Want To Add manual animation for Specific Resolution Then Mention Height. For Ex : 1366"
+                                                fieldLabel="Delay Step (Mention Height for Manual Animation.)"
+                                                name="./aosDelayStep"/>
+                                            <durationstep
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Mention Step that increase Duration by in Each Element of The Component. In Case of Manual Animation If you Want To Add manual animation for Specific Resolution Then Mention Width. For Ex : 768"
+                                                fieldLabel="Duration Step (Mention Width for Manual Animation.)"
+                                                name="./aosDurationStep"/>
+                                            <applyInparent
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="If checked AOS elements will applied on the Parent Elemnent.."
+                                                name="./listApplyParent"
+                                                text="Apply On Parent ?"
+                                                uncheckedValue="{Boolean}false"
+                                                value="{Boolean}true"/>
+                                            <childaosmulti
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldDescription="Mention the Child Classes Where you want to apply AOS."
+                                                fieldLabel="Elements">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./childAosField">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <element
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldDescription="Mention the Element name where you want aos"
+                                                            fieldLabel="Name"
+                                                            name="./aosChildElementName"/>
+                                                        <multiple
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            fieldDescription="If Checked AOS will apply on the all element with same classname or element Name."
+                                                            name="./applyOnMultiple"
+                                                            text="Apply On Multiple"
+                                                            uncheckedValue="{Boolean}false"
+                                                            value="{Boolean}true"/>
+                                                    </items>
+                                                </field>
+                                            </childaosmulti>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </childaos>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

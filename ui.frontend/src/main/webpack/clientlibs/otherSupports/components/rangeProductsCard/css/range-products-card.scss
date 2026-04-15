@@ -1,0 +1,38 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+// .nri-deposit.linear-gradient.rate-products-cards{
+//     >.cmp-container{
+//         .box-container{
+//             >.cmp-container{
+//                 .msme-gloabltrade-slider{
+//                     .swiper-pagination{
+//                         display: none;
+//                     }
+
+//                     .swiper-wrapper{
+//                         @include respond-to(medium){
+//                             flex-direction: column;
+//                         }
+//                     }
+//                 }
+//                 .button{
+//                     @include respond-to(medium){
+//                         margin-top: 24px;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .container.linear-gradient.nri-deposit.rate-products-cards{
+//     background-color: #f0f6fb;
+// }
+
+body.darkscreen{
+    .nri-deposit{
+        >.cmp-container{
+            background: #161616 !important;
+        }
+    }
+}

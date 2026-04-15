@@ -1,0 +1,88 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+body.darkscreen {
+    .bd-table-wrap {
+      table {
+          border: 1px solid rgba(41, 41, 41, 0.20);
+          background: #FFF;
+            th,
+            td {
+                border-right: 1px solid #29292929;
+                color: $colorgray;
+            }
+            th {
+                background: #EDFAFA !important;
+                color: #292929 !important;
+            }
+            // tbody {
+            //     tr {
+            //         &:nth-child(even) {
+            //             border-bottom: 1px solid rgba(41, 41, 41, 0.08);
+            //             border-top: 1px solid rgba(41, 41, 41, 0.08);
+            //             background: rgba(219, 220, 221, 0.20);
+            //         }
+            //     }
+            // }
+        }
+    }
+    // liked disliked wrapper 
+    .feedback-wrap {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: $black700;
+        .feedback-content {
+            color: $white;
+        }
+        .icon {
+            color: $white;
+        }
+    }
+    // radio and checkbox container Help us wrapper
+    .help-rc-wrapper {
+        border: 1px solid $white;
+        background: $black700;
+        .help-rc-title .cmp-title__text {
+            color: $white;
+        }
+    }
+    .helpUs-checkbox-list {
+        .custom-check {
+            label {
+                color: $white;
+                &:before {
+                    border: 0.5px solid $white;
+                }
+            }
+            input {
+                &:checked+label {
+                    color: $lightblueD;
+                }
+                &:checked+label:before {
+                    background: $lightblueD;
+                    border: 0.5px solid $lightblueD;
+                }
+                &:checked+label:after {
+                    border-color: $colorgray;
+                }
+            }
+        }
+        .custom-radio {
+            label {
+                color: $white;
+                &:before {
+                    border: 0.5px solid $white;
+                }
+            }
+            input {
+                &:checked+label {
+                    color: $lightblueD;
+                }
+                &:checked+label:before {
+                    background: black;
+                    border: 5px solid $lightblueD;
+                }
+                &:checked+label:after {
+                    background-color: $colorgray;
+                }
+            }
+        }
+    }
+}

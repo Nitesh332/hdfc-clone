@@ -1,0 +1,1079 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+  .msme-global-trade-service .gloabservce-btn_outline {
+    border: 1px solid $white;
+    color: $white;
+  }
+}
+
+.msme-global-tradeService {
+  padding: 2.5rem 0;
+
+  // @include respond-to(medium) {
+  //   padding: 1.875rem 0;
+  // }
+
+  >.cmp-container {
+    padding: 0;
+
+    @include respond-to(large) {
+      padding: 0;
+    }
+
+    @include respond-to(small) {
+      padding: 0;
+    }
+
+    // @include respond-to(xssmall) {
+    //   padding: 0 1rem; 
+    // }
+
+    .msme-global-trade-service {
+      // background-color: $white;
+      overflow: hidden;
+
+      &.linear-gradient {
+        background: $white;
+      }
+
+      .cmp-title__text {
+        padding-bottom: 0.75rem;
+      }
+
+      .msme-globaltrade-wrapp {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        .cmp-teaser__title {
+          font-size: 18px;
+          font-family: $font-openbold;
+          padding-bottom: 0.75rem;
+        }
+      }
+
+      .msme-gloablservice-head {
+        position: relative;
+
+        .section-title {
+          // padding-bottom: 0.75rem;
+
+          @include respond-to(laptop) {
+            padding-bottom: 0;
+          }
+
+          @include respond-to(mdlaptop) {
+            padding-bottom: 0;
+          }
+
+          @include respond-to(large) {
+            font-size: 2.375rem;
+          }
+
+          @include respond-to(medium) {
+            font-size: 1.75rem;
+          }
+
+          @include respond-to(xssmall) {
+            font-size: 1.5rem;
+          }
+        }
+
+        .sub-title {
+          display: block;
+          // padding-bottom: 1.8125rem;
+
+          @include respond-to(laptop) {
+            padding-bottom: 0;
+          }
+
+          @include respond-to(mdlaptop) {
+            padding-bottom: 0;
+          }
+
+          @include respond-to(large) {
+            font-size: 1rem;
+          }
+        }
+      }
+
+      .swiper-btn-wrap {
+        position: absolute;
+        top: -13%;
+        right: 0;
+        transform: translateY(-16px);
+        margin-top: -16px;
+
+        @include respond-to(mdlaptop) {
+          top: -11%;
+        }
+
+        @include respond-to(medium) {
+          display: none;
+        }
+      }
+
+      &.componentWithoutDesc {
+        .swiper-btn-wrap {
+          top: -8%;
+
+          @include respond-to(mdlaptop) {
+            top: -8%;
+          }
+        }
+      }
+
+      .beneFeat-cards {
+        >.cmp-teaser {
+          box-shadow: 0px 0px 8px 0px #00000014;
+          border: 1px solid #dbdcdd33;
+          padding: 1rem;
+          border-radius: 0.5rem;
+          max-width: unset;
+          min-width: unset;
+          width: 100%;
+          height: 100%;
+
+          // height: 29.875rem;
+          // margin-right: 28px;
+          @include respond-to(laptop) {
+            min-width: auto;
+          }
+
+          @include respond-to(mdlaptop) {
+            min-width: 10rem;
+            max-width: 100%;
+            // height: 28.475rem;
+          }
+
+          @include respond-to(extralarge) {
+            // height: 30.575rem;
+          }
+
+          @include respond-to(large) {
+            // height: 28.475rem;
+          }
+
+          @include respond-to(medium) {
+            padding: 0.75rem;
+            min-width: auto;
+            max-width: 100%;
+            // height: 26.5625rem;
+            margin-right: 12px;
+          }
+
+          .cmp-teaser__image {
+            // overflow: visible;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            height: auto;
+            visibility: visible;
+            transition: all 0.3s ease;
+
+            @include respond-to(laptop) {
+              overflow: hidden;
+            }
+
+            @include respond-to(mdlaptop) {
+              overflow: hidden;
+            }
+
+            @include respond-to(medium) {
+              margin-bottom: 1rem;
+            }
+
+            .cmp-image {
+              display: flex;
+              border-radius: 8px;
+            }
+
+            .cmp-image__picture {
+              width: 100%;
+            }
+
+            .img {
+              transition: all 0.3s ease;
+            }
+          }
+
+          .cmp-teaser__content {
+            .section-title {
+              font-size: 18px;
+              font-family: $font-openbold;
+              margin-bottom: 0.75rem;
+              line-height: normal;
+            }
+
+            >.cmp-teaser__description {
+              >ul {
+                height: 9.375rem;
+                margin-bottom: 1.45rem;
+                margin-right: 0;
+                overflow-y: auto;
+
+                @include respond-to(xssmall) {
+                  height: 7.563rem;
+                }
+
+                &::-webkit-scrollbar {
+                  width: 5px;
+                }
+
+                li {
+                  margin: 0;
+                }
+              }
+            }
+          }
+
+          &:hover {
+            .beneFeat-img-wrap {
+              .bf-card-img {
+                transform: scale(1.1);
+              }
+            }
+          }
+
+          .bf-card-btn-wrap {
+            position: absolute;
+            bottom: 1.625rem;
+
+            @include respond-to(small) {
+              bottom: 0.75rem;
+            }
+
+            @include respond-to(medium) {
+              bottom: 1rem;
+            }
+          }
+        }
+      }
+
+      .beneFeat-inner-card {
+        .cmp-teaser__description {
+          padding-bottom: 1.5rem;
+
+          .list {
+            min-height: 149px;
+          }
+        }
+      }
+
+      //swiper button and Dots
+      .msme-gloabltrade-slider {
+        overflow: visible;
+        padding-bottom: 2rem;
+
+        @include respond-to(medium) {
+          padding-bottom: 1.5rem;
+        }
+
+        .swiper-pagination {
+          position: static;
+          margin-top: 1.375rem;
+          display: none;
+
+          @include respond-to(medium) {
+            display: block;
+          }
+
+          .swiper-pagination-bullet {
+            background: $primary100;
+            opacity: 1;
+          }
+
+          .swiper-pagination-bullet-active {
+            background: $colorPrimary;
+          }
+        }
+      }
+
+      li {
+        position: relative;
+        padding-left: 1.375rem;
+        font-size: 0.875rem;
+        font-family: $font-openregular;
+        line-height: 1.3125rem;
+        padding-bottom: 0.5rem;
+
+        @include respond-to(medium) {
+          padding-left: 1.275rem;
+          padding-bottom: 0.5rem;
+        }
+
+        .icon-right-tick {
+          //bf-checkmark
+          color: #31c48d;
+          font-size: 0.75rem;
+          position: absolute;
+          left: 0;
+          top: 5px;
+        }
+
+        &:last-child {
+          padding-bottom: 0;
+        }
+      }
+
+      .cmp-teaser__action-container {
+        display: flex;
+      }
+
+      .cmp-teaser__action-link {
+        margin-right: 12px;
+        &:nth-child(2){
+          @include respond-to(smdesktop){
+            margin-right: 3px;
+          }
+        }
+
+        // @include respond-to(mdlaptop){
+        //   margin-right: 6px;
+        // }
+
+        @include respond-to(large){
+          margin-right: 12px;
+        }
+      }
+
+      .gloabservce-btn_outline {
+        border: 1px solid $colorPrimary;
+        color: $colorgray;
+      }
+
+      .msme-btn-wrap {
+        text-align: center;
+      }
+
+      @-moz-document url-prefix() {
+        .buttonwithcolors {
+          margin-bottom: 1px;
+        }
+      }
+    }
+  }
+  
+  .cmp-list__item {
+    position: relative;
+    padding-left: 1.125rem;
+    font-size: 0.875rem;
+    font-family: $font-openregular;
+    line-height: 1.3125rem;
+    padding-bottom: 0.5rem;
+
+    .bf-checkmark {
+      color: #31c48d;
+      font-size: 0.75rem;
+      position: absolute;
+      left: 0;
+      top: 5px;
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+
+  .btn {
+    padding: 0.5625rem 1rem;
+  }
+}
+
+.msme .msme-global-trade-service .beneFeat-cards>.cmp-teaser .cmp-teaser__content .cmp-teaser__description ul li .icon-right-tick {
+  font-size: .75rem;
+  line-height: 1rem;
+}
+
+.nri-deposit {
+  padding-top: 0;
+  padding-bottom: 0;
+
+  &.linear-gradient {
+    background: #faf2da;
+  }
+
+  >.cmp-container {
+    padding: 40px 0;
+
+    @include respond-to(defaulttab) {
+      padding: 30px 0;
+    }
+
+    .careersopportunities-wrapp {
+      >.cmp-container {
+        .box-container {
+            >.cmp-container { 
+              @media (max-width: 1200px) {
+                  max-width: 1070px;
+                }
+            }
+          }
+      }
+    }
+
+    .box-container {
+      >.cmp-container {
+
+        // max-width: 1280px;
+        @media (max-width: 1200px) {
+          max-width: 991px;
+        }
+
+        @include respond-to(medium) {
+          max-width: 720px;
+        }
+
+        .msme-gloablservice-head {
+          .section-title {
+            margin-bottom: 1rem;
+
+            @include respond-to(defaulttab) {
+              margin-bottom: .75rem;
+            }
+          }
+
+          .sub-title {
+            // p
+            margin-bottom: 18px;
+
+            @include respond-to(defaulttab) {
+              margin-bottom: 1.625rem;
+            }
+          }
+        }
+
+        .panelcontainer.msme-gloabltrade-slider {
+          margin-top: 1.5rem;
+        }
+
+        .swiper-pagination {
+          position: static;
+          margin-top: .625rem;
+          margin-bottom: 1.5rem;
+        }
+
+        .swiper-wrapper {
+          justify-content: center;
+          column-gap: 24px;
+          margin-bottom: 1.5rem;
+
+          @media (max-width: 1200px) {
+            flex-wrap: wrap;
+            column-gap: 16px;
+            row-gap: 20px;
+          }
+
+          @include respond-to(extralarge) {
+            margin-bottom: 1rem;
+          }
+
+          @include respond-to(smdesktop) {
+            column-gap: 16px;
+            margin-bottom: 16px;
+            flex-wrap: nowrap;
+          }
+
+          @include respond-to(large) {
+            margin-bottom: 0;
+          }
+
+          @include respond-to(medium) {
+            justify-content: flex-start;
+            column-gap: unset;
+          }
+
+          .swiper-slide {
+            flex-shrink: unset;
+            height: auto;
+            width: unset;
+
+            @include respond-to(medium) {
+              flex-shrink: 0;
+            }
+
+            @media (max-width: 1200px) {
+              width: 31.5%;
+            }
+
+            .beneFeat-cards {
+              height: 100%;
+
+              .cmp-teaser {
+                width: 22rem;
+                min-width: unset;
+                height: 100%;
+                padding: 0;
+                box-shadow: none;
+                border: 1px solid rgba(41, 41, 41, .1);
+
+                .cmp-teaser__content {
+                  .section-title {
+                    margin-bottom: .75rem;
+                  }
+
+                  flex: 1 0 0;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: space-between;
+                  padding: 0.75rem 1rem 1.1875rem;
+
+                  @include respond-to(medium) {
+                    padding: 1rem 0.75rem 1.5rem;
+                  }
+
+                  ul {
+                    li {
+                      margin-bottom: 0.5rem;
+                    }
+                  }
+
+                  .cmp-teaser__action-container {
+                    display: flex;
+                    align-items: center;
+                  }
+                }
+
+                .cmp-teaser__image {
+                  padding: 1rem 1rem 0;
+                  margin-bottom: 0;
+                }
+
+                @include respond-to(smdesktop) {
+                  width: 312px;
+                }
+
+                @media screen and (max-width: 1200px) {
+                  width: 100%;
+                }
+
+                @include respond-to(large) {
+                  width: 288px;
+                }
+
+                @include respond-to(medium) {
+                  width: 100%;
+                }
+
+                .cmp-teaser__content {
+                  display: flex;
+                  flex-direction: column;
+                  height: 100%;
+
+                  .cmp-teaser__description {
+                    flex: 1;
+                    margin-bottom: 1.25rem;
+
+                    h3 {
+                      .section-title {
+                        font-size: 20px;
+                      }
+                    }
+
+                  }
+
+                  .cmp-teaser__action-container {
+
+                    .gloabservce-btn {
+                      margin-right: 1.25rem;
+                      padding: 0.5625rem 1rem;
+
+                      @media screen and (max-width:1024px) {
+                        margin-right: .5rem;
+                        padding: .375rem .75rem;
+                      }
+                    }
+
+                    .gloabservce-btn_outline {
+                      padding: 0.5625rem 1rem;
+                      border-radius: 0.5rem;
+                      border: 1px solid #004c8f;
+                      color: #292929;
+
+                      @media screen and (max-width:1024px) {
+                        padding: .375rem .75rem;
+                      }
+
+                      &:hover {
+                        background: #004c8f;
+                        color: #fff;
+                      }
+                    }
+                  }
+
+                  ul {
+                    height: 8.0625rem;
+                    overflow: auto;
+                    margin-right: 0;
+                    padding-right: 3px;
+                    margin-bottom: 0;
+
+                    .icon-right-tick {
+                      color: #31c48d;
+                      font-size: 0.75rem;
+                      position: absolute;
+                      left: 0;
+                      top: 5px;
+                    }
+
+                    &::-webkit-scrollbar {
+                      width: 5px;
+                    }
+
+                    @include respond-to(small) {
+                      height: 7.4625rem;
+                    }
+                  }
+                }
+              }
+
+              &.fs1 {
+                .cmp-teaser__description {
+                  p {
+                    font-size: 1rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &.career-opportunities-wrap {
+    >.cmp-container {
+      .box-container { 
+        >.cmp-container  {
+          .swiper-wrapper {
+            @include respond-to(large) {
+              flex-wrap: wrap;
+            }
+      
+            .swiper-slide {
+              @include respond-to(large) {
+                width: 100%;
+              }
+            }
+          }
+
+          .beneFeat-cards {
+            .cmp-teaser__content  {
+              .cmp-teaser__description {
+                p {
+                  font-size: 1rem;
+                }
+              }
+            }
+          }
+        }
+
+      }
+    } 
+  }
+}
+
+.nri-deposit.nri-investment {
+  &.linear-gradient {
+    background-color: #f3f4f6;
+  }
+
+  overflow-x: hidden;
+
+  >.cmp-container {
+    .box-container {
+      >.cmp-container {
+        @include respond-to(mdlaptop) {
+          max-width: 1170px;
+        }
+
+        @media screen and (max-width: 1200px) {
+          max-width: 991px;
+        }
+
+        @media screen and (max-width: 992px) {
+          max-width: 920px;
+        }
+
+        @include respond-to(medium) {
+          max-width: 720px;
+        }
+
+        @include respond-to(small) {
+          max-width: 540px;
+          padding: 0 16px;
+        }
+
+        // @include respond-to(small){
+        //   max-width: 100%;
+        //   padding: 0 16px;
+        // }
+        .msme-gloablservice-head {
+          .section-title {
+
+            @include respond-to(small) {
+              margin-bottom: 0.75rem;
+            }
+          }
+
+          .sub-title {
+            font-size: 1.125rem;
+            line-height: normal;
+            margin-bottom: 2.25rem;
+            display: block;
+
+            @media screen and (max-width: 1200px) {
+              font-size: 18px;
+            }
+
+            @include respond-to(medium) {
+              font-size: 1rem;
+              margin-bottom: unset;
+            }
+
+            @include respond-to(small) {
+              // margin-bottom: .75rem;
+            }
+          }
+        }
+
+        .msme-gloabltrade-slider {
+          margin-top: 0;
+        }
+
+        .swiper {
+          overflow: visible;
+
+          .swiper-pagination {
+            position: static;
+            margin-top: 1rem;
+            margin-bottom: 1.3rem;
+          }
+
+          .swiper-wrapper {
+            justify-content: flex-start;
+            column-gap: unset;
+            margin-bottom: 0;
+
+            @media (max-width: 1200px) {
+              flex-wrap: unset;
+            }
+
+            .swiper-slide {
+              flex-shrink: 0;
+
+              .beneFeat-cards {
+                .cmp-teaser {
+                  width: unset;
+                  border-radius: 0.5rem;
+                  border: 1px solid rgba(41, 41, 41, 0.1);
+                  background: #fff;
+                  box-shadow: unset;
+
+                  .cmp-teaser__content {
+                    .cmp-teaser__description {
+
+                      h3,
+                      h2,
+                      h1,
+                      h4,
+                      h5,
+                      h6 {
+                        .section-title {
+                          line-height: normal;
+                          margin-bottom: 1rem;
+
+                          @include respond-to(medium) {
+                            font-size: 18px;
+                            margin-bottom: 12px;
+                          }
+                        }
+                      }
+                    }
+
+                    .cmp-teaser__action-container {
+                      @media screen and (max-width: 1200px) {
+                        display: flex;
+                      }
+                    }
+
+                    ul {
+
+                      // height: unset;
+                      .icon-right-tick {
+                        color: #31c48d;
+                        font-size: 0.75rem;
+                        position: absolute;
+                        left: 0;
+                        top: 5px;
+                      }
+
+                      li {
+                        @include respond-to(medium) {
+                          font-size: 12px;
+                          margin-bottom: 0.5rem;
+                          line-height: normal;
+                        }
+                      }
+                    }
+                  }
+
+                  .cmp-teaser__image {
+                    img {
+                      @media screen and (max-width: 1200px) {
+                        height: 140px;
+                        object-fit: cover;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          .swiper-pagination {
+            display: none;
+
+            @include respond-to(medium) {
+              display: block;
+            }
+          }
+
+          .swiper-btn-wrap {
+            margin-top: 1.5rem;
+
+            @include respond-to(medium) {
+              display: none;
+            }
+          }
+        }
+
+        .buttonwithcolors {
+          margin-top: 1.3rem;
+        }
+      }
+    }
+  }
+}
+
+
+// Career Page Learning and Career Coaching
+.nri-deposit.nri-investment.careercoaching {
+  .msme-global-trade-service {
+    >.cmp-container{
+      padding: 0;
+      @include respond-to(xssmall){
+        padding: 0 1rem;
+      }
+      .text.msme-gloablservice-head {
+
+        .sub-title {
+          margin-bottom: 1.625rem;
+        }
+      }
+    }
+  }
+}
+
+.nri-deposit.nri-investment.overflow-set{
+  overflow: hidden;
+}
+
+// Career Page Learning and Career Coaching Zoom
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1280px) {
+    .nri-deposit.nri-investment.careercoaching {
+      .msme-global-trade-service {
+          .text.msme-gloablservice-head {
+            .section-title {
+              font-size: 3rem;
+            }
+  
+            .sub-title {
+              font-size: 1.25rem;
+              margin-bottom: 1.125rem;
+  
+            }
+          }
+  
+          .button.buttonwithcolors {
+            margin-top: 2rem;
+          }
+      }
+    }
+  }
+
+  @media (max-width: 1366px) {
+    .nri-deposit.nri-investment.careercoaching {
+      .msme-global-trade-service {
+        .text.msme-gloablservice-head {
+          .section-title {
+            font-size: 3rem;
+          }
+
+          .sub-title {
+            font-size: 1.25rem;
+            margin-bottom: 1.125rem;
+
+          }
+        }
+
+        .button.buttonwithcolors {
+          margin-top: 2rem;
+        }
+      }
+    }
+  }
+
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .nri-deposit.nri-investment.careercoaching {
+      .msme-global-trade-service {
+        .text.msme-gloablservice-head {
+          .section-title {
+            font-size: 3rem;
+          }
+
+          .sub-title {
+            font-size: 1.25rem;
+            margin-bottom: 1.125rem;
+          }
+        }
+
+        .button.buttonwithcolors {
+          margin-top: 2rem;
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+body.darkscreen {
+  .nri-deposit {
+    background-color: #0d0d0d !important;
+
+    >.cmp-container {
+      background: transparent !important;
+
+      .msme-global-trade-service {
+        background-color: unset;
+      }
+
+      .box-container {
+        >.cmp-container {
+          .swiper-container .swiper-wrapper .swiper-slide .beneFeat-cards>.cmp-teaser {
+            border: 1px solid rgba(219, 220, 221, 0.2);
+          }
+
+          .swiper-wrapper {
+            .swiper-slide {
+              .beneFeat-cards {
+                .cmp-teaser {
+                  .cmp-teaser__content {
+                    .cmp-teaser__description {
+                      >ul {
+                        li {
+                          .icon-right-tick {
+                            color: #31c48d;
+                            font-size: 0.75rem;
+                          }
+                        }
+                      }
+                    }
+
+                    .cmp-teaser__action-container {
+                      .gloabservce-btn_outline {
+                        border-color: #fff;
+                        color: #fff;
+
+                        &:hover {
+                          border-color: #a3baf9;
+                          color: #a3baf9;
+                          background: transparent;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .nri-investment.nri-deposit {
+    background-color: #000 !important;
+
+    >.cmp-container {
+      background: transparent !important;
+
+      .box-container {
+        >.cmp-container {
+          .swiper-wrapper {
+            .swiper-slide {
+              >.beneFeat-cards {
+                >.cmp-teaser {
+                  background: linear-gradient(0deg, #1b1b1b, #1b1b1b),
+                    linear-gradient(0deg,
+                      rgba(255, 255, 255, 0.2),
+                      rgba(255, 255, 255, 0.2));
+                  box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.078);
+                  border: 1px solid rgba(255, 255, 255, 0.2);
+
+                  .cmp-teaser__content {
+                    .cmp-teaser__description {
+                      >ul {
+                        li {
+                          .icon-right-tick {
+                            font-size: 0.75rem;
+                            top: 6px;
+                            color: unset;
+                          }
+                        }
+                      }
+                    }
+
+                    .cmp-teaser__action-container {
+                      .gloabservce-btn_outline {
+                        border-color: #fff;
+                        color: #fff;
+
+                        &:hover {
+                          border-color: #a3baf9;
+                          color: #a3baf9;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .nri-deposit {
+      &.careersopportunities-wrapp {
+        >.cmp-container {
+          .box-container {
+            >.cmp-container {
+                max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@import "msme-globaltrade-service-darkmode.scss";

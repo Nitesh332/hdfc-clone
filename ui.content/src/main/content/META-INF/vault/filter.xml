@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/hdfcbankpws" mode="merge"/>
+    <filter root="/content/hdfcbankpws" mode="merge"/>
+    <filter root="/content/dam/hdfcbankpws" mode="merge">
+        <exclude pattern="/content/dam/hdfcbankpws(/.*)?"/>
+        <include pattern="/content/dam/hdfcbankpws/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/hdfcbankpws/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/hdfcbankpws" mode="merge"/>
+</workspaceFilter>

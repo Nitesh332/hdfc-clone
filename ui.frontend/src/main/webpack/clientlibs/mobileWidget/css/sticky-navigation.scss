@@ -1,0 +1,131 @@
+@import "../../global/css/variables", "../../global/css/mixins";
+
+.sticky_quickylinks {
+    display: none;
+}
+@include respond-to(large) {
+    .sticky_quickylinks {
+        display: block;
+        position: fixed;
+        bottom: -4.375rem;
+        background: $white;
+        width: 100%;
+        // z-index: 10;
+        z-index: 8;
+        box-shadow: 0px -4px 21px 0px rgba(0, 0, 0, 0.07);
+        @include rounded(16px 16px 0 0);
+        transition: all 0.2s ease-in-out;
+        &.show {
+            bottom: 0;
+            z-index: 999;
+        }
+    }
+    .quicklist-list {
+        display: flex;
+        justify-content: space-around;
+        align-items: end;
+        li {
+            padding: 10.5px 12px;
+            text-align: center;
+            @include respond-to(xssmall) {
+                padding: 10px;
+            }
+            > a,
+            .listing-anchor {
+                color: #6b7280;
+                &:hover {
+                    color: $colorPrimary;
+                }
+                &.active {
+                    color: $colorPrimary;
+                }
+            }
+        }
+
+        .accessiblityToggleButton {
+            .accessibility-btn {
+                display: flex;
+                justify-content: center;
+            }
+
+            .toggleButton-icon {
+                background-color: transparent;
+                height: 20px;
+                width: 20px;
+                border-radius: 100%;
+                border: 1px solid #6b7280;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+
+                svg {
+                    position: relative;
+                    width: 16px;
+                    color: unset;
+                    //   top: 2px;
+                    height: 14px;
+                    width: 14px;
+                }
+
+                .tpawActiveIcon {
+                    right: 0px;
+                    height: 5px;
+                    width: 5px;
+                    top: 0px;
+                    left: unset;
+                    bottom: unset;
+                    position: absolute;
+                    border-radius: 100%;
+                    animation: blink-accessibility 2s infinite;
+                
+                }
+
+                @keyframes blink-accessibility {
+                    0% {
+                        box-shadow: 0 0 0 0 #00B947;
+                    }
+
+                    100% {
+                        box-shadow: 0 0 0 10px transparent;
+                    }
+                }
+            }
+        }
+    }
+    .listing-icon {
+        font-size: 1.25rem;
+    }
+    .listing-tabs {
+        display: block;
+        font-size: 0.875rem;
+        line-height: 150%;
+        font-family: $font-openregular;
+        margin-top: 2px;
+    }
+}
+.sticky_mobileOverlay {
+    display: none;
+    @include respond-to(large) {
+        position: fixed;
+        background: rgba(0, 0, 0, 0.6);
+        top: 0px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        visibility: hidden;
+        backdrop-filter: blur(8px);
+        display: block;
+    }
+}
+
+.quicklinkwidget{
+    .sticky_quickylinks.hideNavigation{
+        display: none;
+    }
+}
+@import "sticky-navigation-darkmode";

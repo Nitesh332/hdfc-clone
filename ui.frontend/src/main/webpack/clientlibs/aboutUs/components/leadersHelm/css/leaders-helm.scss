@@ -1,0 +1,239 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.leaders-helm {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+
+  &.bg-color1 {
+    background: #ffffff;
+  }
+
+  &.bg-color2 {
+    background: #f0f8ff;
+  }
+
+  &.bg-color3 {
+    background: #f7f7f9;
+  }
+  &.container > .cmp-container {
+    padding: 0;
+  }
+
+  .leaders-helm-cont {
+    @include respond-to(large) {
+      display: block;
+      padding: 40px 0;
+    }
+
+    .box-container {
+      > .cmp-container {
+        @media only screen and (min-width: 580px) {
+          padding: 0;
+        }
+      }
+    }
+  }
+
+  .bg-helm {
+    img {
+      display: flex;
+      max-height: 34.375rem;
+      width: 100%;
+
+      @include respond-to(large) {
+        display: none;
+      }
+    }
+  }
+
+  .cmp-teaser__content {
+    position: absolute;
+    top: 51%;
+    transform: translateY(-50%);
+    //component
+    width: 45%;
+
+    @include respond-to(large) {
+      position: static;
+      transform: translateY(0);
+      width: auto;
+    }
+  }
+  .leader-teaser{
+    .cmp-teaser__content
+    {
+      @include respond-to(extralarge)
+      {
+        width: 100%;
+      }
+    }
+  }
+
+  .btn-wrap {
+    display: flex;
+    flex-wrap: wrap;
+
+    @include respond-to(large) {
+      flex-direction: row;
+      // display: flex;
+      display: block;
+    }
+
+    .btn {
+      //component
+      margin-bottom: 0.5rem;
+      @include respond-to(large) {
+        margin-bottom: 0;
+      }
+      @include respond-to(large) {
+        min-width: 16.5256rem;
+        margin-right: 0;
+        justify-content: center;
+        margin-bottom: 0.75rem;
+        max-width: fit-content;
+      }
+
+      &:first-child {
+        margin-right: 0.75rem;
+
+        @include respond-to(large) {
+          display: flex;
+          justify-content: center;
+          margin-right: 0;
+        }
+      }
+    }
+  }
+
+  .imgWrap {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
+    @include respond-to(mdlaptop) {
+      width: 41%;
+    }
+
+    @include respond-to(large) {
+      transform: translateY(0%);
+      display: flex;
+      justify-content: flex-end;
+      padding-left: 1rem;
+      margin: 1.5625rem auto 0 auto;
+      // margin-top: 1.5625rem;
+      max-width: 45rem;
+      // margin: 0 auto;
+      position: static;
+      width: 100%;
+    }
+
+    @include respond-to(small) {
+      width: auto;
+      max-width: 33.75rem;
+    }
+
+    .cmp-image {
+      @include respond-to(large) {
+        width: 100%;
+        padding-left: 0.5rem;
+      }
+      @include respond-to(small) {
+        padding: 0;
+      }
+      // @media screen and (max-width: 768px) and (min-width: 730px) {
+      //     padding-left: 0.5rem;
+      // }
+    }
+
+    img {
+      -webkit-border-top-left-radius: 3.125rem;
+      -webkit-border-bottom-left-radius: 50px;
+      -moz-border-radius-top-left: 3.125rem;
+      -moz-border-radius-bottom-left: 3.125rem;
+      border-top-left-radius: 3.125rem;
+      border-bottom-left-radius: 3.125rem;
+      width: 100%;
+
+      @include respond-to(medium) {
+        border-top-left-radius: 0.75rem;
+        border-bottom-left-radius: 0.75rem;
+      }
+
+      @include respond-to(small) {
+        margin-top: 1.5625rem;
+        border-radius: 0.75rem 0 0 0.75rem;
+      }
+    }
+  }
+
+  .sec-subtitle,
+  .sub-title {
+    color: #292929;
+    font-family: $font-openregular;
+    font-size: 1.25rem;
+    line-height: 150%;
+    max-width: 26.125rem;
+    margin-bottom: 1.5rem;
+
+    @include respond-to(large) {
+      font-size: 1rem;
+    }
+  }
+}
+
+.media-room {
+  .leaders-helm {
+    .imgWrap {
+      img {
+        @include respond-to(smdesktop) {
+          border-top-left-radius: 0.75rem;
+          border-bottom-left-radius: 0.75rem;
+        }
+      }
+    }
+  }
+}
+
+.stakeholder {
+  .leaders-helm {
+    background: #f7f7f9;
+  }
+}
+
+body.darkscreen {
+  .sec-subtitle,
+  .sub-title {
+    color: #fff;
+  }
+
+  .leaders-helm {
+    &.bg-color1 {
+      background: #000;
+    }
+
+    &.bg-color2 {
+      background: #000;
+    }
+
+    &.bg-color3 {
+      background: #000;
+    }
+  }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1366px) {
+    .leaders-helm .cmp-teaser__content {
+      width: 41%;
+    }
+  }
+
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .leaders-helm .cmp-teaser__content {
+      width: 42%;
+      top: 50.5%;
+    }
+  }
+}

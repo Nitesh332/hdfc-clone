@@ -1,0 +1,254 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.find-match-wrap {
+    @include transition(all, 0.2s, ease-in-out);
+
+    &.hidden {
+        display: none;
+        height: 0;
+    }
+
+    .find-match {
+
+        .teaser {
+            >.cmp-teaser {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                height: 100%;
+                padding: 1rem 3.375rem;
+
+                @include respond-to(large) {
+                    padding: 1.625rem 1.25rem;
+                    text-align: center;
+                }
+
+                .teaser-title {
+                    font-family: $font-openbold;
+                    margin-bottom: 1rem;
+                    color: $colorgray;
+                    font-size: 2.25rem;
+                    line-height: normal;
+                    display: block;
+
+                    @include respond-to($sm-desktops) {
+                        font-size: 1.938rem;
+                    }
+
+                    @include respond-to(large) {
+                        font-size: 1.5rem;
+                        margin-bottom: 1.5rem;
+                    }
+
+                    @include respond-to(xssmall) {
+                        font-size: 1.25rem;
+                        margin-bottom: 0.375rem;
+                    }
+                }
+
+                .teaser-desc {
+                    color: $colorgray;
+                    font-size: 1.125rem;
+                    font-family: $font-openregular;
+                    margin-bottom: 2.625rem;
+                    display: block;
+
+                    @include respond-to(smdesktop) {
+                        margin-bottom: 1.5rem;
+                        font-size: 0.938rem;
+                    }
+
+                    @include respond-to(large) {
+                        font-size: 1.125rem;
+                    }
+
+                    @include respond-to(medium) {
+                        font-size: 0.875rem;
+                        margin-bottom: 1.5rem;
+                    }
+
+                    @include respond-to(xssmall) {
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+    }
+
+    >.cmp-container {
+        padding: 0;
+        padding-bottom: 40px;
+
+        @include respond-to(sm-desktops) {
+            max-width: 1070px;
+        }
+
+        @include respond-to(small) {
+            padding: 0 15px;
+        }
+
+    }
+}
+
+.find-match-row {
+
+    .find-match {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        border-radius: 0.5rem;
+
+        >.cmp-container {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border-radius: 0.5rem;
+
+            .teaser {
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 100%;
+                z-index: 1;
+                border: 1px solid rgba(0, 0, 0, 0.1);
+                border-radius: 0.5rem;
+                overflow: hidden;
+            }
+
+            .picture {
+                height: 100%;
+
+                .cmp-image {
+                    height: 100%;
+                }
+
+                .cmp-image__picture {
+                    width: 100%;
+                    height: 100%;
+
+                    img {
+                        display: block;
+                        width: 100%;
+                        height: 100%;
+                        object-fit: fill;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.find-match-row {
+    >.cmp-container {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0;
+        margin: 0 -1.25rem;
+
+        @include respond-to(large) {
+            margin: 0 -0.9375rem;
+        }
+
+        @include respond-to(small) {
+            margin: 0;
+        }
+
+        .column {
+            padding: 0 1.25rem;
+            flex: 0 0 50%;
+
+            &.order-lg-2 {
+                display: flex;
+            }
+
+            @include respond-to(large) {
+                flex: 0 0 100%;
+                padding: 0 0.9375rem;
+
+                &:first-child {
+                    margin-bottom: 2rem;
+                }
+
+                &.order-lg-1 {
+                    order: 1;
+                    margin-bottom: 2rem;
+                    max-height: 13.75rem;
+                }
+
+                &.order-lg-2 {
+                    order: 2;
+                }
+            }
+
+            @include respond-to(medium) {
+                &.order-lg-1 {
+                    max-height: 12.5rem;
+                }
+            }
+
+            @include respond-to(small) {
+                padding: 0;
+            }
+
+            >.cmp-container {
+                height: 100%;
+            }
+        }
+
+        .findCardsHidden {
+            &.hidden {
+                display: none;
+            }
+
+            .cmp-teaser__action-container .btn {
+                line-height: initial;
+            }
+        }
+
+        .cl-quicklinks {
+            width: 100%;
+            height: 100%;
+
+            >.cmp-extended-text {
+                padding: 2.5rem 2.25rem;
+                width: 100%;
+                height: 100%;
+
+                @include respond-to(large) {
+                    padding: 1rem .75rem;
+                }
+            }
+
+            &.padding-remove {
+                padding: 0;
+            }
+        }
+
+    }
+}
+
+body.darkscreen {
+    .find-match-wrap {
+        .find-match {
+            >.cmp-container {
+                background-color: #1b1b1b;
+            }
+        }
+
+        .teaser {
+            >.cmp-teaser {
+
+                .teaser-title,
+                .teaser-desc {
+                    color: $white;
+                }
+            }
+        }
+
+        .find-match .teaser {
+            border: 1px solid rgba(241, 232, 232, 0.1);
+        }
+    }
+}

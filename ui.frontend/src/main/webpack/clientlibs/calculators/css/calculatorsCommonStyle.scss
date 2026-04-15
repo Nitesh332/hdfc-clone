@@ -1,0 +1,1985 @@
+@import "../../global/css/mixins", "../../global/css/variables";
+
+/* noUi slider css*/
+.calc_form_wrap {
+  .noUi-connects {
+    border-radius: 0.375rem;
+    cursor: pointer;
+    width: calc(100% + 16px);
+    left: -8px;
+
+  }
+
+  .noUi-target {
+    width: 100%;
+    height: 0.5rem;
+    border-radius: 0.25rem;
+    border: none;
+    background: $white;
+    box-shadow: none;
+    padding: 0 8px;
+
+    .noUi-connect {
+      background: $colorPrimary;
+      cursor: pointer;
+    }
+
+    &:disabled {
+      opacity: 0.5;
+    }
+  }
+
+  .noUi-horizontal .noUi-handle {
+    height: 1.375rem;
+    width: 1.375rem;
+    border-radius: 0;
+    border: 0;
+    top: -0.4375rem;
+    cursor: pointer;
+    box-shadow: none;
+    // box-shadow: 0px 0px 0px 1px #e5e7eb;
+    right: -10px;
+    background: rgba(0, 0, 0, 0);
+    background-image: url("/content/dam/hdfcbankpws/in/en/personal-banking/calculators/slider-hdfc-logo/hdfcsliderfavicon.ico");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    // @include respond-to(large) {
+    //   right: -17px;
+    // }
+
+    // @include respond-to(medium) {
+    //   right: -21px;
+    // }
+
+  }
+
+  .noUi-handle:before,
+  .noUi-handle:after {
+    display: none;
+  }
+
+  label::before {
+    bottom: -5px;
+  }
+
+  label::after {
+    bottom: -6px;
+  }
+}
+
+//Calculators
+.calc_wrap {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+
+  @include respond-to(large) {
+    flex-wrap: wrap;
+  }
+
+  @include respond-to(medium) {
+    // gap: 1.5rem;
+  }
+
+  .out-of-bounds {
+    border: 1px solid #ff0000 !important;
+  }
+}
+
+.calc_form_wrap {
+  display: inline-flex;
+  padding: 1.25rem 2.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 58%;
+  position: relative;
+  margin-right: 25px;
+  color: $colorgray;
+  border: 1px solid rgba(0, 76, 143, 0.1);
+  justify-content: center;
+  @include rounded(16px);
+  background: #ebf5ff;
+  z-index: 1;
+
+  @include respond-to(mdlaptop) {
+    margin-right: 15px;
+  }
+
+  @include respond-to(large) {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  @include respond-to(medium) {
+    padding: 1rem 0.75rem;
+    margin-bottom: 0.75rem;
+    border-radius: 0.625rem;
+  }
+
+  .form-group.radioWrap {
+    display: flex;
+    width: 100%;
+    margin-bottom: 30px;
+
+    @include respond-to(large) {
+      margin-bottom: 20px;
+    }
+
+    // &.frequency {
+    //     margin-bottom: 0;
+    // }
+  }
+
+  .pattrn_wrap {
+    position: absolute;
+    top: auto;
+    bottom: 1.1875rem;
+    right: 2.4375rem;
+
+    @include respond-to(medium) {
+      display: none;
+    }
+  }
+
+  .inner_form_wrap {
+    width: 100%;
+    margin-bottom: 30px;
+
+    // &:nth-child(3) {
+    &:last-child {
+      margin-bottom: 0;
+
+      // @include respond-to(medium) {
+      //     margin-bottom: 1.875rem !important;
+      // }zaq
+    }
+
+    // @include respond-to(medium) {
+    //     // margin-bottom: 25px !important;
+
+    //     &:nth-child(3) {
+    //         margin-bottom: 0 !important;
+    //     }
+    // }
+  }
+
+  .frequency {
+    display: flex;
+    // flex-wrap: wrap;
+    align-items: center;
+    justify-content: start;
+
+    @include respond-to(small) {
+      flex-wrap: wrap;
+    }
+
+    .heading {
+      color: $colorgray;
+      font-family: $font-opensemibold;
+      font-size: 1rem;
+      line-height: normal;
+      text-align: left;
+
+      @include respond-to(large) {
+        font-size: 0.875rem;
+      }
+
+      @include respond-to(small) {
+        margin-bottom: 0.5rem;
+        width: 100%;
+      }
+    }
+
+    .fieldset {
+      label {
+        padding-left: 0;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        padding: 7px 12px;
+        font-size: 1rem;
+        line-height: 16px;
+        font-family: $font-openregular;
+
+        @include respond-to(large) {
+          font-size: 0.875rem;
+        }
+      }
+    }
+
+    label::before,
+    label::after {
+      display: none;
+    }
+
+    input[type="radio"]:checked+label {
+      border-color: $colorPrimary;
+      // border-color: $colorgray;
+      color: $colorPrimary;
+      font-family: $font-opensemibold;
+    }
+  }
+
+  .form_control {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+
+    @include respond-to(medium) {
+      margin-bottom: 0.6875rem;
+    }
+  }
+
+  label {
+    color: $colorgray;
+    font-family: $font-opensemibold;
+    font-size: 1rem;
+    line-height: normal;
+    pointer-events: none;
+
+    a {
+      pointer-events: initial;
+    }
+
+    @include respond-to(medium) {
+      font-size: 0.875rem;
+    }
+  }
+
+  .radioWrap.form-group {
+    label {
+      pointer-events: initial;
+    }
+  }
+
+  .quick-selection-flags {
+    .fieldset {
+      label {
+        pointer-events: initial;
+      }
+    }
+  }
+
+  .month_year_wrap {
+    display: flex;
+
+    span {
+      display: inline-block;
+      font-family: $font-opensemibold;
+      font-size: 1rem;
+      color: #292929;
+      margin: 0 4px;
+      align-items: center;
+      display: flex;
+
+      @include respond-to(large) {
+        font-size: 0.875rem;
+      }
+
+      &:first-of-type {
+        margin-left: 0;
+      }
+
+      &:last-of-type {
+        margin-right: 0;
+      }
+    }
+
+    .input_wrap {
+      padding: 0;
+
+      input {
+        width: 30px;
+        text-align: center;
+        padding: 3px 0;
+      }
+    }
+  }
+
+  .input_wrap {
+    display: flex;
+    width: auto;
+    flex-direction: wrap;
+    justify-content: center;
+    border: 0;
+    color: $colorPrimary;
+    text-align: right;
+    padding: 2px 11px;
+    position: relative;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 76, 143, 0.1);
+    background: $white;
+    margin-top: 0;
+    // align-items: right;
+    align-items: center;
+
+    @include respond-to(medium) {
+      text-align: center;
+    }
+
+    input {
+      border: 0;
+      font-family: $font-opensemibold;
+      font-size: 1rem;
+      line-height: 1.375rem;
+      background-color: transparent;
+      text-align: right;
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        line-height: 1.125rem;
+      }
+
+      &:disabled {
+        color: $colorPrimary;
+        opacity: 1;
+      }
+    }
+
+    .rupee {
+      position: absolute;
+      left: 0.6rem;
+    }
+  }
+
+  input[type="range"] {
+    width: 100%;
+    padding: 0;
+  }
+
+  input,
+  .input_wrap .rupee,
+  .input_wrap span {
+    font-family: $font-opensemibold;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.25rem;
+
+    &.tooltip {
+      font-size: 14px;
+      font-weight: 400;
+      font-family: $font-openregular;
+
+      @include respond-to(large) {
+        font-size: 12px;
+      }
+
+      #sipTenuremax {
+        font-weight: 400;
+        font-family: $font-openregular;
+      }
+    }
+  }
+
+  .range_wrap {
+    // margin-bottom: 0.625rem;
+    line-height: 0;
+  }
+
+  .tooltip {
+    position: absolute;
+    top: 34px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 8px;
+    padding: 6.77px 14px;
+    background-color: #ffecec;
+    color: rgba(255, 0, 0, 0.7);
+    text-align: center;
+    border: 1px solid rgba(224, 36, 36, 0.2);
+    border-radius: 4px;
+    z-index: 2;
+    width: max-content;
+    white-space: nowrap;
+    display: none;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: $font-openregular;
+
+    @include respond-to(large) {
+      white-space: normal;
+      padding: 5px 8px;
+      left: auto;
+      right: -10px;
+      transform: translateX(0);
+      font-size: 0.75rem;
+      font-family: $font-openregular;
+    }
+
+    @include respond-to(xssmall) {
+      width: 185px;
+    }
+  }
+
+  .tooltip::after {
+    content: "";
+    position: absolute;
+    top: -7px;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    transform: translateX(-50%) rotate(45deg);
+    background: #ffecec;
+    border-top-left-radius: 4px;
+    border-left: 1px solid rgba(224, 36, 36, 0.2);
+    border-top: 1px solid rgba(224, 36, 36, 0.2);
+
+    @include respond-to(large) {
+      left: auto;
+      right: 25px;
+      transform: translateX(0) rotate(45deg);
+    }
+  }
+
+  .number_wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 0.6875rem;
+
+    @include respond-to(medium) {
+      margin-top: 0.75rem;
+    }
+  }
+
+  .min_amt,
+  .max_amt {
+    color: $colorgray;
+    font-size: 1rem;
+    font-family: $font-opensemibold;
+    line-height: normal;
+    font-weight: bold;
+
+    @include respond-to(medium) {
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+    }
+  }
+
+  .year_wrap,
+  .percent_wrap {
+    input {
+      text-align: right;
+      padding-left: 0;
+    }
+  }
+
+  .year_wrap {
+    input {
+      width: 1.8rem;
+    }
+  }
+
+  .amount_wrap {
+    input {
+      // width: 6.8rem;
+      width: 7rem;
+
+      @include respond-to(medium) {
+        width: 5.8rem;
+      }
+    }
+  }
+
+  .percent_wrap {
+    input {
+      width: 3rem;
+      padding-right: 2px;
+    }
+  }
+}
+
+.graph_wrap {
+  display: flex;
+  padding: 1.25rem 2.25rem;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  @include rounded(24px);
+  background: #ebf5ff;
+  max-width: 549px;
+  border-radius: 1rem;
+  width: 100%;
+
+  @include respond-to(mdlaptop) {
+    max-width: 40%;
+    padding: 1.25rem 1.75rem;
+  }
+
+  @include respond-to(large) {
+    max-width: 100%;
+    flex: none;
+  }
+
+  @include respond-to(medium) {
+    padding: 0.625rem 0.875rem;
+    border-radius: 10px;
+  }
+
+  .inner_wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+
+    @include respond-to(large) {
+      order: 2;
+    }
+  }
+
+  .amt_wrap {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    // margin-bottom: 1rem;
+    flex-direction: column;
+
+    @include respond-to(mdlaptop) {
+      margin-bottom: 0;
+    }
+
+    @include respond-to(extralarge) {
+      padding: 0;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+
+    // @include respond-to(medium) {
+    //     display: none;
+    // }
+  }
+
+  // .principal_wrap {
+  //     @include respond-to(xssmall) {
+  //         margin-bottom: 11px;
+  //     }
+  // }
+
+  .rupee {
+    font-family: "OpenSans_Bold";
+    font-weight: bold;
+  }
+
+  .int_prin {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1.5rem;
+
+    @include respond-to(medium) {
+      padding-bottom: 12px;
+    }
+
+    .text_cont {
+      color: $black;
+      text-align: center;
+      font-family: $font-openregular;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      margin-right: 0.75rem;
+      opacity: 0.7;
+
+      @include respond-to(large) {
+        font-size: 0.875rem;
+        line-height: 1.125rem;
+      }
+
+      @include respond-to(xssmall) {
+        margin-right: 0.3rem;
+      }
+    }
+
+    .amount {
+      color: $black;
+      font-family: $font-opensemibold;
+      font-size: 1rem;
+      line-height: 1.5rem;
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        line-height: 1.3125rem;
+      }
+    }
+
+    .rupee {
+      padding-right: 0.2rem;
+    }
+
+    .principle_legent,
+    .interest_legent {
+      height: 1.125rem;
+      width: 1.125rem;
+      background-color: $white;
+      border-radius: 50%;
+      margin-right: 0.5rem;
+      position: relative;
+
+      @include respond-to(xssmall) {
+        margin-right: 0.2rem;
+      }
+
+      &::before {
+        content: "";
+        width: 0.75rem;
+        height: 0.75rem;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        border-radius: 50%;
+        @include transform(translate(-50%, -50%));
+      }
+    }
+
+    .principle_legent {
+      &::before {
+        background-color: #ffb11a;
+      }
+    }
+
+    .interest_legent {
+      &::before {
+        background-color: $colorPrimary;
+      }
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+
+  .main_emi_amt_wrap {
+    width: 100%;
+
+    @include respond-to(large) {
+      order: 1;
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    @include respond-to(medium) {
+      margin: 0;
+    }
+  }
+
+  .emi_amt_wrap {
+    width: 100%;
+    padding: 0.6875rem 1rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 16px;
+    @include rounded(8px);
+    background: #c9e0f7;
+    justify-content: center;
+
+    @include respond-to(medium) {
+      padding: 0.375rem 1rem;
+      margin-bottom: 12px;
+    }
+
+    .emi_amt_text {
+      color: #004c8f;
+      font-family: $font-openregular;
+      font-size: 0.875rem;
+      line-height: 1.3125rem;
+      text-align: left;
+    }
+
+    .emi_note {
+      color: $colorgray;
+      font-family: "OpenSans_Regular", sans-serif;
+      font-size: 0.875rem;
+      line-height: normal;
+      opacity: 0.8;
+      text-align: left;
+
+      @include respond-to(medium) {
+        font-size: 0.75rem;
+      }
+    }
+
+    .emi_amt {
+      color: $colorPrimary;
+      font-family: $font-openbold;
+      font-size: 2.25rem;
+      line-height: 2rem;
+
+    .rupee {
+        font-family: "OpenSans_Bold";
+        font-weight: bold;
+      }
+
+      // @include respond-to(medium) {
+      //     font-size: 1.5rem;
+      // }
+
+      .rupee {
+        padding-right: 0.625rem;
+
+        @include respond-to(medium) {
+          padding-right: 0.3125rem;
+        }
+      }
+    }
+  }
+
+  .btn_wrap {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+
+    @include respond-to(large) {
+      justify-content: center;
+    }
+
+    @include respond-to(large) {
+      order: 3;
+    }
+
+    @include respond-to(medium) {
+      // margin-top: 0.6875rem;
+      margin-top: 0;
+    }
+
+    .btn {
+      width: calc(50% - 14.5px);
+
+      &:not(:last-child) {
+        margin-right: 29px;
+
+        @include respond-to(large) {
+          margin-right: 10px;
+        }
+      }
+
+      // @include respond-to(mdlaptop) {
+      //     width: 12rem;
+      // }
+
+      // @include respond-to(extralarge) {
+      //     width: 10rem;
+      //     height: 3rem;
+      //     padding: 1rem;
+      // }
+
+      // @include respond-to(smdesktop) {
+      //     min-width: 9rem;
+      //     font-size: 0.875rem;
+      //     line-height: 1rem;
+      //     width: 100%;
+      // }
+
+      // @include respond-to(large) {
+      //     width: 9rem;
+      //     height: 2.625rem;
+      //     padding: 0;
+      //     // margin-right: 1rem;
+      // }
+
+      // @include respond-to(small) {
+      //     width: calc(50% - 5px);
+      //     max-width: unset;
+
+      //     &:not(:last-child) {
+      //         margin-right: 10px;
+      //     }
+      // }
+
+      // .icon {
+      //     font-size: 0.75rem;
+      // }
+    }
+  }
+}
+
+// Radio button
+.form-group {
+  position: relative;
+  display: flex;
+  justify-content: start;
+
+  .heading {
+    margin-right: 1rem;
+    font-size: 1rem;
+    font-family: $font-opensemibold;
+
+    @include respond-to(large) {
+      font-size: 0.875rem;
+      margin-right: 0.5rem;
+    }
+  }
+
+  .fieldset {
+    display: flex;
+    margin-right: 14px;
+
+    @include respond-to(large) {
+      font-size: 0.625rem;
+    }
+
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+
+  input[type="radio"] {
+    width: 0;
+    opacity: 0;
+  }
+
+  label {
+    cursor: pointer;
+    position: relative;
+    padding-left: 25px;
+    font-size: 1rem;
+    line-height: 1rem;
+    font-family: "OpenSans_Semibold", sans-serif;
+    margin-right: 0;
+
+    @include respond-to(large) {
+      font-size: 0.875rem;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 50%;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      transition: border-color 400ms ease;
+      background-color: $white;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background-color: $colorPrimary;
+      border-radius: 50%;
+      top: 50%;
+      left: 4px;
+      transform: translateY(-100%) scale(0);
+      transition: transform 400ms ease;
+      border: 0;
+    }
+  }
+
+  input[type="radio"]:checked+label {
+    // color: $colorPrimary;
+    color: $colorgray;
+  }
+
+  input[type="radio"]:checked+label::after {
+    transform: translateY(-100%) scale(1);
+  }
+
+  input[type="radio"]:checked+label::before {
+    // border-color: $colorPrimary;
+    border-color: #d1d5db;
+    background-color: $white;
+  }
+}
+
+// Sip Calculator
+.sip-calculator.calculator-wrp {
+  >.cmp-container {
+    .form-group.radioWrap {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Dark Screen Mode Access
+body.darkscreen {
+  .form-group {
+    input[type="radio"]:checked+label {
+      color: #fff;
+    }
+
+    input[type="radio"]:checked+label::before {
+      border-color: $white;
+    }
+
+    label::before {
+      border-color: $white;
+    }
+
+    // input[type="radio"]:checked+label::after {
+    // background-color: #a3baf9;
+    // }
+
+    label {
+      color: $white;
+    }
+
+    label::before {
+      border: 1px solid $white;
+    }
+
+    &.frequency {
+      .heading {
+        color: $white;
+      }
+
+      label {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      input[type="radio"]:checked+label {
+        border-color: $white;
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .calculator-wrp {
+    background: #161616;
+
+    >.cmp-container {
+      .calc_form_wrap {
+        background: #1b1b1b;
+        border: 1px solid rgba($color: $white, $alpha: 20%);
+
+        .heading {
+          color: $white;
+        }
+
+        label {
+          color: $white;
+        }
+
+        .min_amt,
+        .max_amt {
+          color: $white;
+        }
+
+        .input_wrap::after {
+          border-bottom: 2px solid $white;
+        }
+
+        .input_wrap {
+          color: $white;
+          // background: $white;
+          background-color: #313131;
+          border-color: #313131;
+
+          &::after {
+            border-color: #fff;
+          }
+
+          &:focus-within {
+            outline: 1px solid $white;
+          }
+
+          input:focus-visible {
+            outline: none;
+          }
+        }
+
+        .noUi-connects {
+          background: #363636;
+        }
+        .noUi-horizontal .noUi-handle {
+          height: 1.375rem;
+          width: 1.375rem;
+          border-radius: 0;
+          border: 0;
+          top: -0.4375rem;
+          cursor: pointer;
+          box-shadow: none;
+          // box-shadow: 0px 0px 0px 1px #e5e7eb;
+          right: -11px;
+          background: rgba(0, 0, 0, 0);
+          background-image: url("/content/dam/hdfcbankpws/in/en/personal-banking/calculators/slider-hdfc-logo/hdfcsliderfavicon.ico");
+          background-position: center;
+          background-size: cover;
+          background-repeat: no-repeat;
+      
+        }
+
+        .noUi-target {
+          color: rgba($color: $white, $alpha: 20%);
+          background: #363636;
+
+          .noUi-connect {
+            background: $lightblueD;
+          }
+        }
+
+        .range_main_wrap .range_wrap .noUi-horizontal .noUi-base .noUi-handle {
+          // background: $white;
+          // border-color: rgba(41, 41, 41, 1);
+        }
+
+        .month_year_wrap span {
+          color: $white;
+        }
+      }
+
+      .graph_wrap {
+        background: #1b1b1b;
+        border: 1px solid rgba($color: $white, $alpha: 20%);
+
+        .graph_panel {
+          background: rgba($color: $white, $alpha: 10%);
+
+          .amt_text {
+            color: rgba($color: $white, $alpha: 80%);
+          }
+
+          .pay_amt {
+            color: $white;
+
+            .rupee {
+              color: $white;
+            }
+          }
+        }
+
+        .emi_amt_wrap {
+          // background: #313131;// this was wongly changed by Nninad
+          background: #a3baf9;
+
+          .emi_amt_text,
+          .emi_note,
+          .emi_amt {
+            color: #292929;
+          }
+        }
+
+        .int_prin {
+
+          .text_cont,
+          .amount {
+            color: $neutral100;
+            opacity: 1;
+          }
+        }
+
+        .btn_wrap {
+          .btn_blue {
+            background: #a3baf9;
+            color: rgba(41, 41, 41, 1);
+
+            &:hover {
+              border: 1px solid transparent;
+            }
+          }
+
+          .btn_outline {
+            color: white;
+            border: 1px solid $white;
+
+            &:hover {
+              background-color: $lightblueD;
+              color: $colorgray;
+              border: 1px solid transparent;
+
+              .icon {
+                color: $colorgray;
+              }
+            }
+
+            .icon {
+              color: $white;
+
+              &:hover {
+                color: rgba(41, 41, 41, 1);
+              }
+            }
+
+            &:hover {
+              background-color: #a3baf9;
+              border-color: transparent;
+              color: #292929;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap .range_wrap .noUi-target .noUi-handle {
+    // border: 0.3125rem solid #292929;
+  }
+}
+
+// Components Title
+.calculator-title {
+
+  // text-align: center;
+  .section-title {
+    margin-bottom: 1rem;
+
+    @media (max-width: 767px) {
+      margin-bottom: 0.75rem;
+      padding: 0 1rem;
+    }
+  }
+
+  .sub-title {
+    color: #6b7280;
+    font-size: 18px;
+    margin: 0 auto;
+    margin-bottom: 1.375rem;
+
+    @media (max-width: 992px) {
+      font-size: 1rem;
+    }
+  }
+}
+
+.calculator-title {
+  &.gold-loan-sub-title {
+    .sub-title {
+      max-width: 841px;
+
+      @media screen and (max-width: 991px) {
+        font-size: 0.875rem;
+      }
+    }
+  }
+}
+
+// Eligibility Components
+.eligibilityNotificationCtn {
+  background: #ebf5ff;
+  border-radius: 1rem;
+  padding: 1.25rem 1.6875rem;
+  border: 1px solid rgba(0, 76, 143, 0.1);
+  max-width: 1280px;
+  width: 100%;
+  font-size: 16px;
+
+  @media (max-width: 992px) {
+    // position: relative;
+    padding: 1rem 0.875rem;
+    // padding-bottom: 70px;
+    border-radius: 0.625rem;
+  }
+
+  .cmp-teaser {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+
+    @media screen and (max-width: 992px) {
+      align-items: flex-start;
+    }
+
+    // bell icon
+    .cmp-teaser__image {
+      max-width: 34px;
+      width: 100%;
+      text-align: center;
+      margin-right: 6px;
+      // margin: 10px 10px 0 0;
+
+      .cmp-image {
+        display: flex;
+        margin-top: 8px;
+        align-items: end;
+
+        @media (max-width: 992px) {
+          margin-top: 3px;
+        }
+      }
+    }
+
+    // bell description and click button
+    .cmp-teaser__content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+
+      @media screen and (max-width: 992px) {
+        flex-direction: column;
+      }
+
+      .cmp-teaser__title {
+        display: none;
+      }
+
+      .cmp-teaser__action-container {
+        // @media (max-width: 992px) {
+        //     position: absolute;
+        //     margin: 0 auto;
+        //     bottom: 16px;
+        //     left: 50%;
+        //     transform: translate(-50%, 0);
+        // }
+
+        .cmp-teaser__action-link {
+          padding: 9px 12px;
+          font-size: 0.875rem;
+          border: 1px solid #000;
+
+          &:hover {
+            .icon {
+              &::before {
+                color: #fff;
+              }
+            }
+          }
+
+          .icon {
+
+            // color: #fff;
+            &::before {
+              color: #e02424;
+            }
+          }
+
+          @media screen and (max-width: 992px) {
+            left: -20px;
+          }
+        }
+
+        @media screen and (max-width: 992px) {
+          display: block;
+          position: relative;
+        }
+      }
+
+      .cmp-teaser__description {
+
+        // 1st borrowText==smalltext
+        .smalltext {
+          font-size: 1.5rem;
+          line-height: 2.1875rem;
+          font-family: $font-opensemibold;
+          text-align: left;
+          letter-spacing: -0.28px;
+          display: inline-flex;
+          align-items: center;
+
+          @include respond-to(extralarge) {
+            font-size: 1.5rem;
+            line-height: 2rem;
+          }
+
+          @include respond-to(smdesktop) {
+            font-size: 1.25rem;
+          }
+
+          @include respond-to(medium) {
+            font-size: 1rem;
+            line-height: normal;
+            display: inline;
+          }
+        }
+
+        // 2nd  amountText == item-text
+        .item-text {
+          padding: 0 5px 0 5px;
+          display: inline-flex;
+
+          @include respond-to(medium) {
+            padding: 0 4px 0 4px;
+          }
+
+          // 3rd rupee == cp_description  & 4th amt == plus
+          .cp_description {
+            font-size: 1.75rem;
+            font-weight: bold;
+            margin-right: 5px;
+
+            @include respond-to(extralarge) {
+              font-size: 1.5rem;
+            }
+
+            @include respond-to(smdesktop) {
+              font-size: 1.25rem;
+            }
+
+            @include respond-to(medium) {
+              font-size: 1rem;
+              margin-right: 3px;
+            }
+          }
+
+          .plus {
+            font-family: $font-openbold;
+            font-size: 1.75rem;
+            position: relative;
+
+            @include respond-to(extralarge) {
+              font-size: 24px;
+            }
+
+            @include respond-to(smdesktop) {
+              font-size: 1.25rem;
+            }
+
+            @include respond-to(medium) {
+              font-size: 1rem;
+            }
+
+            &:after {
+              position: absolute;
+              content: "";
+              height: 1px;
+              width: 100%;
+              background: #000;
+              left: 0;
+              bottom: 3px;
+
+              @include respond-to(medium) {
+                bottom: 2px;
+              }
+            }
+          }
+
+          // 4th amt & ammount
+        }
+
+        // 5th years = description
+        .smalltext {
+          .description {
+            margin-left: 8px;
+            font-family: $font-openbold;
+            font-size: 1.5rem;
+            display: inline-block;
+
+            @include respond-to(extralarge) {
+              font-size: 1.25rem;
+            }
+
+            @include respond-to(medium) {
+              font-size: 1rem;
+              margin-left: 3px;
+            }
+          }
+
+          .plus,
+          .description {
+            position: relative;
+
+            &:after {
+              position: absolute;
+              content: "";
+              height: 1px;
+              width: 100%;
+              background: #000;
+              left: 0;
+              bottom: 3px;
+
+              @include respond-to(medium) {
+                bottom: 2px;
+              }
+            }
+          }
+        }
+
+        @media screen and (max-width: 992px) {
+          padding-bottom: 0.75rem;
+        }
+      }
+    }
+  }
+}
+
+// Sip Eligibility Components
+.sipELigibillityWrap.eligibilityNotificationCtn {
+  @include respond-to(large) {
+    // flex-wrap: wrap;
+    padding: 1rem 0.875rem;
+  }
+}
+
+body.darkscreen {
+  .eligibilityNotificationCtn {
+    background: #1b1b1b;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    .cmp-teaser {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          color: #fff;
+
+          // 2nd  amountText == item-text
+          .item-text {
+
+            // 3rd rupee == cp_description  & 4th amt == plus
+            .plus {
+              &:after {
+                background: #fff;
+              }
+            }
+
+            // 4th amt & ammount
+          }
+
+          // 5th years = description
+          .smalltext {
+
+            .plus,
+            .description {
+              &:after {
+                background: #fff;
+              }
+            }
+          }
+        }
+
+        .cmp-teaser__action-container {
+          .cmp-teaser__action-link {
+            border: 1px solid #fff;
+            color: #fff;
+            // border: 1px solid #fff;
+
+            &:hover {
+              .icon {
+                &::before {
+                  color: #000;
+                }
+              }
+            }
+
+            .icon {
+              &::before {
+                color: #fff;
+              }
+            }
+
+            // color: $white;
+            // border: 1px solid $white;
+
+            // &:hover {
+
+            &:hover {
+              border: 1px solid transparent;
+              background: #a3baf9;
+              color: rgba(41, 41, 41, 1);
+            }
+
+            // }
+          }
+
+          // &:hover {
+          //     background: #A3BAF9;
+          // }
+        }
+      }
+    }
+  }
+}
+
+// For Indivisible Page Components
+.emi_loan_individual_page_calc {
+  &.calculator-wrp {
+    padding-bottom: 40px;
+
+    @media only screen and (max-width: 768px) {
+      padding-bottom: 30px;
+      padding-top: 30px;
+    }
+
+    >.cmp-container {
+      @media only screen and (max-width: 575px) {
+        padding: 0px 16px 12px 16px;
+      }
+    }
+  }
+}
+
+// Box container spacing
+.calculator-wrp {
+  background: #f8f8f8;
+
+  >.cmp-container {
+    padding-bottom: 12px;
+
+    @media only screen and (max-width: 991px) {
+      .graph_wrap {
+        .btn_wrap {
+          padding: 0px;
+        }
+      }
+    }
+
+    @media only screen and (max-width: 768px) {
+      padding: 0px 0px 12px 0px;
+      margin: 0 auto;
+
+      .calc_form_wrap .noUi-horizontal .noUi-handle {
+        right: -11px;
+
+        // @include respond-to(medium) {
+        //           right: -21px;
+        // }
+      }
+
+      .graph_wrap {
+        .int_prin:last-child {
+          padding-bottom: 12px;
+        }
+
+        .btn_wrap {
+          padding: 0px;
+        }
+      }
+    }
+
+    @media only screen and (max-width: 575px) {
+      max-width: 100%;
+      padding: 0px 0px 12px 0px;
+    }
+
+    .calc_wrap {
+      padding-bottom: 1.5625rem;
+
+      @media only screen and (max-width: 768px) {
+        padding-bottom: 0.75rem;
+      }
+    }
+  }
+}
+
+.calculator-wrp {
+  .form-group label::after {
+    top: 50%;
+  }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  // 1366 100%
+  @media screen and (device-width: 1366px) {
+    // .emi_loan_individual_page_calc {
+    //     &.calculator-wrp {
+    //         >.cmp-container {
+    //             max-width: 1180px;
+    //             zoom: 100%;
+    //         }
+    //     }
+    // }
+
+    .calc_form_wrap {
+      label::after {
+        bottom: -5px;
+      }
+    }
+
+    .calculate_interest.calc_container .calc_container>.cmp-container {
+      zoom: 92%;
+      // width: 1180px;
+      // max-width: 1170px;
+    }
+}
+
+  // 1366 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+
+    .calculate_interest.calc_container #calculate-interest .calc_container>.cmp-container,
+    .emi_loan_individual_page_calc.container>.cmp-container {
+      max-width: 1070px;
+      width: 70%;
+      zoom: 100%;
+    }
+
+    .calculator-wrp .cmp-container {
+      .calculator-title {
+        .section-title {
+          zoom: 70%;
+        }
+
+        .sub-title {
+          zoom: 70%;
+        }
+      }
+
+      .calc_wrap {
+        .calc_form_wrap {
+          padding: 1rem 1.5rem;
+
+          .radioWrap {
+            margin-bottom: 20px;
+
+            .heading {
+              zoom: 70%;
+            }
+
+            .fieldset {
+              zoom: 100%;
+
+              label {
+                zoom: 70%;
+              }
+            }
+          }
+
+          .inner_form_wrap {
+            margin-bottom: 20px;
+
+            .form_control {
+              zoom: 70%;
+
+              label {
+                display: flex;
+                align-items: center;
+              }
+            }
+
+            .range_wrap {
+              .noUi-target {
+                height: 0.4rem;
+
+                .noUi-handle {
+                  // border: 4px solid #004c8f;
+                  height: 1rem;
+                  width: 1rem;
+                  top: -5px;
+                  right: -8px;
+                }
+              }
+            }
+
+            .number_wrap {
+              zoom: 70%;
+            }
+
+            &:last-child {
+              margin-bottom: 0;
+            }
+          }
+        }
+
+        .graph_wrap {
+          zoom: 70%;
+
+          .int_prin {
+            padding-bottom: 1.5rem;
+          }
+
+          .btn_wrap {
+            padding: 0px;
+            margin-top: 15px;
+
+            .btn {
+              font-size: 0.8rem;
+            }
+          }
+        }
+      }
+
+      .eligibilityNotificationCtn {
+        zoom: 70%;
+
+        .cmp-teaser {
+          .cmp-teaser__image {
+            margin: 0px 6px 0 0;
+          }
+
+          .cmp-teaser__content {
+            .cmp-teaser__action-container {
+              .cmp-teaser__action-link {
+                .icon.icon-right {
+                  margin-left: 11.5px;
+
+                  // color: #fff;
+                  &::before {
+                    // color: #E02424;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    body.darkscreen .calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap .range_wrap .noUi-target .noUi-handle {
+      // border: 4px solid #000;
+    }
+
+    // Sip Calculator
+    .sip-calculator.calculator-wrp {
+      >.cmp-container {
+        .form-group.radioWrap {
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    .calculator-wrp {
+      .form-group label::after {
+        height: 8.8px;
+        width: 8.8px;
+      }
+    }
+  }
+
+  // 1280 100%
+  @media screen and (device-width: 1280px) {
+    .calculator-wrp {
+      .form-group label::after {
+        height: 8.8px;
+        width: 8.8px;
+      }
+    }
+
+    .eligibilityNotificationCtn.align-baseline .cmp-teaser .cmp-teaser__content .cmp-teaser__description .smalltext {
+      align-items: baseline;
+    }
+
+    .calculator-wrp_wrp>.cmp-container {
+      margin: 0 auto;
+    }
+
+    .calculator-wrp {
+      .calc_form_wrap .range_wrap {
+        zoom: 80%;
+      }
+    }
+
+    .emi_loan_individual_page_calc>.cmp-container {
+      width: 74%;
+    }
+
+    .calc_form_wrap label::after {
+      bottom: -5px;
+    }
+
+    .calculator-wrp .cmp-container {
+      zoom: 100%;
+
+      .calculator-title {
+        .section-title {
+          zoom: 80%;
+        }
+
+        .sub-title {
+          zoom: 80%;
+        }
+      }
+
+      .calc_wrap {
+        .calc_form_wrap {
+          .radioWrap {
+            margin-bottom: 24px;
+
+            .heading {
+              zoom: 80%;
+            }
+
+            .fieldset {
+              zoom: 80%;
+            }
+          }
+
+          .range_main_wrap {
+            zoom: 80%;
+            margin-bottom: 24px;
+
+            &:last-child {
+              margin-bottom: 0px;
+            }
+          }
+        }
+
+        .graph_wrap {
+          zoom: 80%;
+
+          .int_prin {
+            padding-bottom: 1.5rem;
+          }
+
+          .btn_wrap {
+            margin-top: 15px;
+
+            .btn {
+              font-size: 0.8rem;
+            }
+          }
+        }
+      }
+
+      .eligibilityNotificationCtn {
+        zoom: 80%;
+      }
+    }
+
+    body.darkscreen .calculator-wrp .cmp-container .calc_wrap .calc_form_wrap .inner_form_wrap .range_wrap .noUi-target .noUi-handle {
+      // border: 0.3125rem solid #292929;
+    }
+
+    .sip-calculator.calculator-wrp {
+      >.cmp-container {
+        .form-group.radioWrap {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.calculator-wrp {
+  >.cmp-container {
+    .calculator-title {
+      .breakline {
+        @include respond-to(defaulttab) {
+          display: inline;
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .cc_wraper {
+    .calcTabs {
+      .calc_wrap {
+        .graph_wrap {
+          background-color: #303030;
+
+          .saving-detailed-section {
+            .amt_wrap {
+              .int_prin {
+                .text-detail {
+                  color: #fff;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.calc_wrap {
+  .form-group {
+    label {
+      position: relative;
+      padding-left: 25px;
+      font-size: 1rem;
+      line-height: 1rem;
+      margin-right: 0;
+      font-family: $font-opensemibold;
+
+      @include respond-to(large) {
+        font-size: 0.875rem;
+      }
+
+      &::before {
+        width: 14px;
+        height: 14px;
+        border: 1px solid #d1d5db;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        transition: border-color 400ms ease;
+        background-color: $white;
+        bottom: -5px;
+      }
+
+      &::after {
+        width: 8px;
+        height: 8px;
+        background-color: $colorPrimary;
+        border-radius: 50%;
+        top: 50%;
+        left: 4px;
+        transform: translateY(-50%) scale(0);
+        transition: transform 400ms ease;
+        border: 0;
+        bottom: 2px;
+      }
+    }
+
+    input[type="radio"]:checked+label {
+      color: $colorgray;
+    }
+
+    input[type="radio"]:checked+label::after {
+      transform: translateY(-50%) scale(1);
+    }
+
+    input[type="radio"]:checked+label::before {
+      border-color: #d1d5db;
+      background-color: $white;
+    }
+  }
+}
+
+body.darkscreen {
+  .calc_wrap {
+    .form-group {
+      input[type="radio"]:checked+label {
+        color: #fff;
+      }
+    }
+  }
+}
+
+
+
+.two_wheeler_loan_calc,
+.super_bike_loan,
+.tractor_loan_emi,
+.preowned_car_calc_wrap,
+.new_car_loan_emi-calc {
+  &.calc_wrap .form-group input[type=radio]:checked+label::after {
+    transform: translateY(-100%) scale(1);
+    bottom: -6px;
+  }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1366px) {
+
+    .two_wheeler_loan_calc,
+    .super_bike_loan,
+    .tractor_loan_emi,
+    .preowned_car_calc_wrap,
+    .new_car_loan_emi-calc {
+      &.calc_wrap .form-group input[type=radio]:checked+label::after {
+        bottom: -5px;
+      }
+    }
+  }
+
+  @media screen and (device-width: 1280px) {
+
+    .two_wheeler_loan_calc,
+    .super_bike_loan,
+    .tractor_loan_emi,
+    .preowned_car_calc_wrap,
+    .new_car_loan_emi-calc {
+      &.calc_wrap .form-group input[type=radio]:checked+label::after {
+        height: 8.8px;
+        width: 8.8px;
+        bottom: -5px;
+      }
+    }
+  }
+
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+
+    .two_wheeler_loan_calc,
+    .super_bike_loan,
+    .tractor_loan_emi,
+    .preowned_car_calc_wrap,
+    .new_car_loan_emi-calc {
+      &.calc_wrap .form-group input[type=radio]:checked+label::after {
+        height: 8.8px;
+        width: 8.8px;
+        // bottom:-5px;
+      }
+    }
+  }
+}

@@ -1,0 +1,3700 @@
+// zoom
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.home-banner {
+  >.cmp-container {
+    position: relative;
+    height: 31.25rem;
+    padding: 0;
+    background-color: #919191;
+
+    @include respond-to(laptop) {
+      height: 26.25rem;
+    }
+
+    @include respond-to(smdesktop) {
+      height: 700px;
+    }
+
+    @include respond-to(small) {
+      height: auto;
+      min-height: 350px;
+    }
+
+    .container {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    &:before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 40%;
+      background: rgb(19, 45, 68);
+      background: -moz-linear-gradient(0deg,
+          rgba(19, 45, 68, 0.47) 0%,
+          rgba(19, 45, 68, 0.4) 47%,
+          rgba(0, 0, 0, 0.01) 100%);
+      background: -webkit-linear-gradient(0deg,
+          rgba(19, 45, 68, 0.47) 0%,
+          rgba(19, 45, 68, 0.4) 47%,
+          rgba(0, 0, 0, 0.01) 100%);
+      background: linear-gradient(0deg,
+          rgba(19, 45, 68, 0.47) 0%,
+          rgba(19, 45, 68, 0.4) 47%,
+          rgba(0, 0, 0, 0.01) 100%);
+      filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#132d44", endColorstr="#000000", GradientType=1);
+      z-index: 1;
+    }
+
+    .picture {
+      height: 100%;
+
+      >.cmp-image {
+        height: 100%;
+
+        picture {
+          display: flex;
+          z-index: 0;
+          object-fit: cover;
+          position: relative;
+          height: 100%;
+
+          img {
+            width: auto;
+            height: 100%;
+            margin: 0 auto;
+            object-fit: cover;
+            object-position: right top;
+
+            @include respond-to(laptop) {
+              width: 100%;
+            }
+
+            /* Safari-specific CSS */
+
+            @include respond-to(small) {
+              width: 100%;
+              height: auto;
+              object-position: inherit;
+            }
+          }
+        }
+
+      }
+
+      &.home-image {
+        >.cmp-image {
+          picture {
+            img {
+              @media screen and (-webkit-min-device-pixel-ratio: 0) {
+                /* Your Safari-specific CSS rules here */
+                height: 100%;
+                object-fit: cover;
+                object-position: center center;
+              }
+            }
+          }
+        }
+      }
+
+      &.type-center {
+        picture {
+          img {
+            object-position: top center;
+            width: 100%;
+          }
+        }
+      }
+    }
+
+    .picture.type-center .cmp-image picture img {
+      @include respond-to(smdesktop) {
+        object-position: center bottom;
+        height: 100%;
+        width: 100%;
+      }
+    }
+
+    .pdpbannerImage {
+      height: 100%;
+
+      .cmp-image {
+        height: 100%;
+
+        .cmp-image__image {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    .banner-main_image {
+      width: 100%;
+    }
+
+    .container {
+      position: relative;
+    }
+
+    .content_banner {
+      position: absolute;
+      top: 50%;
+      right: 0;
+      left: 0%;
+      transform: translateY(-50%);
+      z-index: 2;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+
+      @include respond-to(laptop) {
+        top: 44%;
+      }
+
+      @include respond-to(smdesktop) {
+        transform: none;
+        top: 0px; //change
+        right: 0;
+      }
+
+      @include respond-to(large) {
+        transform: none;
+        top: 40px;
+        right: 0;
+      }
+
+      @include respond-to(medium) {
+        height: calc(100% - 80px);
+      }
+
+      >.cmp-container {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+
+        @media screen and (width: 580px) {
+          padding: 0;
+        }
+
+        @include respond-to(xssmall) {
+          max-width: 100%;
+          padding: 0 16px;
+          padding-top: 30px;
+        }
+      }
+    }
+
+    .banner_wrapper {
+      width: 35%;
+
+      &.user-segment-banner {
+        width: 50%;
+      }
+
+
+      @include respond-to(large) {
+        width: 60%;
+      }
+
+      @include respond-to(medium) {
+        width: 100%;
+      }
+
+      .cmp-teaser__content {
+        @include respond-to(medium) {
+          width: 58%;
+        }
+
+        @include respond-to(small) {
+          width: 68%;
+        }
+
+        @include respond-to(xssmall) {
+          width: 100%;
+        }
+
+        .cmp-teaser__description {
+          .banner-title {
+            display: block;
+            line-height: 3.375rem;
+            font-size: 2.625rem;
+            font-family: $font-openbold;
+            color: $neutral100;
+            margin-bottom: 0.9375rem;
+
+            @include respond-to(laptop) {
+              font-size: 2.625rem;
+            }
+
+            @include respond-to(extralarge) {
+              font-size: 2.25rem;
+              line-height: normal;
+            }
+
+            @include respond-to(smdesktop) {
+              font-size: 2.125rem;
+            }
+
+            @include respond-to(large) {
+              font-size: 2rem;
+            }
+
+            @include respond-to(medium) {
+              margin-bottom: 0.5rem;
+              line-height: 2.75rem;
+            }
+
+            @include respond-to(xssmall) {
+              font-size: 1.75rem;
+              line-height: 2.375rem;
+            }
+
+            .breakline {
+              display: inline;
+
+              @include respond-to(large) {
+                display: block;
+              }
+            }
+
+            &.clr-black {
+              color: $black;
+            }
+          }
+
+          .banner-text {
+            font-size: 1.125rem;
+            line-height: normal;
+            font-family: $font-openregular;
+            color: $white;
+            width: 88%;
+            margin-bottom: 2.125rem;
+            display: block;
+            font-weight: 400;
+
+            @include respond-to(tabonly) {
+              margin-bottom: 1.5rem;
+            }
+
+            @include respond-to(laptop) {
+              margin-bottom: 1.5rem;
+            }
+
+            @include respond-to(medium) {
+              font-size: 1rem;
+              line-height: 1.375rem;
+            }
+
+            @include respond-to(xssmall) {
+              font-size: 0.875rem;
+            }
+
+            .breakline {
+              display: block;
+
+              @include respond-to(medium) {
+                display: inline;
+              }
+            }
+          }
+        }
+      }
+
+      .banner-btn {
+        display: flex;
+        color: $colorPrimary;
+        font-size: 1rem;
+        font-family: $font-opensemibold;
+        width: fit-content;
+        margin-bottom: 1rem;
+        @include rounded(0.5rem);
+        @include transition(all, 0.3s, ease-in);
+
+        .btn {
+          @include transition(all, 0.3s, ease-in);
+          padding: 0.75rem 1.0625rem;
+          display: flex;
+          align-items: center;
+          background: $white;
+
+          span {
+            color: #ed232a;
+            margin-left: 0.5rem;
+            display: inline-block;
+            @include transition(all, 0.3s, ease-in);
+            width: 1rem;
+
+            @include respond-to(small) {
+              width: 0.875rem;
+              font-size: 0.875rem;
+            }
+          }
+
+          .cmp-link__screen-reader-only {
+            display: none;
+          }
+
+          &:hover {
+            span {
+              @include transform(translateX(0.375rem));
+            }
+          }
+
+          @include respond-to(small) {
+            min-width: 9rem;
+            padding: 0.625rem 0.8125rem;
+            font-size: 0.875rem;
+          }
+        }
+
+        @include respond-to(small) {
+          flex-wrap: wrap;
+          gap: 10px;
+          width: 92%;
+        }
+      }
+    }
+  }
+
+  &.ntb-banner {
+    .content_banner {
+      @include respond-to(medium) {
+        height: calc(100% - 16px);
+      }
+    }
+
+    .offer-card_slider {
+      background: linear-gradient(91.19deg,
+          rgba(255, 255, 255, 0.64) -11.2%,
+          rgba(255, 255, 255, 0.99) 28.99%,
+          rgba(255, 255, 255, 0.99) 51.22%,
+          rgba(255, 255, 255, 0.99) 100%,
+          rgba(255, 255, 255, 0.71) 130.11%);
+    }
+  }
+
+  &.no-overlay {
+    >.cmp-container {
+      &::before {
+        content: unset;
+      }
+    }
+  }
+
+  &.cardMinHeight {
+    min-height: 400px;
+
+    @include respond-to(small) {
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    @include respond-to(xssmall) {
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+  }
+}
+
+.container.cl-banner {
+  >.cmp-container {
+    .banner_wrapper {
+      width: 50%;
+
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          .banner-title {
+            @include respond-to(xssmall) {
+              margin-bottom: 0.5rem;
+            }
+          }
+
+          .banner-text {
+            color: #000 !important;
+
+            @include respond-to(xssmall) {
+              width: 80%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* Banner Slider */
+.banner_wrapper {
+  .widgets {
+    font-size: 16px;
+
+    .swiper-container.offer-card_slider {
+      font-size: 16px;
+      padding: 10px 16px;
+
+      .swiper-wrapper {
+        font-size: 16px;
+
+        .offer-card_content {
+          @include respond-to(medium) {
+            height: 70px;
+          }
+        }
+      }
+
+      .swiper-pagination {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        width: auto;
+        left: auto;
+        margin: 0;
+      }
+
+      .swiper-pagination-bullet {
+        border-radius: 0.2906rem;
+        width: 0.5rem;
+        height: 0.5rem;
+        text-align: center;
+        color: #000;
+        background: rgba(0, 76, 143, 0.9);
+
+        @include respond-to (medium) {
+          width: 0.25rem;
+          height: 0.25rem;
+        }
+      }
+
+      .swiper-pagination-bullet-active {
+        color: #fff;
+        background: #004c8f;
+      }
+    }
+  }
+}
+
+.banner_wrapper {
+  .widgets {
+    .swiper-container.offer-card_slider {
+
+      .swiper-wrapper {
+        .offer-card_left {
+          img {
+            @include respond-to(medium) {
+              height: 60px;
+              object-fit: contain;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/*********************Banner Offer Card Slider******************/
+
+.offer-card_wrapper {
+  overflow: hidden;
+  margin-top: 2.625rem;
+  max-width: 29.625rem;
+
+  @include respond-to(laptop) {
+    margin-top: 1.875rem;
+  }
+
+  @include respond-to(tabonly) {
+    margin-top: 0.75rem;
+  }
+}
+
+.widgets {
+  overflow: hidden;
+  margin-top: 1.125rem;
+  max-width: 29.625rem;
+}
+
+.offer-card_slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+  background: $white;
+  border-radius: 0.75rem;
+
+  @include respond-to(laptop) {
+    padding: 0.5rem 1rem;
+  }
+
+  @include respond-to(medium) {
+    padding: 12px;
+  }
+}
+
+.offer-card_content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: auto;
+
+  .offer-card_left {
+    width: 30%;
+    margin-right: 1rem;
+  }
+}
+
+.offer-card_right {
+  width: 70%;
+
+  .offer_description {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+
+    @include respond-to(medium) {
+      justify-content: unset;
+    }
+
+    .offer-discount {
+      >p {
+        font-size: 15px;
+        line-height: normal;
+        font-family: $font-openregular;
+        margin-bottom: 0.625rem;
+        color: $colorgray;
+
+        @include respond-to(medium) {
+          justify-content: flex-start;
+          margin-bottom: 0.3rem;
+          font-size: 12px;
+        }
+
+        b {
+          font-size: 16px;
+          font-weight: 700;
+          font-family: OpenSans_Bold, sans-serif;
+
+          @include respond-to(medium) {
+            font-size: 10px;
+            display: inline-block;
+          }
+        }
+      }
+
+    }
+
+    .offer-brand_img {
+      width: 80px;
+      line-height: 0;
+      position: relative;
+      top: 6px;
+
+      @include respond-to(medium) {
+        margin-left: 0.3125rem;
+        max-width: 42px;
+        top: 2px;
+      }
+    }
+  }
+
+  .offer-card_name {
+    color: $colorgray;
+    font-size: 0.875rem;
+    line-height: 1.125rem;
+    font-family: $font-opensemibold;
+
+    @include respond-to(small) {
+      font-size: 0.75rem;
+    }
+  }
+
+  .offer-small_text {
+    font-size: 0.75rem;
+    font-family: $font-openregular;
+    line-height: 1.125rem;
+    color: $colorgray;
+    margin-bottom: 0;
+
+    @include respond-to(medium) {
+      display: none;
+    }
+  }
+}
+
+.overlay_explore {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 9;
+  opacity: 1;
+  -webkit-transition: opacity 0.3s ease;
+  -o-transition: opacity 0.3s ease;
+  transition: opacity 0.3s ease;
+  backdrop-filter: blur(0.5rem);
+}
+
+/*Category Listing banner */
+
+.home-banner.cl-banner>.cmp-container {
+  .banner_wrapper {
+    padding-top: 0;
+
+    @include respond-to(laptop) {
+      padding-top: 0;
+    }
+
+    @include respond-to(large) {
+      // padding-top: 2rem;
+      width: 60%;
+    }
+
+    @include respond-to(defaulttab) {
+      // width: 100%;
+      // padding: 0.625rem 0 0 0;
+    }
+
+    @include respond-to(medium) {
+      width: 100%;
+      // padding: 2.625rem 0 0 0;
+    }
+
+    @include respond-to(xssmall) {
+      // padding-top: 40px;
+    }
+
+    .cmp-teaser__content {
+      .cmp-teaser__description {
+
+        .banner-title {
+          color: $colorgray;
+
+          @include respond-to(extralarge) {
+            font-size: 2.25rem;
+            line-height: normal;
+          }
+
+          @include respond-to(smdesktop) {
+            font-size: 2.125rem;
+          }
+
+          @include respond-to(large) {
+            font-size: 2rem;
+          }
+
+          @include respond-to(medium) {
+            margin-bottom: 0.5rem;
+            line-height: 2.75rem;
+          }
+
+          @include respond-to(xssmall) {
+            font-size: 1.75rem;
+            line-height: 2.375rem;
+          }
+
+          .breakline {
+            @include respond-to(large) {
+              display: block;
+            }
+          }
+        }
+
+        .banner-text {
+          color: $colorgray;
+        }
+      }
+    }
+
+    .banner-btn {
+      .btn {
+        padding: 0.75rem 1rem;
+
+        @include respond-to(small) {
+          padding: 0.625rem 0.8125rem;
+        }
+      }
+    }
+  }
+
+  .content_banner {
+    @include respond-to(laptop) {
+      top: 50%;
+      transform: translateY(-50%);
+      margin-top: -1.875rem;
+    }
+
+    @include respond-to(large) {
+      top: 0;
+      transform: translateY(0);
+      margin-top: 0;
+    }
+  }
+}
+
+/*Category banner */
+
+// Personal Load Category Banner //
+.cl-banner.personal-loan-category {
+  >.cmp-container {
+    .content_banner {
+      >.cmp-container {
+        @include respond-to(xssmall) {
+          padding: 30px 16px;
+        }
+      }
+    }
+
+    .banner_wrapper {
+      @include respond-to(defaulttab) {
+        padding: 2.625rem 0 0;
+      }
+
+      .cmp-teaser {
+        .cmp-teaser__content {
+          .cmp-teaser__description {
+            .banner-text {
+              @include respond-to(defaulttab) {
+                margin-bottom: 1.5rem !important;
+              }
+            }
+
+            .banner-title {
+              color: #000;
+            }
+          }
+
+          @include respond-to(defaulttab) {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Personal Load Category Banner //
+
+.home-banner.category-banner>.cmp-container .banner_wrapper .cmp-teaser__content .cmp-teaser__description .banner-title {
+  .breakline {
+    display: block;
+
+    @include respond-to(medium) {
+      display: inline;
+    }
+  }
+}
+
+.home-banner.category-banner {
+  .content_banner {
+    bottom: 0;
+    align-items: center;
+
+    @include respond-to(large) {
+      align-items: flex-start;
+    }
+  }
+
+  .banner_wrapper {
+    padding-top: 0;
+
+    @include respond-to(laptop) {
+      padding-top: 0;
+    }
+
+    @include respond-to(xssmall) {
+      // padding-top: 40px;
+    }
+
+    .cmp-teaser__content {
+      @include respond-to(xssmall) {
+        width: 78%;
+      }
+    }
+
+    .banner-title {
+      .breakline {
+        display: block;
+
+        @include respond-to(medium) {
+          display: inline;
+        }
+      }
+    }
+  }
+}
+
+/*PD banner */
+
+.home-banner.pd-banner {
+  &::before {
+    background: none;
+  }
+
+  .content_banner {
+    @include respond-to(extralarge) {
+      // bottom: 0;
+      align-items: center;
+    }
+
+    @include respond-to(medium) {
+      // padding: 0 0.9375rem;
+    }
+
+    @include respond-to(medium) {
+      align-items: flex-start;
+    }
+
+    &.banner-content-center-mobile-view {
+      @include respond-to(large) {
+        align-items: center;
+      }
+    }
+  }
+
+  .banner_wrapper {
+    width: 100%;
+    max-width: 43.8125rem;
+
+    @include respond-to(mdlaptop) {
+      max-width: 32.5rem;
+
+      .banner-title {
+        font-size: 2.625rem;
+      }
+    }
+
+    @include respond-to(extralarge) {
+      padding-top: 0;
+      padding-left: 0;
+    }
+
+    @include respond-to(smdesktop) {
+      // max-width: 25.625rem;
+    }
+
+    @include respond-to(medium) {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    @include respond-to(small) {
+      .banner-title {
+        font-size: 1.75rem;
+      }
+    }
+
+    .breakLine {
+      @include respond-to(medium) {
+        display: block;
+      }
+    }
+
+    .banner-text {
+      margin-bottom: 1.5rem;
+
+      @include respond-to(small) {
+        margin-bottom: 1rem;
+      }
+    }
+
+    .cmp-teaser__content {
+      width: 100%;
+
+      @include respond-to(smdesktop) {
+        padding-left: 3.5rem;
+      }
+
+      @include respond-to(large) {
+        padding-left: 0;
+      }
+    }
+  }
+
+  picture {
+    img {
+      width: 100%;
+    }
+  }
+
+  *[tabindex]:focus-visible,
+  select:focus-visible,
+  button:focus-visible {
+    outline: 0.0625rem solid $white;
+    transition: all 0.4s ease;
+  }
+}
+
+// ================== Product details Banner ====================
+
+.home-banner.pd-banner {
+  >.cmp-container {
+
+    .content_banner {
+      @include respond-to(medium) {
+        // top: 20px;
+      }
+
+      @include respond-to(smdesktop) {
+        bottom: inherit;
+      }
+
+      .cmp-container {
+        @include respond-to(extralarge) {
+          bottom: 0;
+          align-items: center;
+        }
+
+        @include respond-to(xssmall) {
+          // padding: 0;
+        }
+      }
+    }
+
+    .banner_wrapper {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          .banner-title {
+            @include respond-to(mdlaptop) {
+              font-size: 2.625rem;
+            }
+
+            @include respond-to(small) {
+              font-size: 1.75rem;
+            }
+
+            .breakline {
+              display: inline;
+
+              @include respond-to(medium) {
+                display: block;
+              }
+            }
+          }
+
+          .banner-text {
+            margin-bottom: 1.5rem;
+
+            @include respond-to(small) {
+              margin-bottom: 1rem;
+            }
+          }
+        }
+
+        .banner-btn {
+          .btn {
+            span {
+              font-size: 1rem;
+
+              @include respond-to(large) {
+                font-size: 0.875rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .picture {
+      .cmp-image {
+        .cmp-image__picture {
+          img {
+            object-position: right top;
+
+            @include respond-to(smdesktop) {
+              object-position: center bottom;
+            }
+          }
+        }
+      }
+
+      &.type-center {
+        .cmp-image {
+          .cmp-image__picture {
+            img {
+              object-position: center bottom;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.housing-loans {
+  .home-banner {
+    .cmp-container {
+      height: auto;
+    }
+  }
+}
+
+.hl-type3 {
+  .cmp-container {
+    .banner_wrapper {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          .banner-title {
+            .breakline {
+              display: block;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.hl-type3 {
+  .content_banner {
+    .banner_wrapper {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          color: #000;
+        }
+      }
+    }
+  }
+}
+
+.home-banner.hl-type3 {
+  >.cmp-container {
+    .content_banner {
+      >.cmp-container {
+        @include respond-to(medium) {
+          // padding: 0;
+        }
+
+        @include respond-to(small) {
+          // padding: 0 16px;
+        }
+
+        .banner_wrapper {
+          .cmp-teaser {
+            .cmp-teaser__content {
+              width: 100%;
+
+              .cmp-teaser__description {
+                .banner-text {
+                  @include respond-to(small) {
+                    margin-bottom: 1rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.home-banner {
+  .cmp-container {
+    .banner_wrapper {
+      &.clr-black {
+        .cmp-teaser__content {
+          .cmp-teaser__description {
+            .banner-title {
+              color: #000;
+            }
+
+            .banner-text {
+              color: #000;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.offer-card_right {
+  .offer_btn.btn-etb_arrow {
+    display: inline-flex;
+    align-items: center;
+    line-height: 1.5;
+    cursor: pointer;
+
+    .cmp-link__screen-reader-only {
+      display: none;
+    }
+  }
+}
+
+.banner_wrapper {
+  .offer-card_slider .swiper-pagination {
+    @include respond-to(medium) {
+      bottom: 0.6rem;
+    }
+  }
+}
+
+.home-banner {
+  >.cmp-container {
+    .banner_wrapper {
+      &.type1 {
+        width: 100%;
+
+        .cmp-teaser__content {
+          .cmp-teaser__description {
+            .banner-text {
+              font-size: 1.125rem;
+              margin-bottom: 2.125rem;
+
+              @include respond-to(laptop) {
+                margin-bottom: 1.5rem;
+              }
+
+              @include respond-to(small) {
+                margin-bottom: 1.875rem;
+              }
+            }
+
+            .banner-title {
+              @include respond-to(extralarge) {
+                font-size: 2.25rem;
+              }
+
+              @include respond-to(small) {
+                font-size: 2rem;
+                line-height: 2.75rem;
+              }
+
+              @include respond-to(xssmall) {
+                font-size: 1.75rem;
+                line-height: 2.375rem;
+              }
+
+              .breakline {
+                @include respond-to(large) {
+                  display: inline;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.usersegment-slider {
+  .swiper-pagination-bullet {
+    border-radius: 0.2906rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    text-align: center;
+    color: #e1eefa;
+    background: #f9fafb;
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    color: rgba(0, 0, 0, 0.01);
+    background: $colorPrimary;
+  }
+}
+
+// hni banner
+.hni-banner-height.hni-banner.container {
+  height: 31.25rem;
+
+  @include respond-to(laptop) {
+    height: 26.25rem;
+    padding-top: unset;
+    padding-bottom: unset;
+  }
+
+  @include respond-to(smdesktop) {
+    height: 700px;
+  }
+
+  @include respond-to(small) {
+    height: auto;
+  }
+
+  >.cmp-container {
+    height: 100%;
+
+    @include respond-to(laptop) {
+      height: 100%;
+    }
+
+    .content_banner {
+      top: 51.6%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      .cmp-container {
+        @include respond-to(small) {
+          align-items: flex-start;
+        }
+
+        @include respond-to(extrasmall) {
+          align-items: center;
+        }
+
+        .banner_wrapper {
+          width: 50%;
+
+          @include respond-to(extralarge) {
+            width: 40%;
+          }
+
+          @include respond-to(large) {
+            width: 100%;
+          }
+
+          @include respond-to(small) {
+            height: calc(100% - 80px);
+          }
+
+          .cmp-teaser__content {
+            @include respond-to(medium) {
+              width: 100%;
+              padding-top: 2.5rem;
+            }
+
+            .cmp-teaser__description {
+              .banner-text {
+                @include respond-to(large) {
+                  width: 100%;
+                }
+              }
+
+              .banner-title,
+              .banner-text {
+                @include respond-to(extralarge) {
+                  width: 100%;
+                }
+              }
+
+              .breakline {
+                @include respond-to(extralarge) {
+                  display: inline;
+                }
+
+                @include respond-to(large) {
+                  display: inline;
+                }
+              }
+            }
+
+          }
+        }
+      }
+    }
+
+    .picture {
+      .cmp-image__picture {
+        img {
+          object-position: top right;
+
+          @include respond-to(smdesktop) {
+            object-position: center bottom;
+          }
+        }
+      }
+    }
+  }
+}
+
+//hni banner end
+
+// agri banner css
+.agriBanner {
+  >.cmp-container {
+    padding: 0;
+
+    .picture {
+      .cmp-image {
+        .cmp-image__picture {
+          img {
+            // object-position: center top;
+            object-position: center bottom;
+          }
+        }
+      }
+    }
+
+    .content_banner {
+      >.cmp-container {
+        .banner_wrapper {
+          .cmp-teaser {
+            .cmp-teaser__content {
+              @include respond-to(medium) {
+                width: 100%;
+              }
+
+              .cmp-teaser__description {
+                .banner-title {
+                  font-size: 2.625rem;
+                  line-height: 3.375rem;
+                  font-family: OpenSans_Bold;
+                  color: #f9fafb;
+                  margin-bottom: 0.9375rem;
+
+                  .breakline {
+                    display: block;
+                  }
+
+                  @include respond-to(large) {
+                    .breakline {
+                      display: inline;
+                    }
+                  }
+                }
+
+                span.banner-text {
+                  margin-bottom: 1.5rem;
+
+                  .breakline {
+                    display: block;
+                  }
+
+                  @include respond-to(large) {
+                    line-height: normal;
+                  }
+
+                  @include respond-to(medium) {
+                    line-height: 1.375rem;
+                  }
+
+                  @include respond-to(medium) {
+                    .breakline {
+                      display: block;
+                    }
+                  }
+
+                  @include respond-to(small) {
+                    .breakline {
+                      display: inline;
+                    }
+                  }
+
+                  @include respond-to(xssmall) {
+                    .breakline {
+                      display: block;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &.home-banner:before {
+    display: none;
+  }
+
+  .agri-banner-carousel {
+    height: 100%;
+
+    .swiper-slide:after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba($color: #000000, $alpha: 0.1);
+    }
+
+    .home-banner>.cmp-container:before {
+      opacity: 0;
+    }
+  }
+
+  .content_banner {
+    .banner_wrapper {
+      @include respond-to(laptop) {
+        width: 40%;
+        padding-top: unset;
+      }
+
+      @include respond-to(smdesktop) {
+        width: 100%;
+      }
+
+      @include respond-to(large) {
+        width: 60%;
+        // padding-top: 2rem;
+      }
+
+      @include respond-to(medium) {
+        width: 100%;
+        padding-top: 0;
+      }
+
+      .banner-text {
+        margin-bottom: 1.5rem;
+      }
+
+      .banner-btn .btn span {
+        font-size: 1rem;
+
+        @include respond-to(large) {
+          font-size: 0.875rem;
+          line-height: 1.3125rem;
+        }
+
+        @include respond-to(medium) {
+          font-size: 0.875rem;
+          width: 0.875rem;
+        }
+      }
+    }
+  }
+}
+
+// .btn
+.agriBanner>.cmp-container .content_banner>.cmp-container .banner_wrapper .cmp-teaser .cmp-teaser__content .cmp-teaser__description .banner-title {
+  @include respond-to(laptop) {
+    font-size: 2.625rem;
+  }
+
+  @include respond-to(extralarge) {
+    font-size: 2.25rem;
+    line-height: normal;
+  }
+
+  @include respond-to(smdesktop) {
+    font-size: 2.125rem;
+  }
+
+  @include respond-to(large) {
+    font-size: 2rem;
+  }
+
+  @include respond-to(medium) {
+    margin-bottom: 0.5rem;
+    line-height: 2.75rem;
+  }
+
+  @include respond-to(xssmall) {
+    font-size: 1.75rem;
+    line-height: 2.375rem;
+  }
+}
+
+.agri-banner-carousel {
+  .agri-banner-carousel-pagination {
+    bottom: 4.875rem;
+    display: flex;
+    justify-content: center;
+
+    .swiper-pagination-bullet {
+      background-color: rgb(255, 255, 255);
+      opacity: 1;
+
+      &.swiper-pagination-bullet-active {
+        background-color: $colorPrimary;
+      }
+    }
+
+    @include respond-to(large) {
+      bottom: 3.125rem;
+    }
+  }
+}
+
+// Corporate Page Banner Styling
+.container.corporateBanner {
+  .swiper {
+    @include respond-to(small) {
+      height: 26.25rem;
+    }
+
+    .swiper-container {
+      .swiper-wrapper {
+        .home-banner {
+          .content_banner {
+            .cmp-teaser__content {
+              .banner-title {
+                .breakline {
+                  @include respond-to(medium) {
+                    display: block;
+                  }
+                }
+              }
+            }
+          }
+
+          .picture {
+            img {
+              object-position: top right;
+            }
+          }
+        }
+      }
+
+      .swiper-pagination {
+        bottom: 70px;
+
+        @include respond-to(medium) {
+          bottom: 49px;
+        }
+      }
+    }
+  }
+}
+
+// msme component
+.msme {
+
+  &.msme-banner {
+    background: #000;
+
+    @include respond-to(laptop) {
+      padding: 0;
+    }
+
+    .swiper-pagination {
+      bottom: 70px;
+      pointer-events: none;
+
+      @include respond-to(medium) {
+        bottom: 49px;
+      }
+
+      .swiper-pagination-bullet {
+        pointer-events: all;
+        background: #f9fafb;
+        opacity: 1;
+
+        &.swiper-pagination-bullet-active {
+          background: #004c8f;
+        }
+      }
+    }
+  }
+
+  @include respond-to(large) {
+    min-height: 26.8rem;
+    overflow: hidden;
+  }
+
+  .cmp-container {
+    // padding-top: unset;
+    padding-bottom: unset;
+
+    .msme-search-bar {
+      position: absolute;
+      width: 100%;
+    }
+  }
+
+  .home-banner {
+    >.cmp-container {
+      @include respond-to(small) {
+        height: 26.25rem;
+      }
+
+      .content_banner {
+        top: 50%;
+
+        &.msmewed {
+          top: 39%;
+        }
+
+        @include respond-to(xldesktop) {
+          top: 50%;
+        }
+
+        @include respond-to(mdlaptop) {
+          top: 50%;
+        }
+
+        @include respond-to(large) {
+          top: 0%;
+        }
+
+        @include respond-to(small) {
+          // top: 9.5%;
+        }
+
+        @include respond-to(large) {
+          &.msmewed {
+            top: 8%;
+          }
+        }
+
+        &.msme-banner-widget {
+          top: 50%;
+
+          @include respond-to(large) {
+            height: calc(100% - 80px);
+            top: 40px;
+          }
+        }
+
+        .banner_wrapper {
+          padding-top: 0;
+          display: block;
+
+          @include respond-to(laptop) {
+            width: 38%;
+          }
+
+          @include respond-to(large) {
+            width: 100%;
+          }
+
+          @include respond-to(medium) {
+            display: unset;
+          }
+
+          .cmp-container {
+            position: relative;
+            width: 100%;
+          }
+
+          .teaser {
+            width: 100%;
+
+            .cmp-teaser__content {
+              @include respond-to(medium) {
+                width: 100%;
+              }
+
+              @include respond-to(small) {
+                width: 68%;
+              }
+
+            }
+
+            .cmp-teaser__description {
+              .banner-title {
+                display: block;
+                line-height: 3.375rem;
+                font-size: 2.625rem;
+                font-family: $font-openbold;
+                color: $neutral100;
+                margin-bottom: 0.9375rem;
+
+                @include respond-to(laptop) {
+                  font-size: 2.625rem;
+                }
+
+                @include respond-to(extralarge) {
+                  font-size: 2.25rem;
+                  line-height: normal;
+                }
+
+                @include respond-to(smdesktop) {
+                  font-size: 2.125rem;
+                }
+
+                @include respond-to(large) {
+                  font-size: 2rem;
+                }
+
+                @include respond-to(medium) {
+                  font-size: 2rem;
+                  margin-bottom: 0.5rem;
+                  line-height: 2.75rem;
+                }
+
+                @include respond-to(xssmall) {
+                  font-size: 1.75rem;
+                  line-height: 2.375rem;
+                }
+
+                .breakline {
+                  display: block;
+
+                  @include respond-to(large) {
+                    display: block;
+                  }
+                }
+
+                &.clr-black {
+                  color: $black;
+                }
+              }
+
+              .banner-text {
+                font-size: 1.125rem;
+                line-height: normal;
+                font-family: $font-openregular;
+                color: $white;
+                width: 84%;
+                margin-bottom: 2.125rem;
+                display: block;
+
+                @include respond-to(xldesktop) {
+                  width: 84%;
+                }
+
+                @include respond-to(tabonly) {
+                  margin-bottom: 1.5rem;
+                }
+
+                @include respond-to(laptop) {
+                  margin-bottom: 1.5rem;
+                  width: 99%;
+                }
+
+                @include respond-to(medium) {
+                  font-size: 1rem;
+                  margin-bottom: 1.5rem;
+                  line-height: 1.375rem;
+                  width: 100%;
+                }
+
+                @include respond-to(xssmall) {
+                  font-size: 0.875rem;
+                }
+
+                .breakline {
+                  display: block;
+
+                  @include respond-to(medium) {
+                    display: block;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .picture {
+        .cmp-image {
+          .cmp-image__picture {
+            @include respond-to(small) {
+              z-index: 1;
+            }
+
+            img {
+              @include respond-to(large) {
+                width: 100%;
+              }
+
+              @include respond-to(small) {
+                object-position: top right;
+              }
+            }
+          }
+        }
+      }
+
+    }
+  }
+
+  .usersegment-slider {
+    .swiper-container {
+      .swiper-pagination {
+        bottom: 70px;
+
+        @include respond-to(medium) {
+          bottom: 49px;
+        }
+      }
+    }
+  }
+}
+
+.msme {
+  .msmewidgets {
+    .usersegment-card_slider-pagination {
+      .swiper-pagination-bullet {
+        background: rgba(0, 76, 143, 0.2);
+      }
+    }
+  }
+}
+
+.msmewidgets {
+  overflow: hidden;
+  margin-top: 1.125rem;
+  max-width: 29.625rem;
+  top: 100%;
+
+  .swiper-container {
+    width: 20.5rem;
+    padding: 0.875rem 0.75rem;
+    position: relative;
+    overflow: hidden;
+    border: rgba(41, 41, 41, 0.1) 1px solid;
+
+    .offer-card_right {
+      width: 70%;
+
+      .offer-discount {
+        >p {
+          font-size: 1rem;
+          line-height: normal;
+          font-family: $font-openregular;
+          margin-bottom: 0.625rem;
+          color: $colorgray;
+
+          @include respond-to(laptop) {
+            font-size: 0.875rem;
+          }
+        }
+
+        @include respond-to(medium) {
+          justify-content: flex-start;
+        }
+      }
+
+      .offer-brand_img {
+        position: relative;
+        top: 0.5rem;
+
+        @include respond-to(medium) {
+          left: 0.3125rem;
+        }
+      }
+
+      .offer-discount {
+        b {
+          font-size: 1.125rem;
+          font-weight: 700;
+
+          @include respond-to(laptop) {
+            font-size: 0.875rem;
+          }
+        }
+      }
+
+      .offer-card_name {
+        >p {
+          color: $colorgray;
+          font-size: 0.875rem;
+          line-height: 1.125rem;
+          font-family: $font-opensemibold;
+          margin-bottom: 0;
+        }
+      }
+
+      .offer-small_text {
+        font-size: 0.75rem;
+        font-family: $font-openregular;
+        line-height: 1.125rem;
+        color: #292929;
+        margin-bottom: 0.4375rem;
+      }
+
+      >p {
+        font-size: 1rem;
+        font-family: $font-openregular;
+        line-height: 1.125rem;
+        color: $colorgray;
+
+        @include respond-to(medium) {
+          display: none;
+        }
+      }
+
+      .offer-discount {
+        >p {
+          font-size: 12px;
+          line-height: normal;
+          font-family: $font-openregular;
+          padding-bottom: 0.1875rem;
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    .swiper-slide:after {
+      display: none;
+    }
+
+    .offer_btn {
+      color: #004c8f;
+      font-size: 0.75rem;
+      line-height: 18px;
+      font-family: $font-opensemibold;
+
+      .icon {
+        color: #ed232a;
+        padding-left: 0.1875rem;
+        font-size: 0.625rem;
+      }
+    }
+  }
+
+  .swiper-pagination {
+    width: auto;
+    position: absolute;
+    right: 1rem;
+    bottom: 12px !important;
+    left: auto;
+    margin: 0;
+
+    .swiper-pagination-bullet {
+      opacity: 1;
+      background: rgba(0, 76, 143, 0.2);
+      width: 0.25rem;
+      height: 0.25rem;
+      margin: 0 0.125rem;
+    }
+
+    .swiper-pagination-bullet-active {
+      background-color: #004c8f !important;
+      opacity: 1 !important;
+    }
+  }
+}
+
+// Corporate page Banner
+.msme.corporate-page {
+  &.agriBanner {
+    >.cmp-container {
+      .agri-banner-carousel {
+        .swiper-container {
+          .swiper-wrapper {
+            .home-banner {
+              >.cmp-container {
+                &::before {
+                  z-index: 0;
+                }
+
+                .content_banner {
+                  .banner_wrapper {
+                    .cmp-teaser {
+                      @include respond-to(medium) {
+                        width: 58%;
+                      }
+
+                      @include respond-to(small) {
+                        width: 80%;
+                      }
+
+                      .cmp-teaser__content {
+                        @include respond-to(small) {
+                          width: 100%;
+                        }
+
+                        @include respond-to(xssmall) {
+                          width: 100%;
+                        }
+
+                        .banner-title {
+                          @include respond-to(extralarge) {
+                            font-size: 2.25rem;
+                          }
+
+                          @include respond-to(smdesktop) {
+                            font-size: 2.125rem;
+                          }
+
+                          @include respond-to(large) {
+                            font-size: 2rem;
+                            line-height: normal;
+                          }
+
+                          @include respond-to(xssmall) {
+                            font-size: 1.75rem;
+                          }
+
+                          .breakline {
+                            @include respond-to(large) {
+                              display: block;
+                            }
+                          }
+                        }
+
+                        .banner-text {
+                          margin-bottom: 1.5rem;
+
+                          .breakline {
+                            @include respond-to(large) {
+                              display: inline;
+                            }
+                          }
+                        }
+
+                        .banner-btn {
+                          .icon-right {
+                            &::before {
+                              font-size: 1rem;
+
+                              @include respond-to(xssmall) {
+                                font-size: 0.875rem;
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+
+                picture {
+                  img {
+                    object-position: top right;
+                  }
+                }
+              }
+            }
+          }
+
+          .corporate-banner-slider-pagination {
+            bottom: 57px;
+
+            @include respond-to(small) {
+              bottom: 49px;
+            }
+
+            &.swiper-pagination-bullet {
+              background-color: #f9fafb;
+              opacity: 1;
+
+              &.swiper-pagination-bullet-active {
+                background-color: #004c8f;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.agriBanner.corporateBanner {
+  >.cmp-container {
+    .corporate-banner-slider-pagination {
+      bottom: 70px;
+
+      @include respond-to(medium) {
+        bottom: 49px;
+      }
+
+      .swiper-pagination-bullet {
+        background: #f9fafb;
+        opacity: 1;
+
+        &.swiper-pagination-bullet-active {
+          background: #004c8f;
+        }
+      }
+    }
+  }
+}
+
+.home-banner.nri-banner {
+  >.cmp-container {
+    &::before {
+      opacity: 0;
+    }
+
+    .content_banner .banner_wrapper .banner-btn .btn span {
+      font-size: 0.75rem;
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+      }
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.1);
+    }
+
+    @include respond-to(mdlaptop) {
+      height: 26.25rem;
+    }
+
+    >.content_banner {
+      @include respond-to(xldesktop) {
+        top: 50%;
+      }
+
+      @include respond-to(large) {
+        top: 40px;
+      }
+
+      .banner_wrapper {
+        @include respond-to(laptop) {
+          width: 40%;
+        }
+
+        @include respond-to(large) {
+          width: 100%;
+        }
+
+        .teaser {
+          @include respond-to(medium) {
+            width: 58%;
+          }
+
+          @include respond-to(small) {
+            width: 80%;
+          }
+
+          .cmp-teaser__content {
+            @include respond-to(small) {
+              width: 100%;
+            }
+
+            .cmp-teaser__description {
+              p {
+                width: 88%;
+
+                .banner-text {
+                  @include respond-to(laptop) {
+                    width: 100%;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .picture {
+      .cmp-image {
+        background-color: #000;
+
+        .cmp-image__picture {
+          img {
+            @include respond-to(laptop) {
+              width: 100%;
+              object-position: top right;
+            }
+
+            @include respond-to(mdlaptop) {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.swiper-horizontal>.swiper-pagination-bullets.bannerSwiper-nri-pagination {
+  bottom: 70px;
+
+  @include respond-to(defaulttab) {
+    bottom: 49px;
+  }
+
+  .swiper-pagination-bullet {
+    background: #f9fafb;
+    opacity: 1;
+
+    &.swiper-pagination-bullet-active {
+      background: #004c8f;
+    }
+  }
+}
+
+
+.housing-loans {
+  .hl-type3 {
+    .cmp-container {
+      position: relative;
+      height: 31.25rem;
+
+      @include respond-to(laptop) {
+        height: 26.25rem;
+      }
+
+      @include respond-to(small) {
+        height: auto;
+      }
+
+      .content_banner {
+
+        >.cmp-container {
+          align-items: center;
+
+          @include respond-to(large) {
+            align-items: unset;
+          }
+        }
+
+        .banner_wrapper {
+          .cmp-teaser__content {
+            @include respond-to(defaulttab) {
+              width: 100%;
+            }
+
+            .cmp-teaser__description {
+              .banner-text {
+                @include respond-to(xssmall) {
+                  width: 100%;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .picture {
+        >.cmp-image {
+          picture {
+            .cmp-image__image {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.home-loan-category {
+  .home-banner {
+    >.cmp-container {
+      .banner_wrapper {
+        @include respond-to(defaulttab) {
+          padding-top: 0;
+        }
+
+        .banner-btn .btn span {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+}
+
+// Loan-Listing Banner
+.loan-listing {
+  .container.hni-banner.hni-banner-height {
+    >.cmp-container {
+      .content_banner {
+        >.cmp-container {
+          .banner_wrapper {
+            @include respond-to(large) {
+              width: 50%;
+            }
+
+            @include respond-to(medium) {
+              width: 100%;
+            }
+
+            .cmp-teaser__content {
+              .cmp-teaser__description {
+                .banner-text {
+                  @include respond-to(large) {
+                    width: 88%;
+                  }
+
+                  @include respond-to(xssmall) {
+                    width: 80%;
+                  }
+                }
+              }
+
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.home-banner.home-loan-banner {
+  >.cmp-container {
+    height: 32.635rem;
+
+    @include respond-to(laptop) {
+      height: 26.25rem;
+    }
+
+    @include respond-to(smdesktop) {
+      height: 700px;
+    }
+
+    @include respond-to(small) {
+      height: auto;
+    }
+  }
+
+  .deskbreakline {
+    @include respond-to(small) {
+      display: inline;
+    }
+  }
+}
+
+.home-banner.interestRateBanner {
+  >.cmp-container {
+    height: 26.0625rem;
+
+    @include respond-to(small) {
+      height: auto;
+    }
+
+    &::before {
+      content: none;
+    }
+
+    .content_banner {
+      top: 49%;
+
+      @include respond-to(large) {
+        top: 9%;
+      }
+    }
+
+    .teaser {
+      width: 47%;
+
+      @include respond-to(large) {
+        width: 100%;
+        text-align: center;
+      }
+
+      .cmp-teaser {
+        .cmp-teaser__content {
+          display: flex;
+          flex-direction: column;
+
+          @include respond-to(large) {
+            width: 100%;
+            align-items: center;
+          }
+
+          .cmp-teaser__pretitle {
+            width: fit-content;
+            order: 1;
+            padding: 0.125rem 0.75rem;
+            background-color: #e5edff;
+            color: #004c8f;
+            border-radius: 0.375rem;
+            display: inline-block;
+            font-size: 0.875rem;
+            line-height: normal;
+            font-family: $font-openregular;
+            margin-bottom: 0.8125rem;
+          }
+
+          .cmp-teaser__title {
+            margin-bottom: 1.5rem;
+            order: 3;
+            line-height: 0;
+
+            @include respond-to(medium) {
+              max-width: 233px;
+              font-size: 16px;
+            }
+
+            .cmp-teaser__title-link {
+              font-size: 1.125rem;
+              line-height: normal;
+              font-family: $font-openregular;
+              color: #fff;
+              font-weight: 400;
+              pointer-events: none;
+
+              @include respond-to(medium) {
+                font-size: 1rem;
+                width: 100%;
+                display: inline-block;
+              }
+
+              @include respond-to(xssmall) {
+                font-size: 0.875rem;
+              }
+            }
+          }
+
+          .cmp-teaser__description {
+            order: 2;
+            display: flex;
+            align-items: center;
+            padding-bottom: 0.375rem;
+
+            @include respond-to(large) {
+              flex-direction: column;
+            }
+
+            h3 {
+              font-size: 5.125rem;
+              padding-right: 0.8125rem;
+              margin-bottom: 0.375rem;
+              font-family: $font-openbold;
+              color: #f9fafb;
+              display: flex;
+              flex-direction: row;
+
+              @include respond-to(large) {
+                font-size: 2.625rem;
+                padding-right: 0;
+              }
+
+              .subtitle {
+                font-size: 5.125rem;
+                padding-right: unset;
+                margin-bottom: 0.375rem;
+                font-family: $font-openbold;
+                color: #f9fafb;
+
+                @include respond-to(large) {
+                  font-size: 2.625rem;
+                  padding-right: 0;
+                }
+              }
+            }
+
+            p {
+              color: #f9fafb;
+              font-size: 1.25rem;
+              font-family: $font-opensemibold;
+              line-height: normal;
+              margin-bottom: 0.375rem;
+
+              @include respond-to(medium) {
+                font-size: 1.125rem;
+              }
+
+              .breakline {
+                @include respond-to(large) {
+                  display: inline;
+                }
+              }
+            }
+          }
+
+          .cmp-teaser__action-container {
+            order: 4;
+
+            .cmp-teaser__action-link {
+              padding: 12px 17px;
+              color: #004c8f;
+
+              @include respond-to(small) {
+                font-size: 0.875rem;
+              }
+
+              .cmp-teaser__action-link-icon {
+                font-size: 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .picture.image.type-center {
+      .cmp-image__picture {
+        img {
+          object-position: center bottom;
+        }
+      }
+    }
+  }
+}
+
+.home-banner.loan-listing-banner {
+  >.cmp-container {
+    .content_banner {
+      @include respond-to(laptop) {
+        margin-top: -1.875rem;
+      }
+
+      @include respond-to(large) {
+        top: 0;
+        transform: translateY(0);
+        margin-top: 0;
+      }
+
+      .banner_wrapper {
+        width: 50%;
+
+        @include respond-to(large) {
+          // padding-top: 2rem;
+          width: 60%;
+        }
+
+        @include respond-to(medium) {
+          width: 100%;
+          // padding: 2.625rem 0 0 0;
+        }
+      }
+    }
+  }
+}
+
+// Career Banner
+.careers-banner-carousel {
+  .swiper-container {
+    .swiper-pagination {
+      bottom: 2.5rem;
+
+      @include respond-to(medium) {
+        bottom: 1.5rem;
+      }
+
+      .swiper-pagination-bullet {
+        background: #fff;
+        opacity: 1;
+
+        &.swiper-pagination-bullet-active {
+          background: #004c8f;
+        }
+      }
+    }
+  }
+}
+
+.ways-to-bank {
+  &.home-banner {
+    >.cmp-container {
+      height: auto;
+
+      @include respond-to(smdesktop) {
+        height: 700px;
+      }
+
+      @include respond-to(small) {
+        height: auto;
+      }
+
+
+      .image {
+        .cmp-image {
+          img {
+            height: 400px;
+            object-position: right;
+
+            @include respond-to(smdesktop) {
+              height: 100%;
+            }
+
+            @include respond-to(small) {
+              height: auto;
+            }
+
+          }
+        }
+      }
+
+      .content_banner {
+        top: 52%;
+
+        @include respond-to(smdesktop) {
+          top: 40px;
+        }
+
+        @include respond-to(large) {
+          top: 40px;
+        }
+
+        >.cmp-container {
+          @include respond-to(large) {
+            padding-top: 0;
+          }
+
+          @include respond-to(small) {
+            width: 90%;
+          }
+
+          @include respond-to(xssmall) {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+
+  &.home-banner {
+    >.cmp-container {
+      .banner_wrapper {
+        .cmp-teaser__content {
+          @include respond-to(small) {
+            width: 100%;
+          }
+
+          .cmp-teaser__description {
+            .banner-text {
+              width: 33.8125rem;
+              max-width: 33.8125rem;
+
+              @include respond-to(medium) {
+                width: 100%;
+                max-width: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &.home-banner .banner_wrapper .cmp-teaser__description {
+    @include respond-to(small) {
+      width: 100%;
+    }
+  }
+
+  &.home-banner>.cmp-container:before {
+    display: none;
+  }
+}
+
+body.darkscreen {
+  .home-banner.interestRateBanner {
+    >.cmp-container {
+      .teaser {
+        .cmp-teaser {
+          .cmp-teaser__content {
+            .cmp-teaser__action-container {
+              .cmp-teaser__action-link {
+                color: #292929;
+                background-color: #a3baf9;
+
+                .cmp-teaser__action-link-icon {
+                  color: #292929;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .msme .msme-banner .swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background: #a3baf9;
+  }
+}
+
+//for NRI Banner
+.msme.nri-banner-container {
+  min-height: unset;
+  background-color: #000;
+}
+
+//for currency converter fixes
+.picture {
+  &.nri-currency {
+    .cmp-image {
+      display: flex;
+      width: 100%;
+
+      .cmp-image__picture {
+        display: flex;
+        width: 100%;
+
+        img {
+          height: 100%;
+          position: relative;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+}
+
+// For Career Explore Banner
+.career-explore-banner {
+  .swiper-wrapper {
+    .home-banner {
+      >.cmp-container {
+        &::after {
+          background: none;
+        }
+      }
+    }
+  }
+
+  .swiper-container {
+    .swiper-pagination {
+      bottom: 2.5rem;
+    }
+  }
+}
+
+// Career Explore Banner Zoom Changes
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1280px) {
+    .careers-banner-carousel {
+      .loan-listing-banner.home-banner {
+        .content_banner {
+          margin-top: 0;
+        }
+      }
+    }
+
+    .ways-to-bank {
+      &.home-banner {
+        >.cmp-container {
+          .content_banner {
+            >.cmp-container {
+              zoom: 75%;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1366px) {
+    .careers-banner-carousel {
+      .loan-listing-banner.home-banner {
+        .content_banner {
+          margin-top: 0;
+        }
+      }
+    }
+  }
+
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .careers-banner-carousel {
+      .loan-listing-banner.home-banner {
+        .content_banner {
+          margin-top: 0;
+        }
+      }
+    }
+
+    .ways-to-bank {
+      &.home-banner {
+        >.cmp-container {
+          .content_banner {
+            >.cmp-container {
+              zoom: 70%;
+              max-width: 1070px;
+            }
+          }
+
+          .image {
+            .cmp-image {
+              img {
+                height: 320px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .career-explore-banner {
+    .swiper-container {
+      .swiper-pagination {
+        &.swiper-pagination-bullets {
+          &.swiper-pagination-horizontal {
+            .swiper-pagination-bullet {
+              &.swiper-pagination-bullet-active {
+                background: #004c8f;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.csr-inner-banner {
+  .content_banner {
+    bottom: 0;
+
+    @include respond-to(smdesktop) {
+      bottom: auto;
+      top: 40px;
+    }
+
+    >.cmp-container {
+      align-items: center;
+
+      @include respond-to(smdesktop) {
+        align-items: inherit;
+      }
+
+      @include respond-to(medium) {
+        padding-top: 0;
+      }
+
+      @include respond-to(medium) {
+        align-items: baseline;
+      }
+
+    }
+  }
+
+  >.cmp-container {
+    .banner_wrapper {
+      width: 75%;
+      display: block;
+
+      @include respond-to(medium) {
+        width: 100%;
+      }
+
+      @include respond-to(small) {
+        width: 75%;
+      }
+
+      .banner-btn-wrapper {
+        margin-bottom: 0;
+
+        >.cmp-container {
+          display: flex;
+
+          @include respond-to(medium) {
+            align-items: center;
+          }
+
+          .social-content-wrapper {
+            display: inline-block;
+
+            >.cmp-container {
+              position: relative;
+              display: inline-block;
+            }
+          }
+
+          .btn {
+            color: #004c8f;
+            white-space: nowrap;
+            display: inline-block;
+
+            @include respond-to(medium) {
+              border-radius: 4px;
+              padding: 7px;
+            }
+
+            @media screen and (max-width: 580px) {
+              width: 100%;
+            }
+
+            &:hover {
+              background: $colorPrimary;
+              color: $white;
+              border-color: $colorPrimary;
+
+              .icon {
+                color: $white;
+
+                &.only-icon {
+                  transform: none;
+                }
+              }
+            }
+
+            .icon {
+              line-height: 1.2rem;
+              color: $colorPrimary;
+              font-size: 1.25rem;
+              vertical-align: middle;
+
+              @include respond-to(medium) {
+                font-size: 1rem;
+              }
+
+              &.only-icon {
+                margin-left: 0px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .sharedropdown {
+    position: absolute;
+    top: 130%;
+    right: 0;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease-in-out;
+
+    @include respond-to(medium) {
+      right: -10px;
+    }
+
+    #share-dropdown {
+      background-color: $white;
+      border-radius: 0.375rem;
+      box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+      padding: 10px;
+    }
+
+    &:after {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: auto;
+      right: 16px;
+      margin: auto;
+      width: 0;
+      border-bottom: 12px solid $white;
+      border-right: 12px solid transparent;
+      border-left: 12px solid transparent;
+      filter: drop-shadow(4px -2px 2px rgba(0, 0, 0, 0.1));
+    }
+
+    &.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .list-share {
+      display: flex;
+
+      li {
+        margin-right: 10px;
+
+        @include respond-to(medium) {
+          margin-top: 5px;
+        }
+
+        a {
+          border: 1px solid rgba(0, 0, 0, 0.1);
+          border-radius: 0.375rem;
+          width: 32px;
+          height: 32px;
+          color: inherit;
+          padding: 6px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: all 0.2s ease-in-out;
+
+          &:hover {
+            color: $colorPrimary;
+            border-color: $colorPrimary;
+          }
+        }
+
+        &:last-child {
+          margin-right: 0;
+        }
+      }
+    }
+  }
+}
+
+// Csr Banner here
+
+.csr-banner {
+  >.cmp-container {
+    .picture>.cmp-image picture img {
+      width: 100%;
+    }
+
+    @include respond-to(mdlaptop) {
+      height: max-content;
+    }
+
+    @include respond-to(smdesktop) {
+      height: 700px;
+    }
+
+    .banner_wrapper {
+      width: 50%;
+
+      @include respond-to(large) {
+        width: 100%;
+        padding-right: 15px;
+      }
+
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          .banner-title {
+            margin-top: 1.5rem;
+            margin-bottom: 0;
+
+            @include respond-to(large) {
+              font-size: 1.8rem;
+              line-height: 2rem;
+            }
+
+            .breakline {
+              display: block;
+
+              @include respond-to(extralarge) {
+                display: inline;
+              }
+
+              @include respond-to(large) {
+                display: block;
+              }
+
+              @include respond-to(small) {
+                display: inline;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .content_banner {
+      @include respond-to(large) {
+        top: 40px;
+      }
+
+      >.cmp-container {
+        @include respond-to(large) {
+          padding-top: 0;
+          padding-bottom: 0;
+        }
+      }
+    }
+
+    .cmp_teaser__image_desc {
+      @include respond-to(defaulttab) {
+        width: 5.875rem;
+      }
+    }
+
+    .progress-row {
+      margin-top: 1.8125rem;
+      display: flex;
+
+      .progress-box {
+        margin-right: 2.75rem;
+
+        &:last-child {
+          margin-right: 0;
+        }
+
+        @include respond-to(medium) {
+          flex: 1;
+          margin-right: 0.8125rem;
+        }
+      }
+
+      .progress-num {
+        font-size: 2rem;
+        line-height: 2.6875rem;
+        font-family: $font-openbold;
+        color: $neutral100;
+        display: flex;
+
+        .plus-sign {
+          color: $colorSecondary;
+          font-size: 1.5625rem;
+        }
+
+        @include respond-to(medium) {
+          font-size: 1.5rem;
+          line-height: 2rem;
+          align-items: flex-end;
+        }
+      }
+
+      .progress-desc {
+
+        p,
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          color: #f9fafbcc;
+          font-size: 1.125rem;
+          line-height: 1.5rem;
+
+          @include respond-to(medium) {
+            font-size: 0.875rem;
+            line-height: 1.5rem;
+          }
+        }
+
+        .breakline {
+          display: block;
+        }
+      }
+
+      @include respond-to(medium) {
+        margin-top: 1.25rem;
+      }
+    }
+  }
+}
+
+// for a top 
+.csr-bannerTop {
+  >.cmp-container {
+    .content_banner {
+      top: 52.4%;
+    }
+  }
+}
+
+body.darkscreen {
+  .csr-inner-banner {
+    >.cmp-container {
+      .banner_wrapper {
+        .banner-btn-wrapper {
+          .btn {
+            background: #a3baf9;
+            color: #292929;
+
+            &:hover {
+              background: #a3baf9;
+              color: #292929;
+
+              .icon {
+                color: #292929;
+              }
+            }
+
+            .icon {
+              color: #292929;
+            }
+          }
+
+          .sharedropdown {
+            &:after {
+              border-bottom: 12px solid #292929;
+            }
+          }
+
+          #share-dropdown {
+            background: #292929;
+
+            .list-share {
+              li {
+                a {
+                  color: #fff;
+                  border: 0.661px solid rgba(255, 255, 255, 0.1);
+
+                  &:hover {
+                    color: #a3baf9;
+                    border-color: #a3baf9;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// for Support Bannergit
+.support-banner {
+  >.cmp-container {
+    height: 300px;
+
+    @include respond-to(smdesktop) {
+      height: 700px;
+    }
+
+    @include respond-to(medium) {
+      height: 418px;
+    }
+
+    @include respond-to(small) {
+      height: auto;
+    }
+
+    .content_banner {
+      >.cmp-container {
+        align-items: center;
+        // padding-left: 10px;
+        // padding-right: 10px;
+      }
+    }
+
+    .banner_wrapper {
+      width: 100%;
+
+      .cmp-teaser__content {
+        @include respond-to(medium) {
+          width: 100%;
+        }
+
+        @media screen and (max-width: 580px) {
+          width: 100%;
+        }
+
+        .breakline {
+          display: block;
+        }
+      }
+
+      &.text-center {
+        text-align: center;
+      }
+    }
+
+    .picture.image {
+      .cmp-image {
+        picture {
+          img {
+            @include respond-to(smdesktop) {
+              object-position: center bottom;
+              height: 100%;
+              width: 100%;
+            }
+
+            @include respond-to(small) {
+              width: 100%;
+              height: auto;
+              object-position: inherit;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.support-home {
+  >.cmp-container .content_banner>.cmp-container {
+    align-items: flex-start;
+  }
+
+  .banner-text {
+    a {
+      opacity: .9;
+      color: #fff;
+      font-family: OpenSans_Bold;
+      font-size: 1.375rem;
+      line-height: normal;
+      text-decoration-line: underline;
+      display: inline-block;
+      padding-right: 5px;
+
+      @include respond-to(medium) {
+        text-decoration: none;
+      }
+
+      @include respond-to(defaulttab) {
+        font-size: 1rem;
+      }
+    }
+  }
+}
+
+.align-content-top {
+  >.cmp-container .content_banner>.cmp-container {
+    align-items: flex-start;
+  }
+}
+
+//zoom for the banner
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .container.support-banner>.cmp-container {
+      height: 320px;
+    }
+
+    .csr-banner,
+    .csr-banner picture img {
+      height: 320px;
+    }
+  }
+}
+
+.home-banner.breakline-banner>.cmp-container .banner_wrapper .cmp-teaser__content .cmp-teaser__description .banner-title .breakline {
+  display: block;
+}
+
+.home-banner>.cmp-container .banner_wrapper {
+  .cmp-teaser__content .cmp-teaser__description {
+
+    ul {
+      margin-bottom: 1.5rem;
+
+      li {
+        align-items: flex-start;
+        display: flex;
+        font-size: 1rem;
+        padding-bottom: .875rem;
+        position: relative;
+
+        @include respond-to(defaulttab) {
+          padding-left: 0;
+          padding-bottom: .75rem;
+        }
+
+        .item-heading {
+          font-size: 0.875rem;
+          line-height: 1.375rem;
+          display: block;
+          color: $colorgray;
+          font-family: $font-openregular;
+
+          b {
+            display: contents;
+            font-size: .95;
+          }
+
+          @include respond-to(large) {
+            font-size: 0.87rem;
+            line-height: 1.31rem;
+          }
+
+          a {
+            color: $colorPrimary;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+
+        .icon-right-tick {
+          color: $colorPrimary;
+          display: inline-block;
+          padding-right: 0.5rem;
+          line-height: 1.4rem;
+        }
+
+      }
+    }
+  }
+}
+
+.home-banner.white-banner.container>.cmp-container .banner_wrapper {
+  .cmp-teaser__content .cmp-teaser__description {
+    .banner-text {
+      color: #fff;
+    }
+
+    ul {
+      margin-bottom: 1.5rem;
+
+      li {
+        align-items: flex-start;
+        display: flex;
+        font-size: 1rem;
+        padding-bottom: .875rem;
+        position: relative;
+
+        @include respond-to(defaulttab) {
+          padding-left: 0;
+          padding-bottom: .75rem;
+        }
+
+        .item-heading {
+          font-size: 0.875rem;
+          line-height: 1.375rem;
+          display: block;
+          color: $colorgray;
+          font-family: $font-openregular;
+
+          b {
+            display: contents;
+            font-size: .95;
+          }
+
+          @include respond-to(large) {
+            font-size: 0.87rem;
+            line-height: 1.31rem;
+          }
+
+          a {
+            color: $colorPrimary;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+
+        .icon-right-tick {
+          color: #fff;
+          display: inline-block;
+          padding-right: 0.5rem;
+          line-height: 1.4rem;
+        }
+
+      }
+    }
+  }
+}
+
+.home-banner>.cmp-container .banner_wrapper.width-overwrite .cmp-teaser__content .cmp-teaser__description .banner-text {
+  width: 100%;
+}
+
+.full-height-banner {
+  position: relative;
+
+  .home-banner {
+    >.cmp-container {
+      height: calc(100vh - 110px) !important;
+
+      @include respond-to(large) {
+        height: calc(100vh - 63px) !important;
+      }
+
+
+      .content_banner {
+        top: 50% !important;
+
+        @include respond-to(large) {
+          top: 0px !important;
+        }
+
+        .banner_wrapper {
+          margin: 0 auto;
+          width: 80% !important;
+          display: block;
+
+          .cmp-teaser__content .cmp-teaser__description .banner-title {
+            text-align: center;
+
+            @include respond-to(medium) {
+              text-align: left;
+              width: 100%;
+            }
+          }
+
+          .new-banner-teaser.teaser {
+
+
+            // width: 35% !important;
+            @include respond-to(large) {
+              width: 100% !important;
+            }
+
+            .cmp-teaser__content {
+              @include respond-to(large) {
+                width: 100% !important;
+              }
+
+              .cmp-teaser__description {
+                .banner-title {
+                  font-weight: 100;
+                  font-family: $font-openregular;
+                  margin-left: 5rem;
+                  text-align: center;
+
+                  @include respond-to(large) {
+                    margin-left: 0;
+                  }
+
+                  .breakline {
+                    display: block;
+                  }
+                }
+
+                .cp-content_title {
+                  font-weight: bold;
+                }
+              }
+            }
+          }
+
+        }
+      }
+
+      .picture>.cmp-image picture img {
+        object-position: left;
+        width: 100%;
+        @include respond-to(defaulttab){
+          height: 100%;
+        }
+      }
+
+    }
+  }
+
+  .product-selector-widget {
+    @include respond-to(xldesktop){
+      top: 22rem;
+    }
+    @include respond-to(defaulttab) {
+      top: 27rem;
+    }
+  }
+
+  .selector.content_banner>.cmp-container .productselector-widget.homebannerwidget .bannerbox-wrapper .bannerbox-innerbox .bannerbox-contentwrap-inner .frame-container .btn-content .know-more-parent {
+    justify-content: flex-start;
+    padding-left: 20px;
+
+    @include respond-to(defaulttab) {
+      padding-left: 0;
+    }
+  }
+
+  .bannerSearch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    top: -50vh;
+    position: relative;
+    z-index: 2;
+
+    @include respond-to(defaulttab) {
+      padding-left: 16px;
+      top: -60vh;
+    }
+
+
+  }
+
+  >.cmp-container {
+    .home-banner>.cmp-container .content_banner {
+      top: 30% !important;
+
+      @include respond-to(defaulttab) {
+        top: 0 !important;
+      }
+
+      .banner_wrapper {
+        @include respond-to(defaulttab) {
+          width: 100% !important;
+        }
+      }
+    }
+
+    .home-banner>.cmp-container>.content_banner .banner_wrapper .teaser {
+      text-align: center;
+
+      @include respond-to(defaulttab) {
+        text-align: left;
+      }
+
+      .cmp-teaser__content .cmp-teaser__description p {
+        width: 100%;
+
+        .sub-title {
+          color: #f9fafb;
+        }
+      }
+    }
+
+  }
+
+
+
+}
+
+.new-banner-text {
+  ul {
+    gap: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 6rem;
+
+    @include respond-to(large) {
+      margin-top: 3rem;
+      gap: 8px;
+    }
+
+    li {
+      display: block;
+
+      .item-heading {
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.4), 0 0 30px rgba(0, 200, 255, 0.2);
+        backdrop-filter: blur(10px);
+        border-radius: 999px;
+        padding: 10px 20px;
+        background: rgba(255, 255, 255, 0.05);
+        color: white;
+        font-weight: 500;
+        display: block;
+
+        @include respond-to(large) {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}
+
+
+// banner Video
+
+.home-banner {
+  >.cmp-container {
+    .banner-video {
+      video {
+        object-fit: cover;
+        // max-height: 500px;        
+      }
+    }
+  }
+}
+
+
+// zoom for the banner
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .full-height-banner {
+      .home-banner {
+        >.cmp-container {
+          height: calc(100vh - 77px) !important;
+
+        }
+      }
+
+      .product-selector-widget {
+        top: 13rem;
+      }
+    }
+  }
+
+  @media screen and (device-width: 1366px) {
+    .full-height-banner {
+      .home-banner {
+        >.cmp-container {
+          height: calc(100vh - 99px) !important;
+
+        }
+      }
+
+      .product-selector-widget {
+        top: 17rem;
+      }
+    }
+  }
+
+  @media screen and (device-width: 1280px) {
+    .full-height-banner {
+      .home-banner {
+        >.cmp-container {
+          height: calc(100vh - 87px) !important;
+
+        }
+      }
+    }
+  }
+}
+
+
+// for reverce component 
+.home-banner {
+  &.heroBanner-reverse-comp {
+    >.cmp-container .content_banner>.cmp-container {
+      flex-direction: row-reverse;
+    }
+
+  }
+}
+
+@import "./home-banner-darkmode.scss";

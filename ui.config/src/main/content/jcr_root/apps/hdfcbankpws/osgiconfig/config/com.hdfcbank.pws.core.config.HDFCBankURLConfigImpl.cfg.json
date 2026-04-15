@@ -1,0 +1,10 @@
+{
+  "innerPagePath": [
+    "/content/hdfcbankpws/in/en/personal-banking",
+    "/content/hdfcbankpws/in/en"
+  ],
+  "disableDMDomain": false,
+  "cfBaseUrl":"/content/dam/hdfcbankpws/in/en",
+  "contentBaseUrl": "/content/dam/hdfcbankpws/in/en",
+  "pdfBaseUrl": "/content/dam/hdfcbankpws/in/en"
+}

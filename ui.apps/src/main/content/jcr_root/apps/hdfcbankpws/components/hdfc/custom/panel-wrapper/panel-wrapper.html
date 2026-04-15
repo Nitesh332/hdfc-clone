@@ -1,0 +1,63 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.pannalWapper="${caConfig.getCAProperties}">
+  <h2 tabindex="0" class="cmp-title__text section-title" aria-label="${pannalWapper.cardTitle}" data-labeltext="${pannalWapper.cardTitle @context='text'}">
+    ${pannalWapper.cardTitle}
+  </h2>
+  <ul class="loan-card-wrap">
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'cardsMulti'}">
+        <sly data-sly-list.cardItem="${caData.children}">
+          <li class="loan-card">
+            <a alt="${cardItem.alt}"
+              class="lc-link" 
+              data-labeltext="${cardItem.cardHeading @context='text'}"
+              data-sly-attribute.href="${cardItem.cardLink ? cardItem.cardLink : ''}"
+              data-sly-element="${cardItem.cardLink ? 'a' : 'div'}"
+              data-sly-attribute.target="${cardItem.cardLink ? [cardItem.target ? '_blank' : '_self'] : ''}"
+              data-sly-attribute.rel="${cardItem.cardLink ? [cardItem.enableNofollow ? 'nofollow' : ''] : ''}" >
+
+              <div class="lc-img-wrap">
+                <span class="icon ${cardItem.iconClass}" data-sly-test="${cardItem.iconClass}"></span>
+                <img src="${cardItem.fileReferenceImage}" alt="image" data-sly-test="${cardItem.fileReferenceImage}" />
+              </div>
+              <h3 class="lc-title" aria-label="${cardItem.cardHeading}" data-labeltext="${cardItem.cardHeading @context='text'}">
+                ${cardItem.cardHeading}<span
+                  class="arrow icon-arrow-right-bold"
+                ></span>
+              </h3>
+              <div
+                class="know-more-parent"
+                data-sly-test="${!cardItem.cardLink}"
+              >
+                <a href="${cardItem.btnLink}"
+                  class="apply-now btn btn-primary mr-16"
+                  target="${cardItem.btnTarget ? '_blank' : '_self'}"
+                  rel="${cardItem.btnEnableNofollow  ? 'nofollow' : ''}"
+                  aria-label="${cardItem.btnText}"
+                  data-labeltext="${cardItem.btnText @context='text'}"
+                  data-sly-test="${cardItem.btnLink}">${cardItem.btnText}</a>
+
+                <a href="${cardItem.othreLink}"
+                  class="know-more"
+                  target="${cardItem.otherTarget ? '_blank' : '_self'}"
+                  rel="${cardItem.othreEnableNofollow  ? 'nofollow' : ''}"
+                  aria-label="${cardItem.linkText}"
+                  data-labeltext="${cardItem.linkText @context='text'}"
+                  data-sly-test="${cardItem.othreLink}">${cardItem.linkText}</a>
+                  
+              </div>
+            </a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+  <button
+    id="${pannalWapper.buttonId}"
+    type="button"
+    class="view_all_card"
+    data-sly-test="${pannalWapper.buttonTitle}"
+  >
+    ${pannalWapper.buttonTitle}
+  </button>
+</sly>

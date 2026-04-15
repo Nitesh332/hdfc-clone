@@ -1,0 +1,617 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+#uniqueCardsSection {
+  overflow: hidden;
+  background-color: #f5f7fa;
+
+  .container {
+    @include respond-to(medium) {
+      padding: 0 1rem;
+    }
+  }
+
+  .head-row {
+    display: flex;
+    position: relative;
+  }
+
+  .section-head {
+    color: $colorgray;
+    font-size: 3rem;
+    font-family: $font-openbold;
+    padding-right: 7.1875rem;
+    line-height: 3.62rem;
+
+    @include respond-to(laptop) {
+      font-size: 2.375rem;
+    }
+
+    @include respond-to(smdesktop) {
+      font-size: 2.25rem;
+      line-height: 2.37rem;
+    }
+
+    @include respond-to(smdesktop) {
+      font-size: 2.25rem;
+    }
+
+    @include respond-to(medium) {
+      font-size: 1.5rem;
+      max-width: 17.5rem;
+      padding-right: 0.625rem;
+    }
+  }
+
+  .uniquecards-wrapper {
+    margin: 2.375rem auto 0;
+    position: relative;
+  }
+
+  .unique-tabsWrapper {
+    width: 100%;
+    position: relative;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .unique-tabs {
+    padding: 0;
+    display: flex;
+    white-space: nowrap;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 1.25rem;
+    overflow: hidden;
+
+    @include respond-to(medium) {
+      overflow-x: auto;
+      margin: 0;
+    }
+
+    &>li {
+      display: flex;
+      align-items: center;
+      padding: 0 1rem 0.25rem;
+      cursor: pointer;
+      font-size: 1rem;
+      font-family: $font-opensemibold;
+      line-height: normal;
+      position: relative;
+      border-bottom: 1px solid $neutral400;
+      @include transition(all, 0.2s, ease-in-out);
+      color: $neutral600;
+      width: 100%;
+      justify-content: center;
+
+      @include respond-to(medium) {
+        padding: 0 1.375rem 0.25rem;
+      }
+
+      &:after {
+        position: absolute;
+        opacity: 0;
+        content: "";
+        display: flex;
+        bottom: -1px;
+        left: 50%;
+        width: 0;
+        height: 1px;
+        background: #004c8f;
+        transition:
+          width 0.5s ease,
+          opacity 0.5s ease;
+        transform: translateX(-50%);
+      }
+
+      .icon {
+        margin-right: 0.75rem;
+        color: $neutral600;
+      }
+
+      &:hover,
+      &.active {
+        color: $colorPrimary;
+
+        .icon {
+          color: $colorSecondary;
+        }
+
+        &:after {
+          opacity: 1;
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  .next,
+  .previous {
+    padding: 0.125rem 0.25rem;
+    cursor: pointer;
+    font-size: 0.75rem;
+    color: $colorPrimary;
+
+    &.disabled {
+      color: $colorGrey;
+      pointer-events: none;
+      cursor: pointer;
+    }
+
+    @include respond-to(medium) {
+      display: none;
+    }
+  }
+
+  .next {
+    right: 0;
+  }
+
+  .previous {
+    left: 0;
+  }
+
+  .tabContent {
+    width: 100%;
+  }
+
+  .filter-container {
+    z-index: 2;
+    position: absolute;
+    right: 0;
+  }
+
+  .cards-filter {
+    opacity: 0;
+    visibility: hidden;
+    @include transition(all, 0.3s, ease-in-out);
+    position: absolute;
+    top: calc(100% + 1.25rem);
+    padding: 1.5rem;
+    right: 0;
+    width: 17.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    background: #fff;
+    box-shadow: 0px 1.25rem 40.1px 0px rgba(0, 0, 0, 0.08);
+
+    @include respond-to(large) {
+      box-shadow: 0.5rem 0.5rem 1.625rem 4px rgba(137, 143, 150, 0.1);
+      background: $white;
+      border: 1px solid rgba(0, 76, 143, 0.1);
+      padding: 1.25rem 1rem 0.625rem;
+      @include rounded(0.5rem);
+    }
+
+    .selector-wraplist {
+      .options {
+        top: 100%;
+        left: 0;
+      }
+
+      &.active {
+        .unique-select-btn:before {
+          transform: rotate(180deg);
+        }
+      }
+
+      .unique-select-btn {
+        align-self: stretch;
+        border-radius: 0.384rem;
+        border: 0.048rem solid #d0d5dd;
+        background: #f9fafb;
+        width: 100%;
+        -moz-appearance: none;
+        -webkit-appearance: none;
+        appearance: none;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        cursor: pointer;
+        position: relative;
+        padding: 0.675rem 0.9063rem;
+
+        &:before {
+          position: absolute;
+          right: 0.9063rem;
+          top: 0;
+          bottom: 0;
+          margin: auto;
+          height: 10px;
+          font-size: 0.6563rem;
+          color: #292929;
+          cursor: pointer;
+          content: "\e941";
+          font-family: "icomoon", sans-serif;
+          transition: all 0.3s ease;
+        }
+      }
+
+      .unique-select-btn:before {
+        color: $colorDarkGrey900;
+        font-size: 0.875rem;
+      }
+    }
+
+    .btn-wrap {
+      display: flex;
+      margin-top: 1rem;
+
+      .btn {
+        min-width: 6.25rem;
+
+        &.btn-primary-outline {
+          color: $colorPrimary;
+
+          &:hover {
+            color: $white;
+          }
+        }
+
+        &:not(:last-child) {
+          margin-right: 1.25rem;
+        }
+
+        &.disabled,
+        &[disabled] {
+          cursor: not-allowed;
+          pointer-events: none;
+          opacity: .65;
+          filter: alpha(opacity=65);
+          -webkit-box-shadow: none;
+          box-shadow: none;
+          text-decoration: none;
+        }
+      }
+
+      @include respond-to(medium) {
+        .btn {
+          width: calc(50% - 0.375rem);
+
+          :not(:last-child) {
+            margin-right: 0.75rem;
+          }
+        }
+      }
+    }
+  }
+
+  .filter-trigger {
+    @include respond-to(medium) {
+      padding: 0.75rem;
+    }
+
+    &:focus {
+      color: $white;
+      background-color: $colorPrimary;
+    }
+
+    .cmp-button__text {
+      @include respond-to(medium) {
+        display: none;
+      }
+    }
+
+    .icon-left {
+      @include respond-to(medium) {
+        margin-right: 0;
+        font-size: 1rem;
+      }
+    }
+
+    &.active {
+      +.cards-filter {
+        opacity: 1;
+        visibility: visible;
+        top: calc(100% + 0.4375rem);
+      }
+    }
+  }
+
+  .select-block {
+    width: 15rem;
+    // margin-bottom: 1.25rem;
+    position: relative;
+
+    @include respond-to(large) {
+      margin-bottom: 0.625rem;
+    }
+
+    @include respond-to(small) {
+      width: 100%;
+    }
+
+    .form-select {
+      padding: 0.7813rem 2rem 0.7813rem 1.25rem;
+      border: 1px solid $grey200;
+      background: $neutral100;
+      @include rounded(0.5rem);
+      width: 100%;
+      font-family: $font-openregular;
+      font-size: 0.875rem;
+      color: #111928;
+      cursor: pointer;
+
+    }
+  }
+}
+
+body.darkscreen {
+  #uniqueCardsSection {
+    background-color: #0d0d0d;
+
+    .section-head,
+    .unique-tabs>li,
+    .unique-tabs>li .icon,
+    .next,
+    .previous,
+    .cards-filter .selector-wraplist .unique-select-btn:before {
+      color: $white;
+    }
+
+    .unique-tabs {
+      li {
+        &.active {
+          color: #a3baf9;
+        }
+
+        &:after {
+          background-color: #a3baf9;
+        }
+
+        &:hover {
+          color: #a3baf9;
+
+          .icon {
+            color: #a3baf9;
+          }
+        }
+      }
+    }
+
+    .cards-filter,
+    .cards-filter .selector-wraplist .unique-select-btn.form-select {
+      background-color: #161616;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .cards-filter .selector-wraplist .options {
+      background-color: #2e2e2e;
+    }
+
+    .filter-trigger:focus {
+      background-color: $lightblueD;
+      color: #292929;
+    }
+
+    .cards-filter .btn-wrap .btn.btn-primary-outline {
+      color: $white;
+
+      &:hover {
+        color: #292929;
+      }
+    }
+  }
+}
+
+
+.filter-select-wraplist {
+  position: relative;
+  width: 48%;
+  max-width: 260px;
+
+  @include respond-to(large) {
+    max-width: 100%;
+  }
+
+  @include respond-to(medium) {
+    width: 100%;
+  }
+
+  &.w-100 {
+    width: 100%;
+  }
+}
+
+.filter-select-wraplist .unique-select-btn {
+  align-self: stretch;
+  border-radius: 0.5rem;
+  border: 0.048rem solid #e5e7eb;
+  background: #f9fafb;
+  width: 100%;
+  appearance: none;
+  font-family: $font-openregular;
+  font-size: 0.875rem;
+  cursor: pointer;
+  position: relative;
+  padding: 0.75rem 1.25rem 0.6875rem 1.375rem;
+
+  @include respond-to(small) {
+    padding: 0.75rem 1.25rem;
+  }
+
+  &:before {
+    position: absolute;
+    right: 0.9063rem;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: 10px;
+    font-size: 0.6563rem;
+    color: $colorBlue;
+    cursor: pointer;
+    content: "\e941";
+    font-family: "icomoon", sans-serif;
+    transition: all 0.3s ease;
+  }
+}
+
+.filter-select-wraplist.active .unique-select-btn :before {
+  transform: rotate(180deg);
+}
+
+.filter-select-wraplist .options {
+  position: absolute;
+  width: 100%;
+  margin-top: 0;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 0 0.625rem rgba(0, 0, 0, 0.1);
+  animation-name: fadeInDown;
+  animation-duration: 0.35s;
+  animation-fill-mode: both;
+  pointer-events: none;
+  display: none;
+}
+
+.filter-select-wraplist .options .select-option {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  line-height: normal;
+
+  .custom-checkbox {
+    position: relative;
+    margin-bottom: 1.5rem;
+    padding-left: 26px;
+
+    @include respond-to(small) {
+      margin-bottom: 1rem;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    label {
+      color: $colorgray;
+      font-family: $font-openregular;
+      font-size: 0.875rem;
+      line-height: normal;
+      cursor: pointer;
+      width: 100%;
+      display: block;
+      &:before {
+        content: "";
+        display: block;
+        width: 0.95rem;
+        height: 0.95rem;
+        border-radius: 0.25rem;
+        transition: 0.1s;
+        border: 1px solid $grey400;
+        margin: auto 0.5rem auto 0;
+        position: absolute;
+        left: 0;
+        top: 1px;
+      }
+
+      &:active {
+        &:before {
+          transform: scale(0.9);
+        }
+      }
+    }
+
+    input {
+      display: none;
+
+      &:checked+label {
+        color: $colorPrimary;
+      }
+
+      &:checked+label:before {
+        background: $colorPrimary;
+        border-color: $colorPrimary;
+      }
+
+      &:checked+label:after {
+        content: "";
+        display: inline-block;
+        width: 0.25rem;
+        height: 0.5rem;
+        border: solid #fff;
+        border-width: 0 2px 2px 0;
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg);
+        -webkit-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -webkit-border-radius: 0px;
+        border-radius: 0px;
+        left: 0.375rem;
+        position: absolute;
+        top: 0.1875rem;
+        margin: auto 0;
+        bottom: auto;
+      }
+    }
+  }
+}
+
+.filter-select-wraplist .options .select-option:hover {
+  color: $colorPrimary;
+}
+
+.filter-select-wraplist.active .options {
+  display: block;
+  opacity: 0;
+  z-index: 8;
+  padding: 0.25rem 0;
+  animation-name: fadeInUp;
+  -webkit-animation-name: fadeInUp;
+  animation-duration: 0.4s;
+  animation-fill-mode: both;
+  -webkit-animation-duration: 0.4s;
+  -webkit-animation-fill-mode: both;
+  pointer-events: all;
+  height: 14rem;
+  overflow-y: auto;
+
+  &.dd-openUpward {
+    @include respond-to(large) {
+      bottom: 2.875rem;
+    }
+  }
+}
+
+.filter-select-wraplist.active .options::-webkit-scrollbar {
+  width: 0.375rem;
+  height: 0.375rem;
+}
+
+body.darkscreen {
+ .filter-select-wraplist .options .select-option:hover {
+    color: $lightblueD;
+  }
+
+ .filter-select-wraplist .unique-select-btn {
+    background: $black800;
+    border: 0.888px solid rgba(249, 250, 251, 0.6);
+    color: $white;
+  }
+
+ .filter-select-wraplist .unique-select-btn:before {
+    color: $white;
+  }
+
+ .filter-select-wraplist .options {
+    background: #121212;
+    color: $white;
+  }
+
+ .filter-select-wraplist .options .select-option .custom-checkbox input:checked+label:before {
+    background: $lightblueD;
+    border-color: $lightblueD;
+    color: $colorgray;
+  }
+
+ .filter-select-wraplist .options .select-option .custom-checkbox input:checked+label:after {
+    border-color: $colorgray;
+  }
+
+ .filter-select-wraplist .options .select-option .custom-checkbox label,
+ .filter-select-wraplist .options .select-option .custom-checkbox input:checked+label {
+    color: $white;
+  }
+}

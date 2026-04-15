@@ -1,0 +1,434 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+    .slide1 {
+       &.linear-gradient
+       {
+        background: linear-gradient(227deg, #b6fcff 25.49%, #64bcc0 110.31%);
+       }
+    }
+
+    .slide2 {
+        &.linear-gradient
+        {
+            background: linear-gradient(210deg, #3689f9 49.69%, #38b5fa 88.38%);
+        }
+    }
+
+.frauds-patrol {
+    padding: 0;
+    // .frauds-reverse-comp {
+    //     .container .fraudWrapp {
+    //         .cmp-container .imgWrapp {
+    //              @include respond-to(small) {
+    //                  order: 2;
+    //              }
+    //              .vigilauntyimg {
+    //                  @include respond-to(small) {
+    //                      max-width: 18rem;
+    //                  }
+    //              }
+    //          }
+    //      }
+    //  }
+    
+    .container.fraudWrapp {
+        @include respond-to(medium) {
+            // padding: 0 1rem;
+            margin: 0 auto;
+        }
+
+        @include respond-to(small) {
+            // padding: 0 1rem;
+        }
+    }
+
+    .section-title {
+        display: block;
+        margin-bottom: 1.25rem;
+        // line-height: 4rem;
+        // font-size: 2.375rem;
+
+        @include respond-to(mdlaptop) {
+            font-size: 2.25rem;
+            line-height: 3rem;
+        }
+
+        @include respond-to(large) {
+            font-size: 1.8rem;
+            line-height: 2.2rem;
+        }
+
+        @include respond-to(medium) {
+            display: block; //change
+            font-size: 1.75rem;
+            line-height: normal;
+            width: 85%;
+            margin-bottom: 1.125rem;
+        }
+
+        @include respond-to(xssmall) {
+            font-size: 1.375rem;
+        }
+    }
+    .breakline {
+        display: block;
+    }
+
+    .fraudWrapp {
+        .cmp-container {
+            padding: 4.75rem 4.09375rem 0 50px;
+            position: relative;
+            justify-content: space-between;
+            // align-items: center;
+            display: flex;
+           
+
+            @include respond-to(smdesktop) {
+                // padding-top: 3.25rem;
+                padding: 3.25rem 0 0 0;
+            }
+
+            @include respond-to(small) {
+                flex-direction: column;
+                // padding-top: 2.625rem;
+                padding: 2.625rem 1rem 0;
+            }
+
+            // .imgWrapp {
+            //     align-items: center;
+
+            //     @include respond-to(medium) {
+            //         align-self: flex-end;
+            //     }
+
+            //     @include respond-to(small) {
+            //         padding-top: 0.9375rem;
+            //     }
+
+            // }
+
+            .vigilauntyimg {
+                img {
+                    position: relative;
+                    display: flex;
+                    min-height: 585px;
+
+                    @include respond-to(smdesktop) {
+                        width: auto;
+                        height: 28.9375rem;
+                    }
+
+                    @include respond-to(large) {
+                        max-width: 22.5rem;
+                        height: auto;
+                    }
+
+                    @include respond-to(small) {
+                        max-width: 21.25rem;
+                        margin: 0 auto;
+                        min-height: 386px;
+                    }
+                }
+            }
+
+            .section-title {
+                color: $colorgray;
+            }
+
+            .cmp-teaser {
+                // max-width: 57%;
+                max-width: 100%;
+                display: flex;
+                flex-direction: column-reverse;
+
+                // margin-top: -46px;
+                @include respond-to(laptop) {
+                    margin-top: 0;
+                    padding-bottom: 1rem;
+                }
+
+                @include respond-to(small) {
+                    max-width: 100%;
+                    padding: 0 0.9375rem;
+                }
+
+                .froudlogo {
+                    margin-bottom: 0.625rem;
+
+                    @include respond-to(tabonly) {
+                        margin-bottom: 1rem;
+                        height: 5.875rem;
+                        width: auto;
+                    }
+
+                    @include respond-to(large) {
+                        width: 14.4375rem;
+                        // height: 76px;
+                        height: auto;
+                    }
+                }
+
+                .swiper-heading {
+                    padding: 2.18rem 0 1.25rem 0;
+
+                    @include respond-to(large) {
+                        padding-bottom: 1.12rem;
+                        padding-top: 0.78rem;
+                    }
+                }
+
+                .vigil-subtitle {
+                    display: block;
+                    font-family: $font-openregular;
+                    font-size: 1.25rem;
+                    color: $colorgray;
+                    line-height: normal;
+                    font-style: italic;
+                    padding-bottom: 1.25rem;
+
+                    @include respond-to(mdlaptop) {
+                        padding-bottom: 0.9375rem;
+                    }
+
+                    @include respond-to(large) {
+                        font-size: 1rem;
+                        padding-bottom: 1.125rem;
+                    }
+
+                    @include respond-to(xssmall) {}
+                }
+
+                .hashtag {
+                    display: block;
+                    padding-bottom: 2.5rem;
+                    color: $colorgray;
+                    font-size: 2.25rem;
+                    font-family: $font-opensemibold;
+
+                    @include respond-to(mdlaptop) {
+                        padding-bottom: 1.25rem;
+                    }
+
+                    @include respond-to(large) {
+                        font-size: 1.5rem;
+                        line-height: normal;
+                        padding-bottom: 2rem;
+                    }
+
+                    .smalltext {
+                        font-family: $font-opensemibold;
+                        font-size: 1.375rem;
+                        line-height: 2.625rem;
+
+                        @include respond-to(large) {
+                            font-size: 1.25rem;
+                            line-height: normal;
+                        }
+
+                        @include respond-to(xssmall) {
+                            font-size: 1rem;
+                        }
+                    }
+                }
+
+                .watchBtn {
+                    background: $colorPrimary;
+                    border: 1px solid $colorPrimary;
+                    color: $white;
+                    // min-width: 9.1875rem;
+                    padding: 0.75rem 1rem;
+                    transition: all 0.3s ease-out;
+
+                    img {
+                        display: inline-flex;
+                        vertical-align: middle;
+                        padding-right: 0.5rem;
+                    }
+
+                    @include respond-to(large) {
+                        min-width: 126px;
+                    }
+
+                    @include respond-to(medium) {
+                        font-size: 0.875rem;
+                        line-height: 1.3125rem;
+                        padding: 0.625rem;
+                    }
+
+                    .icon-playstore {
+                        padding-right: 0.75rem;
+                    }
+
+                    &:hover {
+                        background-color: $white;
+                        color: $colorPrimary;
+                        border: 1px solid $colorPrimary;
+                    }
+                }
+
+                .reverse-btn {
+                    flex-direction: row-reverse;
+                }
+
+                // .cmp-teaser__action-container{
+                //     a{
+                //         line-height: initial;
+                //         padding: 0.775rem 1.03rem;
+                //     }
+                // }
+                .cmp-teaser__action-container a{
+                    @include respond-to(small) {
+                        font-size: 0.875rem;
+                    }
+                    
+                }
+                
+                .cmp-teaser__image {
+                    img {
+                        margin-bottom: 0.625rem;
+
+                        @include respond-to(mdlaptop) {
+                            margin-bottom: 1rem;
+                            height: 5.875rem;
+                            width: auto;
+                        }
+    
+                        @include respond-to(large) {
+                            // width: 14.4375rem;
+                            // height: 76px;
+                            height: auto;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+.frauds-reverse-comp {
+     .fraudWrapp{
+         >.cmp-container{
+            padding: 4.75rem 4.09375rem 0 50px;
+            position: relative;
+            justify-content: space-between;
+            // align-items: center;
+            display: flex;
+            flex-direction: row-reverse;
+    
+            @include respond-to(smdesktop) {
+                // padding-top: 3.25rem;
+                padding: 3.25rem 0 0 0;
+            }
+    
+            @include respond-to(small) {
+                flex-direction: column;
+                // padding-top: 2.625rem;
+                padding: 2.625rem 1rem 0;
+            }
+            .contentWrapp {
+                .cmp-teaser__content  {
+                    .cmp-teaser__action-link {
+                        @include respond-to(xssmall){
+                            font-size: 0.8125rem;
+                            line-height: initial;
+                        }
+                        .icon-left {
+                            margin-left: 0;
+                        }
+                    }
+                }
+            }
+
+            .vigilauntyimg {
+                img{
+                    @include respond-to(small) {
+                        max-width: 18rem;
+                    }
+                }
+            }
+         }
+
+     } 
+ }
+
+
+.fraudpatrolSlider {
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        margin-top: 0px;
+        position: absolute;
+        bottom: 5%;
+        width: 2rem;
+        height: 2rem;
+        transform: translateY(-50%);
+        background-color: $white;
+        border-radius: 50%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .swiper-button-next {
+        // right: -50px;
+        right: -3.125rem;
+        left: 0;
+        margin: 0 auto;
+        top: 93%;
+
+        &:after {
+            font-size: 0.75rem;
+            font-family: "icomoon", sans-serif;
+            content: "\e928";
+            color: $primary500;
+            @include transition(all, 0.3s, ease-in);
+        }
+
+        &:hover {
+            @include transition(all, 0.3s, ease-in);
+
+            &:after {
+                @include transform(scale(1.2));
+            }
+        }
+    }
+
+    .swiper-button-prev {
+        left: -3.125rem;
+        margin: 0 auto;
+        right: 0;
+        top: 93%;
+
+        &:after {
+            font-size: 0.75rem;
+            font-family: "icomoon", sans-serif;
+            content: "\e927";
+            color: $colorPrimary;
+            @include transition(all, 0.3s, ease-in);
+        }
+
+        &:hover {
+            @include transition(all, 0.3s, ease-in);
+
+            &:after {
+                @include transform(scale(1.2));
+            }
+        }
+    }
+
+    .swiper-button-next.swiper-button-disabled,
+    .swiper-button-prev.swiper-button-disabled {
+        color: $colorPrimary;
+        background: #ffffff99;
+        pointer-events: none;
+        font-size: 1rem;
+    }
+
+    .swiper-button-lock {
+        opacity: 0;
+    }
+}
+
+
+@import "./home-fraudPetrolReverse-darkmode.scss";

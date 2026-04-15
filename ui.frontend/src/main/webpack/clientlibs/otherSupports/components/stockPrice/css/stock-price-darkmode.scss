@@ -1,0 +1,42 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+// 
+
+body.darkscreen {
+    .stock-price {
+        background: 141414 !important;
+  
+        .stock-price-row {
+            .stock-price-box-left {
+                .stock-price-box {
+                    border: 1px solid #494949;
+                    background: #1B1B1B;
+                    box-shadow: 0px 14px 50px 4px rgba(0, 0, 0, 0.05);
+  
+                    .text .stock-price-box-heading {
+                        color: #fff;
+                    }
+  
+                    .price-content {
+                        .price-amt {
+                            color: #A3BAF9;
+                        }
+                    }
+                }
+            }
+  
+            .stock-price-box-right {
+                .stock-price-box {
+                    .stock-price-box-heading {
+                        color: #fff;
+                    }
+  
+                    .stock-price-box-subheading {
+                        color: #767676;
+                    }
+                }
+            }
+        }
+    }
+  }

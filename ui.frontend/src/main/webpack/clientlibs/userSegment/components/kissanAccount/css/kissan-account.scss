@@ -1,0 +1,1331 @@
+@import "../../../../global/css/_mixins";
+@import "../../../../global/css/_variables";
+
+.kissan-account {
+  .cmp-button-cta.btn.btn-primary.load-cards {
+    padding: 0.775rem 1rem;
+
+    @include respond-to(large) {
+      padding: 0.6rem 1.125rem;
+    }
+
+    @include respond-to(xssmall) {
+      font-size: 0.8125rem;
+    }
+  }
+
+  .section-title {
+    margin-bottom: 1rem;
+    text-align: center;
+
+    @include respond-to(large) {
+      font-size: 1.75rem;
+    }
+
+    @include respond-to(medium) {
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  .sub-title {
+    display: block;
+    margin-bottom: 1.125rem;
+    text-align: center;
+
+    @include respond-to(medium) {
+      margin-bottom: 1.625rem;
+    }
+  }
+
+  .button {
+    .btn {
+      padding: 0.5625rem 1rem;
+    }
+  }
+
+  .four-card-container {
+    .swiper-slide:nth-child(3n) {
+      margin-right: 0;
+    }
+  }
+
+  .nri-accounts>.cmp-container .box-container>.cmp-container .panelcontainer.uniq-tabsWrap .cmp-tabs .cmp-tabs__tabpanel .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide .ka-btn-wrap,
+  .msme-account-btnwrapp {
+    text-align: center;
+  }
+
+  .swiper-pagination {
+    position: static;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    display: none;
+
+    @include respond-to(large) {
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+  .card-hidden {
+    display: none;
+  }
+}
+
+.nri-deposits {
+  background: #faf2da;
+}
+
+.kisanLoansType2 {
+  overflow: visible;
+
+  .ka-card-wrapper {
+    @include respond-to(large) {
+      overflow: visible;
+    }
+
+    .swiper-container .swiper-wrapper .swiper-slide {
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+
+    .teaser {
+      .cmp_teaser__image_desc {
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .branch-detail-swiper {
+    overflow: visible;
+    .swiper-container .swiper-wrapper {
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+    }
+    .swiper-btn-wrap{
+        @include respond-to(medium)
+        {
+           display: none;
+        }
+    }
+    .cmp-teaser__content {
+      .description {
+        font-family: $font-openregular;
+        font-size: 14px;
+        line-height: 150%;
+        color:#292929;
+      }
+
+    }
+
+  }
+}
+
+.kisanAccountViewMore {
+  .ka-card-wrapper {
+    .swiper-container .swiper-wrapper .swiper-slide {
+      &:last-child {
+        margin-right: 1.5rem;
+      }
+    }
+  }
+}
+
+.ka-card-wrapper {
+
+  .swiper-container {
+    .swiper-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+
+      @include respond-to(large) {
+        flex-wrap: nowrap;
+        justify-content: unset;
+      }
+
+      .swiper-slide {
+        width: 22rem;
+        margin-right: 1.5rem;
+        margin-bottom: 1.5rem;
+        height: auto;
+
+        &:last-child {
+          margin-right: 0;
+        }
+
+        @include respond-to(extralarge) {
+          width: 31.5%;
+          margin-bottom: 1rem;
+          margin-right: 1rem;
+          // height: auto;
+        }
+
+        @include respond-to(large) {
+          margin-bottom: 0;
+        }
+
+        .ka-card-teaser.extended-teaser.teaser {
+          .cmp-teaser {
+            min-height: 27.3125rem;
+            height: auto;
+          }
+        }
+
+        .teaser {
+          height: 100%;
+
+          // ka-card-teaser
+          &.kissan-account-teaser.ka-card-teaser {
+            .cmp-teaser__content {
+              .cmp-teaser__title {
+                margin-bottom: 0.3rem;
+
+                @include respond-to(medium) {
+                  // margin-bottom: unset;
+                }
+              }
+
+              .cmp-teaser__description {
+                flex: 1 0 0;
+                margin-bottom: 0.5rem;
+                padding-right: 0;
+
+                ul {
+                  margin-bottom: unset;
+
+                  .cmp-list__item-title {
+                    margin-bottom: 5px;
+                    display: inline-block;
+                  }
+                }
+              }
+
+              margin-bottom: unset;
+            }
+          }
+
+          .cmp-teaser {
+            @include rounded(0.5rem);
+            border: 1px solid rgba(41, 41, 41, 0.1);
+            background: #fff;
+            height: 100%;
+            transition: transform 0.3s ease;
+            justify-content: space-between;
+            display: flex;
+            flex-direction: column-reverse;
+
+            .cmp-image__image {
+              transition: all 0.3s ease;
+            }
+
+            &:hover {
+              .cmp-image__image {
+                transform: scale(1.05);
+              }
+            }
+          }
+
+          .cmp-teaser__image {
+            padding: 1rem 1rem 0;
+
+            .cmp-image {
+              border-radius: 0.5rem;
+              overflow: hidden;
+            }
+
+            .cmp-image__image {
+              object-fit: cover;
+              width: 100%;
+              border-radius: 0.5rem;
+
+              @include respond-to(extralarge) {
+                height: 140px;
+              }
+            }
+          }
+
+          .cmp-teaser__content {
+            padding: 0.75rem 1rem 1.1875rem;
+            flex: 1 0 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            @include respond-to(medium) {
+              padding: 1rem 0.75rem 1.5rem;
+            }
+
+            .cmp-teaser__title {
+              color: $colorDarkGrey900;
+              font-family: $font-openbold;
+              font-size: 1.25rem;
+              line-height: 1.875rem;
+              margin-bottom: 1rem;
+
+              @include respond-to(medium) {
+                font-size: 1.125rem;
+                line-height: normal;
+                margin-bottom: 0.75rem;
+              }
+            }
+
+            .cmp-teaser__description {
+              padding-right: 5px;
+              margin-bottom: 1.25rem;
+
+              &::-webkit-scrollbar {
+                width: 0.3125rem;
+              }
+
+              ul {
+                li {
+                  color: $colorgray;
+                  font-family: $font-openregular;
+                  font-size: 0.875rem;
+                  line-height: 1.3125rem;
+                  margin-bottom: 0.5rem;
+                  padding-left: 1.125rem;
+                  // padding-bottom: 0.5rem;
+                  position: relative;
+
+                  @include respond-to(medium) {
+                    // font-size: 0.75rem;
+                    font-size: 0.875rem;
+                    line-height: normal;
+                    padding-bottom: 0;
+                  }
+
+                  &:last-child {
+                    margin-bottom: 0;
+                  }
+
+                  .icon-right-tick {
+                    //  bf-checkmark
+                    color: #31c48d;
+                    font-size: 0.75rem;
+                    position: absolute;
+                    left: 0;
+                    top: 5px;
+                  }
+                }
+              }
+            }
+          }
+
+          .cmp-teaser__action-container {
+            display: flex;
+            align-items: center;
+
+            .kc-btn {
+              margin-right: 1.25rem;
+              padding: 0.5625rem 1rem;
+
+              @include respond-to(smdesktop) {
+                margin-right: 0.5rem;
+                padding: 0.375rem 0.75rem;
+              }
+            }
+
+            .kc-btn-outline {
+              @include rounded(0.5rem);
+              border: 1px solid #004c8f;
+              color: #292929;
+              padding: 0.5625rem 1rem;
+
+              @include respond-to(smdesktop) {
+                margin-right: 0.5rem;
+                padding: 0.375rem 0.75rem;
+              }
+
+              &:hover {
+                color: $white;
+                background-color: $colorPrimary;
+              }
+            }
+          }
+
+          .cmp-image {
+            display: flex;
+          }
+        }
+      }
+    }
+  }
+}
+
+.msme-nri .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide {
+  width: 22rem;
+  margin-right: 1.5rem;
+  margin-bottom: 1.5rem;
+  height: auto;
+
+  &:last-child {
+    margin-right: 0;
+  }
+
+  @include respond-to(extralarge) {
+    width: 31.5%;
+  }
+}
+
+.ka-card-teaser.opportunities-wrapp {
+  min-height: 26rem;
+  margin-bottom: 0;
+}
+
+.msme {
+  .msme-nri.msme-account {
+    @include respond-to(large) {
+      @include respond-to(large) {
+        padding-bottom: 0;
+      }
+    }
+  }
+}
+
+.msme-account {
+  @include respond-to(large) {
+    padding-bottom: 0;
+  }
+
+  >.cmp-container {
+    @include respond-to(xssmall) {
+      padding-top: 30px;
+      padding-bottom: 0;
+    }
+
+    .msme-card-wrapper .ka-card-teaser {
+      min-height: auto;
+
+      .cmp-teaser__content ul {
+        height: auto;
+      }
+    }
+  }
+}
+
+.msme {
+  .msme-nri {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+
+    .uniq-tabsWrap {
+      .cmp-tabs__tabpanel {
+        .msme-card-wrapper {
+          .swiper-container {
+            .swiper-wrapper {
+              .swiper-slide {
+                &:last-child {
+                  margin-right: 0;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.nri-accounts>.cmp-container .box-container>.cmp-container .panelcontainer.uniq-tabsWrap .cmp-tabs .cmp-tabs__tablist {
+  @include respond-to(small) {
+    justify-content: center;
+    max-width: 100%;
+    gap: 10px;
+  }
+}
+
+.corporate-Trade {
+  .section-title {
+    @include respond-to(large) {
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  .sub-title {
+    @include respond-to(medium) {
+      margin-bottom: 0.625rem;
+    }
+  }
+}
+
+.msme {
+  .msme-nri {
+    &.nri-accounts {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+  }
+}
+
+.nri-accounts {
+  >.cmp-container {
+    padding: 40px 0;
+
+    @include respond-to(defaulttab) {
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+
+    .box-container {
+      >.cmp-container {
+        padding-top: 0;
+        padding-bottom: 0;
+
+        .button .btn {
+          padding: 0.775rem 1rem;
+
+          @include respond-to(large) {
+            padding: 0.6rem 1.125rem;
+            font-size: 0.875rem;
+            line-height: 1.3125rem;
+          }
+
+          @include respond-to(xssmall) {
+            font-size: 0.8125rem;
+          }
+        }
+
+        .panelcontainer.uniq-tabsWrap {
+          .cmp-tabs {
+            .cmp-tabs__tab {
+              &.cmp-tab-disabled {
+                pointer-events: none;
+                opacity: 0.4;
+              }
+            }
+
+            .cmp-tabs__tablist {
+              padding: 0.75rem 0.625rem;
+              margin-top: 0;
+            }
+
+            .cmp-tabs__tabpanel {
+              padding: 0;
+
+              .ka-card-wrapper {
+                .swiper-container {
+                  .swiper-wrapper {
+                    @media screen and (max-width: 992px) {
+                      justify-content: flex-start;
+                      flex-wrap: nowrap;
+                    }
+
+                    .swiper-slide {
+                      margin-bottom: 1.5rem;
+
+                      .extendedteaser.teaser {
+                        .cmp-teaser__content {
+                          .cmp-teaser__title {
+                            margin-bottom: 0.75rem;
+                          }
+
+                          .cmp-teaser__description {
+                            flex: 1 0 0;
+
+                            ul {
+                              max-height: 150px;
+                              overflow-y: auto;
+                              // margin-bottom: 1.25rem;
+                              padding-right: 5px;
+                              height: 8.4375rem;
+
+                              @include respond-to(xssmall) {
+                                height: 7.563rem;
+                              }
+
+                              .icon.icon-right-tick {
+                                color: #31c48d;
+                                font-size: 0.75rem;
+                                position: absolute;
+                                left: 0;
+                                top: 5px;
+                              }
+
+                              &::-webkit-scrollbar {
+                                width: 5px;
+                              }
+                            }
+                          }
+                        }
+                      }
+
+                      @media screen and (max-width: 1200px) {
+                        margin-bottom: 1rem;
+                      }
+
+                      @media screen and (max-width: 991px) {
+                        margin-bottom: unset;
+                      }
+                    }
+                  }
+                }
+
+                .nri-account-card-collection-pagination {
+                  @include respond-to(large) {
+                    margin-top: 0.625rem;
+                    display: block;
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        .swiper-container {
+          .swiper-wrapper {
+            .swiper-slide {
+              &:last-child {
+                margin: unset;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .kissan-account.nri-accounts .uniq-tabsWrap .cmp-tabs__tabpanel .cmp-container .msme-card-wrapper .swiper-wrapper .swiper-slide .teaser .cmp-teaser {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .kisanLoansType2 .branch-detail-swiper .cmp-teaser__content .description
+  {
+    color:#fff;
+  }
+
+  .kissan-account .uniq-tabsWrap .cmp-tabs__tabpanel .cmp-container .msme-card-wrapper .swiper-wrapper .swiper-slide .teaser .cmp-teaser {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .kissan-account.type2 {
+    background-color: #292929;
+
+    .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide .teaser>.cmp-teaser {
+      background: linear-gradient(0deg, #1b1b1b, #1b1b1b),
+        linear-gradient(0deg,
+          rgba(255, 255, 255, 0.2),
+          rgba(255, 255, 255, 0.2));
+      box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+
+      .cmp-teaser__description {
+        ul {
+          li {
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+
+  .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide .ka-card-teaser>.cmp-teaser {
+    background: linear-gradient(0deg, #1b1b1b, #1b1b1b),
+      linear-gradient(0deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2));
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    .cmp-teaser__description {
+      ul {
+        li {
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  .careers-opportunities .cmp-teaser__description {
+    color: $white;
+  }
+
+  .kissan-account {
+
+    .section-title,
+    .sub-title {
+      color: $white;
+    }
+
+    .uniq-tabsWrap {
+      .cmp-tabs__tabpanel {
+        .cmp-container {
+          .msme-card-wrapper {
+            .swiper-wrapper {
+              .swiper-slide {
+                .teaser {
+                  .cmp-teaser {
+                    background: linear-gradient(0deg, #1b1b1b, #1b1b1b),
+                      linear-gradient(0deg,
+                        rgba(255, 255, 255, 0.2),
+                        rgba(255, 255, 255, 0.2));
+
+                    .cmp-teaser__content {
+                      .cmp-teaser__title {
+                        color: $white;
+                      }
+
+                      .cmp-teaser__description {
+                        ul {
+                          li {
+                            color: $white;
+                          }
+                        }
+                      }
+
+                      .cmp-teaser__action-container {
+                        .kc-btn-outline {
+                          color: $white;
+                          border: 1px solid $white;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide .teaser .cmp-teaser__content .cmp-teaser__title {
+    color: #fff;
+  }
+
+  .ka-card-teaser {
+    .cmp-teaser {
+      background: linear-gradient(0deg, #1b1b1b, #1b1b1b),
+        linear-gradient(0deg,
+          rgba(255, 255, 255, 0.2),
+          rgba(255, 255, 255, 0.2));
+      box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+    }
+
+    .cmp-teaser__content .cmp-teaser__title,
+    .cmp-teaser__content li {
+      color: $white;
+    }
+
+    .cmp-teaser__content {
+      li {
+        .bf-checkmark {
+          color: $white;
+        }
+      }
+    }
+
+    .cmp-teaser__action-container .kc-btn-outline {
+      border-color: #a3baf9;
+      color: $white;
+
+      &:hover {
+        color: $white;
+        background-color: transparent;
+      }
+    }
+  }
+
+  .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide .teaser .cmp-teaser__action-container .kc-btn-outline {
+    border-color: #fff;
+    color: #fff;
+
+    &:hover {
+      border-color: #a3baf9;
+      color: #a3baf9;
+      background-color: transparent;
+    }
+  }
+
+  // Corporate Banking For Large Corporates
+  .corporate-page.banking-for-large-corporates {
+    >.cmp-container {
+      padding: 40px 0;
+      background: #15161a !important;
+
+      @include respond-to(defaulttab) {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      .container {
+        >.cmp-container {
+          .uniq-tabsWrap {
+            .cmp-tabs {
+              .cmp-tabs__tablist {
+                // background: #292929;
+                background: #000;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+
+                .cmp-tabs__tab {
+                  &.cmp-tabs__tab--active {
+                    background: #a3baf9;
+                    color: #0d0d0d;
+
+                    .cmp-tabs__tab-tile {
+                      color: #0d0d0d;
+                      background-color: unset;
+                    }
+                  }
+
+                  .cmp-tabs__tab-tile {
+                    color: #fff;
+                    background-color: unset;
+                  }
+                }
+              }
+
+              .cmp-tabs__tabpanel {
+                .ka-card-wrapper {
+                  .swiper-container {
+                    .swiper-wrapper {
+                      .swiper-slide {
+                        .teaser {
+                          >.cmp-teaser {
+                            box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.078);
+                            border: 1px solid rgba(255, 255, 255, 0.2);
+                          }
+
+                          .cmp-teaser__content {
+                            .cmp_teaser__image_desc {
+                              &:hover {
+                                transform: scale(1.05);
+                              }
+                            }
+
+                            .cmp-teaser__description {
+                              ul {
+                                li {
+                                  .icon-right-tick {
+                                    color: #fff;
+                                  }
+                                }
+                              }
+                            }
+
+                            .cmp-teaser__action-container {
+                              .kc-btn-outline {
+                                &:hover {
+                                  border-color: #a3baf9;
+                                  color: #a3baf9;
+                                  background-color: transparent;
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .nri-accounts {
+    >.cmp-container {
+      .box-container> {
+        .cmp-container {
+          .uniq-tabsWrap {
+            .cmp-tabs .cmp-tabs__tablist {
+              background: #292929;
+              border: 1px solid rgba(255, 255, 255, 0.2);
+              box-shadow: none;
+
+              .cmp-tabs__tab {
+
+                h1,
+                h2,
+                h3,
+                h4,
+                h5,
+                h6 {
+                  color: #ffffff;
+                }
+              }
+
+              .cmp-tabs__tab--active {
+
+                h1,
+                h2,
+                h3,
+                h4,
+                h5,
+                h6 {
+                  color: #292929;
+                  background-color: #a3baf9;
+                }
+              }
+
+            }
+
+            .cmp-tabs__tabpanel {
+              >.container {
+                >.cmp-container {
+                  .msme-card-wrapper {
+                    >.swiper-container {
+                      .swiper-wrapper {
+                        .extendedteaser {
+                          .cmp-teaser {
+                            .cmp-teaser__content {
+                              .cmp-teaser__action-container {
+                                .kc-btn-outline {
+                                  &:hover {
+                                    border-color: #a3baf9;
+                                    color: #a3baf9;
+                                    background-color: transparent;
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // MSME nri account
+  .msme-account.msme-nri {
+    >.cmp-container {
+      .box-container.container {
+        .container {
+          .uniq-tabsWrap {
+            .cmp-tabs__tablist {
+              background: #1b1b1b;
+              border: 1px solid rgba(255, 255, 255, 0.2);
+              box-shadow: none;
+
+              .cmp-tabs__tab {
+                .cmp-tabs__tab-tile {
+                  color: #fff;
+                }
+
+                &.cmp-tabs__tab--active {
+                  .cmp-tabs__tab-tile {
+                    background: #a3baf9;
+                    color: #000;
+                  }
+                }
+              }
+            }
+
+            .cmp-tabs__tabpanel {
+              .container {
+                >.cmp-container {
+                  .msme-card-wrapper {
+                    .swiper-container {
+                      .swiper-wrapper {
+                        .teaser {
+                          .cmp-teaser {
+                            border: 1px solid rgba(255, 255, 255, 0.2);
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.nri {
+  .ka-card-teaser .cmp-teaser__content .cmp-teaser__title {
+    margin-bottom: 0.75rem;
+  }
+
+  .nri-deposits {
+    background: #faf2da;
+  }
+}
+
+// Corporate Page Banking For Large Corporates
+.corporate-page.banking-for-large-corporates {
+
+  >.cmp-container {
+    @include respond-to(xssmall) {
+      padding-left: 1rem;
+      padding-right: 1rem;
+      padding-bottom: 30px;
+    }
+
+    .container {
+      >.cmp-container {
+        @include respond-to(small) {
+          padding: 0;
+        }
+
+        .section-title {
+          margin-bottom: 0.75rem;
+        }
+
+        .sub-title {
+          font-size: 1.25rem;
+          margin-bottom: 1.375rem;
+
+          @include respond-to(medium) {
+            line-height: 1.5rem;
+          }
+        }
+
+        .uniq-tabsWrap {
+          .cmp-tabs {
+            .cmp-tabs__tablist {
+              padding: 0.625rem 0.75rem;
+
+              @include respond-to(xssmall) {
+                justify-content: center;
+                gap: 10px;
+              }
+
+              .cmp-tabs__tab {
+                margin-right: 0;
+
+                &:nth-child(1) {
+                  margin-right: 2px;
+                }
+              }
+            }
+
+            .cmp-tabs__tabpanel {
+              .ka-card-wrapper {
+                padding-right: 10px;
+
+                .swiper-container {
+                  .swiper-wrapper {
+                    flex-wrap: nowrap;
+                    justify-content: unset;
+                    margin-bottom: 1.5rem;
+
+                    // &:last-child{
+                    //     margin-right: 0;
+                    // }
+                    .swiper-slide {
+                      margin-bottom: 0;
+
+                      .teaser {
+                        .cmp-teaser__content {
+                          padding: 0.75rem 1.5rem 1.1875rem;
+
+                          @include respond-to(extralarge) {
+                            padding: 0.75rem 1.5rem 1.1875rem;
+                          }
+
+                          @include respond-to(medium) {
+                            padding: 1rem 0.75rem 1.5rem;
+                          }
+
+                          .cmp-teaser__description {
+                            height: 9.125rem;
+                            overflow-y: auto;
+                            margin-bottom: 1rem;
+                            padding-right: 1.375rem;
+
+                            @include respond-to(large) {
+                              margin-bottom: 1rem;
+                            }
+
+                            ul {
+                              li {
+                                @include respond-to(medium) {
+                                  font-size: 0.75rem;
+                                  // margin-bottom: 5px;
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+
+            .cmp-tabs__tablist {
+              @include respond-to(small) {
+                padding: 0.625rem 0.75rem;
+              }
+
+              .cmp-tabs__tab-tile {
+                padding: 0.625rem 0.5rem;
+              }
+            }
+          }
+        }
+
+        .button {
+
+          // margin-top: 1.5rem;
+          .btn {
+            padding: 0.775rem 1rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+.corporate-page.banking-for-large-corporates>.cmp-container .container>.cmp-container .uniq-tabsWrap .cmp-tabs .cmp-tabs__tabpanel .ka-card-wrapper {
+  &.singleSlideCard {
+    padding-right: 0;
+
+    .swiper-container .swiper-wrapper {
+      justify-content: space-evenly;
+    }
+  }
+}
+
+.corporate-banking {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.kissan-account {
+  overflow: hidden;
+
+  &.linear-gradient {
+    background-color: #faf4e5;
+  }
+
+  &.type2 {
+    .sub-title {
+      display: block;
+      margin-bottom: 1.5rem;
+    }
+
+    .ka-card-teaser .cmp-teaser {
+      height: auto;
+
+      p {
+        margin-bottom: 1.5rem;
+      }
+    }
+  }
+
+  &.type3 {
+    .slidertype3 {
+      overflow: visible;
+
+      .swiper-wrapper {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+      }
+    }
+  }
+
+  &.bgColor3 {
+    background-color: #f7f7f7;
+  }
+
+  .btn-viewall {
+    margin-top: 2rem;
+  }
+
+  .careercoaching-btnwrap {
+    @include respond-to(large) {
+      display: none;
+    }
+  }
+}
+
+.ka-card-teaser {
+  width: 100%;
+  // min-height: 27.3125rem;
+  margin-right: 1.5rem;
+  margin-bottom: 1.5rem;
+  height: auto;
+
+  &:last-child {
+    margin-right: 0;
+  }
+
+  @include respond-to(extralarge) {
+    width: 100%;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    // height: auto;
+  }
+
+  @include respond-to(large) {
+    margin-bottom: 0;
+    width: 100%;
+  }
+
+  .cmp-teaser {
+    @include rounded(0.5rem);
+    border: 1px solid rgba(41, 41, 41, 0.1);
+    background: #fff;
+    height: 100%;
+    transition: transform 0.3s ease;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+
+    .cmp-image__image {
+      transition: all 0.3s ease;
+    }
+
+    &:hover {
+      .cmp-image__image {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  .cmp-teaser__image {
+    padding: 1rem 1rem 0;
+
+    .cmp-image {
+      border-radius: 0.5rem;
+      overflow: hidden;
+    }
+
+    .cmp-image__image {
+      object-fit: cover;
+      width: 100%;
+      border-radius: 0.5rem;
+
+      @include respond-to(extralarge) {
+        height: 140px;
+      }
+    }
+  }
+
+  .cmp-teaser__content {
+    padding: 0.75rem 1rem 1.1875rem;
+    flex: 1 0 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    @include respond-to(medium) {
+      padding: 1rem 0.75rem 1.5rem;
+    }
+
+    .cmp-teaser__title {
+      color: $colorDarkGrey900;
+      font-family: $font-openbold;
+      font-size: 1.25rem;
+      line-height: 1.875rem;
+      margin-bottom: 1rem;
+
+      @include respond-to(medium) {
+        font-size: 1.125rem;
+        line-height: normal;
+        margin-bottom: 0.75rem;
+      }
+    }
+
+    ul {
+      max-height: 150px;
+      overflow-y: auto;
+      // margin-bottom: 1.25rem;
+      padding-right: 5px;
+
+      &::-webkit-scrollbar {
+        width: 0.3125rem;
+      }
+
+      li {
+        color: $colorgray;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        line-height: 1.3125rem;
+        margin-bottom: 0.5rem;
+        padding-left: 1.125rem;
+        position: relative;
+
+        @include respond-to(medium) {
+          font-size: 0.875rem;
+          line-height: normal;
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        .bf-checkmark {
+          color: #31c48d;
+          font-size: 0.75rem;
+          position: absolute;
+          left: 0;
+          top: 5px;
+        }
+      }
+    }
+  }
+
+  .cmp-teaser__action-container {
+    display: flex;
+    align-items: center;
+
+    .kc-btn {
+      margin-right: 1.25rem;
+      padding: 0.5625rem 1rem;
+
+      @include respond-to(smdesktop) {
+        margin-right: 0.5rem;
+        padding: 0.375rem 0.75rem;
+      }
+    }
+
+    .kc-btn-outline {
+      @include rounded(0.5rem);
+      border: 1px solid #004c8f;
+      color: #292929;
+      padding: 0.5625rem 1rem;
+
+      @include respond-to(smdesktop) {
+        margin-right: 0.5rem;
+        padding: 0.375rem 0.75rem;
+      }
+
+      &:hover {
+        color: $white;
+        background-color: $colorPrimary;
+      }
+    }
+  }
+
+  .cmp-image {
+    display: flex;
+  }
+}
+
+.ka-card-teaser.opportunities-wrapp {
+  min-height: 26rem;
+  margin-bottom: 0;
+}
+
+.nri-accounts.kisanAccountViewMore>.cmp-container .box-container>.cmp-container .panelcontainer.uniq-tabsWrap .cmp-tabs .cmp-tabs__tabpanel .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide:last-child {
+  margin-right: 1.5rem;
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .nri-accounts.kisanAccountViewMore>.cmp-container .box-container>.cmp-container .panelcontainer.uniq-tabsWrap .cmp-tabs .cmp-tabs__tabpanel .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide:last-child {
+      margin-right: 1rem;
+    }
+  }
+}

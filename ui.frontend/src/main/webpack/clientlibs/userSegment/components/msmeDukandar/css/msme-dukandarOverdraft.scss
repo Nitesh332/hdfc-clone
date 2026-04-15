@@ -1,0 +1,269 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+    .msme.msme-dukandarOverdarft {
+        background: #F3F4F6;
+        padding-bottom: 0;
+        padding-top: 5.125rem;
+        @include respond-to(mdlaptop){
+            padding-top: 2.5rem;
+        }
+        @include respond-to(large) {
+            padding-top: 2.5rem;
+        }
+        >.cmp-container {    
+            .dukandarOverdarft-wrap {
+                >.cmp-container {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-end;
+    
+                    @include respond-to(large) {
+                        flex-direction: column;
+                    }
+    
+                    @include respond-to(small) {
+                        padding: 0;
+                    }
+    
+                    @media screen and (max-width:579px) {
+                        padding: 0 1rem;
+                    }
+    
+                    // @include respond-to(extralarge) {
+                    //     align-items: center;
+                    // }
+    
+                    @include respond-to(large) {
+                        align-items: flex-end;
+                    }
+    
+                    .img-wrap {
+                        @include respond-to(large) {
+                            display: none;
+                        }
+                    }
+    
+                    .img-wrap {
+                        position: relative;
+                        bottom: 0;
+    
+                        // flex: 0 0 479px;
+                        // max-width: 479px;
+                        @include respond-to(mdlaptop) {
+                            width: 40%;
+                        }
+    
+                        // @include respond-to(extralarge) {
+    
+                        //     width: 35%;
+                        // }
+                        @include respond-to(extralarge) {
+                            width: 26.3125rem;
+                            margin-left: -4.375rem;
+                        }
+    
+                        @include respond-to(large) {
+    
+                            width: 40%;
+                            margin-left: 0;
+                        }
+    
+                        @include respond-to(medium) {
+                            width: 100%;
+                        }
+                    }
+    
+                    .dukandar-right-cont {
+                        // width: 48%;
+                        padding-bottom: 5.125rem;
+                        flex: 0 0 603px;
+                        max-width: 603px;
+    
+                        @include respond-to(mdlaptop) {
+                            width: 55%;
+                        }
+    
+                        @include respond-to(extralarge) {
+                            flex: 0 0 35.3125rem;
+                            max-width: 35.3125rem;
+                            padding-bottom: 4.375rem;
+                        }
+    
+                        @include respond-to(smdesktop) {
+                            max-width: 33.25rem;
+                            flex: 0 0 33.25rem;
+                        }
+    
+    
+                        @include respond-to(large) {
+                            width: 100%;
+                            flex: 0 0 100%;
+                            max-width: 100%;
+                            padding-bottom: 2.5rem;
+                        }
+    
+                        .cmp-teaser {
+                            .cmp-teaser__content {
+                                .cmp-teaser__description {
+                                    .section-title {
+                                        display: block;
+                                        line-height: normal;
+                                        margin-bottom: 1.25rem;
+    
+                                        @include respond-to(extralarge) {
+                                            font-size: 1.875rem;
+                                            line-height: 2.25rem;
+                                        }
+    
+                                        @include respond-to(smdesktop) {
+                                            font-size: 2rem;
+                                            line-height: 2.375rem;
+                                        }
+    
+                                        @include respond-to(large) {
+                                            width: 100%;
+                                        }
+    
+                                        @include respond-to(medium) {
+                                            font-size: 1.75rem;
+                                            line-height: 2.375rem;
+                                            margin-bottom: 0.75rem;
+                                            color: #292929;
+                                        }
+    
+                                        @include respond-to(xssmall) {
+                                            font-size: 1.5rem;
+                                        }
+    
+                                        .breakline {
+                                            display: block;
+    
+                                            @include respond-to(extralarge) {
+                                                display: inline;
+                                            }
+    
+                                            @include respond-to(smdesktop) {
+                                                display: block;
+                                            }
+                                        }
+                                    }
+    
+                                    .sub-title {
+                                        display: block;
+                                        margin-bottom: 1.5rem;
+    
+                                        @include respond-to(extralarge) {
+                                            font-size: 1rem;
+                                        }
+    
+                                        @include respond-to(medium) {
+                                            font-size: 1rem;
+                                            margin-bottom: 1.875rem;
+                                        }
+                                    }
+                                }
+    
+                                .whatsnew-card {
+                                    // dukandar-card
+                                    display: flex;
+                                    flex-wrap: wrap;
+                                    justify-content: space-between;
+                                    align-items: flex-start;
+                                    margin: 0 auto;
+                                    margin-bottom: 0.5rem;
+    
+                                    .whatsnew-card--block {
+                                        // dukandar-card-block 
+                                        border-radius: 8px;
+                                        border: 1px solid rgba(0, 0, 0, 0.20);
+                                        background: #FFF;
+                                        padding: 1rem 0.75rem;
+                                        width: calc(50% - 8px);
+                                        margin-bottom: 1rem;
+                                        display: flex;
+                                        // min-height: 72px;
+                                        min-height: 68px;
+                                        overflow: hidden;
+                                        // -webkit-line-clamp: 2;
+                                        // -webkit-box-orient: vertical;
+                                        align-items: start;
+    
+                                        @include respond-to(extralarge) {
+                                            margin-bottom: 0.75rem;
+                                        }
+    
+                                        @include respond-to(medium) {
+                                            width: 100%;
+                                        }
+    
+                                        .whatsnew-h4title_loan {
+                                            // dukandar-title 
+                                            font-size: 1rem;
+                                            font-style: normal;
+                                            font-weight: 600;
+                                            line-height: 126.649%;
+                                            /* 20.264px */
+                                            display: flex;
+                                            justify-content: space-between;
+                                            align-items: center;
+    
+                                            .square-icons {
+                                                // card-icons
+                                                margin-right: 0.625rem;
+                                                display: flex;
+    
+                                                span,img {
+                                                    color: #ed232a;
+                                                    font-size: 2rem;
+                                                    border-radius: 0.5rem;
+                                                    height: 32px;
+                                                    width: 32px;
+                                                    display: inline-flex;
+                                                    justify-content: center;
+                                                    background: unset;
+                                                    padding: 0;
+                                                }
+                                            }
+    
+                                            .loan--links {
+                                                // card-title
+                                                margin-bottom: 0;
+                                                font-family: $font-opensemibold;
+                                                color: #000;
+                                                font-size: 1rem;
+                                                // line-height: 1.25rem;
+    
+                                                @include respond-to(extralarge) {
+                                                    font-size: 14px;
+                                                }
+                                            }
+                                        }
+    
+                                    }
+                                }
+                            }
+    
+                            .cmp-teaser__action-container {
+    
+                                // btn-wrap
+                                @include respond-to(large) {
+                                    text-align: center;
+                                }
+    
+                                .cmp-teaser__action-link {
+                                    padding: 0.5625rem 1rem;
+                                    line-height: normal
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+    
+    
+        }
+    
+    }
+
+
+@import "./msme-dukandarOverdraft-darkmode.scss";

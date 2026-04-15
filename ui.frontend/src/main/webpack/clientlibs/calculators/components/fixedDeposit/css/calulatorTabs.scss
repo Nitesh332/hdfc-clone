@@ -1,0 +1,2381 @@
+// @import "../../../../global/css/mixins" ,  "../../../../global/css/variables";
+
+// .calculatorsWrapper {
+//   @import "../../../../global/css/radio_button";
+
+//   background: #f8f8f8;
+//   position: relative;
+
+//   @include respond-to(medium) {
+//     background: $neutral100;
+//   }
+
+//   @include respond-to(small) {
+//     .calc_container {
+//       padding-left: 0.9375rem;
+//       padding-right: 0.9375rem;
+//     }
+//   }
+
+//   // .text {
+//   //   .section-title {
+//   //     color: #6b7280;
+//   //     font-size: 1.125rem;
+//   //     line-height: 1.6875rem;
+//   //   }
+//   // }
+
+//   // .section-title {
+//   //   text-align: center;
+
+//   //   @include respond-to(laptop) {
+//   //     font-size: 2.375rem;
+//   //   }
+
+//   //   @include respond-to(medium) {
+//   //     margin-bottom: 0.75rem;
+//   //     padding: 0 1rem;
+//   //     font-size: 24px;
+//   //   }
+
+//   //   .breakline {
+//   //     @include respond-to(medium) {
+//   //       display: block;
+//   //     }
+//   //   }
+//   // }
+
+//   // .calculatorsWrapper .section-title {
+//   //   @include respond-to(large) {
+//   //     margin-bottom: 0.5rem;
+//   //   }
+//   // }
+
+//   // .sub-title {
+//   //   text-align: center;
+//   //   color: #6b7280;
+//   //   font-size: 18px;
+
+//   //   margin: 0 auto;
+//   //   margin-bottom: 1.375rem;
+
+//   //   @include respond-to(large) {
+//   //     font-size: 1rem;
+//   //     margin-bottom: 1.125rem;
+//   //   }
+//   // }
+
+//   .calculator-bottom {
+//     background: $grey100;
+//     border-radius: 1rem;
+//     padding: 1.25rem 1.6875rem;
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+//     border: 1px solid rgba(0, 76, 143, 0.1);
+
+//     @include respond-to(large) {
+//       flex-direction: column;
+//       padding: 1rem 0.875rem;
+//       align-items: flex-start;
+//       border-radius: 0.625rem;
+//     }
+
+//     img {
+//       position: absolute;
+//       left: 0;
+//       top: 6px;
+//       margin-top: 0;
+
+//       @include respond-to(extralarge) {
+//         top: 3px;
+//       }
+
+//       // position: relative;
+//       // margin-top: 0;
+//       // }
+//     }
+
+//     .amountText {
+//       padding: 0 5px 0 5px;
+//       display: inline-block;
+
+//       @include respond-to(medium) {
+//         padding: 0 4px 0 4px;
+//       }
+
+//       .rupee {
+//         font-size: 1.75rem;
+//         font-weight: bold;
+//         margin-right: 5px;
+
+//         @include respond-to(extralarge) {
+//           font-size: 1.5rem;
+//         }
+
+//         @include respond-to(smdesktop) {
+//           font-size: 1.25rem;
+//         }
+
+//         @include respond-to(medium) {
+//           font-size: 1rem;
+//           margin-right: 3px;
+//         }
+//       }
+//     }
+
+//     .borrowTextWrapp {
+//       text-align: left;
+//       padding-left: 40px;
+//     }
+
+//     .borrow-wrapp {
+//       display: flex;
+//       align-items: center;
+//       position: relative;
+//       flex-wrap: wrap;
+
+//       @include respond-to(smdesktop) {
+//         padding-bottom: 0;
+//         align-items: center;
+//       }
+
+//       @include respond-to(large) {
+//         padding-bottom: 0.75rem;
+//         align-items: start;
+//       }
+//     }
+
+//     .borrowText {
+//       font-size: 1.5rem;
+//       line-height: 2.1875rem;
+//       font-family: $font-opensemibold;
+//       text-align: left;
+//       letter-spacing: -0.28px;
+//       display: inline-flex;
+//       align-items: center;
+
+//       @include respond-to(extralarge) {
+//         font-size: 1.5rem;
+//         line-height: 2rem;
+//       }
+
+//       @include respond-to(smdesktop) {
+//         font-size: 1.25rem;
+//       }
+
+//       @include respond-to(medium) {
+//         font-size: 1rem;
+//         line-height: normal;
+//         display: inline;
+//       }
+//     }
+
+//     .amt,
+//     .rupee {
+//       font-family: $font-openbold;
+//       font-size: 1.75rem;
+
+//       @include respond-to(extralarge) {
+//         font-size: 24px;
+//       }
+
+//       @include respond-to(smdesktop) {
+//         font-size: 1.25rem;
+//       }
+
+//       @include respond-to(medium) {
+//         font-size: 1rem;
+//       }
+//     }
+
+//     .years {
+//       margin-left: 8px;
+//       font-family: $font-openbold;
+//       font-size: 1.5rem;
+//       display: inline-block;
+
+//       @include respond-to(extralarge) {
+//         font-size: 1.25rem;
+//       }
+
+//       @include respond-to(medium) {
+//         font-size: 1rem;
+//         margin-left: 3px;
+//       }
+//     }
+
+//     .amt,
+//     .years {
+//       position: relative;
+
+//       &:after {
+//         position: absolute;
+//         content: "";
+//         height: 1px;
+//         width: 100%;
+//         background: #000;
+//         left: 0;
+//         bottom: 3px;
+
+//         @include respond-to(medium) {
+//           bottom: 2px;
+//         }
+//       }
+//     }
+
+//     // .btn_wrap {
+//     //   display: flex;
+//     //   align-items: center;
+//     //   justify-content: space-between;
+//     //   z-index: 2;
+//     //   position: relative;
+
+//     //   .btn {
+//     //     width: max-content;
+//     //     font-size: 0.875rem;
+//     //     padding: 9px 12px;
+//     //     color: black;
+//     //     border: 1px solid black;
+
+//     //     .icon {
+//     //       margin-left: 11.5px;
+//     //       color: #e02424;
+//     //     }
+
+//     //     &:hover {
+//     //       color: $white;
+
+//     //       .icon {
+//     //         color: $white;
+//     //       }
+//     //     }
+//     //   }
+
+//     //   .edit-details {
+//     //     font-size: 0.875rem;
+//     //     color: black;
+//     //     text-decoration-line: underline;
+//     //     font-family: $font-opensemibold;
+
+//     //     .icon-edit {
+//     //       padding-left: 0.375rem;
+//     //     }
+//     //   }
+
+//     //   @include respond-to(mdlaptop) {
+//     //     margin-top: 0;
+//     //     padding: 0;
+//     //   }
+
+//     //   @include respond-to(large) {
+//     //     margin: 0 auto;
+//     //   }
+//     // }
+//   }
+
+//   .calc_container {
+//     position: relative;
+//   }
+
+//   .calc_wrap {
+//     display: flex;
+//     position: relative;
+//     justify-content: space-between;
+
+//     @include respond-to(large) {
+//       flex-wrap: wrap;
+//     }
+
+//     @include respond-to(medium) {
+//       // gap: 1.5rem;
+//     }
+//   }
+
+//   .calc_form_wrap {
+//     display: inline-flex;
+//     padding: 1.25rem 2.5rem;
+//     flex-direction: column;
+//     align-items: flex-start;
+//     width: 58%;
+//     position: relative;
+//     margin-right: 25px;
+//     color: $colorgray;
+//     border: 1px solid rgba(0, 76, 143, 0.1);
+//     @include rounded(16px);
+//     background: $grey100;
+//     z-index: 1;
+
+//     @include respond-to(mdlaptop) {
+//       margin-right: 15px;
+//     }
+
+//     @include respond-to(large) {
+//       width: 100%;
+//       margin-right: 0;
+//       margin-bottom: 1.5rem;
+//     }
+
+//     @include respond-to(medium) {
+//       padding: 1rem 0.75rem;
+//       margin-bottom: 0.75rem;
+//       border-radius: 0.625rem;
+//     }
+
+//     .pattrn_wrap {
+//       position: absolute;
+//       top: auto;
+//       bottom: 1.1875rem;
+//       right: 2.4375rem;
+
+//       @include respond-to(medium) {
+//         display: none;
+//       }
+//     }
+
+//     .inner_form_wrap {
+//       width: 100%;
+//       margin-bottom: 30px;
+
+//       // &:nth-child(3) {
+//       &:last-child {
+//         margin-bottom: 0;
+
+//         // @include respond-to(medium) {
+//         //     margin-bottom: 1.875rem !important;
+//         // }zaq
+//       }
+
+//       // @include respond-to(medium) {
+//       //     // margin-bottom: 25px !important;
+
+//       //     &:nth-child(3) {
+//       //         margin-bottom: 0 !important;
+//       //     }
+//       // }
+//     }
+
+//     .frequency {
+//       display: flex;
+//       // flex-wrap: wrap;
+//       align-items: center;
+//       justify-content: start;
+
+//       @include respond-to(small) {
+//         flex-wrap: wrap;
+//       }
+
+//       .heading {
+//         color: $colorgray;
+//         font-family: $font-opensemibold;
+//         font-size: 1rem;
+//         line-height: normal;
+//         text-align: left;
+
+//         @include respond-to(large) {
+//           font-size: 0.875rem;
+//         }
+
+//         @include respond-to(small) {
+//           margin-bottom: 0.5rem;
+//           width: 100%;
+//         }
+//       }
+
+//       label {
+//         padding-left: 0;
+//         border: 1px solid rgba(0, 0, 0, 0.1);
+//         border-radius: 8px;
+//         padding: 7px 10px;
+//         font-size: 1rem;
+//         line-height: 16px;
+//         font-family: $font-openregular;
+
+
+//         @include respond-to(large) {
+//           font-size: 0.875rem;
+//         }
+//       }
+
+//       label::before,
+//       label::after {
+//         display: none;
+//       }
+
+//       input[type="radio"]:checked+label {
+//         border-color: $colorPrimary;
+//         // border-color: $colorgray;
+//         color: $colorPrimary;
+//         font-family: $font-opensemibold;
+//       }
+//     }
+
+//     .form_control {
+//       display: flex;
+//       flex-wrap: wrap;
+//       justify-content: space-between;
+//       align-items: center;
+//       margin-bottom: 1rem;
+
+//       @include respond-to(medium) {
+//         margin-bottom: 0.6875rem;
+//       }
+//     }
+
+//     label {
+//       color: $colorgray;
+//       font-family: $font-opensemibold;
+//       font-size: 1rem;
+//       line-height: normal;
+
+//       @include respond-to(medium) {
+//         font-size: 0.875rem;
+//       }
+
+//       span.bold {
+//         font-family: $font-opensemibold;
+//       }
+
+//       .dblock {
+//         display: block;
+//         font-size: 12px;
+//         opacity: 0.7;
+//         font-family: $font-openregular;
+
+//         &.opacity100 {
+//           opacity: 1;
+//         }
+
+//         a {
+//           color: $colorPrimary;
+//           text-decoration: underline;
+//           font-family: $font-opensemibold;
+//           font-size: 12px;
+//           line-height: 12px;
+
+//           &:hover {
+//             color: $colorPrimary;
+//           }
+//         }
+//       }
+//     }
+
+//     .month_year_wrap {
+//       display: flex;
+
+//       span {
+//         // display: inline-block;
+//         font-family: $font-opensemibold;
+//         font-size: 1rem;
+//         color: $colorgray;
+//         margin: 0 4px;
+//         align-items: center;
+//         display: flex;
+
+//         @include respond-to(large) {
+//           font-size: 0.875rem;
+//         }
+
+//         &:first-of-type {
+//           margin-left: 0;
+//         }
+
+//         &:last-of-type {
+//           margin-right: 0;
+//         }
+//       }
+
+//       .input_wrap {
+//         padding: 0;
+
+//         input {
+//           width: 30px;
+//           text-align: center;
+//           padding: 3px 0;
+//         }
+//       }
+//     }
+
+//     .input_wrap {
+//       display: flex;
+//       width: auto;
+//       flex-direction: wrap;
+//       justify-content: center;
+//       color: $colorPrimary;
+//       text-align: right;
+//       padding: 2px 11px;
+//       position: relative;
+//       border-radius: 4px;
+//       border: 1px solid rgba(0, 76, 143, 0.1);
+//       background: $white;
+//       margin-top: 0;
+//       // align-items: right;
+//       align-items: center;
+
+//       @include respond-to(medium) {
+//         text-align: center;
+//       }
+
+//       input {
+//         border: 0;
+//         font-family: $font-opensemibold;
+//         font-size: 1rem;
+//         line-height: 1.375rem;
+//         background-color: transparent;
+//         text-align: right;
+
+//         @include respond-to(medium) {
+//           font-size: 0.875rem;
+//           line-height: 1.125rem;
+//         }
+
+//         &:disabled {
+//           color: $colorPrimary;
+//           opacity: 1;
+//         }
+//       }
+
+//       .rupee {
+//         position: absolute;
+//         left: 0.6rem;
+//       }
+//     }
+
+//     input[type="range"] {
+//       width: 100%;
+//       padding: 0;
+//     }
+
+//     input,
+//     .input_wrap .rupee,
+//     .input_wrap span {
+//       font-family: $font-opensemibold;
+//       font-weight: 700;
+//       font-size: 1rem;
+//       line-height: 1.25rem;
+
+//       &.tooltip {
+//         font-size: 14px;
+//         font-weight: 400;
+//         font-family: $font-openregular;
+
+//         @include respond-to(large) {
+//           font-size: 12px;
+//         }
+
+//         #sipTenuremax {
+//           font-weight: 400;
+//           font-family: $font-openregular;
+//         }
+//       }
+//     }
+
+//     .range_wrap {
+//       // margin-bottom: 0.625rem;
+//       line-height: 0;
+//     }
+
+//     .number_wrap {
+//       display: flex;
+//       flex-wrap: wrap;
+//       justify-content: space-between;
+//       margin-top: 0.6875rem;
+
+//       @include respond-to(medium) {
+//         margin-top: 0.75rem;
+//       }
+//     }
+
+//     .min_amt,
+//     .max_amt {
+//       color: $colorgray;
+//       font-size: 1rem;
+//       font-family: $font-openregular;
+//       line-height: normal;
+//       font-weight: bold;
+
+//       @include respond-to(medium) {
+//         font-size: 0.875rem;
+//         line-height: 1.25rem;
+//       }
+//     }
+
+//     .year_wrap,
+//     .percent_wrap {
+//       input {
+//         text-align: right;
+//         padding-left: 0;
+//       }
+//     }
+
+//     .year_wrap {
+//       input {
+//         width: 1.75rem;
+//       }
+//     }
+
+//     .amount_wrap {
+//       input {
+//         // width: 6.8rem;
+//         width: 7.25rem;
+
+//         @include respond-to(medium) {
+//           width: 6rem;
+//         }
+//       }
+//     }
+
+//     .percent_wrap {
+//       input {
+//         width: 3rem;
+//         padding-right: 2px;
+//       }
+//     }
+//   }
+
+//   .graph_wrap {
+//     display: flex;
+//     padding: 1.25rem 2.25rem;
+//     flex-direction: column;
+//     justify-content: space-between;
+//     align-items: center;
+//     border: 1px solid rgba(0, 0, 0, 0.1);
+//     @include rounded(24px);
+//     background: $grey100;
+//     max-width: 549px;
+//     border-radius: 1rem;
+//     width: 100%;
+
+//     @include respond-to(mdlaptop) {
+//       max-width: 40%;
+//       padding: 1.25rem 1.75rem;
+//     }
+
+//     @include respond-to(large) {
+//       max-width: 100%;
+//       flex: none;
+//     }
+
+//     @include respond-to(medium) {
+//       padding: 0.625rem 0.875rem;
+//       border-radius: 10px;
+//     }
+
+//     .inner_wrap {
+//       display: flex;
+//       flex-wrap: wrap;
+//       align-items: center;
+//       width: 100%;
+
+//       @include respond-to(large) {
+//         order: 2;
+//       }
+//     }
+
+//     .amt_wrap {
+//       width: 100%;
+//       display: flex;
+//       justify-content: space-between;
+//       padding: 0;
+//       // margin-bottom: 1rem;
+//       flex-direction: column;
+
+//       @include respond-to(mdlaptop) {
+//         margin-bottom: 0;
+//       }
+
+//       @include respond-to(extralarge) {
+//         padding: 0;
+//         flex-direction: column;
+//         flex-wrap: wrap;
+//       }
+
+//       // @include respond-to(medium) {
+//       //     display: none;
+//       // }
+//     }
+
+//     // .principal_wrap {
+//     //     @include respond-to(xssmall) {
+//     //         margin-bottom: 11px;
+//     //     }
+//     // }
+
+//     .rupee {
+//       font-family: $font-openbold;
+//       font-weight: bold;
+//     }
+
+//     .int_prin {
+//       display: flex;
+//       align-items: center;
+//       justify-content: space-between;
+//       padding-bottom: 1.5rem;
+
+//       @include respond-to(medium) {
+//         padding-bottom: 12px;
+//       }
+
+//       .text_cont {
+//         color: $colorgray;
+//         text-align: center;
+//         font-family: $font-openregular;
+//         font-size: 1rem;
+//         line-height: 1.5rem;
+//         margin-right: 0.75rem;
+//         opacity: 0.7;
+
+//         @include respond-to(large) {
+//           font-size: 0.875rem;
+//           line-height: 1.125rem;
+//         }
+
+//         @include respond-to(xssmall) {
+//           margin-right: 0.3rem;
+//         }
+//       }
+
+//       .amount {
+//         color: $colorgray;
+//         font-family: $font-opensemibold;
+//         font-size: 1rem;
+//         line-height: 1.5rem;
+
+//         @include respond-to(medium) {
+//           font-size: 0.875rem;
+//           line-height: 1.3125rem;
+//         }
+//       }
+
+//       .rupee {
+//         padding-right: 0.2rem;
+//       }
+
+//       .principle_legent,
+//       .interest_legent {
+//         height: 1.125rem;
+//         width: 1.125rem;
+//         background-color: $white;
+//         border-radius: 50%;
+//         margin-right: 0.5rem;
+//         position: relative;
+
+//         @include respond-to(xssmall) {
+//           margin-right: 0.2rem;
+//         }
+
+//         &::before {
+//           content: "";
+//           width: 0.75rem;
+//           height: 0.75rem;
+//           position: absolute;
+//           top: 50%;
+//           left: 50%;
+//           border-radius: 50%;
+//           @include transform(translate(-50%, -50%));
+//         }
+//       }
+
+//       .principle_legent {
+//         &::before {
+//           background-color: #ffb11a;
+//         }
+//       }
+
+//       .interest_legent {
+//         &::before {
+//           background-color: $colorPrimary;
+//         }
+//       }
+
+//       // &:last-child {
+//       //     padding-bottom: 0;
+//       // }
+//     }
+
+//     .main_emi_amt_wrap {
+//       width: 100%;
+
+//       @include respond-to(large) {
+//         order: 1;
+//         margin-top: 0;
+//         margin-bottom: 1rem;
+//       }
+
+//       @include respond-to(medium) {
+//         margin: 0;
+//       }
+//     }
+
+//     .emi_amt_wrap {
+//       width: 100%;
+//       padding: 0.6875rem 1rem;
+//       margin-bottom: 1.5rem;
+//       @include rounded(8px);
+//       background: $primary75;
+
+//       @include respond-to(medium) {
+//         padding: 0.375rem 1rem;
+//         margin-bottom: 12px;
+//       }
+
+//       .emi_amt_text {
+//         color: $colorPrimary;
+//         font-family: $font-openregular;
+//         font-size: 0.875rem;
+//         line-height: 1.3125rem;
+//         text-align: left;
+//       }
+
+//       .emi_note {
+//         color: $colorgray;
+//         font-family: $font-openregular;
+//         font-size: 0.875rem;
+//         line-height: normal;
+//         opacity: 0.8;
+//         text-align: left;
+
+//         @include respond-to(medium) {
+//           font-size: 0.75rem;
+//         }
+//       }
+
+//       .emi_amt {
+//         color: $colorPrimary;
+//         font-family: $font-openbold;
+//         font-size: 2.25rem;
+//         line-height: 2rem;
+
+//         @include respond-to(extralarge) {
+//           font-size: 1.5rem;
+//           line-height: 1.875rem;
+//         }
+
+//         // @include respond-to(medium) {
+//         //     font-size: 1.5rem;
+//         // }
+
+//         .rupee {
+//           padding-right: 0.625rem;
+
+//           @include respond-to(medium) {
+//             padding-right: 0.3125rem;
+//           }
+//         }
+//       }
+//     }
+
+//     // .btn_wrap {
+//     //   display: flex;
+//     //   width: 100%;
+//     //   justify-content: space-between;
+//     //   position: relative; //08-11-2024 changes by sakshi
+//     //   z-index: 2; //08-11-2024 changes by sakshi
+
+//     //   @include respond-to(large) {
+//     //     justify-content: space-between;
+//     //   }
+
+//     //   @include respond-to(large) {
+//     //     order: 3;
+//     //   }
+
+//     //   @include respond-to(medium) {
+//     //     // margin-top: 0.6875rem;
+//     //     margin-top: 0;
+//     //   }
+
+//     //   .btn {
+//     //     width: calc(50% - 14.5px);
+//     //     height: 3.5rem;
+//     //     padding: 1rem 1.25rem;
+//     //     text-align: center;
+//     //     text-decoration: none;
+//     //     border: 1px solid;
+//     //     display: flex;
+//     //     align-items: center;
+//     //     justify-content: center;
+
+//     //     &:not(:last-child) {
+//     //       margin-right: 29px;
+
+//     //       @include respond-to(large) {
+//     //         margin-right: 10px;
+//     //       }
+//     //     }
+
+//     //     @include respond-to(mdlaptop) {
+//     //       width: 12rem;
+//     //     }
+
+//     //     @include respond-to(extralarge) {
+//     //       width: 10rem;
+//     //       height: 3rem;
+//     //       padding: 1rem;
+//     //     }
+
+//     //     @include respond-to(smdesktop) {
+//     //       min-width: 9rem;
+//     //       font-size: 0.875rem;
+//     //       line-height: 1rem;
+//     //       width: 100%;
+//     //     }
+
+//     //     @include respond-to(large) {
+//     //       width: 9rem;
+//     //       height: 2.625rem;
+//     //       padding: 0;
+//     //       // margin-right: 1rem;
+//     //     }
+
+//     //     @include respond-to(small) {
+//     //       width: calc(50% - 5px);
+
+//     //       &:not(:last-child) {
+//     //         margin-right: 10px;
+//     //       }
+//     //     }
+
+//     //     .icon {
+//     //       font-size: 0.75rem;
+//     //     }
+//     //   }
+
+//     //   .btn_outline {
+//     //     background-color: transparent;
+//     //     border: 1px solid $colorPrimary;
+//     //     color: $colorDarkGrey;
+
+//     //     .icon {
+//     //       color: #ed2024;
+//     //       transition: all 0.3s ease;
+//     //     }
+
+//     //     &:hover {
+//     //       background-color: $colorPrimary;
+//     //       // border-color: $colorPrimary;
+//     //       color: $white;
+
+//     //       .icon {
+//     //         color: $white;
+//     //       }
+//     //     }
+//     //   }
+
+//     //   .btn_blue {
+//     //     background-color: $colorPrimary;
+//     //     border-color: $colorPrimary;
+
+//     //     &:hover {
+//     //       background-color: $white;
+//     //       color: $colorgray;
+//     //       border: 1px solid $colorPrimary;
+//     //     }
+//     //   }
+//     // }
+//   }
+
+//   input::placeholder,
+//   input::-ms-input-placeholder {
+//     color: $grey500;
+//   }
+
+//   .calcTabs {
+//     .panelcontainer {
+//       text-align: center;
+//       padding-bottom: 0.75rem;
+//     }
+
+//     .cmp-tabs__tabpanel {
+//       display: none;
+//     }
+
+//     .cmp-tabs__tabpanel--active {
+//       display: block;
+//       padding-bottom: 1.5625rem;
+
+//       @include respond-to(large) {
+//         padding-bottom: 0.75rem;
+//       }
+//     }
+
+//     .calBtn {
+//       display: none;
+
+//       @include respond-to(medium) {
+//         display: block;
+//       }
+//     }
+//   }
+
+//   /* noUi slider css*/
+//   // .noUi-connects {
+//   //   border-radius: 0.375rem;
+//   //   cursor: pointer;
+//   //   width: calc(100% + 16px);
+//   //   left: -8px;
+//   // }
+
+//   // .noUi-target {
+//   //   width: 100%;
+//   //   height: 0.5rem;
+//   //   border-radius: 0.25rem;
+//   //   border: none;
+//   //   background: $white;
+//   //   box-shadow: none;
+//   //   padding: 0 8px;
+
+//   //   .noUi-connect {
+//   //     background: $colorPrimary;
+//   //     cursor: pointer;
+//   //   }
+
+//   //   &:disabled {
+//   //     opacity: 0.5;
+//   //   }
+//   // }
+
+
+//   // .noUi-horizontal .noUi-handle {
+//   //   height: 1.375rem;
+//   //   width: 1.375rem;
+//   //   border-radius: 50%;
+//   //   border: 0.3125rem solid $colorPrimary;
+//   //   top: -0.4375rem;
+//   //   cursor: pointer;
+//   //   box-shadow: none;
+//   //   box-shadow: 0px 0px 0px 1px #e5e7eb;
+//   //   right: -10px;
+//   // }
+
+//   // .noUi-handle:before,
+//   // .noUi-handle:after {
+//   //   display: none;
+//   // }
+
+//   input[type="date"]::-webkit-calendar-picker-indicator {
+//     cursor: pointer;
+//     -webkit-appearance: none;
+//     opacity: 0;
+//   }
+
+//   .bg-gray {
+//     background: rgba(219, 220, 221, 0.18);
+//   }
+
+//   // .calc_form_wrap .form-group input[type="radio"]:checked+label {
+//   //     color: $colorPrimary
+//   // }
+
+//   .form-group.radioWrap {
+//     display: flex;
+//     width: 100%;
+//     margin-bottom: 30px;
+
+//     @include respond-to(large) {
+//       margin-bottom: 20px;
+//     }
+
+//     // &.frequency {
+//     //     margin-bottom: 0;
+//     // }
+//   }
+
+//   .out-of-bounds {
+//     border: 1px solid #ff0000 !important;
+//   }
+
+//   .input_wrap {
+//     position: relative;
+//     display: inline-block;
+
+//     span.tooltip {
+//       font-size: 14px;
+//       font-weight: 400;
+//       font-family: $font-openregular;
+
+//       @include respond-to(large) {
+//         font-size: 12px;
+//       }
+//     }
+//   }
+
+//   .tooltip {
+//     position: absolute;
+//     // top: 35px;
+//     top: 30px;
+//     left: 50%;
+//     transform: translateX(-50%);
+//     margin-bottom: 8px;
+//     padding: 6.77px 14px;
+//     background-color: #ffecec;
+//     color: rgba(255, 0, 0, 0.7);
+//     text-align: center;
+//     border: 1px solid rgba(224, 36, 36, 0.2);
+//     border-radius: 4px;
+//     z-index: 2;
+//     width: max-content;
+//     white-space: nowrap;
+//     display: none;
+//     font-size: 14px;
+//     font-weight: 400;
+//     font-family: $font-openregular;
+
+//     @include respond-to(smdesktop) {
+//       padding: 6px 10px;
+//     }
+
+//     @include respond-to(large) {
+//       white-space: normal;
+//       padding: 5px 8px;
+//       left: auto;
+//       right: -10px;
+//       transform: translateX(0);
+//       font-size: 0.75rem;
+//       font-family: $font-openregular;
+//     }
+
+//     @include respond-to(xssmall) {
+//       width: 185px;
+//     }
+//   }
+
+//   .tooltip::after {
+//     content: "";
+//     position: absolute;
+//     top: -7px;
+//     left: 50%;
+//     width: 12px;
+//     height: 12px;
+//     transform: translateX(-50%) rotate(45deg);
+//     background: #ffecec;
+//     border-top-left-radius: 4px;
+//     border-left: 1px solid rgba(224, 36, 36, 0.2);
+//     border-top: 1px solid rgba(224, 36, 36, 0.2);
+
+//     @include respond-to(large) {
+//       left: auto;
+//       right: 25px;
+//       transform: translateX(0) rotate(45deg);
+//     }
+//   }
+// }
+
+// .calcSip {
+//   .calculatorsWrapper .sub-title {
+//     max-width: none;
+//   }
+
+//   .calculatorsWrapper .graph_wrap .int_prin .text_cont {
+//     text-align: start;
+//   }
+// }
+
+// #eligibility-calc-goldLoan {
+//   .title-wrap {
+//     width: 100%;
+//     margin: 0 auto;
+
+//     .eligibility-title {
+//       font-size: 16px;
+//       color: $colorgray;
+//       font-weight: 700;
+//     }
+
+//     .eligibility-sub-title {
+//       font-size: 14px;
+//       color: $colorPrimary;
+//       font-weight: 600;
+//       margin-top: 16px;
+//       margin-bottom: 22px;
+//     }
+
+//     .select_carat {
+//       width: 5.375rem;
+//       height: 2rem;
+//       text-align: center;
+//     }
+//   }
+
+//   .graph_wrap .principal_wrap {
+//     @include respond-to(large) {
+//       margin-bottom: 0;
+//     }
+//   }
+
+//   .table-bg {
+//     width: 100%;
+//     border-collapse: collapse;
+//     background: $grey100;
+
+//     tr {
+//       &:first-child {
+//         th {
+
+//           // padding: 6px 16px 4px 16px;
+//           &:first-child {
+//             // @include respond-to(medium) {
+//             //     padding: 6px 8px 4px 8px;
+//             // }
+//           }
+//         }
+//       }
+//     }
+
+//     .title-text {
+//       font-size: 2.25rem;
+//       font-weight: 700;
+//     }
+
+//     th,
+//     td {
+//       // padding: 10px 16px;
+//       min-height: 54px;
+//       // @include respond-to(extralarge) {
+//       //     padding: 8px 16px;
+//       // }
+//       // @include respond-to(medium) {
+//       //     padding: 8px;
+//       // }
+//     }
+
+//     th {
+//       font-family: "Open Sans",sans-serif;
+//       font-size: 16px;
+//       font-style: normal;
+//       font-weight: 700;
+//       line-height: normal;
+//       background: $primary75;
+//     }
+
+//     // th.redius-left{
+//     //     padding: 6px 16px 4px 16px;
+//     // }
+//   }
+
+//   // .btn_wrap {
+//   //   margin-top: 24px;
+
+//   //   @include respond-to(large) {
+//   //     margin-top: 1rem;
+//   //   }
+//   // }
+
+//   .radius-left {
+//     border-top-left-radius: 8px;
+//     border-bottom-left-radius: 8px;
+//   }
+
+//   .radius-right {
+//     border-top-right-radius: 8px;
+//     border-bottom-right-radius: 8px;
+//   }
+
+//   .add-btn {
+//     padding: 7px 12px;
+//     color: $colorPrimary;
+//     border: 1px solid $colorPrimary;
+//     background: transparent;
+//     border-radius: 5px;
+//   }
+
+//   .gold-eligibility {
+//     // .btn_wrap {
+//     //   display: flex;
+//     //   justify-content: center;
+//     //   align-self: center;
+//     // }
+
+//     #btn-calculate {
+//       padding: 12px 43px;
+//     }
+
+//     input {
+//       padding: 5px 0px;
+//       width: 86px;
+//       text-align: center;
+//       font-size: 1rem;
+//       border-radius: 5px;
+//       border: 1px solid rgba(0, 76, 143, 0.1);
+//       color: $colorgray;
+
+//       @include respond-to(large) {
+//         padding: 5px 0;
+//         width: 3rem;
+//         max-width: 3rem;
+//       }
+//     }
+//   }
+
+//   .graph_wrap.calculated-wrap {
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+//   }
+
+//   .input-wrapper {
+//     position: relative;
+//     display: inline-block;
+//   }
+
+//   // .tooltip {
+//   //     position: absolute;
+//   //     bottom: 100%;
+//   //     left: 50%;
+//   //     transform: translateX(-50%);
+//   //     margin-bottom: 8px;
+//   //     padding: 6px 13px;
+//   //     font-size: 14px;
+//   //     background-color: #fff;
+//   //     color: #1F2A37;
+//   //     text-align: center;
+//   //     border-radius: 4px;
+//   //     z-index: 1;
+//   //     width: max-content;
+//   //     white-space: nowrap;
+//   //     display: none;
+//   //     /* Initially hidden */
+
+//   //     @include respond-to(medium) {
+//   //         font-size: 12px;
+//   //         padding: 2px 9px;
+//   //     }
+//   // }
+
+//   // .tooltip::after {
+//   //     content: '';
+//   //     position: absolute;
+//   //     top: 100%;
+//   //     /* Arrow pointing down */
+//   //     left: 50%;
+//   //     transform: translateX(-50%);
+//   //     border-width: 8px;
+//   //     border-style: solid;
+//   //     border-color: #fff transparent transparent transparent;
+
+//   //     @include respond-to(medium) {
+//   //         border-width: 8px;
+//   //     }
+//   // }
+
+//   // .tooltip {
+//   //     position: absolute;
+//   //     top: 35px;
+//   //     left: 50%;
+//   //     transform: translateX(-50%);
+//   //     margin-bottom: 8px;
+//   //     padding: 6.77px 14px;
+//   //     background-color: #FFECEC;
+//   //     color: rgba(255, 0, 0, 0.7);
+//   //     text-align: center;
+//   //     border: 1px solid rgba(224, 36, 36, 0.20);
+//   //     border-radius: 4px;
+//   //     z-index: 2;
+//   //     width: max-content;
+//   //     white-space: nowrap;
+//   //     font-size: 14px;
+//   //     font-weight: 400;
+//   //     font-family: $font-openregular;
+//   //     display: none;
+//   //     /* Initially hidden */
+
+//   //     @include respond-to(large) {
+//   //         white-space: normal;
+//   //         padding: 5px 8px;
+//   //         left: auto;
+//   //         right: -10px;
+//   //         transform: translateX(0);
+//   //     }
+
+//   //     @include respond-to(xssmall) {
+//   //         width: 210px;
+//   //     }
+//   // }
+
+//   // .tooltip::after {
+//   //     content: '';
+//   //     position: absolute;
+//   //     top: -5px;
+//   //     left: 50%;
+//   //     width: 8px;
+//   //     height: 8px;
+//   //     transform: translateX(-50%) rotate(45deg);
+//   //     background: #FFECEC;
+//   //     border-top-left-radius: 4px;
+//   //     border-left: 1px solid rgba(224, 36, 36, 0.2);
+//   //     border-top: 1px solid rgba(224, 36, 36, 0.2);
+
+//   //     @include respond-to(large) {
+//   //         left: 80%;
+//   //         transform: translateX(0) rotate(45deg);
+//   //     }
+
+//   //     @include respond-to(xssmall) {
+//   //         left: 65%;
+//   //     }
+//   // }
+
+//   // .out-of-bounds {
+//   //     border: 1px solid red !important;
+//   // }
+
+//   .select-btn:before {
+//     right: 8px;
+
+//     @include respond-to(large) {
+//       right: 6px;
+//       top: 4px;
+//       font-size: 9px;
+//     }
+//   }
+
+//   .calcTabs .cmp-tabs__tabpanel--active {
+//     z-index: 1;
+//     position: relative;
+//   }
+
+//   .sub-title {
+//     max-width: 841px;
+//     margin: 0 auto;
+//     margin-bottom: 25px;
+
+//     @include respond-to(large) {
+//       font-size: 0.875rem;
+//     }
+//   }
+
+//   .calc_form_wrap {
+//     padding: 1.5rem 2.5rem;
+
+//     @include respond-to(large) {
+//       padding: 1rem 0.75rem;
+//     }
+
+//     @include respond-to(mdlaptop) {
+//       padding: 1.3rem;
+//     }
+//   }
+
+//   #removeBtn {
+//     background: transparent;
+//     box-shadow: none;
+//     outline: none;
+//     display: flex;
+//     width: 32px;
+//     height: 32px;
+//     align-items: center;
+//     border-radius: 4px;
+//     border: 1px solid rgba(0, 76, 143, 0.1);
+//     margin: 0 auto;
+//     font-size: 18px;
+//     line-height: 32px;
+//     justify-content: center;
+//     cursor: pointer;
+//     transition: all 0.3s ease;
+//     color: $colorPrimary;
+
+//     @include respond-to(large) {
+//       width: 24px;
+//       height: 24px;
+//       font-size: 16px;
+//       line-height: 24px;
+//     }
+
+//     &:hover {
+//       border: 1px solid $colorPrimary;
+//     }
+//   }
+
+//   .title-wrap .eligibility-title {
+//     font-family: $font-openbold;
+
+//     @include respond-to(large) {
+//       font-size: 0.875rem;
+//       max-width: 15.3125rem;
+//       margin: 0 auto;
+//     }
+//   }
+
+//   .title-wrap .eligibility-sub-title {
+//     font-family: $font-opensemibold;
+
+//     @include respond-to(large) {
+//       margin-top: 0.5rem;
+//       margin-bottom: 1.125rem;
+//     }
+//   }
+
+//   .add-btn {
+//     font-family: $font-opensemibold;
+
+//     cursor: pointer;
+//     transition: all 0.3s ease;
+//     min-width: 4.375rem;
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-around;
+//     padding: 3px 12px;
+//     border: 1px solid $colorPrimary;
+//     margin-left: auto;
+//     // &:hover {
+//     // }
+
+//     @include respond-to(large) {
+//       padding: 5px;
+//       position: absolute;
+//       top: 50%;
+//       transform: translateY(-50%);
+//       right: 7px;
+//       display: flex;
+//       width: 3.3rem;
+//       min-width: 3.3rem;
+//     }
+
+//     .plus {
+//       font-size: 1.125rem;
+//       display: inline-block;
+//       line-height: normal;
+
+//       @include respond-to(large) {
+//         line-height: 1.2125rem;
+//       }
+//     }
+
+//     &:disabled {
+//       border: 1px solid rgba(0, 76, 143, 0.1);
+//       pointer-events: none;
+//     }
+//   }
+
+//   .table-bg th {
+//     font-family: $font-openbold;
+//     color: $colorDarkGrey900;
+//     padding: 0.75rem 0.5rem;
+//     height: 54px;
+
+//     @include respond-to(large) {
+//       font-size: 0.875rem;
+//       padding: 0.5rem 0.3125rem;
+//       text-align: left;
+//       position: relative;
+//       flex-direction: column;
+//       height: 50px;
+//     }
+
+//     &:first-child {
+//       @include respond-to(large) {
+//         // max-width: 35px;
+//         width: 35px;
+//       }
+//     }
+
+//     &:last-child {
+//       border-top-right-radius: 8px;
+//       border-bottom-right-radius: 8px;
+//       text-align: right;
+//     }
+
+//     // &:nth-child(4) {
+//     //     @include respond-to(large) {
+//     //         min-width: 6.625rem;
+//     //     }
+//     // }
+//   }
+
+//   .table-bg tbody tr:nth-child(2) td {
+//     padding: 1.5rem 8px;
+
+//     @include respond-to(large) {
+//       padding: 18px 3px;
+//     }
+
+//     &:first-child {
+//       padding-left: 15px;
+
+//       @include respond-to(large) {
+//         padding-left: 10px;
+//       }
+//     }
+
+//     &:last-child {
+//       padding-right: 15px;
+
+//       @include respond-to(large) {
+//         padding-right: 10px;
+//       }
+//     }
+
+//     // @include respond-to(extralarge) {
+//     //     padding: 1rem 5px;
+//     // }
+//     // @include respond-to(medium) {
+//     //     padding: 1rem;
+//     // }
+//   }
+
+//   .table-bg td {
+//     padding: 0 8px 1.5rem 8px;
+
+//     // @include respond-to(extralarge) {
+//     //     padding: 0 1rem 1rem 1rem;
+//     // }
+
+//     @include respond-to(large) {
+//       text-align: left;
+//       padding: 0 3px 1.125rem 3px;
+//     }
+
+//     // @include respond-to(medium) {
+//     //     padding: 0 5px 1rem 5px;
+//     // }
+
+//     &:first-child {
+//       @include respond-to(large) {
+//         max-width: 35px;
+//         width: 35px;
+//       }
+//     }
+
+//     &:nth-child(4) {
+//       min-width: 110px;
+
+//       @include respond-to(large) {
+//         width: 90px;
+//         min-width: auto;
+//       }
+//     }
+//   }
+
+//   .table-bg th,
+//   .table-bg td {
+//     &:first-child {
+//       padding-left: 15px;
+
+//       @include respond-to(large) {
+//         padding-left: 10px;
+//       }
+//     }
+
+//     &:last-child {
+//       padding-right: 15px;
+
+//       @include respond-to(large) {
+//         padding-right: 10px;
+//       }
+//     }
+//   }
+
+//   .calGLoanSection {
+//     td {
+//       color: $colorgray;
+//       text-align: center;
+//       font-family: $font-opensemibold;
+//       font-size: 1rem;
+//       line-height: normal;
+
+//       @include respond-to(large) {
+//         text-align: left;
+//       }
+
+//       &:nth-child(4) {
+//         text-align: left;
+//       }
+//     }
+//   }
+
+//   .sBtn-text {
+//     font-size: 1rem;
+//     color: $colorgray;
+
+//     @include respond-to(large) {
+//       font-size: 0.875rem;
+//       text-align: left;
+//     }
+//   }
+
+//   #input-amt {
+//     color: $colorgray;
+//     font-weight: bold;
+
+//     @include respond-to(large) {
+//       font-size: 0.875rem;
+//       text-align: left;
+//     }
+//   }
+
+//   .amt {
+//     text-wrap: nowrap;
+//   }
+
+//   .selector-wraplist .select-btn {
+//     font-family: $font-opensemibold;
+//     font-size: 1rem;
+//     position: relative;
+//     padding: 5px 0.9063rem;
+//     width: 86px;
+//     border-radius: 5px;
+//     border: 1px solid rgba(0, 76, 143, 0.1);
+//     background: #fff;
+
+//     // &:before {
+//     //     color: $colorPrimary;
+//     // }
+
+//     @include respond-to(large) {
+//       padding: 5px 10px;
+//       max-width: 3.625rem;
+//       width: 3.625rem;
+//     }
+//   }
+
+//   .options {
+//     padding: 0;
+//     color: #233876;
+//     text-align: center;
+//     font-family: $font-opensemibold;
+//     font-size: 1rem;
+//     line-height: normal;
+//     top: 2.1875rem;
+//     width: 5.375rem;
+//     border-radius: 5px;
+//     max-height: max-content;
+
+//     @include respond-to(large) {
+//       width: 3.625rem;
+//     }
+//   }
+
+//   .selector-wraplist .options .select-option {
+//     padding: 0;
+
+//     .option-text {
+//       padding: 0.5rem 1rem;
+//       display: block;
+//       color: $colorgray;
+
+//       &:hover {
+//         background: $grey100;
+//       }
+//     }
+//   }
+
+//   .graph_wrap .emi_amt_wrap .emi_amt_text {
+//     color: $colorPrimary;
+//     text-align: center;
+//     font-family: $font-openbold;
+//     font-size: 2.25rem;
+//     line-height: 2rem;
+
+//     @include respond-to(large) {
+//       font-size: 1.5rem;
+//     }
+//   }
+
+//   .graph_wrap {
+//     padding: 1.25rem;
+//   }
+
+//   .graph_wrap .emi_amt_wrap {
+//     padding: 1rem;
+
+//     @include respond-to(large) {
+//       margin-bottom: 1rem;
+//     }
+//   }
+
+//   .graph_wrap .int_prin {
+//     padding-bottom: 0;
+//   }
+
+//   .graph_wrap .int_prin .text_cont {
+//     color: $colorgray;
+//     margin: 0 auto;
+//     max-width: 19.375rem;
+//   }
+
+//   .calculator-bottom {
+//     padding: 1.1875rem 2.1875rem;
+
+//     @include respond-to(large) {
+//       padding: 1rem;
+//     }
+
+//     // .btn_wrap {
+//     //   margin-top: 0;
+//     // }
+//   }
+
+//   // .graph_wrap .btn_wrap {
+//   //   @include respond-to(large) {
+//   //     justify-content: center;
+//   //   }
+//   // }
+
+//   .selector-wraplist {
+//     width: 100%;
+//     margin-bottom: 0;
+//     display: flex;
+//     justify-content: center;
+
+//     @include respond-to(large) {
+//       justify-content: flex-start;
+//     }
+//   }
+
+//   .calc_form_wrap input,
+//   .calc_form_wrap .input_wrap .rupee,
+//   .calc_form_wrap .input_wrap span {
+//     @include respond-to(large) {
+//       font-size: 0.875rem;
+//       // min-width: 48px;
+//       width: 3rem;
+//     }
+//   }
+
+//   .calc_form_wrap .input_wrap span.tooltip {
+//     font-size: 14px;
+
+//     @include respond-to(large) {
+//       font-size: 12px;
+//     }
+//   }
+
+//   .calc_form_wrap {
+//     position: relative;
+//     z-index: 1;
+//   }
+
+//   .totalWeightWrap {
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+
+//     @include respond-to(large) {
+//       justify-content: left;
+//       align-items: start;
+//     }
+
+//     .total-weight {
+//       margin-right: 5px;
+//     }
+
+//     #totalWeight {
+//       padding-right: 4px;
+//     }
+//   }
+
+//   .final-value {
+//     text-align: left;
+//   }
+
+//   .graph_wrap .rupee {
+//     color: $colorgray;
+//     display: inline-block;
+//   }
+
+//   .table-bg tr {
+
+//     &:first-child th:nth-child(2),
+//     &:first-child th:nth-child(3) {
+//       @include respond-to(small) {
+//         width: 3rem;
+//       }
+//     }
+//   }
+// }
+
+// #eligibility-calc-goldLoan .graph_wrap {
+//   padding: 1.5rem 2.25rem;
+
+//   @include respond-to(large) {
+//     padding: 12px;
+//   }
+// }
+
+// #eligibility-calc-goldLoan .graph_wrap .emi_amt_wrap {
+//   background: none;
+//   margin-bottom: 12px;
+//   padding: 0;
+
+//   @include respond-to(large) {
+//     margin-bottom: 1rem;
+//   }
+// }
+
+// #eligibility-calc-goldLoan .graph_wrap .emi_amt_wrap .emi_amt_text {
+//   font-size: 2rem;
+
+//   @include respond-to(large) {
+//     font-size: 1.5rem;
+//   }
+// }
+
+// #eligibility-calc-goldLoan .graph_wrap .int_prin {
+//   background: $primary75;
+//   padding: 20px;
+//   border-radius: 8px;
+
+//   @include respond-to(large) {
+//     padding: 12px 8px;
+//   }
+// }
+
+// #eligibility-calc-goldLoan .gold-eligibility #btn-calculate {
+//   @include respond-to(large) {
+//     padding: 10px 43px;
+//   }
+// }
+
+// #eligibility-calc-goldLoan .graph_wrap .int_prin .text_cont,
+// #eligibility-calc-goldLoan .graph_wrap .rupee {
+//   color: $colorPrimary;
+//   opacity: 1;
+// }
+
+// #eligibility-calc-goldLoan #removeBtn {
+//   margin: 0;
+//   margin-left: auto;
+// }
+
+// #eligibility-calc-goldLoan .calGLoanSection td:nth-child(5) {
+//   text-align: right;
+// }
+
+// #totalRow th {
+//   &:first-child {
+//     text-align: left;
+//   }
+// }
+
+// #tractor-LoanEMI {
+//   .calculatorsWrapper .sub-title {
+//     max-width: 53.5625rem;
+//     margin: 0 auto;
+//     margin-bottom: 1.375rem;
+//   }
+
+//   .calculatorsWrapper .calc_form_wrap .amount_wrap input {
+//     width: 5.0625rem;
+//   }
+
+//   .calculatorsWrapper .calculator-bottom .amountText .rupee {
+//     // margin-right: 0.3125rem;
+//   }
+
+//   .calculatorsWrapper .calculator-bottom .borrowText {
+//     font-size: 1.75rem;
+
+//     @include respond-to(large) {
+//       font-size: 1rem;
+//     }
+//   }
+// }
+
+// .tractor-loan-calculator.calculatorsWrapper .sub-title {
+//   max-width: 53.5625rem;
+
+//   @include respond-to(large) {
+//     max-width: 100%;
+//   }
+// }
+
+// .sip-calculator.calculatorsWrapper .radioWrap.form-group.frequency {
+//   margin-bottom: 0;
+// }
+
+// //---Business loan CSS
+// .businessLoanEligibility .calculatorsWrapper .graph_wrap {
+//   justify-content: center;
+// }
+
+// .businessLoanEligibility .calculatorsWrapper .title-text,
+// .childMarriagePlan .calculatorsWrapper .title-text {
+//   font-size: 2.25rem;
+//   line-height: 2rem;
+//   margin-bottom: 1.625rem;
+//   font-family: $font-openbold;
+//   color: $colorPrimary;
+
+//   @include respond-to(large) {
+//     font-size: 1.5rem;
+//     margin-bottom: 1rem;
+//   }
+// }
+
+// .businessLoanEligibility .calculatorsWrapper .graph_wrap .emi_amt_wrap {
+//   @include respond-to(large) {
+//     order: 2;
+//   }
+// }
+
+// // // home loan eligibility css starts hare
+// // .homeLoanEligibility .calculatorsWrapper .graph_wrap {
+// //   justify-content: center;
+// // }
+
+// // .homeLoanEligibility .popup .inner-wrap .popup-close {
+// //   @include respond-to(medium) {
+// //     top: 9px;
+// //     right: 8.37px;
+// //   }
+// // }
+
+// // .homeLoanEligibility .popup .inner-wrap .popup-close .icon-close {
+// //   font-size: 1rem;
+// // }
+// // .homeLoanEligibility .visit-link .popup .inner-wrap {
+// //   padding: 2.4375rem 3.3125rem;
+
+// //   @include respond-to(medium) {
+// //     padding: 36px 26px 24px 27px;
+// //   }
+// // }
+// // .homeLoanEligibility .visit-link #close-btn {
+// //   margin-right: 0;
+// //   padding: 0.5rem 1rem;
+// //   color: #f9fafb;
+// // }
+
+// // .homeLoanEligibility .visit-link .popup .inner-wrap .inner-content .inner-para {
+// //   margin-bottom: 0;
+// // }
+
+// // .homeLoanEligibility .range_wrap{
+// //   position: relative;
+// //   z-index: 9999999;
+// // }
+
+// // .homeLoanEligibility #overlay-body.show{
+// //   position: relative;
+// //   z-index: 50 !important;
+// // }
+
+// // .homeLoanEligibility .popup {
+// //   width: auto;
+// //   height: auto;
+// //   top: 50%;
+// //   left: 50%;
+// //   transform: translate(-50%);
+// // }
+
+// // home loan eligibility css end hare
+
+// // home loan affordability css starts hare
+
+// // .homeLoanAffordability .visit-link {
+// //   padding: 0;
+// // }
+
+// // .homeLoanAffordability .calculatorsWrapper .graph_wrap {
+// //   justify-content: center;
+// // }
+
+// // .homeLoanAffordability .popup .inner-wrap .popup-close {
+// //   @include respond-to(medium) {
+// //     top: 9px;
+// //     right: 8.37px;
+// //   }
+// // }
+
+// // .homeLoanAffordability .popup .inner-wrap .popup-close .icon-close {
+// //   font-size: 1rem;
+// // }
+// // .homeLoanAffordability .visit-link .popup .inner-wrap {
+// //   padding: 2.4375rem 3.3125rem;
+
+// //   @include respond-to(medium) {
+// //     padding: 36px 26px 24px 27px;
+// //   }
+// // }
+
+// // .homeLoanAffordability
+// //   .visit-link
+// //   .popup
+// //   .inner-wrap
+// //   .inner-content
+// //   .inner-para {
+// //   margin-bottom: 0;
+// // }
+// // .homeLoanAffordability .popup {
+// //   width: auto;
+// //   height: auto;
+// //   top: 50%;
+// //   left: 50%;
+// //   transform: translate(-50%);
+// // }
+
+// // home loan affordability css end hare
+
+// // }
+// // @media (width: 1280px) {
+// //     .calculatorsWrapper .form-group label::after{
+// //         width: 10px;
+// //         height: 10px;
+// //     }
+// // }
+
+// @import "../css/ev_calculator.scss";
+
+// @import "../css/credit-card-layout.scss";
+
+// @supports (-ms-ime-align: auto) {
+//   @media screen and (device-width: 1366px) {
+//     html section.calculatorsWrapper .container {
+//       width: 80%;
+//     }
+//   }
+
+//   @media screen and (min-width: 1080px) and (max-width: 1094px) {
+//     .calculatorsWrapper .form-group label::after {
+//       left: 5px;
+//     }
+//   }
+// }
+
+// // home loan eligibility css starts hare
+// // @import "../sticky-bar/visit-link.scss";
+
+// .homeLoanEligibility .calculatorsWrapper .popup,
+// .homeLoanAffordability .calculatorsWrapper .popup {
+//   backdrop-filter: blur(2px);
+//   border-radius: 8px;
+//   position: fixed;
+//   z-index: 9999;
+//   display: none;
+//   justify-content: center;
+//   align-items: center;
+//   visibility: hidden;
+//   opacity: 0;
+//   padding: 2.5rem 3.125rem;
+//   width: 450px;
+//   height: 160px;
+//   background: #fff;
+//   top: 50%;
+//   transform: translateY(-50%);
+//   left: 0;
+//   right: 0;
+//   margin: auto;
+
+//   @include respond-to(medium) {
+//     padding: 2.25rem 1.625rem 1.5rem;
+//     width: calc(100% - 32px);
+//     height: auto;
+//   }
+
+//   &.popup-show {
+//     visibility: visible;
+//     opacity: 1;
+//     display: flex;
+//   }
+
+//   .popup-close {
+//     position: absolute;
+//     right: 14.37px;
+//     top: 15px;
+//     border: none;
+//     outline: none;
+//     background: transparent;
+//     cursor: pointer;
+
+//     @include respond-to(medium) {
+//       top: 9px;
+//       right: 8.37px;
+//     }
+
+//     .icon-close {
+//       cursor: pointer;
+//       color: $colorPrimary;
+//       font-size: 1rem;
+//       font-weight: 700;
+//       // padding: .5rem;
+//       border-radius: 50%;
+//       transition: all 0.4s ease;
+//       background: transparent;
+
+//       &::before {
+//         content: "";
+//       }
+
+//       @include respond-to(medium) {
+//         font-size: 0.625rem;
+//       }
+//     }
+//   }
+
+//   .inner-para {
+//     font-size: 0.875rem;
+//     line-height: 1.125rem;
+//     font-family: $font-openregular;
+//     text-align: center;
+
+//     @include respond-to(medium) {
+//       font-size: 0.75rem;
+//       line-height: 1rem;
+//     }
+//   }
+// }
+
+// .homeLoanEligibility .calculatorsWrapper .calc_form_wrap .amount_wrap input,
+// .homeLoanAffordability .calculatorsWrapper .calc_form_wrap .amount_wrap input .businessLoanEligibility .calculatorsWrapper .calc_form_wrap .amount_wrap input {
+//   @include respond-to(medium) {
+//     width: 6rem;
+//   }
+// }
+
+// .homeLoanEligibility .calculatorsWrapper .graph_wrap,
+// .homeLoanAffordability .calculatorsWrapper .graph_wrap,
+// .childMarriagePlan .calculatorsWrapper .graph_wrap {
+//   justify-content: center;
+// }
+
+// .homeLoanEligibility .visit-link .popup .inner-wrap {
+//   padding: 2.4375rem 3.3125rem;
+// }
+
+// .homeLoanEligibility .visit-link #close-btn {
+//   margin-right: 0;
+//   padding: 0.5rem 1rem;
+//   color: #f9fafb;
+// }
+
+// .home-loan-refinance.calculatorsWrapper .heading {
+//   font-size: 1rem;
+//   font-family: $font-opensemibold;
+//   line-height: 1.25rem;
+//   color: $colorPrimary;
+//   display: block;
+//   padding: 0;
+//   margin: 0 0 2rem;
+
+//   @include respond-to(large) {
+//     margin: 0 0 1.375rem;
+//     font-size: 14px;
+//   }
+// }
+
+// .gold-loan-emi-calculator {
+//   .sub-title {
+//     max-width: 76%;
+//     width: auto;
+
+//     @include respond-to(medium) {
+//       max-width: 100%;
+//     }
+//   }
+
+//   .graph_wrap {
+//     display: flex;
+//     justify-content: center;
+
+//     // .btn_wrap {
+//     //   justify-content: center;
+
+//     //   .btn {
+//     //     width: 150px;
+//     //     height: 40px;
+//     //     padding: 4px 5px;
+//     //     font-size: 14px;
+//     //   }
+//     // }
+
+//     .borrow-wrapp {
+//       margin-bottom: 32px;
+
+//       p {
+//         font-size: 20px;
+//         display: inline;
+//         justify-content: center;
+//         line-height: 1.6;
+//         color: #292929;
+
+//         span {
+//           font-size: unset;
+//           font-family: $font-openbold;
+//           font-weight: 700;
+//           margin: 0 10px;
+//           white-space: nowrap;
+
+//           &.underline {
+//             position: relative;
+
+//             &:before {
+//               position: absolute;
+//               content: "";
+//               height: 1px;
+//               width: calc(100% - 20%);
+//               z-index: 1;
+//               background: #292929;
+//               bottom: 2px;
+//               left: 20%;
+//             }
+//           }
+//         }
+
+//         img {
+//           margin-bottom: -12px;
+//         }
+
+//         @include respond-to(medium) {
+//           font-size: 16px;
+//         }
+//       }
+
+//       @include respond-to(medium) {
+//         margin-bottom: 12px;
+//       }
+//     }
+
+//     .borrowTextWrapp {
+//       display: inline;
+//       display: flex;
+//       flex-wrap: wrap;
+//       justify-content: center;
+//       column-gap: 8px;
+//       row-gap: 8px;
+//       align-items: center;
+//       max-width: 460px;
+//       width: 100%;
+
+//       @include respond-to(medium) {
+//         row-gap: 4px;
+//         column-gap: 4px;
+//         max-width: 260px;
+//       }
+
+//       .borrowText span.amt {
+//         margin: 0 4px;
+//         font-family: $font-openbold;
+//         font-weight: 700;
+//       }
+//     }
+
+//     @include respond-to(medium) {
+//       padding: 16px 20px;
+//     }
+//   }
+
+//   .calc_form_wrap .inner_form_wrap {
+//     margin-bottom: 32px;
+//   }
+// }
+
+// //lable style
+// @import "labelFlag.scss";
+
+// //fd calculator
+// @import "fixed-deposit.scss";
+// // @import "calc_rd.scss";
+
+// // @import "interest_calc.scss";
+
+// // Date picker
+// @import "datepicker.scss";
+
+// //Open Calendar
+// @import "open_calendar.scss";
+
+// // ID based css
+// // @import "calulatorTabs-darkmode.scss";
+
+// //amb calculator css
+// // @import "amb_calc.scss";

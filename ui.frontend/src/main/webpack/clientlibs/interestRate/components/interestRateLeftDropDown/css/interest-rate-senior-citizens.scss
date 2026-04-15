@@ -1,0 +1,145 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.il-senior-citizens {
+  padding: 2rem 0;
+
+  .cmp-teaser {
+    position: relative;
+    min-height: 279px;
+    @include respond-to(small){
+        min-height: unset;
+    }
+    @include respond-to(small){
+        min-height: 328px;
+    }
+
+    .cmp-teaser__content {
+      position: absolute;
+      top: 1.6875rem;
+      left: 2.75rem;
+      z-index: 1;
+
+      @include respond-to(extralarge) {
+        top: 16px;
+        left: 18px;
+      }
+    }
+    .cmp-teaser__image {
+      .cmp-image {
+        .cmp-image__picture {
+          .cmp-image__image {
+            @include respond-to(extralarge) {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .teaser-title {
+    font-size: 1.75rem;
+    color: $white;
+    font-family: $font-opensemibold;
+    line-height: normal;
+    padding-bottom: 1rem;
+    display: block;
+
+    @include respond-to(extralarge) {
+      font-size: 1.25rem;
+      padding-bottom: 0.75rem;
+    }
+
+    .percent-value {
+      font-size: 2.25rem;
+      font-family: $font-opensemibold;
+
+      @include respond-to(extralarge) {
+        font-size: 2rem;
+      }
+    }
+
+    .breakLine {
+      display: block;
+    }
+  }
+
+  .sub-title {
+    font-size: 1.125rem;
+    line-height: normal;
+    font-family: $font-opensemibold;
+    color: $white;
+    padding-bottom: 1.5rem;
+    display: block;
+
+    @include respond-to(extralarge) {
+      font-size: 0.875rem;
+    }
+  }
+}
+
+// component page
+.smart-ODR {
+  padding: 4rem 0;
+
+  .cmp-teaser {
+    position: relative;
+
+    .cmp-teaser__content {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 4.375rem;
+      max-width: 38.875rem;
+
+      @include respond-to(extralarge) {
+        left: 18px;
+      }
+
+      @include respond-to(large) {
+        max-width: 25.875rem;
+        top: 9px;
+        transform: translateY(0%);
+        left: 18px;
+      }
+
+      @include respond-to(small) {
+        top: 24px;
+      }
+    }
+  }
+
+  .cmp-teaser__title {
+    font-size: 1.75rem;
+    color: $white;
+    font-family: $font-opensemibold;
+    line-height: normal;
+    padding-bottom: 1rem;
+
+    @include respond-to(extralarge) {
+      font-size: 1.25rem;
+      padding-bottom: 0.75rem;
+    }
+  }
+
+  .cmp-teaser__subtitle {
+    font-size: 1.125rem;
+    line-height: normal;
+    font-family: $font-opensemibold;
+    color: $white;
+    padding-bottom: 1.5rem;
+
+    @include respond-to(extralarge) {
+      font-size: 0.875rem;
+    }
+
+    @include respond-to(large) {
+      padding-bottom: 0.8rem;
+    }
+  }
+
+  .odr-pic {
+    display: flex;
+    border-radius: 14px;
+  }
+}

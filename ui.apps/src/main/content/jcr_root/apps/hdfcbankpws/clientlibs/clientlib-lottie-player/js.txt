@@ -1,0 +1,3 @@
+#base=js
+
+lottie-player.js

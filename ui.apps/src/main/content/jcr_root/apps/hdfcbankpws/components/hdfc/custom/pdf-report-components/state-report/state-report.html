@@ -1,0 +1,72 @@
+<sly data-sly-use.stateReportModelObj="${'com.hdfcbank.pws.core.models.NewsPDFRowModel'}">
+    <sly data-sly-test.stateReportCfData="${stateReportModelObj.getMediaRoomPdf}" />
+
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.pdfProps="${caConfig.getCAProperties}">
+
+        <sly data-sly-list.statereport="${stateReportCfData}">
+
+            <div class="state-box">
+                <div class="content-box">
+                    <h3 tabindex="0" class="state-title" data-labeltext="${statereport.pdfTitle @context = 'html'}">${statereport.pdfTitle @context = 'html'}</h3>
+                    <p tabindex="0" class="state-year">${statereport.description @context = 'html'}</p>
+                    <div class="btn-box social-content-wrapper">
+                        <a aria-label="Download pdf ${statereport.description}" href="${statereport.pdfUrl}" title="${statereport.description}" 
+                           target="${pdfProps.target ? '_blank' : '_self'}" class="all-btn view-report"
+                           data-labeltext="${pdfProps.ctaText @context='text'}"
+                           data-sly-attribute.disabled="${statereport.disablePdfPreview == 'true'}"
+                           data-sly-test="${statereport.isPreviewAvaliable}">
+                            <p>${pdfProps.ctaText}</p>
+                            <span class="report-icon icon-share-external"></span>
+                        </a>
+                        <a aria-label="Download pdf ${statereport.description}" href="${statereport.pdfUrl}"
+                            class="all-btn download-btn"
+                            data-sly-attribute.download="${statereport.isPdfDowloadable == 'true'}"
+                            data-sly-attribute.disabled="${statereport.disablePdfDownload == 'true'}"
+                            data-sly-test="${statereport.isPdfDowloadable}">
+                                <span class="icon-download2"></span>
+                        </a>
+                        <a aria-label="Share pdf ${statereport.description}" class="all-btn share-box social-share social-share-links"
+                            data-sly-test="${statereport.isSocialShareable}"
+                            data-sly-attribute.disabled="${statereport.disableSocialShare == 'true'}">
+                            <span class="icon-share"></span>
+                        </a>
+                        <div class="sharedropdown">
+                            <ul class="list-share">
+                                <sly data-sly-use.pdfUrl="${'urlEncoder.js' @data=statereport.pdfUrl,scheme=request.scheme,serverName=request.serverName}" />
+                                <li data-sly-test="${pdfProps.whatsappClass}">
+                                    <a aria-label="whatsapp link" href="" class="${pdfProps.whatsappClass}">
+                                        <span class="icon icon-whatsapp-filled"></span>
+                                    </a>
+                                </li>
+                                <li data-sly-test="${pdfProps.linkdlnClass}">
+                                    <a aria-label="linkedin link" class="${pdfProps.linkdlnClass}">
+                                        <span class="icon icon-linkedin"></span>
+                                    </a>
+                                </li>
+                                <li data-sly-test="${pdfProps.twitterClass}">
+                                    <a aria-label="twitterX link" href="" class="${pdfProps.twitterClass}">
+                                        <span class="icon icon-twitter-square"></span>
+                                    </a>
+                                </li>
+                                <li data-sly-test="${pdfProps.printClass}">
+                                    <a aria-label="print" href="" class="${pdfProps.printClass}">
+                                        <span class="icon icon-print"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>  
+                </div>
+                <div tabindex="0" class="blue-box">
+                    
+                    <h2 class="report-num">${statereport.subDescription @context = 'html'}</h2>
+                    <p class="report-text">${statereport.additionalData}</p>
+                </div>
+            </div>
+
+        </sly>
+
+    </sly>
+
+</sly>

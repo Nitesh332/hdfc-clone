@@ -1,0 +1,507 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.btn-box {
+    .download-btn {
+        border-radius: 0.25rem;
+        padding: 0.4375rem;
+        width: 2.0625rem;
+        height: 2.0625rem;
+        text-align: center;
+        color: #004c8f;
+        border: 1px solid #e1eefa;
+        transition: ease-in-out 0.3s all;
+        font-size: 0.875rem;
+    }
+}
+
+.investor-stickywrapper {
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+.disclosure-table {
+
+    // btn-box
+    .btn-box {
+        position: relative;
+        display: flex;
+
+        @include respond-to(medium) {
+            width: 100%;
+        }
+
+        .all-btn {
+            transition: ease-in-out 0.3s all;
+            margin-left: 0.5rem;
+
+            &:hover {
+                background: $primary50;
+            }
+
+            &:first-child {
+                margin-left: 0;
+            }
+        }
+
+        .view-report {
+            background: $colorPrimary;
+            padding: 0.375rem 0.625rem;
+            border-radius: 0.25rem;
+            display: flex;
+            align-items: center;
+
+            &:first-child {
+                margin: 0;
+            }
+
+            p {
+                font-size: 0.875rem;
+                color: $white;
+                font-family: $font-opensemibold;
+                width: calc(100% - 1.0625rem);
+
+                @include respond-to(medium) {
+                    font-size: 0.75rem;
+                    width: calc(100% - 0.625rem);
+                }
+            }
+
+            .report-icon {
+                width: 0.8125rem;
+                height: 0.8125rem;
+                margin-left: 0.3125rem;
+                display: inline-block;
+                color: $white;
+                font-size: 0.875rem;
+
+                @include respond-to(medium) {
+                    width: 0.625rem;
+                    height: 0.625rem;
+                }
+            }
+        }
+
+        .download-btn {
+            border-radius: 0.25rem;
+            padding: 0.4375rem;
+            width: 2.0625rem;
+            height: 2.0625rem;
+            text-align: center;
+            color: $colorPrimary;
+            border: 1px solid $primary50;
+            transition: ease-in-out 0.3s all;
+            font-size: 14px;
+            background: $white;
+
+            @include respond-to(medium) {
+                width: 1.875rem;
+                height: 1.875rem;
+                font-size: 0.875rem;
+            }
+        }
+
+        .share-box {
+            border-radius: 0.25rem;
+            padding: 0.4375rem;
+            width: 2.0625rem;
+            height: 2.0625rem;
+            text-align: center;
+            color: $colorPrimary;
+            border: 1px solid $primary50;
+            transition: ease-in-out 0.3s all;
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            background: $white;
+
+            @include respond-to(medium) {
+                width: 1.875rem;
+                height: 1.875rem;
+                font-size: 0.875rem;
+            }
+
+            span {
+                @include respond-to(medium) {
+                    display: block;
+                }
+            }
+        }
+
+        .sharedropdown {
+            position: absolute;
+            top: 130%;
+            right: 30px;
+            background-color: $white;
+            border-radius: 0.375rem;
+            box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            z-index: 3;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s ease-in-out;
+
+            .list-share {
+                display: flex;
+
+                li {
+                    margin-right: 10px;
+                    &:last-of-type{
+                        margin-right: 0;
+                    }
+                    a {
+                        border: 1px solid rgba(0, 0, 0, 0.1);
+                        border-radius: 0.375rem;
+                        width: 32px;
+                        height: 32px;
+                        color: inherit;
+                        padding: 6px;
+                        display: flex;
+                        -webkit-box-align: center;
+                        -moz-box-align: center;
+                        -ms-flex-align: center;
+                        align-items: center;
+                        -webkit-box-pack: center;
+                        justify-content: center;
+                        transition: all 0.2s ease-in-out;
+                        font-size: 16px;
+
+                        &:hover {
+                            color: #004c8f;
+                            border-color: #004c8f;
+                        }
+                    }
+
+                    @include respond-to(medium) {
+                        margin-right: 0;
+                        margin-top: 5px;
+                    }
+                }
+
+                @include respond-to(medium) {
+                    flex-direction: column;
+                    -webkit-box-orient: vertical;
+                    -webkit-box-direction: normal;
+                }
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                top: -10px;
+                left: auto;
+                right: 16px;
+                margin: auto;
+                width: 0;
+                border-bottom: 12px solid $white;
+                border-right: 12px solid transparent;
+                border-left: 12px solid transparent;
+                filter: drop-shadow(4px -2px 2px rgba(0, 0, 0, 0.1));
+            }
+        }
+
+        .sharedropdown.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .social-share-wrapper {
+            position: relative;
+            font-size: 1rem;
+        }
+    }
+
+    .center-btn {
+        display: block;
+        margin: 40px auto 0 auto;
+
+        @include respond-to(medium) {
+            margin: 1.5rem auto 0 auto;
+        }
+    }
+
+    .news-pdf-row {
+        display: flex;
+        flex-wrap: wrap;
+
+        .news-pdf-box {
+            border-radius: 0.5rem;
+            padding: 1.4375rem 1.6875rem 1.4375rem 2rem;
+            display: flex;
+            width: 100%;
+            margin-top: 1rem;
+            background: #f0f6fb;
+            justify-content: space-between;
+
+            &:first-child {
+                @include respond-to(medium) {
+                    margin-top: 1.5rem;
+                }
+            }
+
+            @include respond-to(large) {
+                margin-top: 0.75rem;
+            }
+
+            @include respond-to(medium) {
+                padding: 1.125rem 0.75rem;
+                border: 1px solid rgba(41, 41, 41, 0.1);
+            }
+        }
+
+        @include respond-to(large) {
+            width: 100%;
+            margin: -6px 0;
+        }
+    }
+
+    .date-box {
+        border-radius: 0.4375rem 0 0 0.4375rem;
+        display: flex;
+        align-items: center;
+
+        .news-month {
+            font-size: 0.875rem;
+            font-family: $font-opensemibold;
+            text-transform: uppercase;
+
+            @include respond-to(medium) {
+                font-size: 0.625rem;
+            }
+        }
+
+        .news-date {
+            font-size: 2rem;
+            font-family: $font-openbold;
+            margin-right: 8px;
+
+            @include respond-to(medium) {
+                font-size: 1.125rem;
+            }
+        }
+
+        .news-year {
+            font-size: 0.75rem;
+            font-family: $font-openbold;
+
+            @include respond-to(medium) {
+                font-size: 0.625rem;
+            }
+        }
+
+        .fd-pdf-icon {
+            width: 2.125rem;
+            line-height: 0;
+
+            @include respond-to(medium) {
+                width: 1.5625rem;
+            }
+
+            .pdf-size {
+                color: rgba(41, 41, 41, 0.6);
+                font-size: 10px;
+                font-family: $font-opensemibold;
+                line-height: normal;
+            }
+        }
+
+        .pr-15 {
+            width: calc(100% - 2.125rem);
+            padding: 0 1.1875rem;
+
+            @include respond-to(medium) {
+                width: calc(100% - 1.5625rem);
+                padding: 0 2.1875rem 0 0.5rem;
+            }
+        }
+    }
+
+    .news-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .view-pdf {
+            font-size: 0.875rem;
+            line-height: 1.3125rem;
+            color: #004c8f;
+            font-family: $font-opensemibold;
+            display: flex;
+            align-items: center;
+            width: 5.1875rem;
+        }
+
+        .icon-arrow-right-bold {
+            color: #ed232a;
+            margin-left: 0.5rem;
+        }
+    }
+
+    .news-text {
+        color: #292929;
+        font-size: 1.125rem;
+        font-family: $font-opensemibold;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-align: left;
+        line-height: normal;
+
+        @include respond-to(medium) {
+            line-height: 1rem;
+            font-size: 0.75rem;
+        }
+    }
+}
+
+.bg-tabwrap.bg-clor {
+    background: #fff;
+}
+
+.share-report-wrap {
+    .share-reportList {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 8px;
+        background: #f0f6fb;
+        padding: 23px 32px;
+        margin-bottom: 1rem;
+    }
+
+    .left-wraap {
+        display: flex;
+        align-items: center;
+
+        .pdf-icon {
+            margin-right: 0.625rem;
+        }
+
+        .reportList-Title {
+            color: #292929;
+            font-family: $font-opensemibold;
+            font-size: 1.125rem;
+            line-height: normal;
+        }
+    }
+}
+
+.senior-management {
+    .disclosure-table .date-box .pr-15 {
+        padding: 0 1rem;
+    }
+
+    .disclosure-table .date-box .fd-pdf-icon {
+        width: 1.375rem;
+    }
+
+    .disclosure-table.terms-of-appointment .news-pdf-row {
+        padding: 0;
+    }
+
+    .disclosure-table.terms-of-appointment .news-pdf-row .news-pdf-box {
+        padding: 1.5625rem 2.25rem;
+
+        @include respond-to(medium) {
+            padding: 1rem 0.75rem;
+        }
+    }
+
+    .disclosure-table.terms-of-appointment {
+        padding-bottom: 6.25rem;
+
+        @include respond-to(medium) {
+            padding-bottom: 0;
+        }
+    }
+}
+
+.board-of-directors {
+    .disclosure-table .date-box {
+        @include respond-to(xssmall) {
+            align-items: flex-start;
+        }
+    }
+}
+
+.disclosure-table {
+    @include respond-to(medium) {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+}
+
+.news-pdf-section {
+    padding-top: 1.25rem;
+
+    @include respond-to(medium) {
+        padding-top: 0;
+    }
+}
+
+.investor-sign-up {
+    >.cmp-container{
+        padding-bottom: 3.75rem;
+    }
+}
+
+.investor .download-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.investor .disclosure-table .btn-box .sharedropdown{
+    right: 30px;
+}
+
+.investor .disclosure-table .btn-box .sharedropdown .list-share{
+    flex-direction: row;
+    margin-right: 10px;
+}
+
+.investor .disclosure-table .btn-box .sharedropdown .list-share:last-of-type{
+    flex-direction: row;
+    margin-right: 0;
+}
+
+
+
+.support-pdfsection-two.support-pdfsection.banking-product{
+    .box-container{
+        .cmp-tabs__tablist{
+            @include respond-to(medium){
+                margin-bottom: 15px;
+            }
+        }
+        .product-tab-item .cmp-tabs__tablist .cmp-tabs__tab .cmp-tabs__tab-tile{
+            @include respond-to(medium){
+                font-size: 14px;
+                font-family: $font-openregular;
+                font-weight: 100;
+            }
+        }
+        .product-tab-item .cmp-tabs__tablist .cmp-tabs__tab.cmp-tabs__tab--active .cmp-tabs__tab-tile{
+            @include respond-to(medium){
+                font-family: $font-opensemibold;
+            }
+        }
+    }
+}
+    
+body.darkscreen{
+    .full-width-pdf .disclosure-table.terms-of-appointment .news-pdf-row .news-pdf-box .news-content .btn-box .sharedropdown.show
+    {
+        background-color: #292929;
+    }
+    .disclosure-table.terms-of-appointment .btn-box .sharedropdown .list-share li a 
+    {
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, .1);
+        &:hover{
+            color: #a3baf9;
+            border-color: #a3baf9;
+        }
+    }
+}

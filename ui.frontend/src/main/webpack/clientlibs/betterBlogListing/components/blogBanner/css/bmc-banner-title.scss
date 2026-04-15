@@ -1,0 +1,134 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.bmc-banner {
+  // background-color: #f6f7fb;
+  position: relative;
+  padding: 3.75rem 0;
+  overflow: hidden;
+  height: 15rem;
+
+  // @include respond-to(laptop) {
+  //     padding: 4.75rem 0 6.6875rem;
+  // }
+
+  // @include respond-to(extralarge) {
+  //     // padding: 3.75rem 0 5rem;
+  //     height: auto;
+  // }
+
+  @include respond-to(medium) {
+    // padding: 2.5rem 0 2.5rem;
+    padding: 2.5rem 0 4.5rem;
+  }
+
+  // @include respond-to(small) {
+  //     padding: 2.5rem 0 2.5rem;
+  // }
+  @include respond-to(small) {
+    height: 14rem;
+  }
+
+  .section-title {
+    font-size: 2.625rem;
+    line-height: normal;
+    text-align: center;
+    color: $colorgray;
+    margin-top: -8px;
+    margin-bottom: 1rem;
+    display: block;
+
+    @include respond-to(small) {
+      font-size: 2rem;
+      padding: 0 1.25rem;
+      line-height: 1;
+      margin-bottom: 0.9rem;
+      margin-top: -5px;
+    }
+
+    .smalltext {
+      color: $colorgray;
+      font-family: $font-openregular;
+      font-size: 0.75rem;
+      line-height: normal;
+      text-transform: capitalize;
+      padding: 0 0.375rem;
+      border-radius: 50%;
+      border: 0.075rem solid $colorgray;
+      position: relative;
+      top: -1.125rem;
+
+      @include respond-to(medium) {
+        top: -0.75rem;
+        font-size: 0.625rem;
+        padding: 0 0.25rem;
+      }
+
+      @include respond-to(small) {
+        top: -0.5rem;
+      }
+    }
+  }
+
+  .sub-title {
+    font-size: 1rem;
+    line-height: 1.375rem;
+    color: $colorgray;
+    font-family: $font-openregular;
+    text-align: center;
+    display: block;
+  }
+
+  .shape2 {
+    .cmp-image {
+
+      position: absolute;
+      top: 0;
+
+      @include respond-to(small) {
+        display: none;
+      }
+    }
+  }
+
+  .shape4 {
+    .cmp-image {
+
+      position: absolute;
+      right: -1.5625rem;
+      top: 3.25rem;
+
+      @include respond-to(small) {
+        display: none;
+      }
+    }
+  }
+
+  .bmc-banner-content {
+    position: relative;
+    z-index: 2;
+
+    &.bmc-nm {
+        .section-title {
+          margin-top: 0;
+
+            @include respond-to(small) {
+              margin-top: 5px;
+            }
+        }
+    }
+  }
+
+  .bmc-banner-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.padding-none {
+  padding: 0;
+}
+
+@import "bmc-banner-title-darkmode";

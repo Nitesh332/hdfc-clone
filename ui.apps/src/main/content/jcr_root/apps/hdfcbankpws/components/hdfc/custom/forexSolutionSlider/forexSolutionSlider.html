@@ -1,0 +1,10 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.forexCardItem="${caConfig.getCAProperties}">
+  <a href="${forexCardItem.forexLink}" class="remit-card" rel="${forexCardItem.enableNofollow}" target="${forexCardItem.linkTarget}">
+    <p>${forexCardItem.cardTitle}</p>
+    <h3 class="remit-info">
+      <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=forexCardItem.forexIcon, imageFormat=forexCardItem.dmPreset}" />
+      <img data-src="${forexCardItem.disableLazyLoading ? '' : dmService.getDMURL @context='uri'}" 
+        src="${forexCardItem.disableLazyLoading ? dmService.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}" alt="${forexCardItem.cardForexText}" width="34" height="34" class="${forexCardItem.disableLazyLoading ? '' : 'lozad'}">${forexCardItem.cardForexText}</h3>
+    <div tabindex="0" class="viewmorebtn" data-labeltext="${forexCardItem.cardForexButton @context='attribute'}"> ${forexCardItem.cardForexButton}<span class="viewarrow-icon icon-arrow-right-bold"> </span></div></a>
+</sly>

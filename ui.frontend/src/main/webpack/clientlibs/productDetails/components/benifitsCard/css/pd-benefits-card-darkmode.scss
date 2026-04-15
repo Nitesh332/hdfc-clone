@@ -1,0 +1,218 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+  .quick-list_Wrapp {
+    &::-webkit-scrollbar-thumb {
+      background-color: $lightblueD;
+    }
+  }
+
+  .pd-quick_eligibility {
+    .quick-eligibility_heading {
+      color: $white;
+
+      .icon {
+        background: $lightblueD;
+        color: $colorgray;
+      }
+    }
+
+    .item-heading {
+      color: $white;
+    }
+
+  }
+
+  .pd-benefits_cardouter {
+    >.cmp-container {
+
+      background: #161616 !important;
+
+      .pd-millennia_title,
+      .card-subtitle,
+      .sub-title,
+      .description,
+      .quick-eligibility_heading {
+        color: $white;
+      }
+
+      .cmp-teaser__content {
+        .cmp-teaser__action-container{
+          .pl-readmorelink {
+            color: $lightblueD;
+          }
+
+        }
+      }
+
+
+      .videoSlider__playIcon {
+        color: #a3baf9;
+        background: #0d0d0d;
+
+        &:before {
+          background: #0d0d0d;
+        }
+      }
+
+      .btn {
+        background: $lightblueD !important;
+        color: $colorgray !important;
+        border-color: $lightblueD !important;
+      }
+
+      .teaser .cmp-teaser__description {
+        .item-heading,
+        .icon {
+          color: $white;
+        }
+      }
+
+      .quick-eligibility_List {
+        border: 0.0625rem solid rgba(255, 255, 255, 0.20);
+        background: #1B1B1B;
+        border-radius: .5rem;
+
+        >.cmp-teaser {
+          border: none;
+
+          .cmp-teaser__content {
+            .cmp-teaser__description {
+              i {
+                color: $white;
+              }
+            }
+          }
+        }
+      }
+
+      .pd-beneftis_imgwrapp {
+        .cmp-image {
+          &.after {
+            background: #161616;
+          }
+        }
+      }
+    }
+  }
+
+  .pd-quick_eligibility {
+    >.cmp-container {
+      .container {
+        .cmp-container {
+          .extendedteaser {
+            .cmp-teaser {
+              .cmp-teaser__description {
+
+                .item-text {
+                  color: #fff;
+                }
+
+                .quick-eligibility_heading {
+                  .icon {
+                    color: #292929;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // millennia_cashback
+  .pd-millennia_cashback {
+
+    .smalltext {
+      color: $white;
+
+      &::before {
+        background: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.2) 61.23%, rgba(255, 255, 255, 0) 105.29%);
+      }
+    }
+
+    .cmp-teaser__content {
+      &.before {
+        background: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.2) 61.23%, rgba(255, 255, 255, 0) 105.29%);
+      }
+
+      .view-more {
+        color: $white;
+
+        &:hover {
+          color: $lightblueD;
+        }
+
+        &::after {
+          background-color: $white;
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen .pd-benefits_cardouter.pd-millennia_cashback .teaser .cmp-teaser__description li .icon {
+  color: $white;
+}
+
+body.darkscreen .pd-benefits_cardouter .pd-millennia_cashback .teaser .cmp-teaser__description li .item-heading a {
+  color: #a3baf9;
+
+  &:hover {
+    color: #a3baf9;
+  }
+}
+
+body.darkscreen .pd-beneftis_contentwrap>.cmp-container {
+  .teaser {
+    >.cmp-teaser {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          li {
+            .icon {
+              color: $white;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.teaser .cmp-teaser__description li .icon {
+  color: $white;
+}
+
+body.darkscreen .pd-benefits_cardouter .pd-beneftis_imgwrapp .cmp-image:after {
+  background: #161616;
+}
+
+body.darkscreen .pd-millennia_cashback .pd-millennia_heading:before {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.2) 61.23%, rgba(255, 255, 255, 0) 105.29%);
+}
+
+body.darkscreen .pd-millennia_cashback .cmp-teaser__content:before {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.2) 61.23%, rgba(255, 255, 255, 0) 105.29%);
+}
+
+body.darkscreen .pd-quick_eligibility {
+  background: #161616;
+}
+
+body.darkscreen .pd-quick_eligibility .quick-benefit_list .cmp-teaser__description ul li .icon {
+  color: $white;
+}
+
+body.darkscreen .pd-quick_eligibility .quick-benefit_list .cmp-teaser__description ul li .pd-beneftis_title {
+  color: $white;
+}
+body.darkscreen .pd-quick_eligibility .quick-benefit_list .cmp-teaser__description .pd-beneftis_title {
+  color: $white;
+}
+
+body.darkscreen .pd-millennia_cashback.pd-benefits {
+  >.cmp-container {
+    background: #161616 !important;
+  }
+}

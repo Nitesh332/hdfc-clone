@@ -1,0 +1,121 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+  .bmc-btn-slider {
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      background-color: #0d0d0d;
+
+      &::after {
+        color: $white;
+      }
+    }
+
+    .swiper-button-next.swiper-button-disabled,
+    .swiper-button-prev.swiper-button-disabled {
+      &::after {
+        color: #c7ddf3;
+      }
+    }
+  }
+
+  .category-slider {
+    background-color: #0d0d0d;
+  }
+
+  .bmc-slide-wrapper {
+    .bmc-slide-item {
+      border: 1px solid $white;
+      background: $black700;
+
+      &.active,
+      &:hover {
+        border: 1px solid $lightblueD;
+        background: $lightblueD;
+
+        .bmc-slide-btn {
+          color: $colorgray;
+        }
+      }
+    }
+
+    .bmc-slide-btn {
+      color: $white;
+
+      .cmp-button-link {
+        color: inherit;
+      }
+    }
+  }
+
+  .bmc-selector-wraplist .options .select-option:hover {
+    color: $lightblueD;
+  }
+
+  .bmc-selector-wraplist .select-btn {
+    background: $black800;
+    border: 0.888px solid rgba(249, 250, 251, 0.6);
+    color: $white;
+  }
+
+  .bmc-selector-wraplist .select-btn:before {
+    color: $white;
+  }
+
+  .bmc-selector-wraplist .options {
+    background: #121212;
+    color: $white;
+  }
+
+  .money-choices.type2 {
+    #mc-block01 {
+      background: #0d0d0d;
+    }
+
+    #mc-block02 {
+      background: #0d0d0d;
+    }
+
+    #mc-block03 {
+      background: #0d0d0d;
+    }
+
+    #mc-block04 {
+      background: #0d0d0d;
+    }
+  }
+
+  // .money-choices.type2 {
+  //   #mc-block02 {
+  //     background: #0d0d0d;
+  //   }
+  // }
+
+  // .money-choices.type2 {
+  //   #mc-block03 {
+  //     background: #0d0d0d;
+  //   }
+  // }
+
+  // .money-choices.type2 {
+  //   #mc-block04 {
+  //     background: #0d0d0d;
+  //   }
+  // }
+
+  .bmc-selector-wraplist .options .select-option .custom-check input:checked+label:before {
+    background: $lightblueD;
+    border-color: $lightblueD;
+    color: $colorgray;
+  }
+
+  .bmc-selector-wraplist .options .select-option .custom-check input:checked+label:after {
+    border-color: $colorgray;
+  }
+
+  .bmc-selector-wraplist .options .select-option .custom-check label,
+  .bmc-selector-wraplist .options .select-option .custom-check input:checked+label {
+    color: $white;
+  }
+}

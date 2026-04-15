@@ -1,0 +1,58 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+  .support-cards {
+    >.cmp-container {
+      .card-tab {
+        &.credit-cards {
+          > .cmp-container {
+            background: #1b1b1b !important;
+          }
+        }
+
+        &.debit-cards {
+          > .cmp-container {
+            background: #1b1b1b !important;
+          }
+        }
+
+        &.millenia-cards {
+          > .cmp-container {
+            background: #1b1b1b !important;
+          }
+        }
+
+        &.prepaid-cards {
+          > .cmp-container {
+            background: #1b1b1b !important;
+          }
+        }
+
+        &.forex-cards {
+          > .cmp-container {
+            background: #1b1b1b !important;
+          }
+        }
+
+        .support-title {
+          .sub-sec-heading {
+            color: #fff;
+          }
+        }
+        .card-row {
+          .support-cards-text {
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+
+  .support-cards > .cmp-container .card-tab > .cmp-container .card-row .support-cards-text ul li a {
+    color: #a3baf9;
+  }
+
+  .support-cards >.cmp-container .card-tab .card-row .support-cards-text .sub-sec-heading {
+    color: #fff;
+  }
+}

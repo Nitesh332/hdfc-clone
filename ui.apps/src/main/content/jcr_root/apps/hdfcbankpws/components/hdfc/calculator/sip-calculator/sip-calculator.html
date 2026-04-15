@@ -1,0 +1,200 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+    <div class="calc_wrap sip_calc sip-calculator"
+        data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @ context='text'}">
+        <div class="calc_form_wrap">
+            <div class="range_main_wrap sip_range_wrap inner_form_wrap">
+                <div class="form_control">
+                    <label for="sipAmount-Amt" 
+                        data-sly-test="${calcValues.amountToInvestLabel}">${calcValues.amountToInvestLabel}</label>
+                    <div class="input_wrap amount_wrap"><span class="rupee"
+                            data-sly-test="${calcValues.amountToInvestRupeeSymbol}">${calcValues.amountToInvestRupeeSymbol}</span>
+                        <input id="sipAmount-Amt" name="sip_amt" type="text"
+                            placeholder="${calcValues.amtToInvestPlaceholderValue}"
+                            value="${calcValues.amountToInvestDefaultValue}"
+                            maxlength="${calcValues.amtToInvestMaxLength}" class="numericOnly"
+                            data-sly-test="${calcValues.amtToInvestPlaceholderValue || amtToInvestMaxLength || amountToInvestDefaultValue}">
+                        <span style="display:none;" class="tooltip">Please enter a value between
+                            ${calcValues.minLoanSliderAmt} and ${calcValues.maxLoanSliderAmt}.</span>
+                    </div>
+                </div>
+                <div class="range_wrap">
+                    <sly data-sly-set.minLoan="${calcValues.minLoanSliderAmt}" />
+                    <sly data-sly-set.maxLoan="${calcValues.maxLoanSliderAmt}" />
+                    <sly data-sly-set.investStep="${calcValues.amtToInvestSteps}" />
+                    <sly data-sly-set.investDefault="${calcValues.amountToInvestDefaultValue}" />
+                    <sly data-sly-set.showSlider="${minLoan || maxLoan || investDefault || investStep}" />
+
+                    <div id="sipAmountRange" name="sip_range_slider" type="range" min="${minLoan}" max="${maxLoan}"
+                        step="${investStep}" value="${investDefault}" aria-label="${calcValues.amountToInvestLabel}"
+                        class="slider" data-sly-test="${showSlider}">
+                    </div>
+
+                </div>
+                <div class="number_wrap"><span class="min_amt"
+                        data-sly-test="${calcValues.minLoanSliderAmt}">${calcValues.amountToInvestRupeeSymbol}
+                        ${calcValues.minLoanSliderAmt}</span><span class="max_amt"
+                        data-sly-test="${calcValues.maxLoanSliderAmt}">${calcValues.amountToInvestRupeeSymbol}
+                        ${calcValues.maxLoanSliderAmt}</span></div>
+            </div>
+            <div class="range_main_wrap sip_range_wrap inner_form_wrap">
+                <div class="form_control">
+                    <label for="sipTenure-Amt" 
+                        data-sly-test="${calcValues.numberOfInstallmentsLabel}">${calcValues.numberOfInstallmentsLabel}</label>
+                    <div class="input_wrap year_wrap">
+                        <input id="sipTenure-Amt" name="installments" type="text"
+                            placeholder="${calcValues.numberOfInstallmentsPlaceholder}"
+                            value="${calcValues.numberOfInstallmentsDefaultValue}"
+                            maxlength="${calcValues.numberOfInstallmentsMaxlength}" class="numericOnly"
+                            data-sly-test="${calcValues.numberOfInstallmentsDefaultValue || numberOfInstallmentsMaxlength || numberOfInstallmentsPlaceholder}">
+                        <span style="display:none;" class="tooltip">Please enter a value between
+                            ${calcValues.minNumberOfInstallmentsSliderAmt} and <span
+                                id="sipTenuremax">${calcValues.maxNumberOfInstallmentsSliderAmt}</span></span>
+                    </div>
+                </div>
+                <div class="range_wrap">
+                    <div id="sipTenure" name="installments_slider" type="range"
+                        min="${calcValues.minNumberOfInstallmentsSliderAmt}"
+                        max="${calcValues.maxNumberOfInstallmentsSliderAmt}"
+                        step="${calcValues.numberOfInstallmentsSteps}"
+                        value="${calcValues.numberOfInstallmentsDefaultValue}" class="slider"
+                        aria-label="${calcValues.numberOfInstallmentsLabel}"
+                        data-sly-test="${calcValues.minNumberOfInstallmentsSliderAmt || maxNumberOfInstallmentsSliderAmt || numberOfInstallmentsSteps || numberOfInstallmentsDefaultValue}">
+                    </div>
+                </div>
+                <sly data-sly-set.minInstallments="${calcValues.minNumberOfInstallmentsSliderAmt}" />
+                <sly data-sly-set.maxInstallments="${calcValues.maxNumberOfInstallmentsSliderAmt}" />
+
+                <div class="number_wrap">
+                    <span class="min_amt" data-sly-test="${minInstallments}">
+                        ${minInstallments}
+                    </span>
+                    <span class="max_amt" data-sly-test="${maxInstallments}">
+                        ${maxInstallments}
+                    </span>
+                </div>
+
+            </div>
+            <div class="range_main_wrap sip_range_wrap inner_form_wrap">
+                <div class="form_control">
+                    <label for="sipInterestRate-Amt" 
+                        data-sly-test="${calcValues.errLabel}">${calcValues.errLabel}</label>
+                    <div class="input_wrap percent_wrap">
+                        <input id="sipInterestRate-Amt" name="return_rate" type="text"
+                            placeholder="${calcValues.errPlaceholder}" value="${calcValues.errDefaultValue}"
+                            maxlength="${calcValues.errMaxlength}" class="numericDotInputs"
+                            data-sly-test="${calcValues.errDefaultValue || errMaxlength || errPlaceholder}"><span
+                            class="years">%</span>
+                        <span style="display:none;" class="tooltip">Please enter a value between
+                            ${calcValues.minErrSliderAmt} and ${calcValues.maxErrSliderAmt}.</span>
+                    </div>
+                </div>
+                <div class="range_wrap">
+                    <div id="sipInterestRate" name="return_rate_slider" type="range" min="${calcValues.minErrSliderAmt}"
+                        max="${calcValues.maxErrSliderAmt}" step="${calcValues.errSteps}"
+                        value="${calcValues.errDefaultValue}" class="slider" aria-label="${calcValues.errLabel}"
+                        data-sly-test="${calcValues.minErrSliderAmt || maxErrSliderAmt || errSteps || errDefaultValue}">
+                    </div>
+                </div>
+                <sly data-sly-set.minErr="${calcValues.minErrSliderAmt}" />
+                <sly data-sly-set.maxErr="${calcValues.maxErrSliderAmt}" />
+                <sly data-sly-set.errLabel="${calcValues.errPerAnumLabel}" />
+
+                <div class="number_wrap">
+                    <span class="min_amt" data-sly-test="${minErr}">
+                        ${minErr}${errLabel}
+                    </span>
+                    <span class="max_amt" data-sly-test="${maxErr}">
+                        ${maxErr}${errLabel}
+                    </span>
+                </div>
+
+            </div>
+            <div class="radioWrap form-group frequency">
+                <div class="heading" data-sly-test="${calcValues.frequencyLabel}">${calcValues.frequencyLabel}</div>
+                <div class="fieldset">
+                    <input id="monthly" name="sipFrequency" type="radio" value="monthly" checked>
+                    <label for="monthly" aria-label="monthly"
+                        data-labeltext="${calcValues.monthlyLabel @ context='text'}"
+                        data-sly-test="${calcValues.monthlyLabel}">${calcValues.monthlyLabel @ context='text'}</label>
+                </div>
+                <div class="fieldset">
+                    <input id="quarterly" name="sipFrequency" type="radio" value="quarterly">
+                    <label for="quarterly" aria-label="quarterly"
+                        data-labeltext="${calcValues.quarterlyLabel @ context='text'}"
+                        data-sly-test="${calcValues.quarterlyLabel}">${calcValues.quarterlyLabel @ context='text'}
+                    </label>
+                </div>
+            </div>
+        </div>
+        <div class="graph_wrap">
+            <div class="main_emi_amt_wrap">
+                <div class="emi_amt_wrap">
+                    <div class="amt_txt_wrap" aria-live="polite" role="status"><span aria-label="Your Final Amount will be"
+                            class="emi_amt_text"
+                            data-sly-test="${calcValues.finalAmtLabel}">${calcValues.finalAmtLabel}</span>
+                        <p  aria-label="10,747" class="emi_amt"> <span class="rupee"
+                                data-sly-test="${calcValues.amountToInvestRupeeSymbol}">${calcValues.amountToInvestRupeeSymbol}</span><span
+                                id="sipFinalAmount"  class="addCommaDefault"></span></p>
+                    </div>
+                </div>
+                <div class="amt_wrap" aria-live="polite" role="status">
+                    <div class="int_prin amount_wrap">
+                        <p  class="text_cont" data-sly-test="${calcValues.yourInvestmentLabel}">
+                            ${calcValues.yourInvestmentLabel}</p>
+                        <sly data-sly-set.rupeeSymbol="${calcValues.amountToInvestRupeeSymbol}" />
+
+                        <p  class="amount">
+                            <span class="rupee" data-sly-test="${rupeeSymbol}">
+                                ${rupeeSymbol}
+                            </span>
+                            <span id="sipTotalInvested" class="addCommaDefault"> </span>
+                        </p>
+
+                    </div>
+                    <div class="int_prin interest_wrap">
+                        <p  class="text_cont" data-sly-test="${calcValues.yourEarningsLabel}">
+                            ${calcValues.yourEarningsLabel}</p>
+                        <sly data-sly-set.rupeeSymbol="${calcValues.amountToInvestRupeeSymbol}" />
+
+                        <p  class="amount">
+                            <sly data-sly-set.rupeeSymbol="${calcValues.amountToInvestRupeeSymbol}" />
+
+                            <span class="rupee" data-sly-test="${rupeeSymbol}">
+                                ${rupeeSymbol}
+                            </span>
+
+                            <span id="sipTotalInterest" class="addCommaDefault"> </span>
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="btn_wrap">
+                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'actions'}">
+                        <sly data-sly-list.action="${caData.children}">
+                            <button class="cmp-teaser__action-link ${action.ctaClassName}" href="${action.link}"
+                                target='${action.linkTarget}' data-textcolor='${action.textColor @context = "text"}'
+                                data-bgcolor='${action.bgColor @context = "text"}'
+                                data-bordercolor='${action.borderColor @context = "text"}'
+                                data-hoverbgcolor='${action.hoverBgColor @context = "text"}'
+                                rel="${action.enableNofollow}"
+                                data-hovertextcolor='${action.hoverTextColor @context = "text"}'
+                                data-iconcolor="${action.iconColor @context = 'text'}"
+                                data-iconcolorhover="${action.iconColorHover @context = 'text'}"
+                                title="${action.linkAltText ? action.linkAltText : action.text}"
+                                data-labeltext="${action.text @context = 'text'}"
+                                data-sly-element="${action.link ? 'a' : 'button'}"
+                                data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                <span class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                    data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                            </button>
+                        </sly>
+                    </sly>
+                </sly>
+            </div>
+        </div>
+    </div>
+</sly>

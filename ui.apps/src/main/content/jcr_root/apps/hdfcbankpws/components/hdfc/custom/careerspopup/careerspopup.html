@@ -1,0 +1,15 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.popupObj="${caConfig.getCAProperties}">
+  <div id="careersPopup" class="careers-popup ${popupObj.classname}"> 
+    <a class="${popupObj.popupCloseBtn}" icon-close></a>
+    <h3 class="${popupObj.popupTitle} "></h3>
+    <div class="popup-content">
+      <div>${popupObj.popupDesc @context='html'}</div>
+    </div>
+    <div class="cmp-teaser__action-container">
+      <a href="${popupObj.link @ context='html'}" target="${popupObj.linkTarget? '_blank' : '_self'}" data-textcolor='${popupObj.textColor @context="text"}' data-bgcolor='${popupObj.bgColor @context="text"}' data-bordercolor='${popupObj.borderColor @context="text"}' data-hoverbgcolor='${popupObj.hoverBgColor @context="text"}' data-hovertextcolor='${popupObj.hoverTextColor @context="text"}'
+      data-iconcolor="${popupObj.iconColor @context='text'}" data-iconcolorhover="${popupObj.iconColorHover @context='text'}"  rel="${popupObj.enableNofollow?'nofollow':''}"class="cmp-teaser__popupObj-link cmp-teaser__action-link ${popupObj.ctaClassName}" >${popupObj.btnText}
+      <span class="${popupObj.iconClassName @context='html'} cmp-teaser__popupObj-link-icon" data-unicode="${popupObj.checkForCode ? popupObj.unicode : '' @context='html'}"></span></a>
+    </div>
+  </div>
+</sly>

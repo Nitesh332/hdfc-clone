@@ -1,0 +1,477 @@
+<sly data-sly-use.dropdownPdf="com.hdfcbank.pws.core.models.NewsPDFRowModel">
+    <sly data-sly-test.dropdownObj="${dropdownPdf.getMediaRoomPdf}" />
+    <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+        <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+        <sly data-sly-list.filterData="${caConfig.getCAProperties}">
+            
+            
+            <div class="text-center">
+                <div class="title p-40 aos-init aos-animate" data-sly-test="${filterData.title}">
+                    <div id="title-c6fe1860ab" class="cmp-title">
+                        <h2 aria-label="${filterData.title}" tabindex="0" class="cmp-title__text section-title"
+                        data-labeltext="${filterData.title @ context='html'}">
+                        ${filterData.title @ context='html'}</h2>
+                    </div>
+                </div>
+                <div class="text aos-init aos-animate">
+                    <div id="text-e58d65c472" class="cmp-text sub-title">
+                        <p aria-label="${filterData.subTitle}" tabindex="0" class="sub-title">${filterData.subTitle}
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="news-pdf-container"
+            data-sly-test="${filterData.pdfType == 'blueBoxPdf' || filterData.pdfType == 'table'}">
+            
+                <sly data-sly-test.idIs="${dropdownPdf.getId}" />
+                <!--/* filter for year dropdown */-->
+                <div tabindex="0" class="selector-wraplist investor-selector" id="${idIs}"
+                    rootPath="${filterData.dataReferenceForPDFrow}" 
+                    componentData='{"id":"${idIs}","pdfType":"${filterData.pdfType}","social":"${filterData.socialShareBox}","viewMoreCta":"${filterData.viewMoreCta}","linkCta":"${filterData.linkCta}","pdfImage":"${filterData.pdfImageTest}","whatsappTarget":"${filterData.whatsappTarget}","linkedinTarget":"${filterData.linkedinTarget}","twitterTarget":"${filterData.twitterTarget}","printTarget":"${filterData.printTarget}","target":"${filterData.target}","whatsappUrl":"${filterData.whatsappClass}","linkedinUrl":"${filterData.linkdlnClass}","twitterXUrl":"${filterData.twitterClass}","printUrl":"${filterData.printClass}"}'
+                    data-sly-test="${filterData.pdfType != 'pdflist'}">
+                    <div class="select-btn">
+                        <div class="sBtn-text" data-filter="${filterData.yearList @context='attribute'}">${dropdownPdf.getYearList}<span
+                                class="icon-arrow"></span></div>
+                    </div>
+                    <ul class="options">
+                        <sly data-sly-list.folder="${dropdownPdf.getfoldersList}">
+                            <sly data-sly-list.folderKey="${folder.keySet}">
+                                <sly data-sly-list.folderData="${folder[folderKey]}">
+                                    <li class="select-option"><a data-toggle="depositstab" filter-value="${folderKey}"
+                                        href="javascript:void(0);" title="" class="option-text">${folderData}</a></li>
+                                </sly>
+                            </sly>
+                        </sly>
+                    </ul>
+                </div>
+                <!--/* body for bluebox */-->
+                <div class="news-pdf-row blue-box-news" data-sly-test="${filterData.pdfType == 'blueBoxPdf'}">
+                    <sly data-sly-list.dropdownVal="${dropdownObj}">
+                        <div class="news-pdf-box">
+                            <div class="date-box text-center"
+                                data-sly-use.dateMonthYear="${'script.js' @data=dropdownVal.date}">
+                                <p class="news-date">${dateMonthYear[0]}</p>
+                                <div><span class="news-month">${dateMonthYear[1]}</span>
+                                    <span class="news-year">${dateMonthYear[2]}</span>
+                                </div>
+                            </div>
+
+                            <div class="news-content">
+                                <div class="pr-15">
+                                    <p class="news-text" data-sly-test="${dropdownVal.pdfTitle}">
+                                        ${dropdownVal.pdfTitle}</p>
+                                </div>
+                                
+                                <div class="btn-box social-content-wrapper">
+                                    <a href="${dropdownVal.pdfUrl}" class="all-btn download-btn" aria-label="Download ${dropdownVal.pdfTitle}, File Format : ${dropdownVal.disablePdfDownload == 'true' ? 'Video' : 'PDF'}"
+                                        data-sly-attribute.download="${dropdownVal.isPdfDowloadable == 'true'}"
+                                        data-sly-attribute.disabled="${dropdownVal.disablePdfDownload == 'true'}"
+                                        data-sly-test="${dropdownVal.isPdfDowloadable}">
+                                        <span class="icon-download2"></span>
+                                    </a>
+                                    <a class="all-btn share-box social-share social-share-links"
+                                        aria-label="Share ${dropdownVal.pdfTitle}, File Format: ${dropdownVal.disablePdfDownload == 'true' ? 'Video' : 'PDF'}"
+                                        data-sly-test="${dropdownVal.isSocialShareable}"
+                                        data-sly-attribute.disabled="${dropdownVal.disableSocialShare == 'true'}">
+                                        <span class="icon-share"></span>
+                                    </a>
+                                    <a href="${dropdownVal.pdfUrl}" target="${filterData.target ? '_blank' : '_self'}"
+                                        class="all-btn download-btn"
+                                        aria-label="${dropdownVal.disablePdfDownload == 'true' ? 'View' : 'Download'} ${dropdownVal.pdfTitle}, File Format: ${dropdownVal.disablePdfDownload == 'true' ? 'Video' : 'PDF'} "
+                                        data-sly-attribute.disabled="${dropdownVal.disablePdfPreview == 'true'}"
+                                        data-sly-test="${dropdownVal.isPreviewAvaliable}">
+                                        <span class="report-icon icon-share-external"></span>
+                                    </a>
+                                    <div class="sharedropdown">
+                                        <ul class="list-share">
+                                            <sly
+                                                data-sly-use.pdfUrl="${'urlEncoder.js' @data=dropdownVal.pdfUrl ,scheme=request.scheme,serverName=request.serverName}" />
+                                            <li data-sly-test="${filterData.whatsappClass}">
+                                                <a aria-label="whatsapp link" href="" class="${filterData.whatsappClass}">
+                                                    <span class="icon icon-whatsapp-filled"></span>
+                                                </a>
+                                            </li>
+                                            <li data-sly-test="${filterData.linkdlnClass}">
+                                                <a aria-label="linkedin link" class="${filterData.linkdlnClass}">
+                                                    <span class="icon icon-linkedin"></span>
+                                                </a>
+                                            </li>
+                                            <li data-sly-test="${filterData.twitterClass}">
+                                                <a aria-label="twitterX link" href="" class="${filterData.twitterClass}">
+                                                    <span class="icon icon-twitter-square"></span>
+                                                </a>
+                                            </li>
+                                            <li data-sly-test="${filterData.printClass}">
+                                                <a aria-label="print" href="" class="${filterData.printClass}">
+                                                    <span class="icon icon-print"></span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </sly>
+                </div>
+                <!--/* body for table */-->
+
+                <div class="inner-table table-news" data-sly-test="${filterData.pdfType == 'table'}">
+
+
+                    <table aria-describedby="Dropdown PDF Table">
+                        <thead>
+                            <tr>
+                                <th scope="col" tabindex="0">${filterData.Particular}</th>
+                                <sly data-sly-list.tabMultifield="${resource.children}">
+                                    <sly data-sly-test="${tabMultifield.name == 'tableheadingMultifield'}">
+                                        <sly data-sly-list.tabMultifieldItem="${tabMultifield.children}">
+                                            <th tabindex="0" scope="col">${tabMultifieldItem.quarterHeading}<span
+                                                id="year-heading">${filterData.getYearList}</span></th>
+                                        </sly>
+                                    </sly>
+                                </sly>
+                            </tr>
+                        </thead>
+
+
+
+                        <tbody id="table-body">
+                            <sly data-sly-test.mainData="${dropdownPdf.getInvestorPdf}">
+                                <sly data-sly-test.newdata="${mainData[filterData.getYearList]}">
+                                    <sly data-sly-list.row="${newdata}">
+                                        <tr>
+                                            <sly
+                                                data-sly-use.particulares="${'particularesFormate.js' @data=row.particulars}" />
+                                            <td tabindex="0">${particulares}</td>
+                                            <sly data-sly-list.innerData="${row.innerData}">
+                                                <sly data-sly-list.quarter="${innerData.keySet}">
+                                                    <sly data-sly-list.quart="${innerData[quarter]}">
+                                                        <td>
+                                                            <sly data-sly-test="${quart.pdfUrl}">
+                                                                <sly
+                                                                    data-sly-use.file="${'checkFileType.js' @data=quart.pdfUrl}" />
+                                                                <a href="${quart.pdfUrl}"
+                                                                    target="${filterData.target ? '_blank' :'_self'}">
+                                                                    <sly
+                                                                        data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=quart.pdfImage, imageFormat=filterData.dmPreset}" />
+                                                                    <img src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                                                        alt="Download Pdf ${filterData.pdfImageAltText}"
+                                                                        class="pdf-icon lozad"
+                                                                        data-src="${dmService.getDMURL @context='uri'}"
+                                                                        data-sly-test="${file=='pdf'}">
+                                                                    <span class="icon-download2" data-sly-test="${file!='pdf'}"></span>
+                                                                </a>
+                                                            </sly>
+                                                            <sly data-sly-test="${!quart.pdfUrl}">
+                                                                -
+                                                            </sly>
+                                                        </td>
+                                                    </sly>
+                                                </sly>
+                                            </sly>
+                                        </tr>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="qreportsWrapp investor-tabpanel stakeholder" data-sly-test="${filterData.pdfType == 'pdflist'}">
+                <div class="bg-tabwrap">
+                    <div class="agri-tabs-wrap">
+                        <div class="kisan-dhan-btns type6 swiper" tabindex="0" >
+                            <div id="${swiperModel.id}" class="cmp-carousel swiper-container"
+                                data-swiperContainerClass="${filterData.swiperContainerClass @ context='text'}" role="group">
+
+                                <div class="input_get_div"
+                                    data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                                    data-autoheight="${filterData.isAutoHeight @context='html'}"
+                                    data-autowidth="${filterData.isAutoWidth @context='html'}"
+                                    data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                                    data-infinite="${swiperModel.getInfinite @context='html'}"
+                                    data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                                    data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                                    data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                                    data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                                    data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                                    data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                                    data-delay="${swiperModel.getIsdelay @context='html'}"
+                                    data-speed="${swiperModel.getIsSpeed @context='html'}"
+                                    data-direction="${swiperModel.getDirection @context='html'}"
+                                    data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                                    data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                                    data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                                    data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                                    data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                                    data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                                    data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                                    data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                                    data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                                    data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                                    data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                                    data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                                    data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                                    data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                                    data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                                    data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                                    data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                                    data-watchState="${swiperModel.getWatchState @context='html'}"
+                                    data-mousewheelenable="${filterData.enableMouseWheel @context='html'}"
+                                    data-enabled="${swiperModel.getEnabled @context='html'}"
+                                    data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+                                    data-key="${swiperModel.getKey @context='html'}"
+                                    data-control="${swiperModel.getControl @ context='text'}" data-inverse="${swiperModel.inverse @ context='text'}"
+                                    data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                                    data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                                    data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                                    data-effectmobile="${filterData.indicatoreffectsMobile @ context='text'}"
+                                    data-shadow="${swiperModel.getShadow @context='html'}"
+                                    data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                                    data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                                    data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                                    data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                                    data-next="${swiperModel.getNext @context='html'}"
+                                    data-prev="${swiperModel.getPrev @context='html'}"
+                                    data-perspective="${swiperModel.getPerspective  @context='html'}"
+                                    data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                                    data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                                    data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                                    data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                                    data-crossFade="${swiperModel.getCrossFade @context='html'}"
+                                    data-depth="${swiperModel.getDepth  @context='html'}"
+                                    data-modifier="${swiperModel.getModifier  @context='html'}"
+                                    data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                                    data-stretch="${swiperModel.getStretch @context='html'}"
+                                    data-scale="${swiperModel.getScale @context='html'}"
+                                    data-accessibility="${swiperModel.accessibility @ context='text'}"
+                                    data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                                    data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                                    data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                                    data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                                    data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                                    data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                                    data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                                    data-root="${swiperModel.getRoot  @context='html'}"
+                                    data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                                    data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                                    data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                                    data-centeredSlidesMobile="${filterData.centeredSlidesMobile @ context='text'}"
+                                    data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                                    data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                                    data-autofocusslide="${filterData.autoFocusSlide @context='html'}"
+                                    data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                                    data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                                    data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                                    data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                                    data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                                    data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                                    data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                                    data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                                    data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                                    data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                                    data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                                    data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                                    data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                                    data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                                    data-scaleMobile="${swiperModel.getScaleMobile @context='html'}"
+                                    data-ismobilecheck="${filterData.isMobile @ context='text'}" data-isdesktop="${filterData.isDesktop @ context='text'}"
+                                    data-breakpointmobile="${filterData.breakpointMobile @ context='text'}"
+                                    data-enablePreLoad="${filterData.enablePreLoad @ context='text'}"
+                                    data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @ context='text'}"
+                                    data-infiniteDifferentEffect="${filterData.infiniteSecondEffect @ context='text'}"
+                                    data-jsonObject="${swiperModel.jsonObject @ context='text'}"
+                                    data-slideindicator="${filterData.slideIndicator @ context='text'}">
+                                </div>
+                                <sly data-sly-test.idIs="${dropdownPdf.getId}" />
+                                <div class="swiper-wrapper mainDataHolder" id="${idIs}"
+                                    componentData='{"id":"${idIs}","pdfType":"${filterData.pdfType}","social":"${filterData.socialShareBox}","viewMoreCta":"${filterData.viewMoreCta}","linkCta":"${filterData.linkCta}","pdfImage":"${filterData.pdfImageTest}","pdfImageAltText":"${filterData.pdfImageAltText}","whatsappTarget":"${filterData.whatsappTarget}","linkedinTarget":"${filterData.linkedinTarget}","twitterTarget":"${filterData.twitterTarget}","printTarget":"${filterData.printTarget}","target":"${filterData.target}","whatsappUrl":"${filterData.whatsappClass}","linkedinUrl":"${filterData.linkdlnClass}","twitterXUrl":"${filterData.twitterClass}","printUrl":"${filterData.printClass}"}'
+                                    rootPath="${properties.dataReferenceForPDFrow}">
+                                        <sly data-sly-list.folder="${dropdownPdf.getfoldersList}">
+                                            <sly data-sly-list.folderKey="${folder.keySet}">
+                                                <sly data-sly-list.folderData="${folder[folderKey]}">
+                                                    <div class="slide-item swiper-slide  pdfCompClick">
+                                                        <button id="button-${folderDataList.index}" data-tabs=".year${folderKey @context='attribute'}" data-cmp-clickable="" type="button"
+                                                            class="cmp-button kd-tab-link">${folderData}</button>
+                                                    </div>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                </div>
+
+                                <div class="swiper-pagination ${filterData.swiperContainerClass}-pagination"
+                                    data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+
+                                <!--/* If we need navigation buttons */-->
+                                <div class="swiper-btn-wrap"
+                                    data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+                                    <div class="swiper-button-prev ${filterData.swiperContainerClass}-prev"
+                                        data-sly-test.getsliderNav="${swiperModel.getSliderNavigation  @context='html'}"></div>
+                                    <div class="slide-indicator" data-sly-test="${filterData.slideIndicator}"></div>
+                                    <div class="swiper-button-next ${filterData.swiperContainerClass}-next"
+                                        data-sly-test="${getsliderNav}"></div>
+                                </div>
+                                <sly data-sly-resource="${resource.path @ resourceType='wcm/foundation/components/parsys/newpar', appendPath='/*', decorationTagName='div', cssClassName='new section aem-Grid-newComponent'}"
+                                    data-sly-test="${(wcmmode.edit || wcmmode.preview) && swiperModel.items.size < 1}">
+                                </sly>
+
+                                <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                                    <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @context = 'text'}"
+                                        data-centeredslidemobile="${responsiveList.centeredSlidemobile @ context='text'}"
+                                        data-offsetafter="${responsiveList.offsetAfter @ context='text'}"
+                                        data-freemode="${responsiveList.freeMode @ context='text'}"
+                                        data-shortswipes="${responsiveList.shortSwipes @ context='text'}"
+                                        data-watchslidesprogress="${responsiveList.watchSlidesProgress @ context='text'}"
+                                        data-slidepergroup="${responsiveList.slidesPerGroup @ context='text'}"
+                                        data-sliderperview="${responsiveList.sliderperview @ context='text'}"
+                                        data-spaceBetween="${responsiveList.spaceBetween @ context='text'}"
+                                        data-isArrowMulti="${responsiveList.isArrowMulti @ context='text'}"
+                                        data-IsdotsMulti="${responsiveList.isDotMulti @ context='text'}"
+                                        data-direction="${responsiveList.directionResponsive @ context='text'}"
+                                        data-centeredSlidesMobile="${responsiveList.centeredSlidesMobile @ context='text'}">
+
+                                    </div>
+                                </sly>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="services-support-selector">
+                    <sly data-sly-test.idIs="${dropdownPdf.getId}" />
+                    <div tabindex="0" class="selector-wraplist selector-wrap selector-wrap-1" id="${idIs}"
+                        rootPath="${filterData.dataReferenceForPDFrow}"
+                        componentData='{"id":"${idIs}","pdfType":"${filterData.pdfType}","social":"${filterData.socialShareBox}","viewMoreCta":"${filterData.viewMoreCta}","linkCta":"${filterData.linkCta}","pdfImage":"${filterData.pdfImageTest}","pdfImageAltText":"${filterData.pdfImageAltText}",,"whatsappTarget":"${filterData.whatsappTarget}","linkedinTarget":"${filterData.linkedinTarget}","twitterTarget":"${filterData.twitterTarget}","printTarget":"${filterData.printTarget}","target":"${filterData.target}","whatsappUrl":"${filterData.whatsappClass}","linkedinUrl":"${filterData.linkdlnClass}","twitterXUrl":"${filterData.twitterClass}","printUrl":"${filterData.printClass}"}'> <div class="select-btn">
+                            <div class="sBtn-text">${filterData.getYearList}<span class="icon-arrow"></span></div>
+                        </div>
+                        <ul class="options">
+                            <sly data-sly-list.folder="${dropdownPdf.getfoldersList}">
+                                <sly data-sly-list.folderKey="${folder.keySet}">
+                                    <sly data-sly-list.folderData="${folder[folderKey]}">
+                                        <li class="select-option pdfCompClick"><a data-toggle="depositstab" data-tabs=".year${folderKey @context='attribute'}"
+                                                href="javascript:void(0)" filter-value="${folderKey}" title="" class="option-text">${folderData}</a>
+                                        </li>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tabpannel-wrapp">
+                    <div class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active kd-stack year2024">
+                        <div class="faq-accordion">
+                            <div class="accordion panelcontainer cl-accordion">
+                                <div class="cmp-accordion">
+                                    <div class="cmp-accordion__item accordion-group">
+                                        <div class="accordion-faq js-acc-single">
+                                            <div class="cmp-accordion__header accordion-faq-block active">
+                                                <a data-toggle="collapsing" href="#faq-accordion_1"
+                                                    class="faq-accordion_item active cmp-accordion__button">
+                                                    <h3 class="cmp-accordion__title accordion-title accordDate">January
+                                                        -
+                                                        December ${dropdownPdf.getYearList}
+                                                    </h3>
+                                                </a>
+                                            </div>
+                                            <div id="faq-accordion_1" data-cmp-hook-adaptiveformaccordion="panel"
+                                                data-parent=".accordion" role="region"
+                                                class="collapsing active cmp-accordion__panel cmp-accordion__panel--expanded accordion-faq_content">
+                                                <div class="panelcontainer responsivegrid">
+                                                    <div class="cmp-container">
+                                                        <div class="news-pdf-section ">
+                                                            <div class="news-pdf-row news-pdfList">
+                                                                <sly data-sly-list.dropdwonData="${dropdownObj}">
+                                                                    <div class="news-pdf-box">
+
+                                                                        <div class="date-box text-center">
+                                                                            <sly
+                                                                                data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=properties.pdfImageTest, imageFormat=properties.dmPreset}" />
+                                                                            <img data-src="${dmService.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                                                                title="${properties.pdfImageAltText @context='html'}"
+                                                                                alt="Download PDF ${properties.pdfImageAltText @context='html'}"
+                                                                                class="lozad pdf-icon">
+                                                                            <span
+                                                                                class="pdf-size">${dropdwonData.pdfSize}</span>
+                                                                        </div>
+
+
+                                                                        <div class="news-content">
+                                                                            <div class="pr-15">
+                                                                                <p tabindex="0" class="news-text">
+                                                                                    ${dropdwonData.pdfTitle}</p>
+                                                                            </div>
+
+                                                                            <div class="btn-box social-content-wrapper">
+                                                                                <a aria-label="Download ${dropdwonData.pdfTitle}, File Format ${dropdwonData.disablePdfDownload == 'true' ? 'Video' : 'PDF'}, File Size: ${dropdwonData.pdfSize}" href="${dropdwonData.pdfUrl}"
+                                                                                    class="all-btn download-btn"
+                                                                                    data-sly-attribute.download="${dropdwonData.isPdfDowloadable == 'true'}"
+                                                                                    data-sly-attribute.disabled="${dropdwonData.disablePdfDownload == 'true'}"
+                                                                                    data-sly-test="${dropdwonData.isPdfDowloadable}">
+                                                                                    <span class="icon-download2"></span>
+                                                                                </a>
+                                                                                <a aria-label="Share ${dropdwonData.pdfTitle}, File Format ${dropdwonData.disablePdfDownload == 'true' ? 'Video' : 'PDF'}, File Size: ${dropdwonData.pdfSize}" class="all-btn share-box social-share social-share-links"
+                                                                                    data-sly-test="${dropdwonData.isSocialShareable}"
+                                                                                    data-sly-attribute.disabled="${dropdwonData.disableSocialShare == 'true'}">
+                                                                                    <span class="icon-share"></span>
+                                                                                </a>
+                                                                                <a aria-label="${dropdwonData.disablePdfDownload == 'true' ? 'View' : 'Download'} ${dropdwonData.pdfTitle}, File Format ${dropdwonData.disablePdfDownload == 'true' ? 'Video' : 'PDF'}, File Size: ${dropdwonData.pdfSize}" href="${dropdwonData.pdfUrl}"
+                                                                                    target="${filterData.target ? '_blank' : '_self'}"
+                                                                                    class="all-btn download-btn"
+                                                                                    data-sly-attribute.disabled="${dropdwonData.disablePdfPreview == 'true'}"
+                                                                                    data-sly-test="${dropdwonData.isPreviewAvaliable}">
+                                                                                    <span
+                                                                                        class="report-icon icon-share-external"></span>
+                                                                                </a>
+                                                                                <div class="sharedropdown">
+                                                                                    <ul class="list-share">
+                                                                                        <sly
+                                                                                            data-sly-use.pdfUrl="${'urlEncoder.js' @data=dropdwonData.pdfUrl}" />
+                                                                                       <li data-sly-test="${filterData.whatsappClass}">
+                                                                                            <a aria-label="whatsapp link" href="" class="${filterData.whatsappClass}">
+                                                                                                <span class="icon icon-whatsapp-filled"></span>
+                                                                                            </a>
+                                                                                        </li>
+                                                                                        <li data-sly-test="${filterData.linkdlnClass}">
+                                                                                            <a aria-label="linkedin link" class="${filterData.linkdlnClass}">
+                                                                                                <span class="icon icon-linkedin"></span>
+                                                                                            </a>
+                                                                                        </li>
+                                                                                        <li data-sly-test="${filterData.twitterClass}">
+                                                                                            <a aria-label="twitterX link" href="" class="${filterData.twitterClass}">
+                                                                                                <span class="icon icon-twitter-square"></span>
+                                                                                            </a>
+                                                                                        </li>
+                                                                                        <li data-sly-test="${filterData.printClass}">
+                                                                                            <a aria-label="print" href="" class="${filterData.printClass}">
+                                                                                                <span class="icon icon-print"></span>
+                                                                                            </a>
+                                                                                        </li>
+                                                                                    </ul>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+
+
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </sly>
+    </sly>
+</sly>    

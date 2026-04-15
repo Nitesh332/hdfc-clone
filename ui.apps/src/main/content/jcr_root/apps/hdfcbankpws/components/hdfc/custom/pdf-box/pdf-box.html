@@ -1,0 +1,62 @@
+
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.pdfProps="${caConfig.getCAProperties}">
+		<div class="box-container">
+		  <div class="cmp-container">
+			<div class="news-pdf-row ">
+			  <div class="news-pdf-box">
+				<div class="date-box text-center">
+				  <div class="pdfwrp">
+					<sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=pdfProps.fileReference, imageFormat=pdfProps.dmPreset}" />
+					<img
+						data-src="${dmService.getDMURL @context='uri'}"
+						src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+						  alt=" Download Pdf ${pdfProps.pdfImageAltText}"
+						  width="22"
+						  height="30"
+						  class="pdf-icon lozad"
+					/>
+				  </div>
+				  <div class="pr-15">
+					<span tabindex="0" class="news-text" data-label="${pdfProps.description @context='text'}">
+					  ${pdfProps.description @context='html'}
+					</span>
+					<p tabindex="0" class="sm-news-text">${pdfProps.pdfSize}</p>
+				  </div>
+				</div>
+				<div class="news-content"> 	 	
+				  <div class="btn-box">
+					<a class="all-btn share-box social-share social-share-links"
+					  data-labeltext="${pdfProps.pdfBoxShareButtonText @context='attribute'}"
+					  data-sly-test="${pdfProps.isSocialShareable == 'true'}"
+					  data-sly-attribute.disabled="${pdfProps.disableSocialShareable == 'true'}">
+					  ${pdfProps.pdfBoxShareButtonText}<span class="icon-share"></span>
+					</a>
+		
+					<a href="${pdfProps.pdfUrl}"
+					  aria-label="${pdfProps.pdfBoxDownload}"
+					  class="all-btn download-btn"
+					  data-labeltext="${pdfProps.pdfBoxDownload @context='attribute'}"
+					  data-sly-test="${pdfProps.isPdfDownloadable == 'true'}"
+					  data-sly-attribute.disabled="${pdfProps.disablePdfDownloadable == 'true'}"
+					  data-sly-attribute.download="${pdfProps.isPdfDownloadable == 'true'}">
+					  ${pdfProps.pdfBoxDownload}<span class="icon-download2"></span></a
+					>	
+					<a href="${pdfProps.pdfUrl}" target='${pdfProps.linkTarget}'
+					  aria-label="${pdfProps.pdfBoxPreviewButtonText}"
+					  class="all-btn download-btn"
+					  data-labeltext="${pdfProps.pdfBoxPreviewButtonText @context='attribute'}"
+					  data-sly-test="${pdfProps.isPreviewAvailable == 'true'}"
+					  data-sly-attribute.disabled="${pdfProps.disablePreviewAvaliable == 'true'}">
+					  ${pdfProps.pdfBoxPreviewButtonText}<span class="report-icon icon-share-external"></span>
+					</a>
+				  </div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+	</sly>
+</sly>
+

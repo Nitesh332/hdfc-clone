@@ -1,0 +1,587 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.agri-kisanDhan {
+    .section-title {
+        margin-bottom: 0.75rem;
+
+        @include respond-to(medium) {
+            margin-bottom: 0.75rem;
+        }
+    }
+
+    .csr-agri-kisanDhan {
+      .agri-tabs-wrap  {
+        @include respond-to(large) {
+            padding: 0;
+          }
+      }
+    }
+
+    .agri-tabs-wrap {
+        padding: 0 22px;
+        margin: 0 auto;
+        position: relative;
+      
+        .swiper-button-next,
+        .swiper-button-prev {
+            -webkit-border-radius: 0;
+            border-radius: 0;
+            background: none;
+            width: 1rem;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            padding: 0 0.375rem;
+        }
+
+        .swiper-button-prev {
+            left: 0;
+            justify-content: flex-start;
+        }
+
+        .swiper-button-next {
+            right: 0;
+            justify-content: flex-end;
+        }
+
+        .swiper-button-next::after,
+        .swiper-button-prev::after {
+            font-size: 9.828px;
+            color: rgba(0, 76, 143, 1);
+            font-weight: 700;
+        }
+
+        .swiper-button-next.swiper-button-disabled::after,
+        .swiper-button-prev.swiper-button-disabled::after {
+            color: rgba(29, 29, 29, 0.3);
+            background: transparent;
+        }
+    }
+
+    &#parivartan {
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            padding: 0;
+        }
+
+        .agri-tabs-wrap {
+            padding: 0 0.75rem;
+        }
+
+        .swiper-button-lock {
+            &~.swiper .swiper-wrapper {
+                justify-content: center;
+            }
+        }
+    }
+
+    .kisan-dhan-btns,
+    .csr-dhan-btns {
+        margin-bottom: 2rem;
+
+        .swiper-wrapper {
+            justify-content: flex-start;
+        }
+
+        .swiper-slide {
+            width: auto;
+
+            &:last-child {
+                margin-right: 0 !important;
+            }
+        }
+
+        .kd-tab-link {
+            border-radius: 0.5rem;
+            border: 0.0938rem solid #ecedef;
+            background: #f9f9f9;
+            padding: 1rem 1.5rem;
+            text-align: center;
+            line-height: 1.5rem;
+            width: 100%;
+            cursor: pointer;
+            font-family: $font-openregular;
+            font-size: 0.875rem;
+
+            @media (max-width: 767px) {
+                padding: 0.5rem;
+                width: auto;
+                font-size: 0.875rem;
+                border-radius: 0.25rem;
+                background: $white;
+            }
+
+            &.cmp-tabs__tab--active {
+                background-color: $colorPrimary;
+                border-color: $colorPrimary;
+                color: $white;
+                font-family: $font-opensemibold;
+            }
+        }
+    }
+
+    .section-wrap {
+        display: flex;
+        justify-content: space-between;
+        // gap: 5.488rem;
+        padding: 24px;
+        border-radius: 16px;
+        background: #fff;
+        box-shadow: -1px 13px 80px 0px rgba(41, 41, 41, 0.08);
+        margin-bottom: 2rem;
+
+        @include respond-to(large) {
+            flex-direction: column;
+            padding: 1.25rem 0.75rem;
+        }
+        &.section-wrapper-for-container{
+            display: block;
+            padding:0;
+            margin-bottom: 0;
+            @include respond-to(large) {
+               padding:0;
+            }
+        }
+    }
+
+    .viewmorebtn {
+        font-family: "OpenSans_Semibold", sans-serif;
+        font-size: 0.875rem;
+        line-height: normal;
+        background: #004083;
+        position: static;
+        padding: 8px 12px;
+        border-radius: 8px;
+        color: #fff;
+    }
+
+    .pic-area {
+        @include respond-to(laptop) {
+            max-width: 48%;
+        }
+
+        @include respond-to(large) {
+            max-width: 100%;
+        }
+
+        @include respond-to(medium) {
+            margin-bottom: 0.4rem;
+        }
+
+        .kisan-img {
+            border-radius: 9px;
+        }
+    }
+
+    .grid-left {
+        text-align: center;
+
+        .text {
+            margin-bottom: 34px;
+        }
+    }
+
+    .section-cont {
+        max-width: 626px;
+
+        @include respond-to(laptop) {
+            max-width: 51%;
+        }
+
+        @include respond-to(mdlaptop) {
+            max-width: 48%;
+        }
+
+        @include respond-to(large) {
+            max-width: 100%;
+        }
+
+        .sec-title {
+            color: #292929;
+            font-family: $font-opensemibold;
+            font-size: 18px;
+            line-height: normal;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #29292933;
+            margin-bottom: 1rem;
+
+            @include respond-to(medium) {
+                font-size: 0.875rem;
+            }
+        }
+
+        .btn-primary {
+            padding: 0.5rem 0.75rem;
+            margin-top: 1.3125rem;
+            font-size: 14px;
+            line-height: 150%;
+        }
+
+        li {
+            color: #000;
+            font-family: $font-openregular;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 1.5rem;
+            margin-bottom: 1.5rem;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+
+            @include respond-to(mdlaptop) {
+                margin-bottom: 0.6rem;
+            }
+
+            @include respond-to(medium) {
+                margin-bottom: 1rem;
+                font-size: 0.875rem;
+            }
+        }
+    }
+
+    // .sec-description,
+    .cmp-teaser__description ul {
+        max-height: 16.625rem;
+        overflow: auto;
+        padding-right: 1.1rem;
+    }
+
+    // .sec-description
+    .cmp-teaser__description ul::-webkit-scrollbar {
+        width: 0.25rem;
+    }
+
+    .btn-wrap {
+        text-align: center;
+    }
+}
+
+.csr,
+.csr-inner,
+.csr-inner-type2,
+.csr-casestudy,
+.about-us {
+    .agri-kisanDhan {
+        .section-wrap {
+            margin-bottom: 0;
+        }
+    }
+
+    .cmp-teaser__description ul::-webkit-scrollbar {
+        @include respond-to(medium) {
+            width: 2px;
+        }
+    }
+
+    .agri-kisanDhan .section-wrap {
+        @include respond-to(medium) {
+            padding: 1rem 12px;
+        }
+    }
+
+    .agri-kisanDhan .section-cont li {
+        @include respond-to(medium) {
+            line-height: normal;
+        }
+    }
+
+    .agri-kisanDhan .csr-dhan-btns .kd-tab-link {
+        padding: 0.4375rem 1.2rem;
+
+        @include respond-to(medium) {
+            padding: 0.5rem;
+            font-size: 12px;
+            line-height: 150%;
+            font-family: $font-openregular;
+        }
+    }
+
+    .agri-kisanDhan .grid-left .text {
+        @include respond-to(medium) {
+            margin-bottom: 24px;
+        }
+    }
+
+    .agri-kisanDhan .section-cont li {
+        margin-bottom: 0.9rem;
+    }
+
+    .agri-kisanDhan .section-cont {
+        max-width: 45.375rem;
+
+        @include respond-to(mdlaptop) {
+            max-width: 54%;
+        }
+
+        @include respond-to(large) {
+            max-width: 100%;
+        }
+    }
+
+    .agri-kisanDhan .cmp-teaser__description ul {
+        @include respond-to(mdlaptop) {
+            max-height: 15.025rem;
+        }
+    }
+
+    .agri-kisanDhan .cmp-teaser__content {
+        margin-top: -0.8125rem;
+        padding-left: 2.3125rem;
+
+        @include respond-to(mdlaptop) {
+            margin-top: 0;
+        }
+
+        @include respond-to(large) {
+            padding-left: 0;
+        }
+    }
+
+    .agri-kisanDhan .pic-area .kisan-img {
+        @include respond-to(medium) {
+            border-radius: 4.59px;
+        }
+    }
+
+    .agri-kisanDhan .section-cont .btn-primary {
+        margin-top: 0;
+    }
+
+    .agri-kisanDhan .section-title {
+        @include respond-to(medium) {
+            max-width: 277px;
+            margin: 0 auto;
+            margin-bottom: 0.75rem;
+        }
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap {
+        max-width: 100%;
+    }
+
+    .agri-kisanDhan .section-wrap {
+        align-items: center;
+    }
+
+    .btn-parent {
+        margin-top: 1rem;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap .swiper-button-prev {
+        left: -11px;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap .swiper-button-next {
+        right: -11px;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap {
+        max-width: 98%;
+    }
+}
+
+.csr-casestudy .agri-kisanDhan .cmp-teaser__content .cmp-teaser__action-container {
+    margin-top: 20px;
+}
+
+.csr .agri-kisanDhan .section-cont .btn-primary {
+    @include respond-to(large) {
+        margin-top: 1.3125rem;
+    }
+}
+
+@include respond-to(medium) {
+    .csr-casestudy .agri-kisanDhan .agri-tabs-wrap .swiper-button-next {
+        right: 0;
+    }
+
+    .csr-casestudy .agri-kisanDhan .agri-tabs-wrap .swiper-button-prev {
+        left: 0;
+    }
+}
+
+.csr {
+    .agri-kisanDhan {
+        .cmp-teaser__action-container {
+            margin-top: 20px;
+        }
+    }
+}
+
+.csr-casestudy .agri-kisanDhan#parivartan .agri-tabs-wrap {
+    max-width: 100%;
+}
+
+.about-us {
+    .agri-kisanDhan .section-cont li {
+        margin-bottom: 0;
+    }
+
+    .cmp-teaser__description ul {
+        list-style: disc;
+        padding-left: 1.7rem;
+        padding-bottom: 1rem;
+        margin: 0;
+    }
+
+    .desc-title {
+        color: #000;
+        font-family: $font-opensemibold;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.5rem;
+        padding-top: 1.5rem;
+    }
+
+    .agri-kisanDhan .cmp-teaser__description {
+        max-height: 17.825rem;
+        overflow-y: scroll;
+
+        ul {
+            max-height: none;
+
+            @include respond-to(mdlaptop) {
+                max-height: none;
+            }
+        }
+
+        &::-webkit-scrollbar {
+            width: 4px;
+        }
+    }
+}
+
+.investor {
+    .section-title {
+        margin-bottom: 1rem;
+    }
+
+    .agri-kisanDhan .kisan-dhan-btns .kd-tab-link {
+        padding: 0.375rem 0.375rem 0.4375rem 0.375rem;
+        font-size: 0.875rem;
+        border-radius: 8px;
+
+        &:focus-visible {
+            border-radius: 8px;
+            border: 1px solid rgba(0, 76, 143, 0.4);
+            background: #eff4ff;
+            color: #004079;
+        }
+
+        @include respond-to(large) {
+            padding: 0.25rem 0.875rem;
+        }
+    }
+
+        .kisan-dhan-btns.type6 {
+            >.swiper-container {
+                margin-bottom: 0;
+    
+                .swiper-slide {
+                    display: flex;
+                }
+            }
+        }
+
+    .bg-tabwrap {
+        padding: 29px 22px;
+        margin: 0 auto;
+        position: relative;
+        background: #f9f9f9;
+
+        @include respond-to(medium) {
+            background: #fff;
+            padding: 24px 0;
+        }
+    }
+
+    .no-bg {
+        background: transparent;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap {
+        max-width: 59.9375rem;
+    }
+
+    .agri-kisanDhan .grid-left .text {
+        margin-bottom: 1.5rem;
+    }
+
+    .agri-kisanDhan .kisan-dhan-btns .kd-tab-link.cmp-tabs__tab--active {
+        border-radius: 8px;
+        border: 1px solid rgba(0, 76, 143, 0.4);
+        background: #eff4ff;
+        color: #004079;
+    }
+}
+
+.stakeholder {
+    .agri-kisanDhan .kisan-dhan-btns .kd-tab-link {
+        padding: 0.375rem 0.375rem 0.4375rem 0.375rem;
+        font-size: 0.875rem;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        background: transparent;
+        color: #292929;
+
+        &:focus-visible {
+            border-radius: 8px;
+            border: 1px solid rgba(0, 76, 143, 0.4);
+            background: #eff4ff;
+            color: #004079;
+        }
+
+        @include respond-to(large) {
+            padding: 0.25rem 0.875rem;
+        }
+    }
+
+    .kisan-dhan-btns.type6 {
+        margin-bottom: 0;
+        padding-bottom: 1px;
+
+        .swiper-slide {
+            display: flex;
+        }
+    }
+
+    .bg-tabwrap {
+        padding: 29px 22px;
+        margin: 0 auto;
+        position: relative;
+
+        @include respond-to(medium) {
+            padding: 24px 0;
+        }
+    }
+
+    .no-bg {
+        background: transparent;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap {
+        max-width: 59.9375rem;
+    }
+
+    .agri-kisanDhan .grid-left .text {
+        margin-bottom: 1.5rem;
+    }
+
+    .agri-kisanDhan .kisan-dhan-btns .kd-tab-link.cmp-tabs__tab--active {
+        border-radius: 8px;
+        border: 1px solid rgba(0, 76, 143, 0.4);
+        background: #eff4ff;
+        color: #004079;
+    }
+
+    .agri-kisanDhan .agri-tabs-wrap .swiper-button-next::after,
+    .agri-kisanDhan .agri-tabs-wrap .swiper-button-prev::after {
+        font-size: 12px;
+    }
+}
+
+@import "./agri-kisanDhan-darkmode.scss";

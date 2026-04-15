@@ -1,0 +1,36 @@
+@import "./variables", "./mixins";
+.darkmode {
+    background-color: $black;
+    * {
+        color: $white;
+    }
+
+    header,
+    .bg-primary {
+        background-color: #6c0;
+        color: $black;
+    }
+    header {
+        .changemodewrap {
+            span {
+                color: $black;
+            }
+            .mode.active {
+                background-color: $black;
+                span {
+                    color: $white;
+                }
+            }
+        }
+        .font-resize {
+            .fontScaler,
+            span {
+                color: $black;
+            }
+        }
+    }
+    img,
+    svg {
+        filter: grayscale(1);
+    }
+}

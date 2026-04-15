@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Tabs V2"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.commons.editor.dialog.childreneditor.v1,core.wcm.components.tabs.v1.editor]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/tabs/tabs"
+    trackingFeature="core-components:tabs:v1">
+    <content
+        granite:class="cmp-tabs__editor"
+        jcr:primaryType="nt:unstructured">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs jcr:primaryType="nt:unstructured">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:orderBefore="cq:styles"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        maximized="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <activeItem
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/hidden"
+                                                name="./activeItem">
+                                                <granite:data
+                                                    jcr:primaryType="nt:unstructured"
+                                                    cmp-tabs-v1-dialog-edit-hook="activeItem"/>
+                                            </activeItem>
+                                            <activeSelect
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The item that is active by default."
+                                                fieldLabel="Active Item">
+                                                <granite:data
+                                                    jcr:primaryType="nt:unstructured"
+                                                    cmp-tabs-v1-dialog-edit-hook="activeSelect"/>
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Default"
+                                                        value=""/>
+                                                </items>
+                                            </activeSelect>
+                                            <id
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ID attribute to apply to the component."
+                                                fieldLabel="ID"
+                                                name="./id"
+                                                validation="html-unique-id-validator"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <accessibility
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Accessibility"
+                        sling:orderBefore="cq:styles"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <accessibilityLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Value of an aria-label attribute, which describes the purpose of the set of tabs."
+                                                fieldLabel="Label"
+                                                name="./accessibilityLabel"
+                                                value=""/>
+                                            <wrapContent
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="When checked,It Wrap The Content"
+                                                name="./wrapContent"
+                                                text="Wrap Tabs"
+                                                uncheckedValue="false"
+                                                value="{Boolean}true"/>
+                                            <disable
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Enter the Number of tab you want to disable(if more than one please seperate it with (,) comma)"
+                                                fieldLabel="Number of Tab to Disable"
+                                                name="./disableTabNumber"
+                                            />
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </accessibility>
+                    <aos
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Animate On Scroll"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <enableAos
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="If checked AOS Will get enabled.."
+                                                name="./enableAos"
+                                                text="Enable AOS"
+                                                uncheckedValue="{Boolean}false"
+                                                value="{Boolean}true"/>
+                                            <type
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The property specifies the display behavior (the type of rendering box) of an element."
+                                                fieldLabel="Scroll Animation type"
+                                                name="./aosEffect">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(Default)"
+                                                        value=""/>
+                                                    <fade-up
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Up"
+                                                        value="fade-up"/>
+                                                    <fade-down
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Down"
+                                                        value="fade-down"/>
+                                                    <fade-right
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Right"
+                                                        value="fade-right"/>
+                                                    <fade-left
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Left"
+                                                        value="fade-left"/>
+                                                    <fade-up-right
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Up Right"
+                                                        value="fade-up-right"/>
+                                                    <fade-up-left
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Up Left"
+                                                        value="fade-up-left"/>
+                                                    <fade-down-right
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Down Right"
+                                                        value="fade-down-right"/>
+                                                    <fade-down-left
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Fade Down Left"
+                                                        value="fade-down-left"/>
+                                                </items>
+                                            </type>
+                                            <duration
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Duration sets the speed of the animation, deciding how fast or slow the image moves or changes."
+                                                fieldLabel="Duration"
+                                                name="./aosDuration"/>
+                                            <offset
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Offset determines when the animation begins based on how far down the page you've scrolled. It's like saying, &quot;Start the animation when the image is this far from the top of the screen."
+                                                fieldLabel="Offset"
+                                                name="./aosOffset"/>
+                                            <delay
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="Delay controls how long the image waits after it appears on the screen before starting to animate. It's like a pause before the action begins."
+                                                fieldLabel="Delay"
+                                                name="./aosDelay"/>
+                                            <anchor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="AOS Anchor determines where the animation begins in relation to the element. It's like setting a starting point for the action. It is to where the animation should be applied.&#xa;For classes you give value like .classname&#xa;For Id you give value like  #idname"
+                                                fieldLabel="Anchor Value"
+                                                name="./aosAnchor"/>
+                                            <anchorplacement
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="AOS Anchor Placement decides whether the animation starts above, below, or exactly where the anchor point is located."
+                                                fieldLabel="Anchor placement"
+                                                name="./aosAnchorPlacement">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(Default)"
+                                                        value=""/>
+                                                    <top-bottom
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Top Bottom"
+                                                        value="top-bottom"/>
+                                                    <center-bottom
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Center Bottom"
+                                                        value="center-bottom"/>
+                                                    <bottom-bottom
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Bottom Bottom"
+                                                        value="bottom-bottom"/>
+                                                    <top-center
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Top Center"
+                                                        value="top-center"/>
+                                                    <center-center
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Center Center"
+                                                        value="center-center"/>
+                                                    <bottom-center
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Bottom Center"
+                                                        value="bottom-center"/>
+                                                </items>
+                                            </anchorplacement>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </aos>
+                    <childAos
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/childaos"/>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

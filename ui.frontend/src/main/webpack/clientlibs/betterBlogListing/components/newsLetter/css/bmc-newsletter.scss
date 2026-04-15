@@ -1,0 +1,131 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+.bmc-newsletter-sec {
+    padding: 3.75rem 0 1.25rem;
+}
+
+.bmc-signup-newsletter {
+  .cmp-container {
+    border-radius: 1rem;
+    .subscribe {
+        .field-wrap {
+            .defaultInput {
+                width: 100%;
+            }
+            &:before {
+                @include respond-to(large) {
+                    transform: none;
+                    top: 13px;
+                }
+            }
+            .sr-only {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                padding: 0;
+                margin: -1px;
+                overflow: hidden;
+                clip: rect(0, 0, 0, 0);
+                border: 0;
+            }
+        }
+        .form-desc {
+          
+          a {
+            color: $colorPrimary;
+            font-family: $font-opensemibold;
+          }
+        }
+        .error_message {
+            bottom: -1px;
+            color: #c00a0a;
+            // font-size: 0.625rem;
+        }
+    }
+
+    .teaser-Wrap {
+      .cmp-teaser {
+
+        padding: 1.25rem 3.75rem;
+        border-radius: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @include respond-to(large) {
+            flex-direction: column;
+            padding: 1rem 1.5rem;
+            align-items: flex-start;
+        }
+      }
+    }
+    .cmp-teaser__content {
+        flex: 0 0 50%;
+        @include respond-to(mdlaptop) {
+            padding-left: 1.25rem;
+        }
+        @include respond-to(large) {
+            padding-left: 0;
+        }
+    }
+    .cmp-form-group {
+        flex: 0 0 443px;
+        display: inline-block;
+        .form-desc {
+          p {
+            font-size: 0.875rem;
+            line-height: 1.375rem;
+            color: $colorgray;
+          }
+        }
+        .icon-envelope {
+            padding-bottom: 1.25rem;
+        }
+        @include respond-to(large) {
+            flex: 0 0 100%;
+        }
+    }
+    .cp-content_title {
+        font-size: 2.25rem;
+        font-family: $font-openbold;
+        line-height: 3.0644rem;
+        color: $colorgray;
+        padding-bottom: 1rem;
+        display: block;
+        @include respond-to(large) {
+            font-size: 1.25rem;
+            line-height: 1.75rem;
+            padding-bottom: 0.75rem;
+        }
+    }
+    .cp_description , .form-desc{
+        font-size: 1rem;
+        line-height: 1.375rem;
+        color: $colorgray;
+        font-family: $font-openregular;
+        display: block;
+        @include respond-to(large) {
+            font-size: 0.75rem;
+            line-height: 1rem;
+            padding-bottom: 1rem;
+        }
+    }
+}
+}
+.bmc-signup-newsletter .subscribe .error_message {
+    bottom: -1px;
+    color: #c00a0a;
+}
+.bmc-signup-newsletter .subscribe .success_message{
+   bottom: 0 !important;
+   color: #058304;
+   font-family:"OpenSans_Bold";
+}
+body.darkscreen{
+    .subscribe .subscribe-btn{
+        color: $colorgray;
+    }
+    .bmc-signup-newsletter .subscribe .form-desc a {
+        color: $colorgray;
+    }    
+} 
+
+@import "bmc-newsletter-darkmode";

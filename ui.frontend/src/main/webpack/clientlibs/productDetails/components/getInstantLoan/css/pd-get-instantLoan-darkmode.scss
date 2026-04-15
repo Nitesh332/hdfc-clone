@@ -1,0 +1,72 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .getInstantLoan-sec  {
+     
+        .teaser {
+          .cmp-teaser__content {
+            .cmp-teaser__action-container {
+              a {
+                color: $black;
+              }
+            }
+          }
+        }
+
+         &.type3 {
+            > .cmp-container {
+                background: unset;
+
+                .teaser-Wrap.type3 {
+
+                    .cmp-teaser {
+
+                        .cmp-teaser__content {
+                            
+                            .cmp-teaser__description {
+
+                                .teaser-title {
+                                    color: inherit;
+                                }
+                                .icon-wrap {
+                                    color: #292929;
+                                }
+                            }
+
+                            .cmp-teaser__interest {
+                                background: rgba(255, 255, 255, .8);
+                                color: inherit;
+
+                                .cmp-teaser__interest_desc {
+                                    color: inherit;
+                                }
+                            }
+                            .cmp-teaser__action-container {
+
+                                a {
+                                    color: $black;
+                                }
+
+                                .btn-primary-outline{
+                                    border-color: #292929;
+                                    color: #292929;
+                                }
+                
+                                .btn-primary-outline:hover {
+                                    background-color: $lightblueD;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+    .home-loan-category{
+        .getInstantLoan-sec.type2 .teaser-Wrap .cmp-teaser .cmp-teaser__action-container .btn.btn-primary-outline, .getInstantLoan-sec.type3 .teaser-Wrap .cmp-teaser .cmp-teaser__action-container .btn.btn-primary-outline{
+            background-color: transparent;
+        }
+    }
+}

@@ -1,0 +1,188 @@
+@import "../../../../global/css/_mixins";
+@import "../../../../global/css/_variables";
+
+.uniq-tabsWrap {
+    .cmp-tabs {
+        display: flex;
+        flex-direction: column;
+
+        .cmp-tabs__tablist {
+            // uniq-tabs
+            box-shadow: 0.5rem 0.5rem 1.625rem 0.25rem rgba(137, 143, 150, 0.2);
+            // max-width: 18.625rem;
+            max-width: inherit;
+            border-radius: 0.5rem;
+            display: flex;
+            padding: 0.5rem 1rem;
+            justify-content: space-between;
+            margin: 2rem auto;
+            background: $white;
+            display: inline-flex;
+            flex-wrap: wrap;
+
+            @include respond-to(medium) {
+                padding: 0.5rem;
+                // max-width: 14.125rem;
+                margin: 1rem auto;
+            }
+
+            .cmp-tabs__tab {
+                border-radius: 0.375rem;
+                padding: 0;
+                border: none;
+                display: inline-flex;
+                .cmp-tabs__tab-tile{ // tab-btn
+                    color: #292929;
+                    background-color: transparent;
+                    cursor: pointer;
+                    padding: 0.5938rem 1.45rem;
+                    line-height: 1.3125rem;
+                    font-size: 0.875rem;
+                    font-weight: 500;
+                    text-align: center;
+                    border-radius: 0.375rem;
+                    transition: all 0.3s ease-in;
+                    display: inline-block;
+                    font-family: $font-openregular;
+                    margin-right: 2px;
+    
+                    @include respond-to(medium) {
+                        font-size: 0.875rem;
+                        font-family: $font-openregular;
+                        line-height: 150%;
+                        padding: 0.25rem 0.875rem;
+                        display: block;
+                    } 
+
+                    &:last-child {
+                        margin-right: 0;
+                    }
+                }
+
+                &.cmp-tabs__tab--active {
+                    .cmp-tabs__tab-tile {
+                        color: $white;
+                        background-color: #004c8f;
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+.nri-accounts {
+    .cmp-container  {
+        .four-card-container {
+            .cmp-container  {
+                .uniq-tabsWrap {
+                  &.uniqTabsWrapScroll {
+                    .cmp-tabs .cmp-tabs__tablist {
+                        overflow-x: auto    ;
+                        flex-wrap: nowrap;
+                        max-width: 100%;
+                        gap: unset;
+                        justify-content: unset;
+                    }
+                  }
+                }
+            }
+        }
+    }
+}
+
+// corporate tab
+.corporate-Trade {
+    .uniq-tabs {
+        max-width: max-content;
+
+        @include respond-to(medium) {
+            padding: 11px 0;
+            box-shadow: none;
+            margin: 0;
+            max-width: 80%;
+        }
+
+        .tab-btn {
+            @include respond-to(medium) {
+                font-size: 0.75rem;
+            }
+        }
+    }
+
+    .ka-card-teaser {
+        .cmp-teaser__content {
+            .cmp-teaser__title {
+                font-size: 18px;
+            }
+        }
+    }
+
+    .trade-tab-btnwrapp {
+        display: none;
+
+        // position: absolute;
+        // top: 0;
+        // z-index: 2;
+        @include respond-to(medium) {
+            display: inline;
+        }
+    }
+
+    .corTrade-swiper {
+        .swiper-slide {
+            width: auto;
+            // @include respond-to(large){
+            //     width: 145px;
+            // }
+        }
+    }
+
+    .corTrade-tab_slider {
+        position: relative;
+
+        @include respond-to(medium) {
+            box-shadow: 0.5rem 0.5rem 1.625rem 0.25rem rgba(137, 143, 150, 0.2);
+            margin: 0 0 1rem;
+            padding: 0 1.5625rem;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 6px;
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            background: white;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            border-radius: 0;
+
+            // width: 0.6875rem;
+            // height: 100%;
+            &:after {
+                color: #004c8f;
+            }
+
+            @include respond-to(medium) {
+                width: 1.5rem;
+            }
+        }
+
+        .swiper-button-prev {
+            right: auto;
+            left: 0;
+        }
+
+        .swiper-button-next {
+            left: auto;
+            right: 0;
+        }
+
+        .swiper-button-next.swiper-button-disabled,
+        .swiper-button-prev.swiper-button-disabled {
+            &:after {
+                color: rgba(0, 76, 143, 0.4);
+            }
+        }
+    }
+}

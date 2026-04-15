@@ -1,0 +1,124 @@
+<sly data-sly-use.notificationData="${'com.hdfcbank.pws.core.models.NotificationModel'}">
+	<sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+	<sly data-sly-test.notificationCf="${notificationData.getNotification}" />
+
+	<div class="swiper-container offer-card_slider" data-swiperContainerClass="${properties.swiperContainerClass @context='text'}">
+		<div class="input_get_div" data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+		data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+		data-infinite="${swiperModel.getInfinite @context='html'}"
+		data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+		data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+		data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+		data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+		data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+		data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+		data-delay="${swiperModel.getIsdelay @context='html'}"
+		data-speed="${swiperModel.getIsSpeed @context='html'}"
+		data-direction="${swiperModel.getDirection @context='html'}"
+		data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+		data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+		data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+		data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+		data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+		data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+		data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+		data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+		data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+		data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+		data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+		data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+		data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+		data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+		data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+		data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+		data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+		data-watchState="${swiperModel.getWatchState @context='html'}"
+		data-enabled="${swiperModel.getEnabled @context='html'}"
+		data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+		data-key="${swiperModel.getKey @context='html'}" data-control="${swiperModel.getControl @context='html'}"
+		data-inverse="${swiperModel.inverse @context='html'}" data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+		data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+		data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+		data-effectmobile="${properties.indicatoreffectsMobile @context='html'}"
+		data-shadow="${swiperModel.getShadow @context='html'}"
+		data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+		data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+		data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+		data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+		data-next="${swiperModel.getNext @context='html'}" data-prev="${swiperModel.getPrev @context='html'}"
+		data-perspective="${swiperModel.getPerspective  @context='html'}"
+		data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+		data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+		data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+		data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+		data-crossFade="${swiperModel.getCrossFade @context='html'}"
+		data-depth="${swiperModel.getDepth  @context='html'}"
+		data-modifier="${swiperModel.getModifier  @context='html'}"
+		data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+		data-stretch="${swiperModel.getStretch @context='html'}"
+		data-scale="${swiperModel.getScale @context='html'}" data-accessibility="${swiperModel.accessibility @context='html'}"
+		data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+		data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+		data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+		data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+		data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+		data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+		data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+		data-root="${swiperModel.getRoot  @context='html'}"
+		data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+		data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+		data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+		data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+		data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+		data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+		data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+		data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+		data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+		data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+		data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+		data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+		data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+		data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+		data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+		data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+		data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+		data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+		data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+		data-scaleMobile="${swiperModel.getScaleMobile @context='html'}" data-ismobilecheck="${properties.isMobile @context='html'}"
+		data-isdesktop="${properties.isDesktop @context='html'}"
+		data-breakpointmobile="${properties.breakpointMobile @context='html'}"
+		data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @context='html'}"
+		data-enablePreLoad="${properties.enablePreLoad @context='html'}" 
+		data-jsonObject="${swiperModel.jsonObject @context='html'}">
+	</div>
+		<div class="swiper-wrapper">
+
+			<sly data-sly-list.notificationKey="${notificationData.getNotification.keySet}">
+
+			<sly data-sly-list.cardObj="${notificationData.getNotification[notificationKey]}">
+							
+				<div class="swiper-slide offer-card_content">
+					<div class="offer-card_left">
+						<sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=cardObj.image}" />
+						<img src="${dmService.getDMURL}" alt="${cardObj.imageAltText}" width="130" height="82"></div>
+					<div class="offer-card_right">
+						<div class="offer_description">
+							<div class="offer-discount">${cardObj.title  @context='html' } </div>
+							<div class="offer-brand_img">								  
+								<img src="${cardObj.brandLogoLightTheme}" title="${cardObj.brandLogoAlt}" alt="${cardObj.brandLogoAlt}" tabindex="0" class="amazon-logo normal">
+								<img src="${cardObj.brandLogoDarkTheme}" title="${cardObj.brandLogoAlt}" alt="${cardObj.brandLogoAlt}" class="amazon-logo dark">
+							</div>
+						</div>
+						<div class="offer-card_name">${cardObj.description @context='html'}</div>
+						<div class="offer-small_text">${cardObj.textfield @context='html'}</div>
+						<a href="${cardObj.linkPrimaryCta}" target="${cardObj.targetPrimaryCta}" title="${cardObj.primaryCta}" class="offer_btn btn-etb_arrow">${cardObj.primaryCta}<span class="icon-arrow-right-bold"></span></a>
+					</div>
+				</div>
+			</sly>
+			</sly>
+		</div>
+		<div class="swiper-pagination ${properties.swiperContainerClass}-pagination" data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+	</div>
+</sly>
+	
+	

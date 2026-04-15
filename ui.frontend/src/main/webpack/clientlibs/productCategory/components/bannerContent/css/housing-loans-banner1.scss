@@ -1,0 +1,375 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.home-banner {
+  &.hl-type4 {
+    > .cmp-container {
+      background: url("/content/dam/hdfcbankpws/loans/housing-loans/banner/loan-bg.png");
+      background-size: 100% 100%;
+      height: auto;
+      object-fit: cover;
+      object-position: bottom right;
+      padding-top: 2.5rem;
+      padding-bottom: 2.5rem;
+
+      &::before {
+        display: none;
+      }
+
+      @include respond-to(medium) {
+        padding-top: 0;
+        padding-bottom: 2.85rem;
+      }
+
+      .banner_wrapper {
+        width: 100%;
+
+        .cmp-teaser__content {
+          .banner-text {
+            line-height: 1.875rem;
+          }
+        }
+      }
+
+      .banner-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @include respond-to(large) {
+          flex-direction: column;
+        }
+      }
+
+      .banner-text_wrap {
+        @include respond-to(large) {
+          margin-bottom: 1.5rem;
+        }
+      }
+
+      .banner-leftContent {
+        @include respond-to(large) {
+          display: flex;
+          justify-content: center;
+        }
+
+        .loan-list {
+          background: rgba(255, 255, 255, 0.5);
+          flex: 0 0 48.9%;
+          margin: 2px;
+          position: relative;
+          width: 12.875rem;
+          height: 12.875rem;
+          border: 1px solid $white;
+
+          @include respond-to(medium) {
+            flex: 0 0 48.5%;
+            max-width: 9.375rem;
+            height: 9.6875rem;
+            flex-basis: inherit;
+            border: 1px solid #2929291f;
+          }
+
+          &.type1 {
+            border-radius: 12.875rem 12.875rem 0 12.875rem;
+
+            @include respond-to(medium) {
+              border-radius: 9.6875rem 9.6875rem 0 9.6875rem;
+            }
+          }
+
+          &.type2 {
+            border-radius: 12.875rem 12.875rem 12.875rem 0;
+
+            @include respond-to(medium) {
+              border-radius: 9.6875rem 9.6875rem 9.6875rem 0;
+            }
+          }
+
+          &.type3 {
+            border-radius: 12.875rem 0 12.875rem 12.875rem;
+
+            @include respond-to(medium) {
+              border-radius: 9.6875rem 0 9.6875rem 9.6875rem;
+            }
+          }
+
+          &.type4 {
+            border-radius: 0 12.875rem 12.875rem 12.875rem;
+
+            @include respond-to(medium) {
+              border-radius: 0 9.6875rem 9.6875rem 9.6875rem;
+            }
+          }
+
+          .loan-box {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+            right: 0;
+            text-align: center;
+          }
+
+          .icon-loan {
+            font-size: 3.625rem;
+            color: #004c8f;
+            margin-bottom: 0.7113rem;
+            display: inline-block;
+
+            @include respond-to(medium) {
+              font-size: 2.875rem;
+            }
+          }
+
+          .loan-description {
+            font-family: $font-opensemibold;
+            font-size: 1.125rem;
+            line-height: 1.5rem;
+            color: $black;
+
+            @include respond-to(medium) {
+              font-size: 0.875rem;
+              line-height: 1.125rem;
+            }
+          }
+        }
+
+        .loan-wrap {
+          max-width: 25.75rem;
+          width: 25.75rem;
+          display: flex;
+          flex-wrap: wrap;
+
+          @include respond-to(large) {
+            justify-content: center;
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+.housing-loans section {
+  &.breadcrumbWrap {
+    padding: 0;
+  }
+
+  @include respond-to(medium) {
+    padding: 1.25rem 0;
+  }
+}
+
+.housing-loans .home-banner {
+  padding: 0;
+}
+
+.housing-loans {
+  .teaser-sec {
+    padding-top: 0;
+  }
+
+  .accordion-faq_content .accordion-faq_description {
+    color: #292929;
+  }
+
+  #theBestThing .teaser_slider .swiper-pagination {
+    bottom: 2.025rem;
+  }
+  .faqs-detail {
+    .faq-accordion {
+      .cmp-container {
+        .cl-accordion {
+          .cmp-accordion {
+            .cmp-accordion__panel {
+              .text {
+                padding-left: 1.5rem;
+                padding-bottom: 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .housing-loans {
+    .cardcategoryWrapp .contentWrapp {
+      left: 1.1rem;
+    }
+
+    .cardcategoryWrapp .contentWrapp .slide-card-title {
+      font-size: 1.45rem;
+      line-height: 1.8831rem;
+    }
+
+    .cardcategoryWrapp.housingloan-wrapp .cp_description {
+      font-size: 0.775rem;
+    }
+  }
+}
+
+@include respond-to(medium) {
+  .housing-loans {
+    #theBestThing .teaser_slider .swiper-pagination {
+      bottom: -0.275rem;
+    }
+
+    .money-choices.type2 .mainbadge-area.innerStyle {
+      position: absolute;
+      left: 0.35rem;
+      top: 0.55rem;
+    }
+
+    .money-choices.type2 .mainbadge-area.innerStyle .mcbadge {
+      padding: 0.1rem 0.4375rem;
+      margin-bottom: 0;
+    }
+
+    .pd-benefits_cardouter .breakLine {
+      display: block;
+    }
+
+    section.needhelp-wrapper.type1 {
+      padding: 0;
+    }
+  }
+
+  .pd-quick_eligibility {
+    background: #fff;
+  }
+
+  .quick-eligibility_List {
+    background: #f9fafb;
+  }
+
+  .docsNeeded-sec {
+    &.type-3 {
+      background: #f7f7f9;
+    }
+  }
+
+  .pd-cc_application {
+    .type-1 {
+      .pd-beneftis_contentwrap {
+        padding-top: 1.5rem;
+
+        @include respond-to(small) {
+          padding-top: 0;
+        }
+      }
+    }
+  }
+
+  .pd-quickkyc_outer {
+    background: #f8f8f8;
+  }
+
+  .pl-benefits-wrapp {
+    .pd-beneftis_contentwrap {
+      padding-top: 1.5rem;
+    }
+
+    .cmp-link {
+      padding-bottom: 0;
+    }
+  }
+
+  .money-choices {
+    &.type2 {
+      padding-bottom: 2.5rem;
+    }
+  }
+
+  .faq-accordion {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+}
+
+.banner-leftContent {
+  @include respond-to(defaulttab) {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.hl-type4 {
+  > .cmp-container {
+    @include respond-to(large) {
+      height: 100%;
+    }
+
+    &::before {
+      background: unset;
+      z-index: 0;
+    }
+  }
+
+  .content-banner {
+    .cmp-container {
+      display: flex;
+      align-items: center;
+      @include respond-to(large) {
+        flex-direction: column;
+      }
+
+      .banner_wrapper {
+        @include respond-to(extralarge) {
+          margin-bottom: 1.5rem;
+        }
+        @include respond-to(medium) {
+          padding-top: 2.5rem;
+        }
+
+        .cmp-teaser__content {
+          @include respond-to(defaulttab) {
+            width: 100%;
+          }
+
+          .cmp-teaser__description {
+            .banner-title {
+              color: $colorgray;
+            }
+
+            .banner-text {
+              color: $colorgray;
+              line-height: 1.875rem;
+
+              @include respond-to(defaulttab) {
+                font-size: 0.875rem;
+                line-height: normal;
+                width: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Loan listing faq
+.loan-listing {
+  .faqs-detail {
+    > .cmp-container {
+      .faq-accordion {
+        .cl-accordion {
+          .cmp-accordion {
+            .cmp-accordion__panel {
+              .text {
+                padding-left: 1.5rem;
+                padding-bottom: 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@import "housing-loans-darkmode";

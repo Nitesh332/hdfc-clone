@@ -1,0 +1,253 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.socialTimelineObj="${caConfig.getCAProperties}">
+    <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+        <div class="social-timewrapper" data-enable-component="${inheritedPageProperties.enableSocialTimeline ? 'true' : 'false' @ context='text'}">
+            <div class="social-card-wrap swiper social-card-slider" jsname="aosInit" data-aos="${dialogData.aosEffect @ context='attribute'}"
+                data-aos-duration="${dialogData.aosDuration  @ context='attribute'}" data-aos-delay="${dialogData.aosDelay  @ context='attribute'}"
+                data-aos-offset="${dialogData.aosOffset  @ context='attribute'}" data-aos-anchor="${dialogData.aosAnchor  @ context='attribute'}"
+                data-aos-anchor-placement="${dialogData.aosAnchorPlacement  @ context='attribute'}" data-delaystep="${dialogData.aosDelayStep  @ context='attribute'}"
+                data-onparent="${dialogData.listApplyParent  @ context='attribute'}" data-durationstep="${dialogData.aosDurationStep  @ context='attribute'}">
+
+                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'childAosField'}">
+                        <sly data-sly-list.childAosItems="${caData.children}">
+                            <input type="hidden"
+                                data-aoselements="${childAosItems.aosChildElementName @ context='text'}"
+                                data-multiple="${childAosItems.applyOnMultiple @ context='text'}" />
+                        </sly>
+                    </sly>
+                </sly>
+
+                <div class="swiper-container"
+                    data-swiperContainerClass="${socialTimelineObj.swiperContainerClass @ context='text'}">
+                    <div class="input_get_div" data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                        data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                        data-infinite="${swiperModel.getInfinite @context='html'}"
+                        data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                        data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                        data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                        data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                        data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                        data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                        data-delay="${swiperModel.getIsdelay @context='html'}"
+                        data-speed="${swiperModel.getIsSpeed @context='html'}"
+                        data-direction="${swiperModel.getDirection @context='html'}"
+                        data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                        data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                        data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                        data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                        data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                        data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                        data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                        data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                        data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                        data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                        data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                        data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                        data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                        data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                        data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                        data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                        data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                        data-watchState="${swiperModel.getWatchState @context='html'}"
+                        data-enabled="${swiperModel.getEnabled @context='html'}"
+                        data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+                        data-key="${swiperModel.getKey @context='html'}"
+                        data-control="${swiperModel.getControl @context = 'html'}"
+                        data-inverse="${swiperModel.inverse @context='html'}"
+                        data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                        data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                        data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                        data-effectmobile="${socialTimelineObj.indicatoreffectsMobile @context='html'}"
+                        data-shadow="${swiperModel.getShadow @context='html'}"
+                        data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                        data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                        data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                        data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                        data-next="${swiperModel.getNext @context='html'}"
+                        data-prev="${swiperModel.getPrev @context='html'}"
+                        data-perspective="${swiperModel.getPerspective  @context='html'}"
+                        data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                        data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                        data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                        data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                        data-crossFade="${swiperModel.getCrossFade @context='html'}"
+                        data-depth="${swiperModel.getDepth  @context='html'}"
+                        data-modifier="${swiperModel.getModifier  @context='html'}"
+                        data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                        data-stretch="${swiperModel.getStretch @context='html'}"
+                        data-scale="${swiperModel.getScale @context='html'}"
+                        data-accessibility="${swiperModel.accessibility @context='html'}"
+                        data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                        data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                        data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                        data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                        data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                        data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                        data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                        data-root="${swiperModel.getRoot  @context='html'}"
+                        data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                        data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                        data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                        data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                        data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                        data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                        data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                        data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                        data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                        data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                        data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                        data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                        data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                        data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                        data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                        data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                        data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                        data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                        data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                        data-scaleMobile="${swiperModel.getScaleMobile @context='html'}"
+                        data-ismobilecheck="${socialTimelineObj.isMobile @context='html'}"
+                        data-isdesktop="${socialTimelineObj.isDesktop @context='html'}"
+                        data-breakpointmobile="${socialTimelineObj.breakpointMobile @context='html'}"
+                        data-enablePreLoad="${socialTimelineObj.enablePreLoad @context='html'}"
+                        data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @context='html'}"> </div>
+
+                    <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                        <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @context='html'}"
+                            data-sliderperview="${responsiveList.sliderperview @context='html'}"
+                            data-spaceBetween="${responsiveList.spaceBetween @context='html'}"
+                            data-isArrowMulti="${responsiveList.isArrowMulti @context='html'}"
+                            data-IsdotsMulti="${responsiveList.isDotMulti @context='html'}"
+                            data-direction="${responsiveList.directionResponsive @context='html'}"> </div>
+                    </sly>
+
+                    <div class="swiper-wrapper">
+                        <div class="teaser social-card swiper-slide">
+                            <div class="cmp-teaser card-choice">
+                                <span class="social-card-icon icon-share"></span>
+                                <div class="cmp-teaser__image">
+                                    <div class="cmp-image social-card-img-wrap">
+
+                                        <img data-src="/content/dam/hdfcbankpws/in/en/branch-locator/social-img.png"
+                                            src="/content/dam/hdfcbankpws/in/en/branch-locator/social-img.png" 
+                                            alt="money-choice" srcset=""  itemprop="contentUrl" 
+                                            width="384" height="192" class="cmp-image__image card-img lozad">
+                                        <meta itemprop="caption" content="money-choice">
+                                    </div>
+                                </div>
+                                <div class="cmp-teaser__content mc-card-content">
+                                    <div class="cmp-teaser__description">
+                                        <p class="social-card-desc">
+                                            This Onam, let's set sail on a journey towards financial prosperity with
+                                            #HDFCBank✨ #HappyOnam #FinancialGoals #Prosperity
+                                        </p>
+                                        <p class="social-links-wrapper">
+                                            <a href="#">https://t.co/2O9KU191si</a>
+                                        </p>
+                                        <p class="social-card-tags">
+                                            #HDFCBank
+                                            #HappyOnam
+                                            #FinancialGoal
+                                            #Prosperity
+                                        </p>
+                                    </div>
+
+                                </div>
+                                <div class="bottom-info">
+                                    <div class="socail-card-wrap"><span class="icon-clock manual"> </span>
+                                        <p class="card-date">Aug
+                                            15, 2023</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="teaser social-card swiper-slide">
+
+                            <div class="cmp-teaser card-choice">
+
+                                <span class="social-card-icon icon-share"></span>
+                                <div class="cmp-teaser__image">
+                                    <div class="cmp-image social-card-img-wrap">
+
+                                        <img data-src="/content/dam/hdfcbankpws/in/en/branch-locator/social-img-two.png"
+                                            src="/content/dam/hdfcbankpws/in/en/branch-locator/social-img-two.png"
+                                            alt="money-choice" srcset=""  itemprop="contentUrl"
+                                            width="384" height="192" class="cmp-image__image card-img lozad">
+                                        <meta itemprop="caption" content="money-choice">
+                                    </div>
+                                </div>
+                                <div class="cmp-teaser__content mc-card-content">
+                                    <div class="cmp-teaser__description">
+                                        <p class="social-card-desc">
+                                            Chalo saath #HindiDiwas manaye, frauds aur fraudsters ko apne aur apno se
+                                            duur bhagaye. #vigilaunty #frauds #staysafe #stayvigil #hindi ...
+                                        </p>
+                                        <p class="social-links-wrapper">
+                                            <a href="#">https://t.co/2O9KU191si</a>
+                                        </p>
+                                        <p class="social-card-tags">
+                                            #HindiDiwas
+                                            #vigilaunty
+                                            #frauds
+                                            #staysafe
+                                            #stayvigil
+                                            #hindi
+                                            #hindidiwas2024
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="bottom-info">
+                                    <div class="socail-card-wrap"><span class="icon-clock manual"> </span>
+                                        <p class="card-date">Aug
+                                            15, 2023</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="teaser social-card swiper-slide">
+                            <div class="cmp-teaser card-choice">
+                                <span class="social-card-icon icon-share pic-not-icon"></span>
+                                <div class="cmp-teaser__image">
+                                    <div class="cmp-image social-card-img-wrap">
+                                    </div>
+                                </div>
+                                <div class="cmp-teaser__content mc-card-content">
+                                    <div class="cmp-teaser__description">
+                                        <p class="social-card-desc">
+                                            This Onam, let's set sail on a journey towards financial prosperity with
+                                            #HDFCBank✨ #HappyOnam #FinancialGoals #Prosperity
+                                        </p>
+                                        <p class="social-links-wrapper">
+                                            <a href="#">https://t.co/2O9KU191si</a>
+                                            <a href="#">https://t.co/2O9KU191si</a>
+                                        </p>
+                                    </div>
+
+                                </div>
+                                <div class="bottom-info">
+                                    <div class="socail-card-wrap"><span class="icon-clock manual"> </span>
+                                        <p class="card-date">Aug
+                                            15, 2023</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="swiper-btn-wrap" data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+                        <div class="swiper-button-prev ${socialTimelineObj.swiperContainerClass}-prev"
+                            aria-label="Previous slide"
+                            data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+                        <div class="swiper-button-next ${socialTimelineObj.swiperContainerClass}-next"
+                            aria-label="Next slide" data-sly-test="${swiperModel.getSliderNavigation  @context='html'}">
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination  ${socialTimelineObj.swiperContainerClass}-pagination"
+                        data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+                </div>
+            </div>
+        </div>
+    </sly>
+</sly>

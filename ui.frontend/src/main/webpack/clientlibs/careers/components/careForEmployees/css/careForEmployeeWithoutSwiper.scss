@@ -1,0 +1,213 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+  >.cmp-container {
+    .careEmployeeText {
+
+      @include respond-to(large) {
+        text-align: center;
+      }
+
+      .sub-title {
+        @include respond-to(large) {
+          font-size: 0.875rem;
+        }
+      }
+
+      &.careEmployeePb {
+        padding-bottom: 1.875rem;
+
+        @include respond-to(large) {
+          padding-bottom: 1.5rem;
+        }
+      }
+
+      .sub-sec-heading {
+        font-size: 1.125rem;
+        color: #004c8f;
+        font-family: OpenSans_Bold, sans-serif;
+
+        @include respond-to(large) {
+          font-size: 1rem;
+        }
+      }
+    }
+
+    .carreers-our-employees.csr-ourvalues-slidewrapp {
+      &.query-cardwrapp-type1 {
+        >.cmp-container {
+          .csr-ourvalues-item {
+            width: calc(25% - 1rem);
+
+            a {
+              text-decoration: underline;
+              font-family: OpenSans_Semibold, sans-serif;
+            }
+
+            &:last-child {
+              margin-right: 0;
+            }
+
+            @include respond-to(large) {
+              &:last-child {
+                margin-bottom: 1rem;
+              }
+            }
+          }
+        }
+      }
+
+      &.query-cardwrapp-type2 {
+        &.pbr {
+          >.cmp-container {
+            padding-bottom: 0;
+          }
+        }
+
+        >.cmp-container {
+
+          .csr-ourvalues-item {
+            width: calc(33.8% - 1rem);
+
+            &:last-child {
+              margin-right: 0;
+            }
+
+            @include respond-to(large) {
+              &:last-child {
+                margin-bottom: 0;
+              }
+            }
+          }
+        }
+      }
+
+      &.query-cardwrapp-type1,
+      &.query-cardwrapp-type2 {
+        >.cmp-container {
+          padding-bottom: 2rem;
+          display: flex;
+          justify-content: space-between;
+
+          @include respond-to(large) {
+            flex-direction: column;
+            padding-bottom: 0;
+          }
+
+          .csr-ourvalues-item {
+            margin: 0 1rem 0 0;
+            position: relative;
+
+            @include respond-to(large) {
+              width: 100%;
+              max-width: none;
+              margin-right: 0;
+              margin-bottom: 1rem;
+            }
+
+            >.cmp-teaser {
+              height: 305px;
+              min-height: 330px;
+
+              @include respond-to(large) {
+                height: auto;
+                min-height: 100%;
+              }
+
+              .cmp-teaser__content {
+                .cmp-teaser__description {
+                  .teaser-title {
+                    @include respond-to(defaulttab) {
+                      padding-top: 0.7rem;
+                    }
+                  }
+                }
+              }
+            }
+
+            .cmp-teaser__action-container {
+              position: absolute;
+              bottom: 1rem;
+              left: 0;
+
+
+            }
+
+            p:first-child {
+              .vigil-subtitle {
+                @include respond-to(large) {
+                  width: 7.375rem;
+                  height: 7.375rem;
+                }
+              }
+            }
+
+            .cmp-teaser__action-container {
+              width: calc(100% - 3rem);
+              left: 1rem;
+
+              @include respond-to(defaulttab) {
+                position: relative;
+                bottom: 0;
+                left: 0;
+                padding-bottom: 20px;
+              }
+
+              .cmp-teaser__action-link {
+                text-decoration: none;
+              }
+            }
+
+            a {
+              text-decoration: underline;
+              font-family: OpenSans_Semibold, sans-serif;
+            }
+
+            &:last-child {
+              margin-right: 0;
+            }
+          }
+        }
+      }
+
+      &.query-cardwrapp-type1 {
+        >.cmp-container {
+          justify-content: center;
+          column-gap: 50px;
+           @include respond-to(large) {
+            column-gap: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+// zoom
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  @media screen and (device-width: 1280px) {
+    .careers-lifeHDFC.csr-corporate-government-wrapp .carreers-our-employees .pd-loveoffer-title {
+      height: 6pc;
+    }
+  }
+
+  //1366 - 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .careers-lifeHDFC.csr-corporate-government-wrapp .carreers-our-employees .pd-loveoffer-title {
+      height: 7pc;
+    }
+  }
+}
+
+body.darkscreen {
+  .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+    >.cmp-container {
+      .careEmployeeText {
+        .sub-sec-heading {
+          color: #a3baf9;
+        }
+      }
+    }
+  }
+}

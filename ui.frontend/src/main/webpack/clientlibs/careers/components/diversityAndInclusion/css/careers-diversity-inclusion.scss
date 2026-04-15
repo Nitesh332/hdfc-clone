@@ -1,0 +1,205 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .xpressway-panel {
+        &.diversity-inclusion-wrap {
+            .box-container {
+                >.cmp-container {
+                    .diversity-inclusion-container {
+                        .cmp-teaser {
+                            .cmp-teaser__content {
+                                .cmp-teaser__description {
+                                    ul {
+                                        li {
+                                            a {
+                                                background: rgba(27, 27, 27, .8);
+                                                color: #fff;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.xpressway-panel {
+    &.diversity-inclusion-wrap {
+        background: none;
+        position: relative;
+        padding-top: 0;
+
+        .diversity-inclusion-bg {
+            width: 100%;
+
+            img {
+                width: 100%;
+                display: block;
+                max-height: inherit;
+            }
+        }
+
+        .box-container {
+            >.cmp-container {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                margin: 0 auto;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: end;
+                margin-left: auto;
+
+                @include respond-to(large) {
+                    align-items: start;
+                }
+
+                @include respond-to(xssmall) {
+                    padding: 0;
+                }
+
+                .diversity-inclusion-container {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    margin: 0 auto;
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: end;
+                    margin-left: auto;
+
+                    @include respond-to(large) {
+                        align-items: start;
+                        top: 2.5rem;
+                    }
+
+                    @include respond-to(xssmall) {
+                        padding: 0 1rem;
+                    }
+
+                    .cmp-teaser {
+                        width: 45%;
+
+                        @include respond-to(mdlaptop) {
+                            width: 50%;
+                        }
+
+                        @include respond-to(large) {
+                            width: 100%;
+                            text-align: center;
+                        }
+
+                        .cmp-teaser__content {
+                            padding: 0;
+
+                            .cmp-teaser__description {
+                                margin-bottom: 0;
+
+                                .section-title {
+                                    margin-bottom: 8px;
+
+                                    @include respond-to(extralarge) {
+                                        font-size: 2.375rem;
+                                    }
+
+                                    @include respond-to(smdesktop) {
+                                        font-size: 1.75rem;
+                                    }
+
+                                    @include respond-to(large) {
+                                        font-size: 1.75rem;
+                                    }
+
+                                    @include respond-to(medium) {
+                                        font-size: 1.5rem;
+                                    }
+                                }
+
+                                .sub-title {
+                                    font-size: 1.25rem;
+                                    color: $white;
+
+                                    @include respond-to(extralarge) {
+                                        font-size: 1rem;
+                                    }
+
+                                    @include respond-to(large) {
+                                        font-size: 1rem;
+                                        color: #F9FAFB;
+                                    }
+
+                                    @include respond-to(medium) {
+                                        font-size: 1rem;
+                                    }
+                                }
+
+                                ul {
+                                    // superfast_listwrap
+                                    margin-bottom: 0;
+
+                                    li {
+                                        // xpressway_listitem
+                                        max-width: fit-content;
+
+                                        @include respond-to(extralarge) {
+                                            margin-bottom: 0.575rem;
+                                        }
+
+                                        @include respond-to(large) {
+                                            margin: 0 auto;
+                                            margin-bottom: 0.575rem;
+                                        }
+
+                                        @include respond-to(medium) {
+                                            margin-bottom: 0.75rem;
+                                        }
+
+                                        a {
+                                            // xpressway_link
+                                            font-size: 1rem;
+                                            border-radius: .8125rem;
+                                            border: 1px solid #fff;
+                                            background: rgba(255, 255, 255, 0.8);
+                                            backdrop-filter: blur(17px);
+                                            color: #111928;
+                                            padding: 0.5rem 1.3125rem 0.5rem 0.5rem;
+
+                                            @include respond-to(extralarge) {
+                                                font-size: 14px;
+                                                padding: 6.4px 19.4px 6.4px 6.4px;
+                                            }
+
+                                            @include respond-to(large) {
+                                                font-size: 1rem;
+                                                padding: 0.75rem 1rem 0.75rem 0.75rem;
+                                            }
+
+                                            @include respond-to(xssmall) {
+                                                text-align: left;
+                                            }
+
+                                            &::before {
+                                                background: none;
+                                            }
+                                        }
+                                    }
+
+                                }
+                            }
+
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+}

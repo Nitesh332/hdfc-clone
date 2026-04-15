@@ -1,0 +1,164 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+  <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @ context='text'}">
+    <div class="tabs panelcontainer">
+      <div
+        data-cmp-data-layer='{"tabs-calculator":{"shownItems":["tabs-calculator-item-b1519842b7cmp"],"@type":"core-components-examples/components/tabs"}}'
+        data-placeholder-text="false"  class="cmp-tabs">
+        <div
+          data-cmp-data-layer='{"tabs-choice-item-c2ef7f1373":{"@type":"core-components-examples/components/tabs/item","dc:title":"FixedDeposit"}}'
+          data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-hidden="true"
+          aria-labelledby="tabs-calculator-item-b1519842b7-tab" 
+          class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+          <div class="calc_wrap">
+            <form autocomplete="off" data-aos="fade-up" data-aos-duration="800" class="calc_form_wrap">
+              <div class="range_main_wrap easy_emi_range_wrap inner_form_wrap">
+                <div class="form_control">
+                  <label for="easyEmiCCRange-Amt" >${calcValues.loanAmountTitle}</label>
+                  <div class="input_wrap amount_wrap">
+                    <span class="rupee">${calcValues.symbol}</span>
+                    <input id="easyEmiCCRange-Amt" name="loan_amt" type="text"
+                      placeholder="${calcValues.placeholderValue}" value="${calcValues.loanAmountValue}"
+                      maxlength="${calcValues.maxlength}" class="numericOnly" /><span style="display: none"
+                      class="tooltip">${calcValues.errMsgOfLoan}</span>
+                  </div>
+                </div>
+                <div class="range_wrap">
+                  <div id="easyEmiCCLoanRange" name="loan_range_slider" type="range" min="${calcValues.minLoanAmt}"
+                    max="${calcValues.maxLoanAmt}" step="${calcValues.loanAmountSteps}"
+                    value="${calcValues.loanAmountValue}" aria-label="${calcValues.loanAmountTitle}" class="slider">
+                  </div>
+                </div>
+                <div class="number_wrap">
+                  <span class="min_amt">${calcValues.symbol} ${calcValues.minLoanAmtLabel}</span>
+                  <span class="max_amt">${calcValues.symbol} ${calcValues.maxLoanAmtLabel}</span>
+                </div>
+              </div>
+              <div class="range_main_wrap easy_emi_range_wrap inner_form_wrap">
+                <div class="form_control">
+                  <label for="easyEmiInterestRateRange-Amt" >${calcValues.roiLabel}</label>
+                  <div class="input_wrap percent_wrap">
+                    <input id="easyEmiCCInterestRateRange-Amt" name="interest_rate" type="text"
+                      placeholder="${calcValues.roiPlaceholderValue}" value="${calcValues.roiValue}"
+                      maxlength="${calcValues.maxlengthRateInterest}" class="numericDotInputs" /><span
+                      class="years">${calcValues.roiSymbol}</span><span style="display: none"
+                      class="tooltip">${calcValues.errMsgOfRoi}</span>
+                  </div>
+                </div>
+                <div class="range_wrap">
+                  <div id="easyEmiCCInterestRateRange" name="interest_rate_slider" type="range"
+                    min="${calcValues.minRoiAmt}" max="${calcValues.maxRoiAmt}" step="${calcValues.roiSteps}"
+                    value="${calcValues.roiValue}" aria-label="${calcValues.roiLabel}" class="slider"></div>
+                </div>
+                <div class="number_wrap">
+                  <span class="min_amt">${calcValues.minRoiAmtLabel}${calcValues.roiSymbol}
+                    ${calcValues.labelForMinMax}</span>
+                  <span class="max_amt">${calcValues.maxRoiAmtLabel}${calcValues.roiSymbol}
+                    ${calcValues.labelForMinMax}</span>
+                </div>
+              </div>
+              <div class="range_main_wrap easy_emi_range_wrap inner_form_wrap">
+                <div class="form_control">
+                  <label for="easyEmiLoanTenureRange-Amt">${calcValues.emiLabel}</label>
+                  <div class="input_wrap year_wrap">
+                    <input id="easyEmiCCLoanTenureRange-Amt" name="number_of_emi" type="text"
+                      placeholder="${calcValues.emiPlaceholderValue}" value="${calcValues.emiValue}"
+                      maxlength="${calcValues.maxlengthemiinput}" class="numericOnly" /><span style="display: none"
+                      class="tooltip">${calcValues.errMsgOfemi}</span>
+                  </div>
+                </div>
+                <div class="range_wrap">
+                  <div id="easyEmiCCRange" name="interest_rate_slider" type="range" min="${calcValues.minemiAmt}"
+                    max="${calcValues.maxemiAmt}" step="${calcValues.emiSteps}" value="${calcValues.emiValue}"
+                    aria-label="${calcValues.emiLabel}" class="slider"></div>
+                </div>
+                <div class="number_wrap">
+                  <span class="min_amt">${calcValues.minemiAmtLabel} ${calcValues.duration}</span><span
+                    class="max_amt">${calcValues.maxemiAmtLabel} ${calcValues.duration}</span>
+                </div>
+              </div>
+            </form>
+            <div data-aos="fade-up" data-aos-duration="800" class="graph_wrap">
+              <div class="main_emi_amt_wrap">
+                <div class="emi_amt_wrap">
+                  <div class="amt_txt_wrap" aria-live="polite" role="status">
+                    <span aria-label="Your Monthly EMI will be"
+                      class="emi_amt_text">${calcValues.monthlyEmiLabel}</span>
+                    <p  aria-label="10,747" class="emi_amt">
+                      <span class="rupee">${calcValues.currencySymbol}</span><span id="easyEmiCCResult"
+                        >10,747 </span>
+                    </p>
+                  </div>
+                </div>
+                <div class="amt_wrap" aria-live="polite" role="status">
+                  <div class="int_prin amount_wrap">
+                    <p  class="text_cont">
+                      ${calcValues.loanLabel}
+                    </p>
+                    <p  class="amount">
+                      <span class="rupee">${calcValues.currencySymbol}</span><span id="easyEmiCCPrincipalAmt"
+                        class="addCommaDefault">
+                      </span>
+                    </p>
+                  </div>
+                  <div class="int_prin interest_wrap">
+                    <p  class="text_cont">
+                      ${calcValues.totalInterestLabel}
+                    </p>
+                    <p  class="amount">
+                      <span class="rupee">${calcValues.currencySymbol}</span><span id="easyEmiCCInterest"
+                        class="addCommaDefault">
+                      </span>
+                    </p>
+                  </div>
+                  <div class="int_prin principal_wrap">
+                    <p  class="text_cont">
+                      ${calcValues.totalPayableLabel}
+                    </p>
+                    <p  class="amount">
+                      <span class="rupee">${calcValues.currencySymbol}</span><span id="easyEmiCCTotalAmount"
+                        class="addCommaDefault"></span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="btn_wrap">
+                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                  <sly data-sly-test="${caData.name == 'viewMoreBtn'}">
+                    <sly data-sly-list.action="${caData.children}">
+                      <button class="cmp-teaser__action-link ${action.ctaClassName @ context='text'}"
+                        id="${action.idAction @ context='text'}" href="${action.link @ context='text'}"
+                        target="${action.linkTarget @ context='text'}"
+                        data-textcolor="${action.textColor @ context='text'}"
+                        data-bgcolor="${action.bgColor @ context='text'}"
+                        data-bordercolor="${action.borderColor @ context='text'}"
+                        data-hoverbgcolor="${action.hoverBgColor @ context='text'}"
+                        rel="${action.enableNofollow @ context='text'}"
+                        data-hovertextcolor="${action.hoverTextColor @ context='text'}"
+                        data-iconcolor="${action.iconColor @ context='text'}"
+                        data-iconcolorhover="${action.iconColorHover @ context='text'}"
+                        title="${action.linkAltText ? action.linkAltText : action.text}"
+                        data-labeltext="${action.text @ context='text'}"
+                        data-sly-element="${action.link ? 'a' : 'button'}"
+                        data-sly-attribute.download="${action.downloadAssets ? 'true' : ''}">
+                        ${action.text @ context='text'}
+                        <span class="${action.iconClassName @ context='html'} cmp-teaser__action-link-icon"
+                          data-unicode="${action.checkForCode ? action.unicode : '' @ context='html'}"
+                          data-sly-test="${action.iconClassName @ context='text'}"></span>
+                      </button>
+                    </sly>
+                  </sly>
+                </sly>
+              </div>
+              <div class="disclaimerText">
+
+                ${calcValues.disclaimerText @context="html"}
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</sly>

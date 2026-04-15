@@ -1,0 +1,54 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.customCta="${caConfig.getCAProperties}">
+  <button id="${customCta.id}" class="cmp-button-cta"
+    aria-label="${customCta.accessibilityLabel}" data-cmp-clickable="${button.data ? true : false @context='text'}"
+    rel="${customCta.enableNofollow && customCta.linkURL ? 'nofollow' : ''}" 
+    data-aos="${customCta.aosEffect @context='attribute'}"
+    data-aos-duration="${customCta.aosDuration @context='number'}"
+    data-aos-offset="${customCta.aosOffset @context='number'}" data-aos-delay="${customCta.aosDelay @context='number'}"
+    data-aos-anchor="${customCta.aosAnchor @context='attribute'}"
+    title="${customCta.linkAltText ? customCta.linkAltText : customCta['jcr:title']}" jsname="aosInit"
+    data-onparent="${customCta.listApplyParent @context='attribute'}" data-delaystep="${customCta.aosDelayStep @context='number'}"
+    data-durationstep="${customCta.aosDurationStep @context='number'}" data-aos-anchor-placement="${customCta.aosAnchorPlacement @context='attribute'}"
+    type="${customCta.linkURL ? '' : 'button'}"
+    data-sly-use.button="com.adobe.cq.wcm.core.components.models.Button"
+    data-sly-use.iconTemplate="icon.html"
+    data-sly-attribute.download="${customCta.enableDownload && button.buttonLink.valid}"
+    data-sly-attribute="${button.buttonLink.htmlAttributes}"
+    data-sly-element="${customCta.linkURL ? 'a' : 'button'}">
+
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @ context='text'}"
+            data-multiple="${childAosItems.applyOnMultiple @ context='text'}" />
+        </sly>
+      </sly>
+    </sly>
+
+    <div class="cmp-button-cta__text cmp-button-cta__dropdown ${customCta.classname ? customCta.classname : 'select-btn'} ${customCta.icon ? customCta.icon : ''}"
+      data-hoverbgcolor="${customCta.hoverBackgroundColor @ context='text'}"
+      data-bgcolor="${customCta.backgroundColor  @ context='text'}"
+      data-bordercolor="${customCta.borderColor  @ context='text'}"
+      data-iconcolor="${customCta.iconColor  @ context='text'}"
+      data-iconcolorhover="${customCta.iconColorHover  @ context='text'}"
+      data-sly-test="${customCta['jcr:title']}">
+      <div class="sBtn-text" data-textcolor="${customCta.textColor @ context='text'}" data-hovertextcolor="${customCta.hoverTextColor @ context='text'}">${customCta['jcr:title']}</div>
+    </div>
+    <ul class="options">
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'actionsForDropdown'}">
+          <sly data-sly-list.btnwithcta="${caData.children}">
+            <li class="select-option">
+              <a class="option-text change-text" href="${btnwithcta.dropdownLink}" data-toggle="depositstab"
+                aria-label="${btnwithcta.dropdownText}" title="${btnwithcta.dropdownText}"
+                data-sly-test="${btnwithcta.dropdownLink}" >${btnwithcta.dropdownText}
+              </a>
+            </li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+
+  </button>
+</sly>

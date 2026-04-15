@@ -1,0 +1,16 @@
+.banner-image{
+    &.image{
+        height: 100%;
+        .cmp-image
+        {
+            display: flex;
+            height: 100%;
+            .cmp-image__image{
+                height: 100%;
+                position: relative;
+                object-fit: cover;
+                width: 100%;
+            }
+        }
+    }
+}

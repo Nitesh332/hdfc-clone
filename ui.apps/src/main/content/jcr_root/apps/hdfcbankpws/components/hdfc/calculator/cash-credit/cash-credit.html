@@ -1,0 +1,157 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+    <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @context='html'}">
+        <div class="tabs panelcontainer">
+            <div aria-label="Calculator Tabs" class="cmp-tabs">
+                <div data-cmp-data-layer="{&quot;tabs-choice-item-c2ef7f1373&quot;:{&quot;@type&quot;:&quot;core-components-examples/components/tabs/item&quot;,&quot;dc:title&quot;:&quot;FixedDeposit&quot;}}"
+                    data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-hidden="false"
+                    aria-labelledby="tabs-calculator-item-b1519842b7-tab" aria-label="Active Tab Panel: Fixed Deposit"
+                    class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+                    <div class="calc_wrap">
+                        <form autocomplete="off" data-aos="fade-up" data-aos-duration="800"
+                            aria-label="Cash Credit Calculation Form" class="calc_form_wrap">
+                            <div class="dropdown-sec loan">
+                                <label for="cashCreditBusinessActivity"
+                                    aria-label="Business Activity Selection">${calcValues.businessActivityLabel}</label>
+                                <div  aria-label="Business Activity Dropdown" class="selector-wraplist" tabindex="0">
+                                    <div class="select-btn">
+                                        <div id="cashCreditBusinessActivity"
+                                            aria-label="Selected Business Activity: Manufacturing"
+                                            class="sBtn-text caratage-select select_carat">Manufacturing</div>
+                                    </div>
+
+                                    <ul class="options">
+                                        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                            <sly data-sly-test="${caData.name == 'businessActivity'}">
+                                                <sly data-sly-list.activityData="${caData.children}">
+                                                    <li class="select-option">
+                                                        <a href="javascript:void(0);"
+                                                            title="${activityData.activityDetail}"
+                                                            aria-label="${activityData.activityDetail}"
+                                                            class="option-text">${activityData.activityDetail}</a>
+                                                    </li>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="range_main_wrap cash_credit_wrap inner_form_wrap">
+                                <div class="form_control">
+                                    <label for="cashCreditSalesTurnover-Amt">${calcValues.titleTurnOverSaless}</label>
+                                    <div class="input_wrap amount_wrap"><span
+                                            class="rupee">${calcValues.currencySymbol}</span>
+                                        <input id="cashCreditSalesTurnover-Amt" name="loan_amt" type="tel"
+                                            placeholder="${calcValues.placeholderOfTurnOver}"
+                                            value="${calcValues.defaultValueOfTurnOver}"
+                                            maxlength="${calcValues.maxLengthOfTurnOver}"
+                                            aria-labelledby="cashCreditSalesTurnover-Amt"
+                                            aria-describedby="tooltip-cashCreditSalesTurnover-Amt" inputmode="numeric"
+                                            required class="numericOnly"><span style="display:none;"
+                                            id="tooltip-cashCreditSalesTurnover-Amt" class="tooltip">Please enter a
+                                            value between ${calcValues.currencySymbolOfTurnOver}
+                                            ${calcValues.minAmtLabelOfTurnOver} and
+                                            ${calcValues.currencySymbolOfTurnOver}
+                                            ${calcValues.maxAmtLabelOfTurnOver}.</span>
+                                    </div>
+                                </div>
+                                <div class="range_wrap">
+                                    <div id="cashCreditRange" name="cash_credit_range_slider" type="range"
+                                        min="${calcValues.minAmtOfTurnOver}" max="${calcValues.maxAmtOfTurnOver}"
+                                        step="${calcValues.stepsOfTurnOver}"
+                                        value="${calcValues.defaultValueOfTurnOver}"
+                                        aria-labelledby="cashCreditSalesTurnover-Amt"
+                                        aria-describedby="loan-amount-help" 
+                                        aria-label="${calcValues.titleTurnOverSaless}" class="slider"></div>
+                                </div>
+                                <div class="number_wrap"><span class="min_amt">${calcValues.currencySymbol}
+                                        ${calcValues.minAmtLabelOfTurnOver}</span><span
+                                        class="max_amt">${calcValues.currencySymbol}
+                                        ${calcValues.maxAmtLabelOfTurnOver}</span></div>
+                            </div>
+                            <div class="statement-section">
+                                <label for="cashCreditProfitable" aria-label="Business Profitability Statement"
+                                    class="statementText">${calcValues.mainTitle}</label>
+                                <div class="radioWrap form-group">
+                                    <div class="fieldset">
+                                        <input id="cashCreditY" name="cashCreditProfitable" type="radio" value="Yes"
+                                            checked  aria-label="Select Yes">
+                                        <label for="cashCreditY" aria-label="Yes Option">
+                                            <span>${calcValues.statementInputLabelYes}</span></label>
+                                    </div>
+                                    <div class="fieldset">
+                                        <input id="cashCreditN" name="cashCreditProfitable" type="radio" value="No"
+                                             aria-label="Select No">
+                                        <label for="cashCreditN" aria-label="No Option">
+                                            <span>${calcValues.statementInputLabelNo}</span></label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="cashCreditPercent"
+                                data-manufacturingPercent="${calcValues.manufacturingPercent @context='html'}"
+                                data-servicePercent="${calcValues.servicePercent @context='html'}"
+                                data-tradingPercent="${calcValues.tradingPercent @context='html'}"
+                                data-othersPercent="${calcValues.othersPercent @context='html'}" class="inner-content">
+                            </div>
+                        </form>
+                        <div id="cashCreditWrap" data-aos="fade-up" data-aos-duration="800"
+                            aria-label="Calculation Results" class="graph_wrap calculated-wrap">
+                            <div class="creditResult">
+                                <h3  aria-label="Congratulations!" class="title-text">
+                                    ${calcValues.levelOneTitle}</h3>
+                                <div class="emi_amt_wrap" aria-live="polite" role="status">
+                                    <p  aria-label="Eligible Cash Credit Amount" class="text_cont">
+                                        ${calcValues.levelOneSubtitle} </p><span id="cashCreditLoanAmt" 
+                                        class="rupee">${calcValues.currencySymbol} 7,50,000 </span>
+                                </div>
+                            </div>
+                            <div class="btn_wrap">
+                                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                    <sly data-sly-test="${caData.name == 'levelOneactions'}">
+                                        <sly data-sly-list.action="${caData.children}">
+                                            <button class="cmp-teaser__action-link ${action.ctaClassName}"
+                                                id="${action.idAction}" href="${action.link}"
+                                                target='${action.linkTarget}'
+                                                title="${action.linkAltText ? action.linkAltText : action.text}"
+                                                rel="${action.enableNofollow}"
+                                                data-textcolor='${action.textColor @ context="text"}'
+                                                data-bgcolor='${action.bgColor @ context="text"}'
+                                                data-bordercolor='${action.borderColor @ context="text"}'
+                                                data-hoverbgcolor='${action.hoverBgColor @ context="text"}'
+                                                data-hovertextcolor='${action.hoverTextColor @ context="text"}'
+                                                data-iconcolor="${action.iconColor @ context='text'}"
+                                                data-iconcolorhover="${action.iconColorHover @ context='text'}"
+                                                data-labeltext="${action.text @ context='text'}"
+                                                data-sly-element="${action.link ? 'a' : 'button'}"
+                                                data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                                <span
+                                                    class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                                    data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                                            </button>
+                                        </sly>
+                                    </sly>
+                                </sly>
+                            </div>
+                            <div class="disclaimerText">
+                                <p aria-label="Disclaimer Text">${calcValues.levelOneErrorMessage}</p>
+                            </div>
+                        </div>
+                        <div id="CCResponse" class="graph_wrap thanks-sec aos-init aos-animate">
+                            <div style="max-height: 421px;" class="thanksResponse-section active">
+                                <sly
+                                    data-sly-use.dmServiceLevelTwoImageUrl="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfImage, imageFormat=calcValues.dmPreset}" />
+                                <img src="${dmServiceLevelTwoImageUrl.getDMURL}" temp-img="" alt="thanks-gif" width=""
+                                    height="" class="thanks-gif lozad">
+
+                                <h3 aria-label="Congratulations!" class="title-text">
+                                    ${calcValues.levelTwoTitle}</h3>
+                                ${calcValues.levelTwoSubTitle @context="html"}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</sly>

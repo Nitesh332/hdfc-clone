@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Smart Crop Image"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.image.v2.editor]"
+    helpPath="https://www.adobe.com/go/aem_cmp_image_v2"
+    trackingFeature="core-components:image:v2">
+    <content
+        granite:class="cmp-image__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <asset
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Asset"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                                                                    <sourceimagemf
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldLabel="Responsive Image">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./sourceImageField">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <column
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <imageGroup
+                                                                    granite:class="cmp-image__editor-alt"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <breakpoint
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                                            fieldDescription="Select the Breakpoints where the Image Will Change."
+                                                                            fieldLabel="Breakpoint"
+                                                                            name="./breakpoint">
+                                                                            <items jcr:primaryType="nt:unstructured">
+                                                                                <default
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="(Default)"
+                                                                                    value=""/>
+                                                                                <_x0035_80px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="580px (Mobile Small)"
+                                                                                    value="580px"/>
+                                                                                <_x0037_67px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="767px (Mobile Medium)"
+                                                                                    value="767px"/>
+                                                                                <_x0037_68px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="768px (Mobile Medium)"
+                                                                                    value="768px"/>
+                                                                                <_x0039_91px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="991px (Tablet)"
+                                                                                    value="991px"/>
+                                                                                <_x0031_024px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="1024px (Tablet/Ipad)"
+                                                                                    value="1024px"/>
+                                                                                <_x0031_366px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="1366px (Desktop)"
+                                                                                    value="1366px"/>
+                                                                                <_x0031_920px
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    text="1920px (Desktop)"
+                                                                                    value="1920px"/>
+                                                                            </items>
+                                                                        </breakpoint>
+                                                                        <file
+                                                                            granite:class="cmp-image__editor-file-upload"
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                                            fieldDescription="The authored image here will be displayed in the specific resolution selected above"
+                                                                            fieldLabel="Author image according to the breakpoint selected above"
+                                                                            fileNameParameter="./fileName"
+                                                                            fileReferenceParameter="./imageURL"
+                                                                            mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml]"
+                                                                            name="./file"/>
+                                                                    </items>
+                                                                </imageGroup>
+                                                            </items>
+                                                        </column>
+                                                    </items>
+                                                </field>
+                                            </sourceimagemf>
+                                            <file
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                class="cq-droptarget"
+                                                fileNameParameter="./fileName"
+                                                fileReferenceParameter="./fileReference"
+                                                mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml]"
+                                                name="./file"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </asset>
+                    <metadata
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Metadata"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <dynamicmediaGroup
+                                                granite:class="cmp-image__editor-dynamicmedia"
+                                                granite:hide="${!cqDesign.enableDmFeatures}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <dmpresettypecontainer
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <presettype
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/radiogroup"
+                                                                deleteHint="{Boolean}true"
+                                                                fieldDescription="Select either an Image Preset or Smart Crop rendition."
+                                                                fieldLabel="Preset Type"
+                                                                name="./dmPresetType"
+                                                                text="Preset Type"
+                                                                wrapperClass="cmp-image__editor-dynamicmedia-presettype">
+                                                                <items jcr:primaryType="nt:unstructured">
+                                                                    <option1
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        checked="{Boolean}true"
+                                                                        text="Image Preset"
+                                                                        value="imagePreset"/>
+                                                                    <option2
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="Smart Crop"
+                                                                        value="smartCrop"/>
+                                                                </items>
+                                                            </presettype>
+                                                        </items>
+                                                    </dmpresettypecontainer>
+                                                    <imagepreset
+                                                        granite:class="cmp-image__editor-dynamicmedia-imagepreset"
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldDescription="Image Preset to use when rendering image."
+                                                        fieldLabel="Image Preset"
+                                                        name="./imagePreset">
+                                                        <datasource
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="dam/components/scene7/common/imagepresetdatasource"/>
+                                                    </imagepreset>
+                                                    <smartcroprenditions
+                                                        granite:class="cmp-image__editor-dynamicmedia-smartcroprendition"
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldDescription="Select Auto for Dynamic Media to decide the best rendition. Else select a specific smart crop rendition."
+                                                        fieldLabel="Rendition"
+                                                        name="./smartCropRendition"/>
+                                                    <imageModifiers
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Additional Dynamic Media Image Serving commands separated by '&amp;'.Field gives complete flexibility to change image effects."
+                                                        fieldLabel="Image Modifiers"
+                                                        name="./imageModifiers"/>
+                                                </items>
+                                            </dynamicmediaGroup>
+                                            <decorative
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                checked="${not empty cqDesign.isDecorative ? cqDesign.isDecorative : false}"
+                                                fieldDescription="Check if the image should be ignored by assistive technology and therefore does not require an alternative text. This applies to decorative images only."
+                                                name="./isDecorative"
+                                                text="Image is decorative"
+                                                uncheckedValue="false"
+                                                value="{Boolean}true"/>
+                                            <alternativeGroup
+                                                granite:class="cmp-image__editor-alt"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <alt
+                                                        granite:class="cmp-image__editor-alt-text"
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Textual alternative of the meaning or function of the image, for visually impaired readers."
+                                                        fieldLabel="Alternative Text"
+                                                        name="./alt"
+                                                        required="{Boolean}true"/>
+                                                    <altValueFromDAM
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        checked="${not empty cqDesign.altValueFromDAM ? cqDesign.altValueFromDAM : true}"
+                                                        fieldDescription="When checked, populate the image's alt attribute with the value of the dc:description metadata in DAM."
+                                                        name="./altValueFromDAM"
+                                                        text="Get alternative text from DAM"
+                                                        uncheckedValue="false"
+                                                        value="{Boolean}true"/>
+                                                </items>
+                                            </alternativeGroup>
+                                            <captionGroup
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <caption
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Additional information about the image."
+                                                        fieldLabel="Caption"
+                                                        name="./jcr:title"/>
+                                                    <titleValueFromDAM
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        checked="${not empty cqDesign.titleValueFromDAM ? cqDesign.titleValueFromDAM : true}"
+                                                        fieldDescription="When checked, populate the image's caption with the value of the dc:title metadata in DAM."
+                                                        name="./titleValueFromDAM"
+                                                        text="Get caption from DAM"
+                                                        uncheckedValue="false"
+                                                        value="{Boolean}true"/>
+                                                    <displayPopupTitle
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        checked="${not empty cqDesign.displayPopupTitle ? cqDesign.displayPopupTitle : true}"
+                                                        fieldDescription="When checked, the caption won't be displayed below the image, but as a pop-up displayed by some browsers when hovering over the image."
+                                                        name="./displayPopupTitle"
+                                                        text="Display caption as pop-up"
+                                                        uncheckedValue="false"
+                                                        value="{Boolean}true"/>
+                                                </items>
+                                            </captionGroup>
+                                            <linkURL
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                fieldDescription="Make the image a link to another resource."
+                                                fieldLabel="Link"
+                                                name="./linkURL"
+                                                nodeTypes="dam:Asset, nt:file, cq:Page"
+                                                rootPath="/content"
+                                                wrapperClass="cmp-image__editor-link"/>
+                                            <target
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="If checked the link will be opened in a new browser tab."
+                                                name="./linkTarget"
+                                                text="Open Link in new Tab"
+                                                uncheckedValue="_self"
+                                                value="_blank"/>
+                                            <nofollow
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="indicates that the link within the anchor tag must not be followed by the search engines."
+                                                name="./enableNoFollow"
+                                                text="Enable No Follow"
+                                                uncheckedValue=""
+                                                value="nofollow"/>
+                                            <id
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ID attribute to apply to the component."
+                                                fieldLabel="ID"
+                                                name="./id"
+                                                validation="html-unique-id-validator"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </metadata>
+                    <cq:styles
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/mnt/overlay/cq/gui/components/authoring/dialog/style/tab_edit/styletab"/>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

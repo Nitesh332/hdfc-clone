@@ -1,0 +1,36 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.teaserPictureObj="${caConfig.getCAProperties}">
+  <div class="teaser">
+    <div class="cmp-teaser">
+      <div class="cmp-teaser__content ">
+        <div class="cmp-teaser__description">
+          <p data-sly-element="${teaserPictureObj.heading}">
+            <span class="${teaserPictureObj.titleClass}">
+              <span class="${teaserPictureObj.titleIconClass}" data-sly-unwrap="${teaserPictureObj.titleIconClass == 'none'}"></span>
+              ${teaserPictureObj.title}</span>
+            </p>
+          <ul>
+            <sly data-sly-list.listItem="${resource.children}">
+              <sly data-sly-test="${listItem.name == 'itemlist'}">
+                  <sly data-sly-list.data="${listItem.children}">
+                    <li>
+                      <p>
+                      <span class="${data.iconClass}" data-sly-unwrap="${data.iconClass == 'none'}">
+                      </span>
+                      ${data.text @context="html"}
+                      </p>
+                    </li>
+                  </sly>
+                </sly>
+              </sly>
+          </ul>
+        </div>
+        <div class="cmp-teaser__action-container " data-sly-test="${teaserPictureObj.ctaRedirectUrl}">
+          <a class="cmp-teaser__action-link view-more" href="${teaserPictureObj.ctaRedirectUrl}" target="${teaserPictureObj.target ? '_blank':'_self'}">
+            ${teaserPictureObj.ctaText}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</sly>

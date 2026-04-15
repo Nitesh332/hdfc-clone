@@ -1,0 +1,202 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+.ir-services-charges {
+  padding-bottom: 0;
+  padding-top: 40px;
+  @include respond-to(large) {
+    padding-bottom: 40px;
+  }
+  @include respond-to(medium) {
+    padding-bottom: 30px;
+  }
+  @include respond-to(small) {
+    padding-top: 30px;
+  }
+  >.cmp-container{
+    padding: unset;
+  }
+  .js-il-services {
+    @include respond-to(medium) {
+      .hidden-xs {
+        display: none;
+        &.show {
+          display: block;
+        }
+      }
+    }
+    .swiper-container {
+      overflow: hidden;
+      margin: 1.875rem 4.125rem 0;
+      @include respond-to(medium) {
+        margin: 1.3125rem 0 0;
+      }
+    }
+  }
+  .sr-btn-wrap {
+    // text-center
+    display: none;
+    @include respond-to(medium) {
+      display: block;
+      text-align: center;
+      margin-top: 1rem;
+    }
+  }
+  .irLoadMore {
+    &:hover {
+      color: #fff;
+      background-color: #004c8f;
+      border-color: #004c8f;
+    }
+  }
+  .section-title {
+    h2 {
+      margin-bottom: 1.375rem;
+      .breakline {
+        display: inline;
+        @include respond-to(large) {
+          display: inline;
+        }
+      }
+    }
+  }
+  .sub-title {
+    p {
+      margin-top: 1rem;
+    }
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    position: absolute;
+  }
+  .swiper-button-prev {
+    left: 0;
+    margin-right: 0;
+  }
+  .swiper-button-next {
+    right: 0;
+    margin-right: 0;
+  }
+  a {
+    border-radius: 0.5rem;
+    border: 1px solid rgba(41, 41, 41, 0.1);
+    background: #e0eefb;
+    flex: 0 0 12.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.875rem 0;
+    @include transition(all, 0.3s, ease-in-out);
+    &:hover {
+      border-color: rgba(41, 41, 41, 0.1);
+      .viewarrow-icon {
+        transform: translateX(6px);
+      }
+    }
+  }
+  .ir-service {
+    font-size: 1rem;
+    color: $colorPrimary;
+    padding-bottom: 0.5rem;
+    font-family: $font-opensemibold;
+    display: inline-flex;
+    align-items: center;
+    @include respond-to(small) {
+      font-size: 0.875rem;
+      line-height: 1.3125rem;
+    }
+    .viewarrow-icon {
+      color: $errorRed;
+      font-size: 0.8125rem;
+      padding-left: 0.3125rem;
+      transition: all 0.3s ease-in;
+    }
+  }
+  .ir-charges {
+    font-size: 2rem;
+    line-height: 2.5rem;
+    margin-bottom: 0.25rem;
+    color: $colorgray;
+    font-family: $font-openregular;
+  }
+  .ir-description {
+    font-size: 0.75rem;
+    line-height: 1.125rem;
+    color: $colorgray;
+    font-family: $font-opensemibold;
+  }
+  .js-il-services {
+    .swiper-container {
+      .swiper-wrapper {
+        @include respond-to(medium) {
+          display: flex;
+          flex-wrap: wrap;
+          .swiper-slide {
+            width: calc(50% - 0.25rem);
+            margin-bottom: 0.5rem;
+            margin-right: 0.5rem;
+            &:nth-child(2n) {
+              margin-right: 0;
+            }
+          }
+        }
+      }
+    }
+    .swiper-btn-wrap {
+      @include respond-to(medium) {
+        display: none;
+      }
+    }
+  }
+  .il-serives-swiper-wrapp {
+    .section-cont {
+      @include respond-to(medium) {
+        display: flex;
+        flex-wrap: wrap;
+        .text {
+          width: calc(50% - 0.25rem);
+          margin-bottom: 0.5rem;
+          margin-right: 0.5rem;
+          &:nth-child(2n) {
+            margin-right: 0;
+          }
+        }
+      }
+    }
+    .swiper-btn-wrap {
+      @include respond-to(medium) {
+        display: none;
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .ir-services-charges {
+    .section-title,
+    .sub-title,
+    .ir-charges,
+    .ir-service,
+    .ir-description {
+      color: white;
+    }
+    .il-service-wrapp {
+      a {
+        background: #1b1b1b;
+        border-color: $white;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          background: $white;
+        }
+      }
+    }
+    .ir-charges,
+    .ir-service {
+      color: $black;
+      .viewarrow-icon {
+        color: $black;
+      }
+    }
+    .ir-description {
+      color: $black;
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.extendedTeaser="${caConfig.getCAProperties}">
+    <div id="${teaser.id}" jsname="aosInit" 
+        class="cmp-teaser${!wcmmode.disabled && teaser.imageResource ? ' cq-dd-image' : ''}"
+        data-teaserBgColor="${extendedTeaser.teaserBgColor @context='text'}"
+        data-aos="${extendedTeaser.aosEffect @context='text'}"
+        data-aos-duration="${extendedTeaser.aosDuration @context='text'}"
+        data-aos-delay="${extendedTeaser.aosDelay @context='text'}"
+        data-aos-offset="${extendedTeaser.aosOffset @context='text'}"
+        data-aos-anchor="${extendedTeaser.aosAnchor @context='text'}"
+        data-aos-anchor-placement="${extendedTeaser.aosAnchorPlacement @context='text'}"
+        data-teaserBgColor="${extendedTeaser.teaserBgColor @context='text'}"
+        data-onparent="${extendedTeaser.listApplyParent @context='text'}"
+        data-delaystep="${extendedTeaser.aosDelayStep @context='text'}" data-durationstep="${extendedTeaser.aosDurationStep @context='text'}"
+        data-sly-use.teaser="com.adobe.cq.wcm.core.components.models.Teaser"
+        data-sly-use.templates="core/wcm/components/commons/v1/templates.html" data-sly-use.imageTemplate="image.html"
+        data-sly-use.contentImageTemplate="contentImage.html"
+        data-sly-use.pretitleTemplate="pretitle.html" data-sly-use.titleTemplate="title.html"
+        data-sly-use.descriptionTemplate="description.html" data-sly-use.actionsTemplate="actions.html"
+        data-sly-test.hasContent="${teaser.imageResource || teaser.pretitle || teaser.title || teaser.description || teaser.actions.size > 0}"
+        data-teaserBorderColor="${extendedTeaser.teaserBorderColor @context='text'}"
+        data-onHoverBgColor="${extendedTeaser.onHoverBgColor @context='text'}"
+        data-iconBgColor="${extendedTeaser.iconBgColor @context='text'}"
+        data-iconColor="${extendedTeaser.iconColor @context='text'}">
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+            <sly data-sly-test="${caData.name == 'childAosField'}">
+              <sly data-sly-list.childAosItems="${caData.children}">
+                <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @context='text'}"
+                  data-multiple="${childAosItems.applyOnMultiple @context='text'}" />
+              </sly>
+            </sly>
+        </sly>
+
+        <a class="cmp-teaser__link" data-cmp-clickable="${teaser.data ? true : false @context='text'}"
+            data-sly-attribute="${teaser.link.htmlAttributes}"
+            data-sly-unwrap="${!teaser.link.valid || !teaser.actions.empty}">
+            <div class="cmp-teaser__content">
+            	<sly data-sly-call="${contentImageTemplate.contentImage @ teaser = extendedTeaser}"></sly>
+                <sly data-sly-call="${pretitleTemplate.pretitle @ teaser=extendedTeaser}"></sly>
+                <sly data-sly-call="${titleTemplate.title @ teaser=teaser}"></sly>
+                <sly data-sly-call="${descriptionTemplate.description @ teaser=teaser}"></sly>
+                <sly data-sly-call="${actionsTemplate.actions @ teaser=extendedTeaser}"></sly>
+            </div>
+            <sly data-sly-call="${imageTemplate.image @ teaser=teaser}"></sly>
+        </a>
+    </div>
+
+    <sly data-sly-call="${templates.placeholder @ isEmpty=!hasContent, classAppend='cmp-teaser'}"></sly>
+</sly>

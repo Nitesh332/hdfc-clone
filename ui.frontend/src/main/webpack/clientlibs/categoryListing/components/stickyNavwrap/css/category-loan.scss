@@ -1,0 +1,219 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+.loan-category-list {
+    position: relative;
+    @include respond-to(large) {
+        display: flex;
+        justify-content: space-evenly;
+        padding: 1rem 0;
+        background: $white;
+        box-shadow: 0px 10px 40px 0px rgba(41, 41, 41, 0.10);
+        margin-bottom: 1.5rem;
+        overflow-x: scroll;
+    }
+    a {
+        display: inline-flex;
+        align-items: center;
+        margin-bottom: 2rem;
+
+        @include respond-to(large) {
+            flex-direction: column;
+            margin-bottom: 0;
+        }
+        &.active {
+            .loan-discription {
+                display: block;
+                font-family: $font-opensemibold;
+            }
+        }
+    }
+    .vehicle {
+        &:hover {
+            .cirlce-category {
+                border: 1px dashed $colorSecondary;
+                &::after {
+                    background: $colorSecondary;
+                }
+            }
+        }
+        &.active {
+            .cirlce-category {
+                border: 1px dashed $colorSecondary;
+                &::after {
+                    background: $colorSecondary;
+                }
+            }
+            .loan-discription {
+                background: $colorSecondary;
+                @include respond-to(large) {
+                    background: transparent;
+                }
+            }
+        }
+    }
+    .business {
+        &:hover {
+            .cirlce-category {
+                border: 1px dashed $colorPrimary;
+                &::after {
+                    background: $colorPrimary;
+                }
+            }
+        }
+        &.active {
+            .cirlce-category {
+                border: 1px dashed $colorPrimary;
+                &::after {
+                    background: $colorPrimary;
+                }
+            }
+            .loan-discription {
+                background: $colorPrimary;
+                @include respond-to(large) {
+                    background: transparent;
+                }
+            }
+        }
+    }
+    .individual {
+        &:hover {
+            .cirlce-category {
+                border: 1px dashed $colorOrange;
+                &::after {
+                    background: $colorOrange;
+                }
+            }
+        }
+        &.active {
+            .cirlce-category {
+                border: 1px dashed $colorOrange;
+                &::after {
+                    background: $colorOrange;
+                }
+            }
+            .loan-discription {
+                background: $colorOrange;
+                @include respond-to(large) {
+                    background: transparent;
+                }
+            }
+        }
+    }
+    .secured {
+        &:hover {
+            .cirlce-category {
+                border: 1px dashed $colorTurquoise;
+
+                &::after {
+                    background: $colorTurquoise;
+                }
+            }
+        }
+        &.active {
+            .cirlce-category {
+                border: 1px dashed $colorTurquoise;
+
+                &::after {
+                    background: $colorTurquoise;
+                }
+            }
+            .loan-discription {
+                background: $colorTurquoise;
+                @include respond-to(large) {
+                    background: transparent;
+                }
+            }
+        }
+    }
+    .future {
+        &:hover {
+            .cirlce-category {
+                border: 1px dashed $colorOrange1;
+                &::after {
+                    background: $colorOrange1;
+                }
+            }
+        }
+        &.active {
+            .cirlce-category {
+                border: 1px dashed $colorOrange1;
+                &::after {
+                    background: $colorOrange1;
+                }
+            }
+            .loan-discription {
+                background: $colorOrange1;
+                @include respond-to(large) {
+                    background: transparent;
+                }
+            }
+        }
+    }
+    .cirlce-category {
+        width: 3.375rem;
+        height: 3.375rem;
+        margin-right: 0;
+        border-radius: 50%;
+        border: 1px dashed $primary200;
+        padding: 0.3375rem;
+        display: flex;
+        flex: 0 0 3.375rem;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+
+        @include respond-to(large) {
+            width: 2.875rem;
+            height: 2.875rem;
+            flex: 0 0 2.875rem;
+            margin: 0 11px;
+        }
+
+        .icon {
+            z-index: 2;
+            img {
+                display: block;
+            }
+        }
+        &:after {
+            position: absolute;
+            content: "";
+            width: 2.6875rem;
+            height: 2.6875rem;
+            background: $primary100;
+            border-radius: 50%;
+            @include respond-to(large) {
+                width: 2.5rem;
+                height: 2.5rem;
+            }
+        }
+    }
+    .loan-discription {
+        font-family: $font-opensemibold;
+        font-size: 0.875rem;
+        line-height: 15px;
+        margin-left: 5px;
+        color: $white;
+        padding: 0.3125rem 0.3125rem;
+        border-radius: 100px;
+        display: none;
+        box-shadow: 0 2px 0px 0px #e6e5db;
+        text-align: center;
+        width: 97px;
+        .breakLine {
+            display: block;
+        }
+        @include respond-to(large) {
+            box-shadow: none;
+            color: $colorgray;
+            font-size: 0.75rem;
+            line-height: 1rem;
+            padding: 0;
+            margin-left: 0;
+        }
+        @include respond-to(large) {
+            display: block;
+            width: auto;
+        }
+    }
+}
+

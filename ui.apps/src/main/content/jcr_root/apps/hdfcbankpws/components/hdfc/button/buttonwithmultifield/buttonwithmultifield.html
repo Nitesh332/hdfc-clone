@@ -1,0 +1,45 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.customCta="${caConfig.getCAProperties}">
+
+
+  <div class="${customCta.actionContainerClassName}" data-aos="${customCta.aosEffect @context='attribute'}" data-aos-duration="${customCta.aosDuration @context='number'}"
+    data-aos-offset="${customCta.aosOffset @context='number'}" data-aos-delay="${customCta.aosDelay @context='number'}"
+    data-aos-anchor="${customCta.aosAnchor @context='attribute'}" jsname="aosInit" data-onparent="${customCta.listApplyParent @ context='text'}"
+    data-delaystep="${customCta.aosDelayStep @context='number'}" data-durationstep="${customCta.aosDurationStep @context='number'}"
+    data-aos-anchor-placement="${customCta.aosAnchorPlacement @context='attribute'}" aria-label="${customCta.accessibilityLabel}" >
+    <sly data-sly-list.multiButton="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${multiButton.name == 'multiActions'}">
+        <sly data-sly-list.childMultiActions="${multiButton.children}">
+          <button  class="cmp-button-cta ${childMultiActions.ctaClassName}" 
+            id="${childMultiActions.ctaId}"
+            rel="${childMultiActions.enableNofollow && childMultiActions.link ? 'nofollow' : ''}"
+            data-bgcolor="${childMultiActions.bgColor @ context='text'}"
+            target="${childMultiActions.linkTarget @ context='text'}"
+            data-textcolor="${childMultiActions.textColor @ context='text'}"
+            data-bordercolor="${childMultiActions.borderColor @ context='text'}"
+            data-hoverbgcolor="${childMultiActions.hoverBackgroundColor @ context='text'}"
+            data-hovertextcolor="${childMultiActions.hoverTextColor @ context='text'}" 
+            data-iconcolor="${childMultiActions.iconColor @ context='text'}"
+            data-iconcolorhover="${childMultiActions.iconColorHover @ context='text'}"
+            title="${childMultiActions.linkAltText ? childMultiActions.linkAltText : childMultiActions['jcr:title']}"
+            data-sly-attribute.href="${childMultiActions.link}"
+            data-sly-element="${childMultiActions.link ? 'a' : 'button'}"
+            data-sly-attribute.download="${childMultiActions.downloadAssets=='true'}"            
+            >
+            <span class="cmp-button-cta__text" data-sly-test="${childMultiActions.text}">${childMultiActions.text}
+            </span>
+            <span class="cmp-button-cta__icon ${childMultiActions.iconClassName}"></span>
+          </button>
+        </sly>
+      </sly>
+    </sly>
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'multiActions'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @ context='text'}"
+            data-multiple="${childAosItems.applyOnMultiple @ context='text'}" />
+        </sly>
+      </sly>
+    </sly>
+  </div>
+</sly>

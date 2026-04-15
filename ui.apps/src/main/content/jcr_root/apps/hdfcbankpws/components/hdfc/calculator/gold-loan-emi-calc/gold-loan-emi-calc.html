@@ -1,0 +1,111 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+    <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @context='html'}">
+        <div class="tabs panelcontainer">
+            <div data-placeholder-text="false" class="cmp-tabs">
+                <div data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-hidden="true"
+                    aria-labelledby="tabs-calculator-item-b1519842b7-tab"
+                    class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+                    <div class="calc_wrap">
+                        <form autocomplete="off" data-aos="fade-up" data-aos-duration="800" class="calc_form_wrap">
+                            <div class="range_main_wrap gold_loan_emi_wrap inner_form_wrap">
+                                <div class="form_control">
+                                    <label for="goldLoanEmi-Amt" >${calcValues.loanAmountLabel}</label>
+                                    <div class="input_wrap amount_wrap"><span class="rupee">${calcValues.symbol}</span>
+                                        <input id="goldLoanEmi-Amt" name="loan_amt" type="text"
+                                            placeholder="${calcValues.placeholderValue}"
+                                            value="${calcValues.loanAmountValue}" maxlength="${calcValues.maxlength}"
+                                            aria-labelledby="loan-amount" required class="numericOnly">
+                                        <span style="display:none;" class="tooltip">${calcValues.errMsgOfLoan}</span>
+                                    </div>
+                                </div>
+                                <div class="range_wrap">
+                                    <div id="goldEmiRange" name="loan_range_slider" type="range"
+                                        min="${calcValues.minLoanAmt}" max="${calcValues.maxLoanAmt}"
+                                        step="${calcValues.loanAmountSteps}" value="${calcValues.loanAmountValue}"
+                                        aria-label="${calcValues.loanAmountLabel}" aria-labelledby="loan-amount-range"
+                                        aria-describedby="loan-amount-help" class="slider"></div>
+                                </div>
+                                <div class="number_wrap">
+                                    <span class="min_amt">${calcValues.symbol} ${calcValues.minLoanAmtLabel}</span>
+                                    <span class="max_amt">${calcValues.symbol} ${calcValues.maxLoanAmtLabel}</span>
+                                </div>
+                            </div>
+                            <div class="range_main_wrap gold_loan_emi_wrap inner_form_wrap">
+                                <div class="form_control">
+                                    <label for="goldEmiInterest">${calcValues.roiLabel}</label>
+                                    <div class="input_wrap percent_wrap">
+                                        <input id="goldEmiInterest" name="interest_rate" type="text"
+                                            placeholder="${calcValues.roiPlaceholderValue}"
+                                            value="${calcValues.roiValue}"
+                                            maxlength="${calcValues.maxlengthRateInterest}"
+                                            aria-labelledby="interest-rate" required class="numericDotInputs"><span
+                                            class="years">${calcValues.roiSymbol}</span>
+                                        <span style="display:none;" class="tooltip">${calcValues.errMsgOfRoi}</span>
+                                    </div>
+                                </div>
+                                <div class="range_wrap">
+                                    <div id="goldEmiInterestRange" name="interest_rate_slider" type="range"
+                                        min="${calcValues.minRoiAmt}" max="${calcValues.maxRoiAmt}"
+                                        step="${calcValues.roiSteps}" value="${calcValues.roiValue}"
+                                        aria-labelledby="interest-rate-range" aria-label="${calcValues.roiLabel}"
+                                        aria-describedby="interest-rate-help" class="slider"></div>
+                                </div>
+                                <div class="number_wrap">
+                                    <span class="min_amt">${calcValues.minRoiAmtLabel}${calcValues.roiSymbol}
+                                        ${calcValues.labelForMinMax}</span>
+                                    <span class="max_amt">${calcValues.maxRoiAmtLabel}${calcValues.roiSymbol}
+                                        ${calcValues.labelForMinMax}</span>
+                                </div>
+                            </div>
+                        </form>
+                        <div data-aos="fade-up" data-aos-duration="800" class="graph_wrap">
+                            <div class="borrow-wrapp" aria-live="polite" role="status">
+                                <p class="borrowText"
+                                    data-currencySymbol="${calcValues.currencySymbol @context='text'}">
+                                    <img src="${calcValues.fileReferenceOutputImg}" alt="${calcValues.altTextOutput}"
+                                        height="34" width="34"
+                                        data-sly-test="${calcValues.fileReferenceOutputImg}">${calcValues.mainText}<span
+                                        id="goldLoanEmiResult"
+                                        class="amt ammount underline">52,994</span>${calcValues.principalText}<span
+                                        id="goldEmiPrincipalAmt"
+                                        class="amt ammount">45,78,320</span>${calcValues.finalText}
+                                </p>
+
+                            </div>
+
+                            <div class="btn_wrap">
+                                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                    <sly data-sly-test="${caData.name == 'eligibilityActions'}">
+                                        <sly data-sly-list.action="${caData.children}">
+                                            <button class="cmp-teaser__action-link ${action.ctaClassName}"
+                                                href="${action.link}" id='${action.idAction}'
+                                                target='${action.linkTarget}'
+                                                title="${action.linkAltText ? action.linkAltText : action.text}"
+                                                rel="${action.enableNofollow}"
+                                                data-textcolor='${action.textColor @context="text"}'
+                                                data-bgcolor='${action.bgColor @context="text"}'
+                                                data-bordercolor='${action.borderColor @context="text"}'
+                                                data-hoverbgcolor='${action.hoverBgColor @context="text"}'
+                                                data-hovertextcolor='${action.hoverTextColor @context="text"}'
+                                                data-iconcolor="${action.iconColor @context='text'}"
+                                                data-iconcolorhover="${action.iconColorHover @context='text'}"
+                                                data-labeltext="${action.text @context='text'}"
+                                                data-sly-element="${action.link ? 'a' : 'button'}"
+                                                data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                                <span
+                                                    class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                                    data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                                            </button>
+                                        </sly>
+                                    </sly>
+                                </sly>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</sly>

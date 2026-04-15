@@ -1,0 +1,39 @@
+@import "../../../../global/css/mixins" ,  "../../../../global/css/variables";
+.cc_wraper.calculatorsWrapper .total-mSpend-section .totalcalc-card.offer_label {
+    padding-top: 26px;
+    @include respond-to(large) {
+        padding-top: 35px;
+    }
+}
+
+.calculatorsWrapper {
+    .total-mSpend-section .totalcalc-card {
+        position: relative;
+
+        .label {
+            display: none;
+        }
+    }
+
+    .total-mSpend-section .offer_label {
+        .label {
+            position: absolute;
+            top: -6px;
+            left: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            p {
+                position: absolute;
+                font-family: $font-openbold;
+                font-size: 12px;
+            }
+
+            @include respond-to(extralarge) {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    }
+}

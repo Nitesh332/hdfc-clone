@@ -1,0 +1,455 @@
+<sly data-sly-use.successStories="${'com.hdfcbank.pws.core.models.SuccessStories'}">
+  <sly data-sly-test.successStoriesCfData="${successStories.getSuccessStoriesData}" />
+  <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+  <sly data-sly-list.storiesObj="${caConfig.getCAProperties}">
+    <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+      <div class="div-left">
+        <div class="div-line"></div>
+        <div class="timesection">
+          <div class="swiper left-tabs">
+            <div class="swiper-container" data-swiperContainerClass="${storiesObj.swiperContainerClassTab @ context='html'}">
+              <div class="input_get_div" data-adaptiveheight="${swiperModel.isAdaptiveHeightTab @context='html'}"
+                data-autoheight="${storiesObj.isAutoHeightTab @context='html'}"
+                data-autowidth="${storiesObj.isAutoWidthTab @context='html'}"
+                data-indicatorShapes="${storiesObj.indicatorShapesTab @context='html'}"
+                data-infinite="${storiesObj.isInfiniteTab @context='html'}"
+                data-delay="${storiesObj.isdelayTab @context='html'}"
+                data-speed="${storiesObj.isspeedTab @context='html'}"
+                data-direction="${storiesObj.directionTab @context='html'}"
+                data-mousewheelcontrol="${storiesObj.indicatorShapesTab == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                data-hashnavigation="${storiesObj.indicatorShapesTab == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                data-historynavigation="${storiesObj.indicatorShapesTab == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                data-controller="${storiesObj.indicatorShapesTab == 'Controller' ? 'true' : 'false' @context='html'}"
+                data-forceToAxis="${storiesObj.forceToAxisTab @context='html'}"
+                data-slideShadowsMouse="${storiesObj.slideShadowsMouseTab @context='html'}"
+                data-shadowOffsetMouse="${storiesObj.shadowOffsetMouseTab @context='html'}"
+                data-shadowOffsetController="${storiesObj.shadowOffsetControllerTab @context='html'}"
+                data-shadowOffsetCube="${storiesObj.getShadowOffsetCube @context='html'}"
+                data-shadowScaleMouse="${storiesObj.shadowScaleMouseTab @context='html'}"
+                data-shadowScaleCover="${storiesObj.shadowScaleTab @context='html'}"
+                data-replaceStateHas="${storiesObj.replaceStateHasTab @context='html'}"
+                data-replaceStateHistory="${storiesObj.replaceStateHistoryTab @context='html'}"
+                data-watchState="${storiesObj.watchStateTab @context='html'}"
+                data-mousewheelenable="${storiesObj.enableMouseWheelTab @context='html'}"
+                data-enabled="${storiesObj.enabledTab @context='html'}"
+                data-keepQuery="${storiesObj.keepQueryTab @context='html'}"
+                data-key="${storiesObj.keyTab @context='html'}" data-control="${storiesObj.controlTab @ context='html'}"
+                data-inverse="${storiesObj.inverseTab @ context='html'}" data-root="${storiesObj.rootTab  @context='html'}"
+                data-spaceBetween="${storiesObj.spaceBetweenTab @context='html'}"
+                data-slidesPerView="${storiesObj.slidesPerViewTab @context='html'}"
+                data-centeredSlides="${storiesObj.centeredSlidesTab @context='html'}"
+                data-slideToClickSlide="${storiesObj.slideToClickSlide @context='html'}"
+                data-watchOverflow="${storiesObj.watchOverflow @context='html'}"
+                data-watchSlidesProgress="${storiesObj.watchSlidesProgress @context='html'}"
+                data-updateOnWindowResize="${storiesObj.updateOnWindowResize @context='html'}"
+                data-jsonObject="${storiesObj.jsonObject @ context='html'}">
+              </div>
+              <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @ context='html'}"
+                  data-centeredslidemobile="${responsiveList.centeredSlidemobile @ context='html'}"
+                  data-offsetafter="${responsiveList.offsetAfter @ context='html'}" data-freemode="${responsiveList.freeMode @ context='html'}"
+                  data-shortswipes="${responsiveList.shortSwipes @ context='html'}"
+                  data-watchslidesprogress="${responsiveList.watchSlidesProgress @ context='html'}"
+                  data-slidepergroup="${responsiveList.slidesPerGroup @ context='html'}"
+                  data-sliderperview="${responsiveList.sliderperview @ context='html'}"
+                  data-spaceBetween="${responsiveList.spaceBetween @ context='html'}" data-isArrowMulti="${responsiveList.isArrowMulti @ context='html'}"
+                  data-IsdotsMulti="${responsiveList.isDotMulti @ context='html'}" data-direction="${responsiveList.directionResponsive @ context='html'}"
+                  data-centeredSlidesMobile="${responsiveList.centeredSlidesMobile @ context='html'}">
+
+                </div>
+              </sly>
+              <div class="swiper-wrapper">
+                <sly data-sly-list.storyKey="${successStoriesCfData.keySet}">
+                  <sly data-sly-list.cardObj="${successStoriesCfData[storyKey]}">
+                    <div class="swiper-slide left-tabs-slide">
+                      <div class="tm-circle">
+                        <div class="tm-c"></div>
+                        <div class="timelink">${cardObj.storyYear @ context='text'}</div>
+                      </div>
+                    </div>
+                  </sly>
+                </sly>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="div-right">
+        <div class="para">
+          ${storiesObj.paraText @ context='html'}
+        </div>
+        <div id="section-1" class="div-right-l section">
+          <div class="div-mobile">
+            <div class="div-mline"> </div>
+            <div class="mtimesection">
+              <div class="swiper mobile-tabs">
+                <div class="swiper-container" data-swiperContainerClass="${storiesObj.swiperContainerClassTabMobile @ context='html'}">
+                  <div class="input_get_div" data-adaptiveheight="${swiperModel.isAdaptiveHeightTabMobile @context='html'}"
+                    data-autoheight="${storiesObj.isAutoHeightTabMobile @context='html'}"
+                    data-autowidth="${storiesObj.isAutoWidthTabMobile @context='html'}"
+                    data-indicatorShapes="${storiesObj.indicatorShapesTabMobile @context='html'}"
+                    data-infinite="${storiesObj.isInfiniteTabMobile @context='html'}"
+                    data-delay="${storiesObj.isdelayTabMobile @context='html'}"
+                    data-speed="${storiesObj.isspeedTabMobile @context='html'}"
+                    data-direction="${storiesObj.directionTabMobile @context='html'}"
+                    data-mousewheelcontrol="${storiesObj.indicatorShapesTabMobile == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                    data-hashnavigation="${storiesObj.indicatorShapesTabMobile == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                    data-historynavigation="${storiesObj.indicatorShapesTabMobile == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                    data-controller="${storiesObj.indicatorShapesTabMobile == 'Controller' ? 'true' : 'false' @context='html'}"
+                    data-forceToAxis="${storiesObj.forceToAxisTabMobile @context='html'}"
+                    data-slideShadowsMouse="${storiesObj.slideShadowsMouseTabMobile @context='html'}"
+                    data-shadowOffsetMouse="${storiesObj.shadowOffsetMouseTabMobile @context='html'}"
+                    data-shadowOffsetController="${storiesObj.shadowOffsetControllerTabMobile @context='html'}"
+                    data-shadowOffsetCube="${storiesObj.getShadowOffsetCubeMobile @context='html'}"
+                    data-shadowScaleMouse="${storiesObj.shadowScaleMouseTabMobile @context='html'}"
+                    data-shadowScaleCover="${storiesObj.shadowScaleTabMobile @context='html'}"
+                    data-replaceStateHas="${storiesObj.replaceStateHasTabMobile @context='html'}"
+                    data-replaceStateHistory="${storiesObj.replaceStateHistoryTabMobile @context='html'}"
+                    data-watchState="${storiesObj.watchStateTabMobile @context='html'}"
+                    data-mousewheelenable="${storiesObj.enableMouseWheelTabMobile @context='html'}"
+                    data-enabled="${storiesObj.enabledTabMobile @context='html'}"
+                    data-keepQuery="${storiesObj.keepQueryTabMobile @context='html'}"
+                    data-key="${storiesObj.keyTabMobile @context='html'}" data-control="${storiesObj.controlTabMobile @ context='html'}"
+                    data-inverse="${storiesObj.inverseTabMobile @ context='html'}" data-root="${storiesObj.rootTabMobile  @context='html'}"
+                    data-spaceBetween="${storiesObj.spaceBetweenTabMobile @context='html'}"
+                    data-slidesPerView="${storiesObj.slidesPerViewTabMobile @context='html'}"
+                    data-centeredSlides="${storiesObj.centeredSlidesTabMobile @context='html'}"
+                    data-slideToClickSlide="${storiesObj.slideToClickSlideMobile @context='html'}"
+                    data-watchOverflow="${storiesObj.watchOverflowMobile @context='html'}"
+                    data-watchSlidesProgress="${storiesObj.watchSlidesProgressMobile @context='html'}"
+                    data-updateOnWindowResize="${storiesObj.updateOnWindowResizeMobile @context='html'}"
+                    data-jsonObject="${storiesObj.jsonObject @ context='html'}">
+                  </div>
+                  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'multiFieldsetContent'}">
+                      <sly data-sly-list.responsiveList="${caData.children}">
+                        <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @ context='html'}"
+                          data-centeredslidemobile="${responsiveList.centeredSlidemobile @ context='html'}"
+                          data-offsetafter="${responsiveList.offsetAfter @ context='html'}" data-freemode="${responsiveList.freeMode @ context='html'}"
+                          data-shortswipes="${responsiveList.shortSwipes @ context='html'}"
+                          data-watchslidesprogress="${responsiveList.watchSlidesProgress @ context='html'}"
+                          data-slidepergroup="${responsiveList.slidesPerGroup @ context='html'}"
+                          data-sliderperview="${responsiveList.sliderperview @ context='html'}"
+                          data-spaceBetween="${responsiveList.spaceBetween @ context='html'}"
+                          data-isArrowMulti="${responsiveList.isArrowMulti @ context='html'}"
+                          data-IsdotsMulti="${responsiveList.isDotMulti @ context='html'}"
+                          data-direction="${responsiveList.directionResponsive @ context='html'}"
+                          data-centeredSlidesMobile="${responsiveList.centeredSlidesMobile @ context='html'}">
+
+                        </div>
+                      </sly>
+                    </sly>
+                  </sly>
+                  <div class="swiper-wrapper">
+                    <sly data-sly-list.storyKey="${successStoriesCfData.keySet}">
+                      <sly data-sly-list.cardObj="${successStoriesCfData[storyKey]}">
+                        <div class="swiper-slide">
+                          <div class="tm-circle">
+                            <div class="tm-c"></div>
+                            <div class="timelink">${cardObj.storyYear @ context='text'}</div>
+                          </div>
+                        </div>
+                      </sly>
+                    </sly>
+                  </div>
+                  <div
+                  class="swiper-pagination ${storiesObj.swiperContainerClassTabMobile}-pagination"
+                  data-sly-test="${storiesObj.enablePaginationTabMobile  @context='html'}"></div>
+                <div class="swiper-btn-wrap"
+                  data-sly-unwrap="${!storiesObj.wrapperForBtnTabMobile @ context='html'}">
+                  <sly data-sly-test="${storiesObj.sliderNavigationTabMobile  @context='html'}">>
+                    <div class="swiper-button-prev mobile-prev ${storiesObj.swiperContainerClassTabMobile}-prev"></div>
+                    <div class="swiper-button-next mobile-next ${storiesObj.swiperContainerClassTabMobile}-next"></div>
+                  </sly>
+                </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+          <div class="swiper gallery-slider">
+            <div class="swiper-container" data-swiperContainerClass="${storiesObj.swiperContainerClassContent @ context='html'}">
+              <div class="input_get_div" data-adaptiveheight="${storiesObj.isAdaptiveHeightContent @context='html'}"
+                data-autoheight="${storiesObj.isAutoHeightContent @context='html'}"
+                data-autowidth="${storiesObj.isAutoWidthContent @context='html'}"
+                data-infinite="${storiesObj.isInfiniteContent @context='html'}"
+                data-delay="${storiesObj.isdelayContent @context='html'}"
+                data-speed="${storiesObj.isspeedContent @context='html'}"
+                data-direction="${storiesObj.directionContent @context='html'}"
+                data-slideShadowsMouse="${storiesObj.getSlideShadowsMouse @context='html'}"
+                data-slideShadowsCube="${storiesObj.slideShadowsCubeContent @context='html'}"
+                data-slideShadowsCard="${storiesObj.getSlideShadowsCard @context='html'}"
+                data-slideShadowsFlip="${storiesObj.slideShadowsFlipContent @context='html'}"
+                data-slideShadowsCover="${storiesObj.slideShadowsCoverContent @context='html'}"
+                data-shadowOffsetMouse="${storiesObj.getShadowOffsetMouse @context='html'}"
+                data-shadowOffsetController="${storiesObj.getShadowOffsetController @context='html'}"
+                data-shadowOffsetCube="${storiesObj.shadowOffsetCubeContent @context='html'}"
+                data-shadowScaleMouse="${storiesObj.getShadowScaleMouse @context='html'}"
+                data-shadowScaleCover="${storiesObj.getScale @context='html'}"
+                data-replaceStateHas="${storiesObj.getReplaceStateHas @context='html'}"
+                data-replaceStateHistory="${storiesObj.replaceStateHistory @context='html'}"
+                data-watchState="${storiesObj.getWatchState @context='html'}"
+                data-mousewheelenable="${properties.enableMouseWheel @context='html'}"
+                data-enabled="${storiesObj.getEnabled @context='html'}"
+                data-keepQuery="${storiesObj.getKeepQuery @context='html'}"
+                data-key="${storiesObj.getKey @context='html'}" data-control="${storiesObj.getControl @ context='html'}"
+                data-inverse="${storiesObj.inverse @ context='html'}"
+                data-navigation="${storiesObj.getSliderNavigation  @context='html'}"
+                data-SlidePrev="${storiesObj.getIsSlidePrev @context='html'}"
+                data-effect="${storiesObj.indicatoreffectsContent @context='html'}"
+                data-effectmobile="${storiesObj.indicatoreffectsMobileContent @ context='html'}"
+                data-shadow="${storiesObj.shadowContent @context='html'}"
+                data-rotateCard="${storiesObj.rotateCardContent @context='html'}"
+                data-rotateCover="${storiesObj.rotateCoverContent @context='html'}"
+                data-perSlideOffset="${storiesObj.perSlideOffsetContent @context='html'}"
+                data-perSlideRotate="${storiesObj.perSlideRotateContent  @context='html'}"
+                data-next="${storiesObj.nextContent @context='html'}"
+                data-prev="${storiesObj.prevContent @context='html'}"
+                data-perspective="${storiesObj.perspectiveContent  @context='html'}"
+                data-shadowPerProgress="${storiesObj.shadowPerProgressContent @context='html'}"
+                data-limitProgress="${storiesObj.limitProgressContent @context='html'}"
+                data-progressMultiplier="${storiesObj.progressMultiplierContent @context='html'}"
+                data-limitRotation="${storiesObj.limitRotationContent @context='html'}"
+                data-crossFade="${storiesObj.crossFadeContent @context='html'}"
+                data-depth="${storiesObj.depthContent  @context='html'}"
+                data-modifier="${storiesObj.modifierContent  @context='html'}"
+                data-stretch="${storiesObj.stretchContent @context='html'}"
+                data-scale="${storiesObj.scaleContent @context='html'}"
+                data-root="${storiesObj.getRoot  @context='html'}"
+                data-spaceBetween="${storiesObj.spaceBetweenContent @context='html'}"
+                data-slidesPerView="${storiesObj.slidesPerViewContent @context='html'}"
+                data-centeredSlides="${storiesObj.centeredSlidesContent @context='html'}"
+                data-allowTouchMove="${storiesObj.allowTouchMove @context='html'}"
+                data-centeredSlidesMobile="${storiesObj.centeredSlidesMobileContent @ context='html'}"
+                data-shadowMobile="${storiesObj.shadowMobileContent @context='html'}"
+                data-rotateCardMobile="${storiesObj.rotateCardMobileContent @context='html'}"
+                data-autofocusslide="${swiperObj.autoFocusSlide @context='html'}"
+                data-rotateCoverMobile="${storiesObj.getRotateCoverMobile @context='html'}"
+                data-perSlideOffsetMobile="${storiesObj.getPerSlideOffsetMobile @context='html'}"
+                data-perSlideRotateMobile="${storiesObj.perSlideRotateMobile @context='html'}"
+                data-nextMobile="${storiesObj.nextMobileContent @context='html'}"
+                data-prevMobile="${storiesObj.prevMobileContent @context='html'}"
+                data-perspectiveMobile="${storiesObj.perspectiveMobileContent @context='html'}"
+                data-shadowPerProgressMobile="${storiesObj.shadowPerProgressMobileContent @context='html'}"
+                data-limitProgressMobile="${storiesObj.limitProgressMobileContent @context='html'}"
+                data-progressMultiplierMobile="${storiesObj.progressMultiplierMobileContent @context='html'}"
+                data-limitRotationMobile="${storiesObj.limitRotationMobileContent @context='html'}"
+                data-crossFadeMobile="${storiesObj.crossFadeMobileContent @context='html'}"
+                data-depthMobile="${storiesObj.depthMobileContent @context='html'}"
+                data-modifierMobile="${storiesObj.modifierMobileContent @context='html'}"
+                data-stretchMobile="${storiesObj.stretchMobileContent @context='html'}"
+                data-scaleMobile="${storiesObj.scaleMobileContent @context='html'}"
+                data-breakpointmobile="${properties.breakpointMobile @ context='html'}"
+                data-slidesPerViewCardMobile="${storiesObj.slidesPerViewCardMobile @ context='html'}"
+                data-infiniteDifferentEffect="${storiesObj.infiniteSecondEffectContent @ context='html'}"
+                data-jsonObject="${storiesObj.jsonObject @ context='html'}">
+              </div>
+              <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                <sly data-sly-test="${caData.name == 'multiFieldsetContent'}">
+                  <sly data-sly-list.responsiveList="${caData.children}">
+                    <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @ context='html'}"
+                      data-centeredslidemobile="${responsiveList.centeredSlidemobile @ context='html'}"
+                      data-offsetafter="${responsiveList.offsetAfter @ context='html'}" data-freemode="${responsiveList.freeMode @ context='html'}"
+                      data-shortswipes="${responsiveList.shortSwipes @ context='html'}"
+                      data-watchslidesprogress="${responsiveList.watchSlidesProgress @ context='html'}"
+                      data-slidepergroup="${responsiveList.slidesPerGroup @ context='html'}"
+                      data-sliderperview="${responsiveList.sliderperview @ context='html'}"
+                      data-spaceBetween="${responsiveList.spaceBetween @ context='html'}"
+                      data-isArrowMulti="${responsiveList.isArrowMulti @ context='html'}" data-IsdotsMulti="${responsiveList.isDotMulti @ context='html'}"
+                      data-direction="${responsiveList.directionResponsive @ context='html'}"
+                      data-centeredSlidesMobile="${responsiveList.centeredSlidesMobile @ context='html'}">
+
+                    </div>
+                  </sly>
+                </sly>
+              </sly>
+              <div class="swiper-wrapper">
+                <sly data-sly-list.storyKey="${successStoriesCfData.keySet}">
+                  <sly data-sly-list.cardObj="${successStoriesCfData[storyKey]}">
+                    <div class="swiper-slide">
+                      <div class="swiper success-stories-swiper">
+                        <h3 class="tm-date">${cardObj.storyYear @ context='text'}</h3>
+                        <div class="swiper-container"
+                          data-swiperContainerClass="${storiesObj.swiperContainerClassCard @ context='html'}">
+                          <div class="input_get_div"
+                            data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                            data-autoheight="${storiesObj.isAutoHeight @context='html'}"
+                            data-autowidth="${storiesObj.isAutoWidth @context='html'}"
+                            data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                            data-infinite="${swiperModel.getInfinite @context='html'}"
+                            data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                            data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                            data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                            data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                            data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                            data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                            data-delay="${swiperModel.getIsdelay @context='html'}"
+                            data-speed="${swiperModel.getIsSpeed @context='html'}"
+                            data-direction="${swiperModel.getDirection @context='html'}"
+                            data-allowTouchMove="${storiesObj.allowTouchMoveCard @context='html'}"
+                            data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                            data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                            data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                            data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                            data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                            data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                            data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                            data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                            data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                            data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                            data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                            data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                            data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                            data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                            data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                            data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                            data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                            data-watchState="${swiperModel.getWatchState @context='html'}"
+                            data-mousewheelenable="${storiesObj.enableMouseWheel @context='html'}"
+                            data-enabled="${swiperModel.getEnabled @context='html'}"
+                            data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+                            data-key="${swiperModel.getKey @context='html'}" data-control="${swiperModel.getControl @ context='html'}"
+                            data-inverse="${swiperModel.inverse @ context='html'}"
+                            data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                            data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                            data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                            data-effectmobile="${storiesObj.indicatoreffectsMobile @ context='html'}"
+                            data-shadow="${swiperModel.getShadow @context='html'}"
+                            data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                            data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                            data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                            data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                            data-next="${swiperModel.getNext @context='html'}"
+                            data-prev="${swiperModel.getPrev @context='html'}"
+                            data-perspective="${swiperModel.getPerspective  @context='html'}"
+                            data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                            data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                            data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                            data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                            data-crossFade="${swiperModel.getCrossFade @context='html'}"
+                            data-depth="${swiperModel.getDepth  @context='html'}"
+                            data-modifier="${swiperModel.getModifier  @context='html'}"
+                            data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                            data-stretch="${swiperModel.getStretch @context='html'}"
+                            data-scale="${swiperModel.getScale @context='html'}"
+                            data-accessibility="${swiperModel.accessibility @ context='html'}"
+                            data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                            data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                            data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                            data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                            data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                            data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                            data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                            data-root="${swiperModel.getRoot  @context='html'}"
+                            data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                            data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                            data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                            data-centeredSlidesMobile="${storiesObj.centeredSlidesMobile @ context='html'}"
+                            data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                            data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                            data-autofocusslide="${swiperObj.autoFocusSlide @context='html'}"
+                            data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                            data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                            data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                            data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                            data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                            data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                            data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                            data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                            data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                            data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                            data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                            data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                            data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                            data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                            data-scaleMobile="${swiperModel.getScaleMobile @context='html'}"
+                            data-ismobilecheck="${storiesObj.isMobile @ context='html'}" data-isdesktop="${storiesObj.isDesktop @ context='html'}"
+                            data-breakpointmobile="${storiesObj.breakpointMobile @ context='html'}"
+                            data-noofImagePreload="${storiesObj.noofImagePreload @context='html'}"
+                            data-enablePreLoad="${storiesObj.enablePreLoad @ context='html'}"
+                            data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @ context='html'}"
+                            data-infiniteDifferentEffect="${storiesObj.infiniteSecondEffect @ context='html'}"
+                            data-jsonObject="${swiperModel.jsonObject @ context='html'}"
+                            data-slideindicator="${storiesObj.slideIndicator @ context='html'}">
+                          </div>
+                          <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                            <sly data-sly-test="${caData.name == 'multiFieldsetCard'}">
+                              <sly data-sly-list.responsiveList="${caData.children}">
+                                <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @ context='html'}"
+                                  data-centeredslidemobile="${responsiveList.centeredSlidemobile @ context='html'}"
+                                  data-offsetafter="${responsiveList.offsetAfter @ context='html'}"
+                                  data-freemode="${responsiveList.freeMode @ context='html'}"
+                                  data-shortswipes="${responsiveList.shortSwipes @ context='html'}"
+                                  data-watchslidesprogress="${responsiveList.watchSlidesProgress @ context='html'}"
+                                  data-slidepergroup="${responsiveList.slidesPerGroup @ context='html'}"
+                                  data-sliderperview="${responsiveList.sliderperview @ context='html'}"
+                                  data-spaceBetween="${responsiveList.spaceBetween @ context='html'}"
+                                  data-isArrowMulti="${responsiveList.isArrowMulti @ context='html'}"
+                                  data-IsdotsMulti="${responsiveList.isDotMulti @ context='html'}"
+                                  data-direction="${responsiveList.directionResponsive @ context='html'}"
+                                  data-centeredSlidesMobile="${responsiveList.centeredSlidesMobile @ context='html'}">
+
+                                </div>
+                              </sly>
+                            </sly>
+                          </sly>
+                          <div class="swiper-wrapper">
+                            <sly data-sly-list.cardObjChild="${cardObj.innerData}">
+
+                              <div class="swiper-slide">
+                                <div class="tm-container">
+                                  <div class="tm-div">
+                                    <div class="tm-title">${cardObjChild.storyTitle @ context='html'}</div>
+                                    <div class="tm-description">${cardObjChild.storyDesc @ context='html'}</div>
+                                    <a href="${cardObjChild.ctaLink}"
+                                      target="${cardObjChild.openInNewTab ? '_blank' : '_self'}"
+                                      rel="${cardObjChild.enableNoFollow ? 'nofollow' : ''}"
+                                      data-sly-attribute.download="${cardObjChild.enableAssetDownload}" data-sly-test="${cardObjChild.ctaText @context='text'}">
+                                      <button class="tm-download ${cardObjChild.classname} cmp-button-cta"
+                                        data-bgcolor="${cardObjChild.backgroundColor @ context='text'}"
+                                        data-textcolor="${cardObjChild.textColor @ context='text'}"
+                                        data-bordercolor="${cardObjChild.borderColor @ context='text'}"
+                                        data-hoverbgcolor="${cardObjChild.backgroundColorOnHover @ context='text'}"
+                                        data-hovertextcolor="${cardObjChild.hoverTextColor @ context='text'}"
+                                        data-iconcolor="${cardObjChild.iconColor @ context='text'}"
+                                        data-iconcolorhover="${cardObjChild.iconColorHover @ context='text'}">${cardObjChild.ctaText @
+                                        context='text'}
+                                        <span class="story-icon ${cardObjChild.iconClassname} cmp-button__icon"
+                                          data-sly-test="${cardObjChild.iconClassname}"></span>
+                                      </button></a>
+                                  </div>
+                                  <h3 class="tm-date-mobile">${cardObj.storyYear @ context='text'}</h3>
+                                  <div class="tm-div tm-container-img">
+                                    <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=cardObjChild.imagePath, imageFormat=cardObjChild.dmPreset}" />
+                                    <img data-src="${dmService.getDMURL @context='text'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                      alt="${cardObjChild.alternativeText @context='text'}" class="mobile-img lozad"></div>
+                                </div>
+                              </div>
+                            </sly>
+                          </div>
+                          <div
+                            class="swiper-pagination success-stories-pagination ${storiesObj.swiperContainerClassCard}-pagination"
+                            data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+                          <div class="slide-indicator tm-slides" data-sly-test="${storiesObj.slideIndicator @ context='html'}"></div>
+                          <div class="swiper-btn-wrap"
+                            data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+                            <sly data-sly-test="${swiperModel.getSliderNavigation  @context='html'}">
+                              <div class="swiper-button-prev ${storiesObj.swiperContainerClassCard}-prev"></div>
+                              <div class="swiper-button-next ${storiesObj.swiperContainerClassCard}-next"></div>
+                            </sly>
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </sly>
+                </sly>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </sly>
+  </sly>
+
+</sly>

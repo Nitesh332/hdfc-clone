@@ -1,0 +1,129 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+  <sly data-sly-use.cardData="${'com.hdfcbank.pws.core.models.BlogsListingModel'}">
+
+    <section class="money-choices type2 bl-money-choices" jsname="aosInit"
+      data-aos="${dialogData.aosEffect @context='attribute'}"
+      data-aos-duration="${dialogData.aosDuration @context='number'}" data-aos-delay="${dialogData.aosDelay @context='number'}"
+      data-aos-offset="${dialogData.aosOffset @context='number'}" data-aos-anchor="${dialogData.aosAnchor @context='attribute'}"
+      data-aos-anchor-placement="${dialogData.aosAnchorPlacement @context='attribute'}" data-delaystep="${dialogData.aosDelayStep @context='number'}"
+      data-onparent="${dialogData.listApplyParent @context='attribute'}" data-durationstep="${dialogData.aosDurationStep @context='number'}">
+
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'childAosField'}">
+          <sly data-sly-list.childAosItems="${caData.children}">
+            <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @ context='text'}"
+              data-multiple="${childAosItems.applyOnMultiple @ context='text'}" />
+          </sly>
+        </sly>
+      </sly>
+
+
+      <div class="subCategoryMatch box-container" data-category="${cardData.getCategory.category @ context = 'text'}"
+        data-subcategory="${cardData.getCategory.subCategory @ context = 'text'}" data-tags="${cardData.getCategory.tags @ context = 'text'}"
+        data-type="${cardData.getCategory.type @ context = 'text'}" data-limit="${dialogData.limitPerPage @ context = 'number'}"
+        data-all="${dialogData.displayAllBlog @ context = 'text'}">
+
+        <div class="cmp-container">
+
+          <div class="cmp-title">
+            <h2 aria-label="${dialogData.title}" class="cmp-title__text bl-title">${dialogData.title}</h2>
+          </div>
+
+          <div class="responsivegrid mc-tab-content-block">
+
+            <sly data-sly-list.data="${cardData.getBlogsListingData}">
+
+              <div class="teaser mc-card">
+                <sly data-sly-list.subCategoryObj="${data.subCategory}">
+                  <input type="hidden" class="subCategoryMatchSingleData" value="${subCategoryObj.getAsString}" />
+                </sly>
+                <div class="cmp-teaser">
+                  <div class="cmp-teaser__image" data-sly-test="${data.main @context = 'text'}">
+                    <div class="cmp-image">
+                      <span class="imgBadge" data-sly-test="${data.type.getAsString}">${data.type.getAsString}</span>
+
+                      <a href="${data.redirection}.html" title="">
+                        <picture class="d-block" data-sly-unwrap="${!('/' in data.desktopImage[0].toString || '/' in data.tabViewImage[0].toString || '/' in data.mobileViewImage[0].toString)}">
+
+                          <source media="(max-width:1024px)"
+                            data-srcset="${data.desktopImage @context='attribute'}" data-sly-test="${'/' in data.desktopImage[0].toString}" >
+                          <source media="(max-width:767px)"
+                            data-srcset="${data.tabViewImage @context='attribute'}" data-sly-test="${'/' in data.tabViewImage[0].toString}" >
+                          <source media="(max-width:540px)"
+                            data-srcset="${data.mobileViewImage @context='attribute'}" data-sly-test="${'/' in data.mobileViewImage[0].toString}" >
+                              
+                          <img class="cmp-image__image lozad" src="/content/dam/hdfcbankpws/in/en/preview-img.png" 
+                               alt="img" data-src="${data.main @context = 'text'}" data-sly-test="${'/' in data.main[0].toString}">
+
+                        </picture>
+
+                        <span title="play icon"
+                          class="icon-play playManual" data-sly-test="${item.type.getAsString == 'Video'}"></span>
+                        <span title="Icon podcast"
+                          class="icon-podcast playManual" data-sly-test="${item.type.getAsString == 'Podcast'}"></span>
+
+                      </a>
+
+                    </div>
+
+                  </div>
+
+                  <div class="cmp-teaser__content">
+
+                    <div class="mainbadge-area" data-sly-test="${data.tags}">
+                      <sly data-sly-list.tagName="${data.tags}">
+                        <a href="javascript:void(0);" class="mcbadge" data-sly-test="${tagName.getAsString}">${tagName.getAsString}</a>
+                      </sly>
+                    </div>
+
+                    <a href="${data.redirection}.html" aria-label="${data.title.getAsString}" tabindex="0"
+                      class="cmp-teaser__title">${data.title.getAsString}</a>
+
+                    <div class="cmp-teaser__description">
+                      ${data.description.toString @ context='html'}
+                    </div>
+
+                  </div>
+
+                  <div class="bottom-info">
+
+                    <div class="card-wrap">
+                      <span class="icon-clock manual" data-sly-test="${data.dateAndTime}"></span>
+                      <p aria-label="Posted on ${data.dateAndTime}" class="${data.duration.getAsString ? 'card-date' : 'card-date empty-content'}" data-sly-test="${data.dateAndTime}">${data.dateAndTime}
+                      </p>
+                      <p aria-label="${data.duration.getAsString}" class="card-time" data-sly-test="${data.duration.getAsString}">${data.duration.getAsString}</p>
+                    </div>
+
+                    <div aria-label="Total views ${data.views.getAsString}" class="card-view" data-sly-test.dataVwStr="${data.views.getAsString}"><span
+                        class="icon-view viewIcon" data-sly-test="${dataVwStr}"></span><span>${data.views.getAsString}</span></div>
+
+                  </div>
+                </div>
+              </div>
+
+            </sly>
+
+          </div>
+
+          <div class="pagination-wrapper">
+            <ul class="pagination-list">
+              <li class="prev-item prev disabled pagination-item">
+                <a href="javascript:void(0)" aria-label="previous list navigation "> <span
+                    class="icon icon-arrow-left"></span></a>
+              </li>
+              <li class="next-item next pagination-item"> <a href="javascript:void(0)"
+                  aria-label="Next list navigation">
+                  <span class="icon icon-arrow-right"></span></a></li>
+            </ul>
+          </div>
+
+
+        </div>
+
+      </div>
+
+
+    </section>
+  </sly>
+</sly>

@@ -1,0 +1,789 @@
+<sly data-sly-use.cardsData="${'com.hdfcbank.pws.core.models.CardsModel'}">
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+        <sly data-sly-test="${dialogData.dataWithoutFilter}">
+            <sly data-sly-test.cardsCFData="${cardsData.getCardsDataWithoutFilter}" />
+        </sly>
+        <sly data-sly-test="${!dialogData.dataWithoutFilter}">
+            <sly data-sly-test.cardsCFData="${cardsData.getCategoryWiseData}" />
+        </sly>
+        <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+            <section id="uniqueCardsSection" jsname="aosInit" data-aos="${dialogData.aosEffect @ context='attribute'}"
+                data-aos-duration="${dialogData.aosDuration  @ context='attribute'}" data-aos-delay="${dialogData.aosDelay  @ context='attribute'}"
+                data-aos-offset="${dialogData.aosOffset @context='attribute'}" data-aos-anchor="${dialogData.aosAnchor @context='attribute'}"
+                data-aos-anchor-placement="${dialogData.aosAnchorPlacement @context='attribute'}"
+                data-onparent="${dialogData.listApplyParent @context='attribute'}" data-delaystep="${dialogData.aosDelayStep @context='attribute'}"
+                data-durationstep="${dialogData.aosDurationStep @context='attribute'}">
+
+                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'childAosField'}">
+                        <sly data-sly-list.childAosItems="${caData.children}">
+                            <input type="hidden"
+                                data-aoselements="${childAosItems.aosChildElementName @ context='text'}"
+                                data-multiple="${childAosItems.applyOnMultiple @ context='text'}" />
+                        </sly>
+                    </sly>
+                </sly>
+
+                <div class="cmp-container">
+                    <div class="box-container">
+                        <div class="cmp-container">
+                            <div class="head-row">
+                                <h2 class="section-head" data-labeltext="${dialogData.title @ context='text'}">${dialogData.title @ context='text'}</h2>
+                                <div class="cmp-teaser__action-container filter-container"><a id="teaser-fp-watch1"
+                                        data-cmp-clickable=""
+                                        href="javascript:void(0);" aria-label="Watch" tabindex="0"
+                                        class="cmp-teaser__action-link btn btn-primary filter-trigger"
+                                        data-labeltext="Filter" data-sly-test="${cardsData.getBenefitList}"><span class="icon icon-filter2 icon-left"></span><span
+                                            class="cmp-button__text">Filter</span></a>
+                                    <div class="cards-filter selection-filter unique-filterlist">
+                                        <div tabindex="0" class="select-block filter-select-wraplist">
+                                            <div class="unique-select-btn form-select">
+                                                <div class="sBtn-text primaryOption">Select Category<span
+                                                        class="icon-arrow"></span></div>
+                                            </div>
+                                            <ul class="options">
+                                                <div data-sly-list.benefitsListData="${cardsData.getBenefitList}">
+                                                    <li class="select-option">
+                                                        <div class="custom-checkbox" role="checkbox"
+                                                            aria-checked="false" tabindex="-1">
+                                                            <input id="${benefitsListData}Id"
+                                                                value="${benefitsListData}" name="filterCardCheckbox"
+                                                                type="checkbox" tabindex="0" class="filterCardCb">
+                                                            <label
+                                                                for="${benefitsListData}Id">${benefitsListData}</label>
+                                                        </div>
+                                                    </li>
+                                                </div>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="uniquecards-wrapper">
+                                <div class="unique-tabsWrapper" data-sly-test="${!dialogData.dataWithoutFilter}">
+                                    <span class="previous icon-arrow-left"></span>
+                                    <ul role="tablist" class="unique-tabs no-scrollbar">
+                                        <sly data-sly-list.tabMultifield="${resource.children}">
+                                            <sly data-sly-test="${tabMultifield.name == 'tabMultifield'}">
+                                                <sly data-sly-list.tabMultifieldItem="${tabMultifield.children}">
+                                                    <li role="tab" data-disableCard data-id="content${tabMultifieldItemList.index @ context='text'}"
+                                                        data-name="${tabMultifieldItem.tabName @ context='text'}" 
+                                                        class="${tabMultifieldItemList.first ? 'active' : ''}"
+                                                        data-labeltext="${tabMultifieldItem.tabName @ context='text'}"><span
+                                                            class="icon ${tabMultifieldItem.tabIcon}"></span><span>${tabMultifieldItem.tabName @ context='text'}</span>
+                                                    </li>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                    </ul><span class="next icon-arrow-right"></span>
+                                </div>
+                                <div class="tabContent">
+                                    <sly data-sly-list.tabMultifield="${resource.children}">
+                                        <sly data-sly-test="${tabMultifield.name == 'tabMultifield'}">
+                                            <sly data-sly-list.tabMultifieldItem="${tabMultifield.children}">
+                                                <div data-disableBlankCard="${tabMultifieldItem.disableEmptyCard @ context='text'}"
+                                                    class="content${tabMultifieldItemList.index @ context='text'}"
+                                                    data-for="${tabMultifieldItem.tabName @ context='text'}">
+                                                    <div class="swiper cards-slide-wrap">
+
+                                                        <div class="suggestions-slider swiper-container"
+                                                            data-swiperContainerClass="${properties.swiperContainerClass @ context='text'}"
+                                                            role="group">
+                                                            <div class="input_get_div"
+                                                                data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                                                                data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                                                                data-infinite="${swiperModel.getInfinite @context='html'}"
+                                                                data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                                                                data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                                                                data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                                                                data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                                                                data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                                                                data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                                                                data-delay="${swiperModel.getIsdelay @context='html'}"
+                                                                data-speed="${swiperModel.getIsSpeed @context='html'}"
+                                                                data-direction="${swiperModel.getDirection @context='html'}"
+                                                                data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                                                                data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                                                                data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                                                                data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                                                                data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                                                                data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                                                                data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                                                                data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                                                                data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                                                                data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                                                                data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                                                                data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                                                                data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                                                                data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                                                                data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                                                                data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                                                                data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                                                                data-watchState="${swiperModel.getWatchState @context='html'}"
+                                                                data-enabled="${swiperModel.getEnabled @context='html'}"
+                                                                data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+                                                                data-key="${swiperModel.getKey @context='html'}"
+                                                                data-control="${swiperModel.getControl @context='html'}"
+                                                                data-inverse="${swiperModel.inverse @context='html'}"
+                                                                data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                                                                data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                                                                data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                                                                data-effectmobile="${properties.indicatoreffectsMobile @context='html'}"
+                                                                data-shadow="${swiperModel.getShadow @context='html'}"
+                                                                data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                                                                data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                                                                data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                                                                data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                                                                data-next="${swiperModel.getNext @context='html'}"
+                                                                data-prev="${swiperModel.getPrev @context='html'}"
+                                                                data-perspective="${swiperModel.getPerspective  @context='html'}"
+                                                                data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                                                                data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                                                                data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                                                                data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                                                                data-crossFade="${swiperModel.getCrossFade @context='html'}"
+                                                                data-depth="${swiperModel.getDepth  @context='html'}"
+                                                                data-modifier="${swiperModel.getModifier  @context='html'}"
+                                                                data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                                                                data-stretch="${swiperModel.getStretch @context='html'}"
+                                                                data-scale="${swiperModel.getScale @context='html'}"
+                                                                data-accessibility="${swiperModel.accessibility @context='html'}"
+                                                                data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                                                                data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                                                                data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                                                                data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                                                                data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                                                                data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                                                                data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                                                                data-root="${swiperModel.getRoot  @context='html'}"
+                                                                data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                                                                data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                                                                data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                                                                data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                                                                data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                                                                data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                                                                data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                                                                data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                                                                data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                                                                data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                                                                data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                                                                data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                                                                data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                                                                data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                                                                data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                                                                data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                                                                data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                                                                data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                                                                data-disablebtn="${properties.disableSwiperbtn @ context='text'}"
+                                                                data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                                                                data-scaleMobile="${swiperModel.getScaleMobile @context='html'}"
+                                                                data-ismobilecheck="${properties.isMobile @context='html'}"
+                                                                data-isdesktop="${properties.isDesktop @context='html'}"
+                                                                data-breakpointmobile="${properties.breakpointMobile @context='html'}"
+                                                                data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @context='html'}"
+                                                                data-enablePreLoad="${properties.enablePreLoad @context='html'}"
+                                                                data-noofImagePreload="${properties.noofImagePreload @context='html'}"
+                                                                data-jsonObject="${swiperModel.jsonObject @context='html'}">
+                                                            </div>
+
+                                                            <sly
+                                                                data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                                                                <div class="multiResponsive"
+                                                                    data-breakpoints="${responsiveList.breakpoints @context='html'}"
+                                                                    data-sliderperview="${responsiveList.sliderperview @context='html'}"
+                                                                    data-spaceBetween="${responsiveList.spaceBetween @context='html'}"
+                                                                    data-isArrowMulti="${responsiveList.isArrowMulti @context='html'}"
+                                                                    data-IsdotsMulti="${responsiveList.isDotMulti @context='html'}"
+                                                                    data-direction="${responsiveList.directionResponsive @context='html'}">
+                                                                </div>
+                                                            </sly>
+
+                                                            <div class="swiper-wrapper"
+                                                                data-sly-test="${!dialogData.dataWithoutFilter}">
+                                                                <sly
+                                                                    data-sly-list.categoryWiseData="${cardsCFData[tabMultifieldItem.tabName]}">
+                                                                    <div class="swiper-slide"
+                                                                        tab-name="${tabMultifieldItem.tabName @ context='text'}">
+                                                                        <div class="ourcardSuits-sec">
+                                                                            <div class="card-wrap">
+                                                                                <div class="header-card">
+                                                                                    <div class="leftcard-area">
+                                                                                        <sly
+                                                                                            data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=categoryWiseData.cardImage, imageFormat=categoryWiseData.dmPreset}" />
+                                                                                        <img data-src="${dmService.getDMURL @ context='text'}"
+                                                                                            src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                                                                            alt="${categoryWiseData.alt}"
+                                                                                            width="220" height="137"
+                                                                                            class="card-pic lozad">
+                                                                                    </div>
+                                                                                    <div class="rightcard-area">
+                                                                                        <ul class="badge-cont"
+                                                                                            data-sly-test="${categoryWiseData.badgeText}">
+                                                                                            <li> <a title="${categoryWiseData.badgeText}"
+                                                                                                    class="badge ${categoryWiseData.badgeStyle}"
+                                                                                                    style="background:${categoryWiseData.badgeBgColor @context='styleString'};color:${categoryWiseData.badgeColor @context='styleString'};">${categoryWiseData.badgeText}</a>
+                                                                                            </li>
+                                                                                        </ul>
+                                                                                        <h3 tabIndex="0"
+                                                                                            class="card-Title">
+                                                                                            ${categoryWiseData.cardTitle}
+                                                                                        </h3>
+                                                                                        <p tabIndex="0"
+                                                                                            class="card-desc">
+                                                                                            ${categoryWiseData.cardDescription}
+                                                                                        </p>
+                                                                                    </div>
+                                                                                </div>
+                                                                                <div class="body-card">
+                                                                                    <div class="features-card">
+                                                                                        <div class="addtoCOmpare _cardMsg"
+                                                                                            data-sly-test="${!categoryWiseData.disableCompare}">
+                                                                                            <div role="checkbox"
+                                                                                                aria-checked="false"
+                                                                                                tabindex="-1"
+                                                                                                class="custom-check">
+                                                                                                <input
+                                                                                                    id="compare${categoryWiseDataList.index}"
+                                                                                                    data-choosencard="${categoryWiseData.id @context='text'}"
+                                                                                                    name="compareCheckbox"
+                                                                                                    type="checkbox"
+                                                                                                    tabindex="0"
+                                                                                                    class="compareCheckbox">
+                                                                                                <label
+                                                                                                    for="compare${categoryWiseDataList.index}"
+                                                                                                    tabindex="0">Add to
+                                                                                                    compare</label>
+                                                                                            </div>
+                                                                                        </div>
+                                                                                        <div class="features-wrap"
+                                                                                            data-sly-test="${categoryWiseData.featureList}">
+                                                                                            <div class="title-wrap">
+                                                                                                <span
+                                                                                                    class="${categoryWiseData.featureIconName}"></span>
+                                                                                                <h4 tabIndex="0"
+                                                                                                    class="feature-title">
+                                                                                                    ${categoryWiseData.featureTitle}
+                                                                                                </h4>
+                                                                                            </div>
+                                                                                            <ul class="features-box">
+                                                                                                <sly
+                                                                                                    data-sly-list.feature="${categoryWiseData.featureList}">
+                                                                                                    <li tabIndex="0"
+                                                                                                        class="features-list">
+                                                                                                        <span
+                                                                                                            class="icon-check"></span>${feature}
+                                                                                                    </li>
+                                                                                                </sly>
+                                                                                            </ul>
+                                                                                        </div>
+                                                                                        <div class="cashback-wrap"
+                                                                                            data-sly-test="${categoryWiseData.cashbackCardText}">
+                                                                                            <div class="title-wrap">
+                                                                                                <span
+                                                                                                    class="${categoryWiseData.cashBackTitleIcon}"></span>
+                                                                                                <h4 tabIndex="0"
+                                                                                                    class="feature-title">
+                                                                                                    ${categoryWiseData.cashBackTitle}
+                                                                                                </h4>
+                                                                                            </div>
+                                                                                            <p tabIndex="0"
+                                                                                                class="cashBack-text">
+                                                                                                ${categoryWiseData.cashbackCardText}
+                                                                                                <a href="${categoryWiseData.manyMoreOptionLink}"
+                                                                                                    class="link-more"
+                                                                                                    rel="${categoryWiseData.noFollowManyMoreOption ? 'nofollow' : ''}"
+                                                                                                    target="${categoryWiseData.openInNewTabManyMoreOption ?'_blank':'_self'}"
+                                                                                                    data-sly-test="${!categoryWiseData.disableManyMoreOption}">${categoryWiseData.manyMoreText
+                                                                                                    ?
+                                                                                                    categoryWiseData.manyMoreText
+                                                                                                    : 'many more'}
+                                                                                                </a>
+                                                                                            </p>
+                                                                                        </div>
+                                                                                        <div class="benefits-wrap"
+                                                                                            data-sly-test="${categoryWiseData.benefitList}">
+                                                                                            <div class="title-wrap">
+                                                                                                <span
+                                                                                                    class="${categoryWiseData.benefitTitleIcon}"></span>
+                                                                                                <h4 tabIndex="0"
+                                                                                                    class="feature-title">
+                                                                                                    ${categoryWiseData.benefitTitle}
+                                                                                                </h4>
+                                                                                            </div>
+                                                                                            <ul class="badge-cont">
+                                                                                                <sly
+                                                                                                    data-sly-list.benefitsListData="${categoryWiseData.benefitList}">
+                                                                                                    <sly
+                                                                                                        data-sly-test="${benefitsListDataList.index < 4}">
+                                                                                                        <li> <a title="${benefitsListData}"
+                                                                                                                class="badge style-${benefitsListDataList.index}"
+                                                                                                                Style="background:${categoryWiseData.benefitBgColorList[benefitsListDataList.index] @context='styleString'};color:${categoryWiseData.benefitColorList[benefitsListDataList.index] @context='styleString'}">${benefitsListData}</a>
+                                                                                                        </li>
+                                                                                                    </sly>
+                                                                                                </sly>
+                                                                                                <li class="more-benefits"
+                                                                                                    data-sly-test="${categoryWiseData.benefitList.size > 4}">
+                                                                                                    <a href="javascript:void(0);"
+                                                                                                        class="badge badgcount style-6"
+                                                                                                        title="+${size}"
+                                                                                                        data-sly-use.size="${'script.js' @data=categoryWiseData.benefitList.size}">+${size}</a>
+                                                                                                    <div
+                                                                                                        class="benefits-tooltip">
+                                                                                                        <ul
+                                                                                                            class="badge-cont">
+                                                                                                            <sly
+                                                                                                                data-sly-list.benefitsListData="${categoryWiseData.benefitList}">
+                                                                                                                <sly
+                                                                                                                    data-sly-test="${benefitsListDataList.index >= 4}">
+                                                                                                                    <li> <a title="${benefitsListData}"
+                                                                                                                            class="badge style-${benefitsListDataList.index}"
+                                                                                                                            Style="background:${categoryWiseData.benefitBgColorList[benefitsListDataList.index] @context='styleString'};color:${categoryWiseData.benefitColorList[benefitsListDataList.index] @context='styleString'}">${benefitsListData}</a>
+                                                                                                                    </li>
+                                                                                                                </sly>
+                                                                                                            </sly>
+                                                                                                        </ul>
+                                                                                                    </div>
+                                                                                                </li>
+                                                                                            </ul>
+                                                                                        </div>
+                                                                                        <div class="btn_wrap"><a
+                                                                                                class="btn btn-primary"
+                                                                                                href="${categoryWiseData.primaryButtonLink  @ context='text'}"
+                                                                                                title="${categoryWiseData.primaryButtonText  @ context='text'}"
+                                                                                                data-labeltext="${categoryWiseData.primaryButtonText  @ context='text'}"
+                                                                                                target="${categoryWiseData.openLinkInNewTabPrimary ? '_blank' : '_self'}"
+                                                                                                data-sly-test="${categoryWiseData.primaryButtonText}">
+                                                                                                <span
+                                                                                                    class="cmp-button__text">${categoryWiseData.primaryButtonText
+                                                                                                    @
+                                                                                                    context='text'}</span></a>
+                                                                                            <a class="btn btn-primary-outline"
+                                                                                                href="${categoryWiseData.secondaryButtonLink  @ context='text'}"
+                                                                                                title="${categoryWiseData.secondaryButtonText @ context='text'}"
+                                                                                                data-labeltext="${categoryWiseData.secondaryButtonText @ context='text'}"
+                                                                                                target="${categoryWiseData.openLinkInNewTabSecondary ? '_blank' : '_self'}"
+                                                                                                data-sly-test="${categoryWiseData.secondaryButtonText}">
+                                                                                                <span
+                                                                                                    class="cmp-button__text">${categoryWiseData.secondaryButtonText
+                                                                                                    @
+                                                                                                    context='text'}</span></a>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </sly>
+
+                                                                <sly
+                                                                    data-sly-test="${tabMultifieldItemList.index == 0}">
+                                                                    <sly
+                                                                        data-sly-set.defaultEmptyCardDisabled="${tabMultifieldItem.disableEmptyCard}" />
+                                                                </sly>
+
+                                                                <div class="swiper-slide uniqueCardemptyCard"
+                                                                    data-sly-test="${defaultEmptyCardDisabled == 'false'}">
+                                                                    <div class="ourcardSuits-sec">
+                                                                        <div class="card-wrap blur-overlay">
+                                                                            <div class="header-card">
+                                                                                <div class="leftcard-area">
+                                                                                    <sly
+                                                                                        data-sly-use.dialogDataService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=dialogData.cardImage, imageFormat=categoryWiseData.dmPreset}" />
+                                                                                    <img data-src="${dialogDataService.getDMURL @ context='text'}"
+                                                                                        src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                                                                        alt="" width="220" height="137"
+                                                                                        tabindex="-1"
+                                                                                        class="card-pic lozad">
+                                                                                </div>
+                                                                                <div class="rightcard-area">
+                                                                                    <ul class="badge-cont">
+                                                                                        <li> <a href=""
+                                                                                                title="Recommended"
+                                                                                                tabindex="-1"
+                                                                                                class="badge style-0">Recommended</a>
+                                                                                        </li>
+                                                                                    </ul>
+                                                                                    <h3 class="card-Title">
+                                                                                        ${dialogData.cardTitle}</h3>
+                                                                                    <p class="card-desc">
+                                                                                        ${dialogData.cardDescription}
+                                                                                    </p>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="body-card">
+                                                                                <div class="features-card">
+                                                                                    <div class="addtoCOmpare">
+                                                                                        <div tabindex="-1"
+                                                                                            role="checkbox"
+                                                                                            aria-checked="false"
+                                                                                            class="">
+                                                                                            <input id=""
+                                                                                                name="compareCheckbox"
+                                                                                                type="checkbox"
+                                                                                                tabindex="-1"
+                                                                                                class="compareCheckbox">
+                                                                                            <label for=""
+                                                                                                tabindex="-1">Add to
+                                                                                                compare</label>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <div class="features-wrap">
+                                                                                        <div class="title-wrap"> <span
+                                                                                                class="icon-features"></span>
+                                                                                            <h4 class="feature-title">
+                                                                                                ${dialogData.featureTitle}
+                                                                                            </h4>
+                                                                                        </div>
+                                                                                        <ul class="features-box">
+                                                                                            <sly
+                                                                                                data-sly-list.featureMultifield="${resource.children}">
+                                                                                                <sly
+                                                                                                    data-sly-test="${featureMultifield.name == 'featureMultifield'}">
+                                                                                                    <sly
+                                                                                                        data-sly-list.featureItems="${featureMultifield.children}">
+                                                                                                        <li
+                                                                                                            class="features-list">
+                                                                                                            <span
+                                                                                                                class="icon-check"></span>${featureItems.feature}
+                                                                                                        </li>
+                                                                                                    </sly>
+                                                                                                </sly>
+                                                                                            </sly>
+                                                                                        </ul>
+                                                                                    </div>
+                                                                                    <div class="cashback-wrap">
+                                                                                        <div class="title-wrap"> <span
+                                                                                                class="icon-cashback"></span>
+                                                                                            <h4 class="feature-title">
+                                                                                                ${dialogData.cashbacktitle}
+                                                                                            </h4>
+                                                                                        </div>
+                                                                                        <p class="cashBack-text">
+                                                                                            ${dialogData.cashbacks} <a
+                                                                                                href="#" tabindex="-1"
+                                                                                                class="link-more">many
+                                                                                                more </a></p>
+                                                                                    </div>
+                                                                                    <div class="benefits-wrap">
+                                                                                        <div class="title-wrap"> <span
+                                                                                                class="icon-benefits"></span>
+                                                                                            <h4 class="feature-title">
+                                                                                                ${dialogData.benefitsTitle}
+                                                                                            </h4>
+                                                                                        </div>
+                                                                                        <ul class="badge-cont">
+                                                                                            <sly
+                                                                                                data-sly-list.benefitsMultifield="${resource.children}">
+                                                                                                <sly
+                                                                                                    data-sly-test="${benefitsMultifield.name == 'benefitsMultifield'}">
+                                                                                                    <sly
+                                                                                                        data-sly-list.benefitsItems="${benefitsMultifield.children}">
+                                                                                                        <li> <a title="Lifestyle"
+                                                                                                                tabindex="-1"
+                                                                                                                class="badge style-2">${benefitsItems.benefits}</a>
+                                                                                                        </li>
+                                                                                                    </sly>
+                                                                                                </sly>
+                                                                                            </sly>
+                                                                                        </ul>
+                                                                                    </div>
+                                                                                    <div class="btn_wrap">
+                                                                                        <a tabindex="-1"
+                                                                                            class="btn btn-primary"
+                                                                                            href="${dialogData.primaryCtaLink @ context='text'}"
+                                                                                            title="${dialogData.primaryCta @ context='text'}"
+                                                                                           
+                                                                                            data-labeltext="${dialogData.primaryCta @ context='text'}"
+                                                                                            data-sly-test="${dialogData.primaryCta}">
+                                                                                            <span
+                                                                                                class="cmp-button__text">${dialogData.primaryCta @ context='text'}</span></a>
+                                                                                            <a
+                                                                                            tabindex="-1"
+                                                                                            class="btn btn-primary-outline"
+                                                                                            href="${dialogData.secondaryCtaLink @ context='text'}"
+                                                                                            title="${dialogData.secondaryCta @ context='text'}"
+                                                                                            data-labeltext="${dialogData.secondaryCta @ context='text'}"
+                                                                                            data-sly-test="${dialogData.secondaryCta}">
+                                                                                            <span
+                                                                                                class="cmp-button__text">${dialogData.secondaryCta
+                                                                                                @
+                                                                                                context='text'}</span></a>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="card-innerBox">
+                                                                                <h2 class="card-title">
+                                                                                    ${dialogData.overlayTitle}</h2>
+                                                                                <p class="card-description">
+                                                                                    ${dialogData.description} </p>
+                                                                                <div class="btn-wrap">
+                                                                                    <a tabindex="0"
+                                                                                        class="btn btn-primary popup-link"
+                                                                                        data-target="categorySelector"
+                                                                                        title="${dialogData.ctaText @ context='text'}"
+                                                                                        data-labeltext="${dialogData.ctaText @ context='text'}"
+                                                                                        data-sly-test="${dialogData.ctaText}">${dialogData.ctaText
+                                                                                        @ context='text'}</a>
+                                                                                    <a href="javascript:void(0);"
+                                                                                        class="btn btn-link next-category"
+                                                                                        title="${dialogData.resetLinkText @ context='text'}"
+                                                                                        data-labeltext="${dialogData.resetLinkText  @ context='text'}"
+                                                                                        data-sly-test="${dialogData.resetLinkText}">${dialogData.resetLinkText
+                                                                                        @ context='text'}</a>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="swiper-wrapper cards-without-tabs"
+                                                                data-sly-test="${dialogData.dataWithoutFilter}">
+
+                                                                <sly data-sly-list.categoryWiseData="${cardsCFData}">
+                                                                    <div class="swiper-slide">
+                                                                        <div class="ourcardSuits-sec">
+                                                                            <div class="card-wrap">
+                                                                                <div class="header-card">
+                                                                                    <div class="leftcard-area"><img
+                                                                                            data-src="${categoryWiseData.cardImage @ context='text'}"
+                                                                                            src="/content/dam/hdfcbankpws/in/en/preview-img.png"
+                                                                                            alt="${categoryWiseData.alt}"
+                                                                                            width="220" height="137"
+                                                                                            class="card-pic lozad">
+                                                                                    </div>
+                                                                                    <div class="rightcard-area">
+                                                                                        <ul class="badge-cont"
+                                                                                            data-sly-test="${categoryWiseData.badgeText}">
+                                                                                            <li> <a title="${categoryWiseData.badgeText}"
+                                                                                                    class="badge ${categoryWiseData.badgeStyle}"
+                                                                                                    style="background:${categoryWiseData.badgeBgColor @context='styleString'};color:${categoryWiseData.badgeColor @context='styleString'};">${categoryWiseData.badgeText}</a>
+                                                                                            </li>
+                                                                                        </ul>
+                                                                                        <h3 tabIndex="0"
+                                                                                            class="card-Title">
+                                                                                            ${categoryWiseData.cardTitle}
+                                                                                        </h3>
+                                                                                        <p tabIndex="0"
+                                                                                            class="card-desc">
+                                                                                            ${categoryWiseData.cardDescription}
+                                                                                        </p>
+                                                                                    </div>
+                                                                                </div>
+                                                                                <div class="body-card">
+                                                                                    <div class="features-card">
+                                                                                        <div class="addtoCOmpare  _cardMsg"
+                                                                                            data-sly-test="${!categoryWiseData.disableCompare}">
+                                                                                            <div role="checkbox"
+                                                                                                aria-checked="false"
+                                                                                                tabindex="-1"
+                                                                                                class="custom-check">
+                                                                                                <input
+                                                                                                    id="compare${categoryWiseDataList.index}"
+                                                                                                    data-choosencard="${categoryWiseData.id @ context='text'}"
+                                                                                                    name="compareCheckbox"
+                                                                                                    type="checkbox"
+                                                                                                    tabindex="0"
+                                                                                                    class="compareCheckbox">
+                                                                                                <label
+                                                                                                    for="compare${categoryWiseDataList.index}"
+                                                                                                    tabindex="0">Add to
+                                                                                                    compare</label>
+                                                                                            </div>
+                                                                                        </div>
+                                                                                        <div class="features-wrap"
+                                                                                            data-sly-test="${categoryWiseData.featureList}">
+                                                                                            <div class="title-wrap">
+                                                                                                <span
+                                                                                                    class="${categoryWiseData.featureIconName}"></span>
+                                                                                                <h4 tabIndex="0"
+                                                                                                    class="feature-title">
+                                                                                                    ${categoryWiseData.featureTitle}
+                                                                                                </h4>
+                                                                                            </div>
+                                                                                            <ul class="features-box">
+                                                                                                <sly
+                                                                                                    data-sly-list.feature="${categoryWiseData.featureList}">
+                                                                                                    <li tabIndex="0"
+                                                                                                        class="features-list">
+                                                                                                        <span
+                                                                                                            class="icon-check"></span>${feature}
+                                                                                                    </li>
+                                                                                                </sly>
+                                                                                            </ul>
+                                                                                        </div>
+                                                                                        <div class="cashback-wrap"
+                                                                                            data-sly-test="${categoryWiseData.cashbackCardText}">
+                                                                                            <div class="title-wrap">
+                                                                                                <span
+                                                                                                    class="${categoryWiseData.cashBackTitleIcon}"></span>
+                                                                                                <h4 tabIndex="0"
+                                                                                                    class="feature-title">
+                                                                                                    ${categoryWiseData.cashBackTitle}
+                                                                                                </h4>
+                                                                                            </div>
+                                                                                            <p tabIndex="0"
+                                                                                                class="cashBack-text">
+                                                                                                ${categoryWiseData.cashbackCardText}
+                                                                                                <a href="${categoryWiseData.manyMoreOptionLink}"
+                                                                                                    class="link-more"
+                                                                                                    rel="${categoryWiseData.noFollowManyMoreOption ? 'nofollow' : ''}"
+                                                                                                    target="${categoryWiseData.openInNewTabManyMoreOption ?'_blank':'_self'}"
+                                                                                                    data-sly-test="${!categoryWiseData.disableManyMoreOption}">
+                                                                                                    ${categoryWiseData.manyMoreText
+                                                                                                    ?
+                                                                                                    categoryWiseData.manyMoreText
+                                                                                                    : 'many more'}
+                                                                                                </a>
+                                                                                            </p>
+                                                                                        </div>
+                                                                                        <div class="benefits-wrap"
+                                                                                            data-sly-test="${categoryWiseData.benefitList}">
+                                                                                            <div class="title-wrap">
+                                                                                                <span
+                                                                                                    class="${categoryWiseData.benefitTitleIcon}"></span>
+                                                                                                <h4 tabIndex="0"
+                                                                                                    class="feature-title">
+                                                                                                    ${categoryWiseData.benefitTitle}
+                                                                                                </h4>
+                                                                                            </div>
+                                                                                            <ul class="badge-cont">
+                                                                                                <sly
+                                                                                                    data-sly-list.benefitsListData="${categoryWiseData.benefitList}">
+                                                                                                    <sly
+                                                                                                        data-sly-test="${benefitsListDataList.index < 4}">
+                                                                                                        <li> <a title="${benefitsListData}"
+                                                                                                                class="badge style-${benefitsListDataList.index}"
+                                                                                                                Style="background:${categoryWiseData.benefitBgColorList[benefitsListDataList.index] @context='styleString'};color:${categoryWiseData.benefitColorList[benefitsListDataList.index] @context='styleString'}">${benefitsListData}</a>
+                                                                                                        </li>
+                                                                                                    </sly>
+                                                                                                </sly>
+                                                                                                <li class="more-benefits"
+                                                                                                    data-sly-test="${categoryWiseData.benefitList.size > 4}">
+                                                                                                    <a href="javascript:void(0);"
+                                                                                                        title="+${size}"
+                                                                                                        class="badge badgcount style-6"
+                                                                                                        data-sly-use.size="${'script.js' @data=categoryWiseData.benefitList.size}">+${size}</a>
+                                                                                                    <div
+                                                                                                        class="benefits-tooltip">
+                                                                                                        <ul
+                                                                                                            class="badge-cont">
+                                                                                                            <div
+                                                                                                                data-sly-list.benefitsListData="${categoryWiseData.benefitList}">
+                                                                                                                <sly
+                                                                                                                    data-sly-test="${benefitsListDataList.index >= 4}">
+                                                                                                                    <li> <a title="${benefitsListData}"
+                                                                                                                            class="badge style-${benefitsListDataList.index}"
+                                                                                                                            Style="background:${categoryWiseData.benefitBgColorList[benefitsListDataList.index] @context='styleString'};color:${categoryWiseData.benefitColorList[benefitsListDataList.index] @context='styleString'}">${benefitsListData}</a>
+                                                                                                                    </li>
+                                                                                                                </sly>
+                                                                                                                </d>
+                                                                                                        </ul>
+                                                                                                    </div>
+                                                                                                </li>
+                                                                                            </ul>
+                                                                                        </div>
+                                                                                        <div class="btn_wrap"><a
+                                                                                                class="btn btn-primary"
+                                                                                                href="${categoryWiseData.primaryButtonLink  @ context='text'}"
+                                                                                                title="${categoryWiseData.primaryButtonText  @ context='text'}"
+                                                                                                data-labeltext="${categoryWiseData.primaryButtonText  @ context='text'}"
+                                                                                                target="${categoryWiseData.openLinkInNewTabPrimary ? '_blank' : '_self'}"
+                                                                                                data-sly-test="${categoryWiseData.primaryButtonText}">
+                                                                                                <span
+                                                                                                    class="cmp-button__text">${categoryWiseData.primaryButtonText
+                                                                                                    @
+                                                                                                    context='text'}</span></a>
+                                                                                            <a class="btn btn-primary-outline"
+                                                                                                href="${categoryWiseData.secondaryButtonLink @ context='text'}"
+                                                                                                title="${categoryWiseData.secondaryButtonText  @ context='text'}"
+                                                                                                data-labeltext="${categoryWiseData.secondaryButtonText  @ context='text'}"
+                                                                                                target="${categoryWiseData.openLinkInNewTabSecondary ? '_blank' : '_self'}"
+                                                                                                data-sly-test="${categoryWiseData.secondaryButtonText}"
+                                                                                                >
+                                                                                                <span
+                                                                                                    class="cmp-button__text">${categoryWiseData.secondaryButtonText
+                                                                                                    @
+                                                                                                    context='text'}</span></a>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </sly>
+                                                            </div>
+                                                            <div class="swiper-btn-wrap">
+                                                                <div data-target="suggestions-slider"
+                                                                    class="swiper-button-prev ${dialogData.swiperContainerClass}-prev">
+                                                                </div>
+                                                                <div data-target="suggestions-slider"
+                                                                    class="swiper-button-next ${dialogData.swiperContainerClass}-next">
+                                                                </div>
+                                                            </div>
+                                                            <div data-target="suggestions-slider"
+                                                                class="swiper-pagination ${dialogData.swiperContainerClass}-pagination suggestions-pagination">
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <script>
+                var featureList = [], benefitsList = [];
+            </script>
+            <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                <sly data-sly-test="${caData.name == 'featureMultifield'}">
+                    <sly data-sly-list.data="${caData.children}">
+                        <script>
+                            featureList.push("${data.feature @context = 'scriptString'}")
+                        </script>
+                    </sly>
+                </sly>
+            </sly>
+            <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                <sly data-sly-test="${caData.name == 'benefitsMultifield'}">
+                    <sly data-sly-list.data="${caData.children}">
+                        <script>
+                            benefitsList.push("${data.benefits @context = 'scriptString'}")
+                        </script>
+                    </sly>
+                </sly>
+            </sly>
+        </sly>
+
+        <script>
+            var uniqueBlankCardObj = {
+                "cardImage": "${dialogData.cardImage @context = 'scriptString'}",
+                "title": "${dialogData.cardTitle @context = 'scriptString'}",
+                "description": "${dialogData.cardDescription @context = 'scriptString'}",
+                "featureTitle": "${dialogData.featureTitle @context = 'scriptString'}",
+                "featureList": featureList,
+                "cashbacktitle": "${dialogData.cashbacktitle @context = 'scriptString'}",
+                "cashbacks": "${dialogData.cashbacks @context = 'scriptString'}",
+                "benefitsTitle": "${dialogData.benefitsTitle @context = 'scriptString'}",
+                "benefitsList": benefitsList,
+                "primaryCta": "${dialogData.primaryCta @context = 'scriptString'}",
+                "primaryCtaLink": "${dialogData.primaryCtaLink @context = 'scriptString'}",
+                "secondaryCta": "${dialogData.secondaryCta @context = 'scriptString'}",
+                "secondaryCtaLink": "${dialogData.secondaryCtaLink @context = 'scriptString'}",
+                "cardTitle": "${dialogData.overlayTitle @context = 'scriptString'}",
+                "cardDescription": "${dialogData.description @context = 'scriptString'}",
+                "cardCtaText": "${dialogData.ctaText @context = 'scriptString'}",
+                "cardLinkText": "${dialogData.resetLinkText @context = 'scriptString'}",
+            }
+            var uniqueCardObj = {
+                "primaryFilterLIst": "${cardsData.getPrimaryCardCategoryList  @context = 'scriptString'}",
+                "rootPathParam": "${dialogData.dataRefrence @context = 'scriptString'}",
+            }
+        </script>
+    </sly>
+</sly>

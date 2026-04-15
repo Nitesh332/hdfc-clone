@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Calculator"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <calculatorSelect
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/foundation/form/select"
+                        fieldDescription="Select the field type of calculating the value"
+                        fieldLabel="Select Field"
+                        name="./calculatorSelect">
+                        <items jcr:primaryType="nt:unstructured">
+                            <amount
+                                jcr:primaryType="nt:unstructured"
+                                text="amount"
+                                value="amount"/>
+                            <year
+                                jcr:primaryType="nt:unstructured"
+                                text="year"
+                                value="year"/>
+                            <rateOfInterest
+                                jcr:primaryType="nt:unstructured"
+                                text="rateOfInterest"
+                                value="rateOfInterest"/>
+                        </items>
+                    </calculatorSelect>
+                    <inputLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Text to display above the range slider."
+                        fieldLabel="Input Field Label Text"
+                        name="./inputLabel"/>
+                    <inputfields
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/well">
+                        <items jcr:primaryType="nt:unstructured">
+                            <heading
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/text"
+                                text="Input Field"/>
+                            <dataValue
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                fieldDescription="Enter Unique  ID for input field"
+                                fieldLabel="ID"
+                                name="./dataValue">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <default
+                                        jcr:primaryType="nt:unstructured"
+                                        text="(Default)"
+                                        value=""/>
+                                    <amountid
+                                        jcr:primaryType="nt:unstructured"
+                                        text="Personal Loan Amount"
+                                        value="personalLoanRange-Amt"/>
+                                    <tenure
+                                        jcr:primaryType="nt:unstructured"
+                                        text="Personal Loan Tenure"
+                                        value="personalLoanTenure-Amt"/>
+                                    <interest
+                                        jcr:primaryType="nt:unstructured"
+                                        text="Personal Loan Interest"
+                                        value="personalInterestRate-Amt"/>
+                                </items>
+                            </dataValue>
+                            <name
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                fieldDescription="Enter value for name attribute in input field"
+                                fieldLabel="Name"
+                                name="./nameAtr"/>
+                            <placeholder
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                fieldDescription="Enter placeholder value for the input. Note : use comma for amount/number more then thousand i.e 1,000 or 10,000"
+                                fieldLabel="Placeholder"
+                                name="./placeholder"/>
+                            <maxlength
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldDescription="Enter Input maxlength value"
+                                fieldLabel="Max Length"
+                                name="./maxlength"/>
+                        </items>
+                    </inputfields>
+                    <rangeslider
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/well">
+                        <items jcr:primaryType="nt:unstructured">
+                            <heading
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/text"
+                                text="Range Slider"/>
+                            <rangeid
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                fieldDescription="Enter Range slider unique ID."
+                                fieldLabel="ID"
+                                name="./rangeSliderId"/>
+                            <rangename
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                fieldDescription="Enter value for name attribute in input field"
+                                fieldLabel="Name"
+                                name="./rangeName"/>
+                            <minimum
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldDescription="Minimum value of range slider"
+                                fieldLabel="Minimum Value"
+                                name="./calculatorMinimum"/>
+                            <maximum
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldDescription="Maximum value of range slider"
+                                fieldLabel="Maximum Value"
+                                name="./calculatorMaximum"/>
+                            <steps
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                fieldDescription="Step Value of range slider which means when slider is dragged how many steps it shoud take."
+                                fieldLabel="Steps"
+                                name="./calculatorSteps"/>
+                            <defaultValue
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldDescription="Default value of range slider. "
+                                fieldLabel="Default Value"
+                                name="./calculatorDefaultValue"/>
+                        </items>
+                    </rangeslider>
+                    <unitsmin
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Enter Unit to Show on Minimum Value"
+                        fieldLabel="Unit for Minimum Value"
+                        name="./unitMin"/>
+                    <unitsmax
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Enter Unit to Show on Maximum Value"
+                        fieldLabel="Unit for Maximum Value"
+                        name="./unitMax"/>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

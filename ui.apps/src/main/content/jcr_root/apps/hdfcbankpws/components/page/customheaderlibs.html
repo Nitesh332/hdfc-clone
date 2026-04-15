@@ -1,0 +1,102 @@
+<sly data-sly-use.dynamicSchema="${'com.hdfcbank.pws.core.models.DynamicSchemaModel'}"/>
+<sly data-sly-use.instanceType="${'com.hdfcbank.pws.core.models.InstanceTypeModel'}" />
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.customHeaderCaconfig="${caConfig.getCAPageProperties}">
+
+<sly data-sly-test="${customHeaderCaconfig.organizationschema}">
+    ${customHeaderCaconfig.organizationschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.productschema}">
+    ${customHeaderCaconfig.productschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.logoschema}">
+    ${customHeaderCaconfig.logoschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.articleschema}">
+    ${customHeaderCaconfig.articleschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.websiteschema}">
+    ${customHeaderCaconfig.websiteschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.speakableSchema}">
+    ${customHeaderCaconfig.speakableSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.loanSchema}">
+    ${customHeaderCaconfig.loanSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.reviewSchema}">
+    ${customHeaderCaconfig.reviewSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.depositAccountSchema}">
+    ${customHeaderCaconfig.depositAccountSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.creditCardSchema}">
+    ${customHeaderCaconfig.creditCardSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.accountsSchema}">
+    ${customHeaderCaconfig.accountsSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.imageObjectSchema}">
+    ${customHeaderCaconfig.imageObjectSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.videoSchema}">
+    ${customHeaderCaconfig.videoSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.webPageschema && customHeaderCaconfig.disableWebPageSchema}">
+    ${customHeaderCaconfig.webPageschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.loanOrCreditSchema && customHeaderCaconfig.disableLoanOrCreditDynamicSchema}">
+    ${customHeaderCaconfig.loanOrCreditSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.financialProductschema  && customHeaderCaconfig.disableFinancialProductschema}">
+    ${customHeaderCaconfig.financialProductschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.siteNavigationschema && customHeaderCaconfig.disableSiteNavigationschema}">
+    ${customHeaderCaconfig.siteNavigationschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.bankAccountSchema && customHeaderCaconfig.disableBankaccountschema}">
+    ${customHeaderCaconfig.bankAccountSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.openGraphSchema}">
+  ${customHeaderCaconfig.openGraphSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.twitterSchema}">
+  ${customHeaderCaconfig.twitterSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.facebookSchema}">
+  ${customHeaderCaconfig.facebookSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${customHeaderCaconfig.otherschema}">
+    ${customHeaderCaconfig.otherschema @ context='scriptComment'}
+</sly>
+
+<sly data-sly-test="${!customHeaderCaconfig.disableWebPageSchema}">
+    ${dynamicSchema.getWebPageschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!customHeaderCaconfig.disableLoanOrCreditDynamicSchema}">
+    ${dynamicSchema.getLoanSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!customHeaderCaconfig.disableFinancialProductschema}">
+    ${dynamicSchema.getFinancialProductSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!customHeaderCaconfig.disableSiteNavigationschema}">
+    ${dynamicSchema.getSiteNavigationSchema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!customHeaderCaconfig.disableBankaccountschema}">
+    ${dynamicSchema.getBankAccountSchema @ context='scriptComment'}
+</sly>
+
+<sly data-sly-include="categories-css.html"></sly>
+
+
+<sly data-sly-test="${!properties.disablegtm && instanceType.isPublisher}">
+    ${inheritedPageProperties.googletagmanager @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!properties.disableanalytics && instanceType.isPublisher}">
+    ${inheritedPageProperties.analytics @ context='scriptComment'}
+</sly>
+
+<sly data-sly-test="${properties.bcComponentType}">
+  <input id="bc-comp-type" type="hidden" name="${properties.bcComponentType}">
+</sly>
+</sly>

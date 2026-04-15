@@ -1,0 +1,16 @@
+.cmp-button-cta {
+  text-decoration: none;
+  position: relative;
+}
+
+.cmp-button-cta[data-unicode]::after {
+  content: attr(data-unicode);
+  display: inline-block;
+  font-family: "icomoon", sans-serif;
+  font-weight: 900;
+}
+
+.cmp-button-cta__icon {
+  background-repeat: no-repeat;
+  background-size: cover;
+}

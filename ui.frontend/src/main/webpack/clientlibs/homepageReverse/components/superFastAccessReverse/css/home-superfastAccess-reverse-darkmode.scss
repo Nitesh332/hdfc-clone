@@ -1,0 +1,32 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .xpressway-reverse-comp{
+        .superfast_listwrap .cmp-list .xpressway_listitem .xpressway_link {
+            background: rgba(27, 27, 27, 0.8);
+        }
+    
+        .superfast_listwrap ul .xpressway_link .icon_wrap {
+            color: #004c8f;
+        }
+        .superfast_listwrap .cmp-list .xpressway_listitem .xpressway_link::before {
+            background: linear-gradient(
+                97deg,
+                rgba(255, 255, 255, 0.3) 8.28%,
+                rgba(27, 27, 27, 0.7) 57.12%,
+                rgba(177, 216, 255, 0.67) 89.83%
+            );
+        }
+        .btn-wrap .btn span {
+            color: $colorgray;
+        }
+        // .msme {
+        //     .btn-wrap {
+        //         .btn span {
+        //             color: $white;
+        //         }
+        //     }
+        // }
+    }
+}

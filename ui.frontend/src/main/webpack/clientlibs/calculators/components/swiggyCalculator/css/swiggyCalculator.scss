@@ -1,0 +1,477 @@
+// @import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+// .cc_wraper.calculatorsWrapper.swiggyCalc {
+//     > .cmp-container {
+//         @include respond-to(small) {            
+//             max-width: 100%;
+//             padding: 30 16px 0;
+            
+//         }
+//         @include respond-to(medium) {            
+//             padding: 30px 16px 0px;
+//         }
+//         @include respond-to(small) {            
+//             max-width: 540px;
+//         }
+//         .calc_wrap {
+//             padding-bottom: unset; 
+//         }
+//         .cmp-tabs .cmp-tabs__tabpanel {
+//             padding-bottom: 1.5625rem;
+//         }
+//     }
+//     .saving-detailed-section {
+//         flex-direction: column;
+//     }
+
+//     .calc_form_wrap {
+//         .input_wrap input{
+//             font-family: "OpenSans_Semibold";
+//         }
+
+//         .input_wrap.amount_wrap {
+//             width: 100%;
+//             max-width: 90px;
+//             padding: 2px 8px;
+            
+//             @include respond-to(medium){
+//                     max-width: 80px;
+//             }
+//         }
+//     }
+
+//     .cc_range_wrap .range_inner_right {
+//         // .range_wrap {
+//         //     margin: 16px 0;
+//         // }
+//         // .rupee{
+//         //     font-weight: 500;
+//         //     line-height: 12px;
+//         // }
+//     }
+
+//     // .noUi-horizontal .noUi-handle {
+//     //     right: -10px;
+//     // }
+
+//     // .calc_form_wrap 
+
+//     // .calc_wrap .disclaimerText p {
+//     //     padding: 0 19px;
+//     // }
+
+//     // .saving-detailed-section .int_prin:first-child {
+//     //     padding-top: 2px;
+//     // }
+
+//     // .saving-detailed-section .int_prin .icon-right-tick2 {
+//     //     line-height: 22px;
+//     // }
+
+//     .saving-detailed-section {
+
+//         display: flex;
+//         // max-height: 100% !important;
+//         // height: 100%;
+
+//         .amt_wrap{
+//             flex-grow: 1;
+//         }
+
+//         .btn_wrap .btn_blue.btn {
+//             width: 224px;
+//             margin-top: 0;
+
+//             @include respond-to(medium){
+//                 width: 173px;
+//                 margin-top: auto;
+//         }
+//         }
+        
+//         .int_prin .text_cont {
+//             @include respond-to(medium){
+//                 font-size: 12px;
+//                 // max-width: 200px;
+//                 // text-align: left;
+//                 // line-height: 18px;
+//                 color: #292929;
+//                 opacity: 1;
+//                 margin-right: .3rem;
+//                 }
+//             }
+//     }
+
+//     .calcTabs .panelcontainer {
+//         padding-bottom: 0;
+//     }
+//     .calcTabs .cmp-tabs__tabpanel--active {
+//         padding-bottom: 30px;
+//     }
+//     @include respond-to (large) {
+//         #thirdClm .btn_wrap .btn {
+//             width: 173px;
+//         }
+//     }
+
+//     .graph_wrap{
+//         .totalcalc-card{
+//             .calc-title{
+//                 .emi_amt_text{
+//                     max-width: 250px;
+//                     @include respond-to (laptop) {
+//                     max-width: 200px;
+//                 }
+//                     @include respond-to (large) {
+//                     max-width: 250px;
+//                     text-align: center;
+//                 }
+//                     @include respond-to (medium) {
+//                     max-width: 200px;
+//                 }
+//                 }
+//             }
+//         }
+
+//         .saving-detailed-section .int_prin .text_cont{
+//             max-width: 380px;
+//             @include respond-to (mdlaptop) {
+//                 max-width: 320px;
+//             }
+//             @include respond-to (large) {
+//                 max-width: 380px;
+//             }
+//             @include respond-to (small) {
+//                 max-width: 220px;
+//             }
+//         }
+//     }
+// }
+
+
+// body.darkscreen {
+//     .cc_wraper.calculatorsWrapper.swiggyCalc .calc_form_wrap {
+//         .input_wrap {
+//             border: .0625rem solid #444; 
+//        }
+//         .noUi-target .noUi-connect {
+//             background: #a3baf9;
+//         }
+//         .noUi-horizontal .noUi-handle {
+//             border: .3125rem solid #292929;
+//         }
+
+//         .form_control p{
+//             color: #fff;
+//         }
+//     }
+//     .cc_wraper.calculatorsWrapper.swiggyCalc{
+//             .graph_wrap .emi_amt_wrap {
+//                 background: #a3baf9;
+//             }
+//             .emi_amt_wrap{
+//                 .amt_txt_wrap{
+//                     color: #292929;
+//                     .emi_amt_text{
+//                         color: #292929;
+//                     }
+//                     .emi_amt{
+//                         color: #292929;
+//                         .rupee{
+//                             color: #292929;
+//                         }
+//                         #swiggyAnnualBenifit{
+//                             color: #292929;
+//                         }
+//                         .emi_amt_text{
+//                             color: #292929;
+//                         }
+//                     }
+//                 }
+//             }
+        
+//     }
+// }
+
+// @media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+//     //1280 x 800 (100%)
+//     @media screen and (device-width: 1280px) {
+//         .cc_wraper.calculatorsWrapper.swiggyCalc.container {
+//             >.cmp-container {
+//                 zoom: 100%;
+//                 width: 74%;
+
+//                 // .calculator-title {
+
+//                 //     h2,
+//                 //     p {
+//                 //         zoom: 80%;
+//                 //     }
+//                 // }
+//                 .range_container {
+//                     max-height: 320px;
+//                     height: auto;
+
+//                     .cc_range_wrap {
+//                         margin-bottom: 15px;
+
+//                         .range_inner_right {
+//                             .range_wrap {
+//                                 zoom: 80%;
+//                             }
+//                         }
+//                     }
+//                 }
+
+//                 // .calc_form_wrap .inner_form_wrap{
+//                 //     margin-bottom: 24px;
+//                 // }
+//                 // .cc_range_wrap:last-child {
+//                 //     margin-bottom: 0;
+//                 // }
+//                 // .secndClm p.emi_amt span{
+//                 //     font-size: 36px;
+//                 //     line-height: 32px;
+//                 // }
+
+//                 // .secndClm .btn_wrap .btn{
+//                 //     font-size: 0.8rem;
+//                 // }
+//                 // #thirdClm.graph_wrap {
+//                 //     padding: 30px;
+//                 // }
+//                 // #thirdClm .saving-detailed-section h3 {
+//                 //     margin-bottom: 32px;
+//                 // }
+//                 // .cc_range_wrap .range_inner_right .input_wrap input{
+//                 //     line-height: 12px;
+//                 // }
+
+//                 .saving-detailed-section .int_prin:first-child {
+//                     padding-top: 2px;
+//                 }
+//                 .saving-detailed-section .amt_wrap .listleft{
+//                     align-items: flex-start;
+//                 }
+//                 .saving-detailed-section .amt_wrap .listleft span.icon{
+//                     line-height: 22px;
+//                 }
+//             }
+//             &.calculator-wrp {
+//                 >.cmp-container .calc_wrap .graph_wrap .btn_wrap .btn {
+//                     font-size: 16px; 
+//                 }
+//             }
+//         }
+//     }
+
+//     // 1366 x 768 (100%)
+//     @media (max-width: 1366px) {
+//         .cc_wraper.calculatorsWrapper.swiggyCalc {
+//             // >.cmp-container {
+//             //     zoom: 100%;
+//             //     width: 1180px;
+//             // }
+//         }
+
+//         .cc_wraper.calculatorsWrapper.swiggyCalc .calc_wrap .graph_wrap .emi_amt .rupee,
+//         .cc_wraper.calculatorsWrapper.swiggyCalc .calc_wrap .graph_wrap .emi_amt #swiggyAnnualBenifit {
+//             font-size: 28px;
+//             // line-height: 32px;
+//         }
+
+//         // .cc_wraper.calculatorsWrapper.swiggyCalc .calc_wrap .graph_wrap .emi_amt_text {
+//         //     font-size: 14px;
+//         // }
+
+//         // .cc_wraper.calculatorsWrapper.swiggyCalc .calc_wrap .graph_wrap .calc-title {
+//         //     zoom: 90%;
+//         // }
+
+//         // .cc_wraper.calculatorsWrapper .calc_wrap .graph_wrap .emi_amt #total-savings {
+//         //     font-size: 36px;
+//         //     line-height: 32px;
+//         // }
+//         // .cc_wraper.calculatorsWrapper.swiggyCalc .cc_range_wrap .range_inner_right .input_wrap input{
+//         //     line-height: 12px;
+//         // }
+//         // .cc_wraper.calculatorsWrapper.swiggyCalc .graph_wrap {
+//         //     padding: 30px;
+//         // }
+//         // .cc_wraper.calculatorsWrapper.swiggyCalc .saving-detailed-section h3 {
+//         //     margin-bottom: 32px;
+//         // }
+//     }
+
+//     // 1366 x 768 (125%)
+//     @media screen and (min-width: 1080px) and (max-width: 1094px) {
+//         .cc_wraper.calculatorsWrapper.swiggyCalc {
+//             &.calculator-wrp{
+//                 .calc_wrap .graph_wrap .int_prin {
+//                     padding-bottom: 15px
+//                 }
+//                 .cmp-container .calc_wrap .graph_wrap .btn_wrap {
+//                     margin-top: 0px;
+//                 }
+//             }
+//             >.cmp-container {
+//                 width: 70%;
+
+//                 // .calculator-title {
+//                 //     zoom: 70%;
+//                 //     // h2 {
+//                 //     //     zoom: 80%;
+
+//                 //     //     .section-title {
+//                 //     //         zoom: 70%;
+//                 //     //     }
+//                 //     // }
+
+//                 //     // .sub-title {
+//                 //     //     zoom: 70%;
+//                 //     // }
+//                 // }
+
+//                 .swiggyCalculator {
+//                     .cc_range_wrap {
+//                         margin-bottom: 10px;
+//                         padding: 10px;
+
+//                         .range_inner_left {
+//                             zoom: 80%;
+//                         }
+
+//                         .range_inner_right {
+//                             .form_control {
+//                                 zoom: 70%;
+//                             }
+
+//                             .noUi-handle {
+//                                 height: 1rem;
+//                                 width: 1rem;
+//                                 top: -5px;
+//                                 border: 4px solid #004C8F;
+//                             }
+
+//                             .noUi-target {
+//                                 width: 100%;
+//                                 height: 0.4rem;
+//                             }
+
+//                             .number_wrap {
+//                                 zoom: 70%;
+//                             }
+//                         }
+//                     }
+
+//                     // .calc_form_wrap .inner_form_wrap:last-child {
+//                     //     margin-bottom: 0;
+//                     // }
+
+//                     .totalcalc-card {
+//                         padding: 18px 20px;
+//                         max-width: 600px;
+//                         margin: 0 auto;
+//                         flex-direction: row;
+//                         -webkit-box-orient: horizontal;
+//                     }
+
+//                     .secndClm {
+//                         padding: 20px;
+
+//                         .totalcalc-card {
+//                             flex-direction: row;
+//                             padding: 18px 20px;
+//                             max-width: 600px;
+//                             margin: 0 auto;
+
+//                             .calc-title {
+//                                 text-align: left;
+//                                 margin-bottom: auto;
+//                                 zoom: 90%;
+
+//                                 .emi_amt_text {
+//                                     font-size: 14px;
+//                                 }
+
+//                                 // .rupee {
+//                                 //     font-size: 36px;
+//                                 //     line-height: 32px;
+//                                 // }
+
+//                                 // #swiggyAnnualBenifit {
+//                                 //     font-size: 36px;
+//                                 //     line-height: 32px;
+//                                 // }
+//                             }
+//                         }
+//                     }
+
+//                     // #anuallSaving {
+//                     //     .rupee {
+//                     //         font-size: 36px;
+//                     //         line-height: 32px;
+//                     //     }
+
+//                     //     #swiggyAnnualBenifit {
+//                     //         font-size: 36px;
+//                     //         line-height: 32px;
+//                     //     }
+//                     // }
+
+//                     .saving-detailed-section h3 {
+//                         margin-bottom: 35px;
+//                     }
+
+//                     // .saving-detailed-section .int_prin {
+//                     //     padding-top: 15px;
+//                     // }
+//                     .saving-detailed-section .int_prin {
+//                         padding-top: 15px;
+//                     }
+//                     .saving-detailed-section .int_prin:first-child {
+//                         padding-top: 0px;
+//                     }
+
+//                     .saving-detailed-section .amt_wrap{
+//                         margin-bottom: 15px;
+//                     }
+//                     // .saving-detailed-section .int_prin:first-child {
+//                     //     padding-top: 2px;
+//                     // }
+
+//                     // btn
+//                     .saving-calc-section .btn_wrap .btn {
+//                         font-size: .8rem;
+//                     }
+
+//                     // .graph_wrap {
+//                     //     padding: 30px;
+//                     // }
+            
+//                 }
+//                 .total-mSpend-section .calc-title {
+//                     // text-align: center;
+//                      margin-bottom: 0px;
+//                 }
+
+//                 #thirdClm {
+//                     .btn_wrap .btn{
+//                         font-size: 0.8rem;
+//                     }
+//                     .amt_wrap{
+//                         margin-bottom: 38px;
+//                     }
+//                 }
+
+//                 .saving-detailed-section .amt_wrap .listleft{
+//                     align-items: flex-start;
+//                 }
+//                 .saving-detailed-section .amt_wrap .listleft span.icon{
+//                     line-height: 22px;
+//                 }
+//             }
+
+//         }
+//     }
+
+// }

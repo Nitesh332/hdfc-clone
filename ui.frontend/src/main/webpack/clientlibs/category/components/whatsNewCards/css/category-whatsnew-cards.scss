@@ -1,0 +1,551 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.darkscreen {
+    .wn-card_content .wn-inner_content .wn-inner_left .knowmore-btn:hover {
+        color: $colorgray;
+        background-color: $lightblueD;
+        border: $lightblueD;
+
+        span.icon-right {
+            color: $colorgray;
+        }
+    }
+}
+
+//  new Updates -----------------------------------------------------------------------
+
+.category-whatsnew-card {
+    position: relative;
+
+    @include respond-to(small) {
+        padding-top: 0;
+    }
+
+
+    >.cmp-container {
+        // wn-main_block
+        display: flex;
+        justify-content: space-between;
+        max-height: 36.3125rem;
+        overflow: hidden;
+        padding: 0;
+
+        @include respond-to(laptop) {
+            max-height: 25.625rem;
+            padding-top: 0;
+        }
+
+        @include respond-to(large) {
+            max-height: 19.875rem;
+        }
+
+        @include respond-to(medium) {
+            flex-direction: column;
+            max-height: inherit;
+            overflow: hidden;
+        }
+
+        @include respond-to(small) {
+            padding: 0;
+        }
+
+        .wn-card_left {
+            @include respond-to(medium) {
+                margin-bottom: 1rem;
+                margin-top: 0;
+            }
+
+            @include respond-to(small) {
+                margin-bottom: 0;
+            }
+
+            >.cmp-container {
+                .teaser {
+                    // wn-card_content
+                    position: absolute;
+                    top: 0%;
+                    right: 0px;
+                    left: 0%;
+                    width: 100%;
+                    display: flex;
+                    height: 100%;
+                }
+            }
+        }
+
+        .wn-card_right {
+            @include respond-to(small) {
+                margin-top: 1rem;
+            }
+
+            >.cmp-container {
+                .teaser {
+                    // wn-card_content
+                    position: absolute;
+                    top: 0%;
+                    right: 0px;
+                    left: 0%;
+                    width: 100%;
+                    display: flex;
+                    height: 100%;
+
+                    &.type2 {
+
+                        .cmp-image {
+                            position: absolute;
+                            left: 0;
+                            bottom: 0;
+                            right: auto;
+                            display: flex;
+                            margin-left: auto;
+                        }
+
+                        .cmp-teaser {
+                            //  wn-inner_content
+                            width: 100%;
+                            position: relative;
+                            display: flex;
+
+                            @include respond-to(medium) {
+                                padding-top: 0;
+                            }
+
+                            .cmp-teaser__content {
+                                // wn-inner_left
+                                padding-top: 2.625rem;
+                                padding-right: 1rem;
+                                width: 20.875rem;
+                                margin-left: auto;
+                                height: 100%;
+
+                                @include respond-to(laptop) {
+                                    width: 20rem;
+                                }
+
+                                @include respond-to(extralarge) {
+                                    width: 18rem;
+                                }
+
+                                @include respond-to(large) {
+                                    padding-top: 2.375rem;
+                                    width: 13.9rem;
+                                }
+
+                                .section-title {
+                                    margin-bottom: 1.5rem;
+                                }
+
+                                .applynow-btn {
+                                    color: $colorPrimary;
+
+                                    &:hover {
+                                        border-color: $white;
+                                    }
+                                }
+                            }
+                        }
+
+                        .cmp-teaser__image {
+                            // wn-inner_right
+                            width: 14.5rem;
+                            position: absolute;
+                            left: 0;
+                            bottom: 0;
+                            right: auto;
+
+                            @include respond-to(laptop) {
+                                width: 14.5rem;
+                            }
+
+                            @include respond-to(mdlaptop) {
+                                width: 13rem;
+                                left: 0.3125rem;
+                            }
+
+                            @include respond-to(large) {
+                                width: 9.375rem;
+                            }
+
+                            @include respond-to(xssmall) {
+                                width: 8.375rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .wn-card_left,
+        .wn-card_right {
+            position: relative;
+
+            @include respond-to(laptop) {
+                width: calc(50% - 1rem);
+            }
+
+            @include respond-to(medium) {
+                width: 22.5rem;
+                margin: 1rem auto 0;
+                max-height: 20.875rem;
+            }
+
+            @include respond-to(small) {
+                width: 100%;
+                margin: inherit;
+                margin-top: 1rem;
+                overflow: hidden;
+                max-height: 16.875rem;
+            }
+
+            >.cmp-container {
+                @include respond-to(laptop) {
+                    max-height: 25.625rem;
+                }
+
+                @include respond-to(medium) {
+                    max-height: 20.875rem;
+                }
+
+                @include respond-to(small) {
+                    max-height: 16.875rem;
+                }
+            }
+
+            img {
+                @include respond-to(medium) {
+                    width: 100%;
+                }
+            }
+        }
+
+        .wn-card_left {
+            @include respond-to(small) {
+                margin-top: 0;
+            }
+        }
+
+        .teaser {
+
+            // wn-card_content
+            >.cmp-teaser {
+                // wn-inner_content
+                display: flex;
+                justify-content: space-between;
+                padding-left: 2.625rem;
+                padding-top: 2.625rem;
+                width: 100%;
+                flex-direction: column;
+
+                @include respond-to(laptop) {
+                    padding-left: 1.5rem;
+                    padding-top: 1.875rem;
+                }
+
+                .cmp-teaser__image {
+                    .cmp-image {
+                        display: flex;
+                        justify-content: flex-end;
+                        bottom: 0;
+                        position: relative;
+                        right: 0;
+                        margin-left: auto;
+
+                        img {
+                            width: 15.5rem;
+
+                            @include respond-to(xldesktop) {
+                                width: 14rem;
+                            }
+
+                            @include respond-to(large) {
+                                width: 9.675rem;
+                            }
+                        }
+                    }
+                }
+
+                .cmp-teaser__content {
+                    //  wn-inner_left
+                    width: 70%;
+                    z-index: 1;
+
+                    @include respond-to(large) {
+                        width: 80%;
+                    }
+
+                    @include respond-to(small) {
+                        width: 60%;
+                    }
+
+                    .applynow-btn {
+                        color: #004c8f;
+                        margin-right: 0.75rem;
+
+                        @include respond-to(large) {
+                            margin-bottom: 0.5rem;
+                            padding: 0.625rem 1rem;
+                        }
+
+                        @include respond-to(medium) {
+                            padding: 0.6rem 1.125rem;
+                        }
+                    }
+
+                    .knowmore-btn {
+                        color: $white;
+
+                        @include respond-to(small) {
+                            vertical-align: top;
+                        }
+
+                        @include respond-to(large) {
+                            padding: 0.625rem 1rem;
+                        }
+
+                        &:hover {
+                            background: $colorPrimary;
+                            color: $white;
+                            border: 1px solid $colorPrimary;
+
+                            span.icon-right {
+                                color: $white;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .cmp-teaser__image {
+                //  wn-inner_right
+                display: flex;
+                justify-content: flex-end;
+                bottom: 3%;
+                position: relative;
+                right: 3%;
+                margin-left: auto;
+
+                @include respond-to(xldesktop) {
+                    bottom: 4%;
+                }
+
+                @include respond-to(large) {
+                    bottom: 18%;
+                }
+
+                @include respond-to(small) {
+                    bottom: 40%;
+                }
+
+
+                img {
+                    width: 15.5rem;
+
+                    @include respond-to(xldesktop) {
+                        width: 14rem;
+                    }
+
+                    @include respond-to(large) {
+                        width: 9.75rem;
+                    }
+                }
+            }
+
+            .badge {
+                background: #fde8e8;
+                color: #d41118;
+                font-size: 0.75rem;
+                line-height: 1.125rem;
+                font-family: "OpenSans_Semibold",sans-serif;
+                display: inline-block;
+                padding: 0.125rem 0.625rem;
+                -webkit-border-radius: 0.375rem;
+                border-radius: 0.375rem;
+                margin-bottom: 0.2813rem;
+
+                @include respond-to(laptop) {
+                    margin-bottom: 0.75rem;
+                }
+            }
+
+            .section-title {
+                display: block;
+                font-family: "OpenSans_Bold",sans-serif;
+                color: $neutral100;
+                font-size: 2.25rem;
+                line-height: 3rem;
+                margin-bottom: 0.75rem;
+
+                @include respond-to(laptop) {
+                    font-size: 1.5rem;
+                    line-height: 1.75rem;
+                }
+
+                @include respond-to(large) {
+                    font-size: 1.25rem;
+                    line-height: 1.75rem;
+                }
+
+                .breakline {
+                    @include respond-to(laptop) {
+                        display: block;
+                    }
+                }
+            }
+
+            .card-subtitle {
+                // sub-title
+                display: block;
+                font-size: 1.125rem;
+                line-height: 1.5rem;
+                margin-bottom: 1.5rem;
+                color: $neutral100;
+
+                @include respond-to(mdlaptop) {
+                    display: none;
+                }
+            }
+        }
+
+    }
+
+    .badge {
+        background: #fde8e8;
+        color: #d41118;
+        font-size: 0.75rem;
+        line-height: 1.125rem;
+        font-family: "OpenSans_Semibold",sans-serif;
+        display: inline-block;
+        padding: 0.125rem 0.625rem;
+        -webkit-border-radius: 0.375rem;
+        border-radius: 0.375rem;
+        margin-bottom: 0.2813rem;
+
+        @include respond-to(laptop) {
+            margin-bottom: 0.75rem;
+        }
+    }
+}
+
+
+// category-whatsnew-card with swiper
+.whatsnew-section {
+    .category-whatsnewSwiper-card {
+        >.cmp-container {
+            max-height: unset;
+
+            @include respond-to(medium) {
+                max-height: 19.875rem;
+            }
+
+            .swiper {
+                .swiper-container {
+                    .teaser {
+                        @include respond-to(medium) {
+                            width: auto;
+                        }
+
+                        >.cmp-teaser {
+                            @include respond-to(medium) {
+                                width: auto;
+                            }
+                        }
+                    }
+
+                    .wn-card_left,
+                    .wn-card_right {
+                        margin-top: 0;
+                        >.cmp-container {
+                            @include respond-to(medium) {
+                                max-height: 100%;
+                            }
+
+                            img {
+                                @include respond-to(medium) {
+                                    width: auto;
+                                }
+                            }
+                        }
+                    }
+
+                    .swiper-wrapper {
+                        @include respond-to(medium){
+                            margin-bottom: 3rem;
+                        }
+                    }
+
+                    .swiper-pagination {
+                        display: none;
+
+                        @include respond-to(medium) {
+                            display: block;
+                            bottom: 0;
+                        }
+                    }
+
+                    .swiper-btn-wrap {
+                        margin-top: 10px;
+
+                        @include respond-to(medium) {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+
+        &.cardsWithSwiper {
+            >.cmp-container {
+
+                .swiper {
+                    @include respond-to(medium) {
+                        overflow: unset;
+                    }
+            
+                    .swiper-container {
+                        @include respond-to(medium) {
+                            overflow: hidden;
+                            padding-bottom: 30px;
+                        }
+                        
+                        .swiper-wrapper {
+                            @include respond-to(medium) {
+                                margin-bottom: 0;
+                            }
+                        }
+                    }
+            
+            
+                    .wn-card_left,
+                    .wn-card_right {
+                        width: 100%;
+
+                        > .cmp-container{
+                            .image {
+                                img {
+                                    @include respond-to(medium) {
+                                            width: 100%;
+                                    }
+                                }
+                            }
+                        }
+                    }
+            
+                }
+            }
+
+        }
+    }
+}
+
+.darkscreen {
+    .category-whatsnew-card > .cmp-container .teaser > .cmp-teaser .cmp-teaser__content .knowmore-btn:hover {
+        background-color: $lightblueD;
+        color: $black;
+        border: 1px solid $lightblueD;
+        @include transition(all, 0.3s, ease-out);
+        span.icon-right {
+            color: $black;
+        }
+
+    }
+}

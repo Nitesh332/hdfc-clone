@@ -1,0 +1,109 @@
+<template data-sly-template.head="${ @ page, pwa }" data-sly-use.headlibRenderer="headlibs.html"
+  data-sly-use.headResources="head.resources.html" data-sly-use.page="com.adobe.cq.wcm.core.components.models.Page">
+  <meta charset="UTF-8">
+  <title>${page.title}${page.brandSlug ? ' | ' : ''}${page.brandSlug}</title>
+  <link rel="apple-touch-icon" href="/favicon.ico">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <!--/* [if IE]> */-->
+  <link rel="shortcut icon" href="/favicon.ico">
+  <sly data-sly-use.canonicalObj="${'com.hdfcbank.pws.core.models.CanonicalUrlModel'}"/>
+      <sly data-sly-set.canonicalName="${canonicalObj.getCanonicalUrl ? canonicalObj.getCanonicalUrl : request.requestURL.toString }"/>
+      <sly data-sly-set.canonicalDomain="${canonicalObj.getDomain ? canonicalObj.getDomain : request.requestURL.toString }"/>
+  </sly>
+  <!--/* <![endif] */-->
+  <meta name="keywords"
+    content="${pageProperties.keyword || keywords}" data-sly-test.keywords="${page.keywords || pageProperties.keyword}" />
+  <meta name="description"
+    content="${description}" data-sly-test.description="${page.description || properties['jcr:description']}" />
+  <meta name="template" content="${templateName}" data-sly-test.templateName="${page.templateName}" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="robots" content="${page.robotsTags @ join=', '}" data-sly-test="${page.robotsTags}">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <!--/* Open Graph Tag Code: */-->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${canonicalDomain}${page.canonicalLink}">
+  <meta property="og:title" content="${page.title @context='text'}">
+  <meta property="og:description" content="${page.description @context='text'}">
+  <!--/* Twitter Card Tag Code: */-->
+  <meta name="twitter:card" content="website">
+  <meta name="twitter:url" content="${canonicalDomain}${page.canonicalLink}">
+  <meta name="twitter:title" content="${page.title @context='text'}">
+  <meta name="twitter:description" content="${page.description @context='text'}">
+  <meta name="google" content="notranslate" />
+
+
+
+  
+  <!--/*============Meta Tags Start=============*/-->
+  <sly data-sly-list.ogTags="${resource.children}">
+    <sly data-sly-test="${ogTags.name=='ogTags'}">
+      <sly data-sly-list.listItem="${ogTags.children}">
+        <meta property="${listItem.propertyName}" content="${listItem.ogContent}" />
+      </sly>
+    </sly>
+  </sly>
+  <!--/*============Meta Tags End=============*/-->
+  <!--/*============Robort Tag Start=============*/-->
+  <sly data-sly-use.robotConfig="com.hdfcbank.pws.core.models.AdobeAnalyticSlingModel">  
+    <meta name="robots" content="${robotConfig.getGoogleAnalyticsHead}" data-sly-test="${robotConfig.getGoogleAnalyticsHead && !pageProperties.nofollow && !pageProperties.noindex}" />
+ 
+  <sly data-sly-test="${pageProperties.noindex || pageProperties.nofollow && !robotConfig.getGoogleAnalyticsHead}">
+    <meta name="robots"
+      content="${pageProperties.noindex ? 'noindex' : ''}${pageProperties.noindex && pageProperties.nofollow ? ',' : ''}${pageProperties.nofollow ? 'nofollow' : ''}">
+  </sly>
+  </sly>
+  <!--/*============Robort Tag End=============*/-->
+  <sly data-sly-use.langData="${'com.hdfcbank.pws.core.models.LanguageSlingModel'}">
+    <sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+      <sly data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+        <link rel="alternate"
+          href="${canonicalDomain}${languageData.href}" hreflang="${languageData.hrefLang}" data-sly-test="${languageData.hrefLang=='en-in'}">
+        <link rel="alternate"
+          href="${canonicalDomain}${languageData.href}" hreflang="${languageData.hrefLang}" data-sly-test="${languageData.hrefLang!='en-in' && properties.enableTranslation}">
+        <link rel="alternate"
+          href="${canonicalDomain}${languageData.href}" hreflang="x-default" data-sly-test="${languageData.hrefLang=='en-in'}">
+      </sly>
+    </sly>
+  </sly>
+  <!--/* Fonts */-->
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/icomoon.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-ExtraBold.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-Bold.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-Regular.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-SemiBold.woff2" rel="preload"
+    type="font/woff2" />
+  <style>
+    @font-face{font-family:OpenSans_Regular;font-weight:400;font-style:normal;font-display:swap;src:url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-Regular.woff2") format("woff2")}@font-face{font-family:OpenSans_Semibold;font-weight:600;font-style:normal;font-display:swap;src:url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-SemiBold.woff2") format("woff2")}@font-face{font-family:OpenSans_Bold;font-style:normal;font-weight:700;font-display:swap;src:url('/content/hdfcbankpws/resources/bank-fonts/OpenSans-Bold.woff2') format('woff2')}@font-face{font-family:OpenSans_Extrabold;font-weight:300;font-style:normal;font-display:swap;src:url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-ExtraBold.woff2") format("woff2")}@font-face{font-family:icomoon;src:url("/content/hdfcbankpws/resources/bank-fonts/icomoon.woff2");font-weight:400;font-display:swap;font-style:normal}
+  </style>
+
+  <!--/* Fonts */-->
+  <sly data-sly-test="${pwa.enabled}">
+    <link rel="manifest" href="${pwa.manifestPath}" crossorigin="use-credentials" />
+    <meta name="theme-color" content="${pwa.themeColor}" />
+    <link rel="apple-touch-icon" href="${pwa.iconPath}" />
+    <sly data-sly-use.clientlib="core/wcm/components/commons/v1/templates/clientlib.html"
+      data-sly-call="${clientlib.css @ categories='core.wcm.components.page.v2.pwa'}"></sly>
+    <meta name="cq:sw_path" content="${pwa.serviceWorkerPath @ context ='text'}" />
+  </sly>
+  <sly data-sly-include="head.links.html"></sly>
+  <sly data-sly-set.canonicalUrl="${canonicalDomain}${page.canonicalLink}"></sly>
+  <link rel="canonical" href="${properties.canonical || canonicalUrl}" data-sly-test="${properties.canonical || canonicalUrl}">
+   <sly data-sly-include="customheaderlibs.html"></sly>
+  <sly data-sly-call="${headlibRenderer.headlibs @
+                        page                      = page,
+                        designPath                = page.designPath,
+                        staticDesignPath          = page.staticDesignPath,
+                        clientLibCategories       = page.clientLibCategories,
+                        clientLibCategoriesJsHead = page.clientLibCategoriesJsHead,
+                        hasCloudconfigSupport     = page.hasCloudconfigSupport}"></sly>
+  <sly data-sly-call="${headResources.favicons @ path = '/content/dam/hdfcbankpws/in/en/favicons'}"></sly>
+  <sly data-sly-list="${page.htmlPageItems}">
+    <script data-sly-test="${item.location.name == 'header' @context='text'}" data-sly-element="${item.element.name @ context='text'}"
+      data-sly-attribute="${item.attributes}"></script>
+  </sly>
+
+</template>

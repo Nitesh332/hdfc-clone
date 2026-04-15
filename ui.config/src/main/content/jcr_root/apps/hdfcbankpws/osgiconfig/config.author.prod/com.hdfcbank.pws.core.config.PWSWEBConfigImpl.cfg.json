@@ -1,0 +1,6 @@
+{
+  "blogListingURL": "http://localhost:4502/graphql/execute.json/hdfcbankpws/getBlogBySubCategory",
+  "blogsUrl": "/content/dam/hdfcbankpws/in/en/blogs",
+  "authorizationKey": "Z3JhcGhxbDpIZGZjX0JhbmtAcHJkMQ==",
+  "domainUrl": ""
+}

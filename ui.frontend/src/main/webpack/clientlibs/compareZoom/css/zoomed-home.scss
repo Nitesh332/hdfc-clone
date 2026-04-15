@@ -1,0 +1,8320 @@
+/* Handle 125% and 150% Windows 10 Font Scaling on 96dpi monitors */
+@import "../../global/css/mixins";
+@import "../../global/css/variables";
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+  .suggested-container .suggestedResult-bottom {
+    display: flex;
+  }
+
+  .search-change {
+    top: 12rem;
+  }
+
+  @media screen and (width: 1366px) and (min-resolution: 120dpi) {
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt {
+      zoom: 80%;
+    }
+
+    .search-placeholder>.cmp-container {
+      zoom: 80%;
+    }
+  }
+
+  @media screen and (width: 1024px) {
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt {
+      zoom: 80%;
+    }
+
+    .search-placeholder>.cmp-container {
+      zoom: 80%;
+    }
+  }
+
+  @media screen and (min-width: 1024px) and (max-width: 1025px) and (min-resolution: 120dpi) {
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt {
+      zoom: 70%;
+    }
+
+    .compare-details>.box-container .cmp-container {
+      zoom: 70%;
+    }
+
+    .search-placeholder>.cmp-container {
+      zoom: 70%;
+    }
+
+    .container section.docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container .teaser {
+      flex: 0 0 32.33%;
+      max-width: 32.33%;
+    }
+
+    .container section.docsNeeded-tab.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      padding: 0;
+    }
+
+    .growing-with-trust {
+      padding-top: 40px;
+      padding-bottom: 40px;
+
+      .growing-with-trust-box {
+        >.cmp-container {
+          padding-top: 0;
+          padding-bottom: 0;
+        }
+      }
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text {
+      min-height: 100%;
+    }
+
+    .hdfc-parivahan-container .hdfc-parivahan>.cmp-container {
+      padding: unset;
+    }
+  }
+
+  @media screen and (device-width: 1366px) {
+    html section {
+
+      >.cmp-container,
+      .box-cnt {
+        zoom: 92%;
+      }
+
+      &.bmc-blog {
+        >.cmp-container {
+          zoom: 100%;
+        }
+      }
+
+      .docsNeeded-sec {
+        padding: 2.5rem 0;
+
+        >.cmp-container {
+          padding: 0;
+          zoom: 92%;
+
+          .text {
+            .cmp-extended-text {
+              .section-title {
+                font-size: 2.375rem;
+              }
+            }
+          }
+        }
+      }
+
+      &.faq-accordion>.cmp-container .section-title,
+      &.faq-accordion>.cmp-container .btn-viewmore {
+        zoom: 92%;
+      }
+
+      &.setZoom>.cmp-container,
+      &.textSetZoom {
+        zoom: 92%;
+      }
+
+      .calc_form_wrap>.cmp-container div:last-child .inner_form_wrap {
+        margin-bottom: 40px;
+      }
+
+      .home-loan-category .container.loanproduct .cmp-container {
+        padding: unset;
+      }
+
+      .loan-category-list a {
+        margin-bottom: 1rem !important;
+      }
+
+      .loan-listing-wrapp .pannel-imgWrapper {
+        -webkit-box-flex: 0;
+        -webkit-flex: 0 0 40% !important;
+        -moz-box-flex: 0;
+        -ms-flex: 0 0 40% !important;
+        flex: 0 0 40% !important;
+      }
+
+      .loan-card {
+        min-height: 5.625rem;
+      }
+
+      .whats-new {
+        padding-top: 4.5625rem;
+      }
+
+      .container.home-banner>.cmp-container {
+        height: 26.25rem;
+      }
+
+      &.teaser-sec.box-container>.cmp-container {
+        padding: 0;
+      }
+
+      &.teaser-sec-top.teaser-sec.box-container>.cmp-container {
+        padding-top: 60px;
+      }
+
+      .hdfc-parivahan-container {
+        .videoWrap {
+          .cmp-image {
+            .cmp-image__picture {
+              .cmp-image__image {
+                height: 600px;
+                width: auto;
+              }
+            }
+          }
+        }
+      }
+
+      .howTo-video-slider {
+        min-height: 34.3125rem;
+      }
+
+      // calculators 11-05-2024
+      &.calc_container.calculate_interest {
+        // zoom: 100%;
+        // width: 1080px;
+
+        >.cmp-container {
+          zoom: 100%;
+        }
+      }
+
+      // .calc_container .section-title,
+      // .calc_container .sub-title,
+      // .calc_container .calculator-tablist .cmp-tabs__tablist {
+      //   zoom: 92%;
+      // }
+
+      .calc_container .calc_wrap>.cmp-container {
+        width: 1080px;
+        margin: 0 auto;
+      }
+
+      // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-target {
+      //   height: 6px;
+      // }
+
+      // .calc_container .calc_form_wrap .form_control,
+      // .calc_container .calc_form_wrap .form_control,
+      // .calc_container .graph_wrap {
+      //   zoom: 85%;
+      // }
+
+      .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+        border: 4px solid #004c8f;
+        top: -7px;
+        height: 20px;
+        width: 20px;
+      }
+
+      // .calc_container .calc_form_wrap .inner_form_wrap {
+      //   margin-bottom: 40px;
+      // }
+
+      .comparison-card.show {
+        zoom: 92%;
+      }
+
+      .fixedDepo-wrap .deposite-desc {
+        zoom: 92%;
+      }
+
+      // calculators 11-05-2024
+
+      .blog-listing .bmc-category-slider,
+      .better-money-choices .bmc-category-slider {
+        padding-top: 4.475rem;
+      }
+
+      .howTo-video-slider .hTitleChangeCarousel,
+      .howTo-video-slider .hTitleChangeCarousel .swiper-slide {
+        max-height: 3.5rem;
+        top: 0;
+      }
+
+      .offer-card_slider .swiper-pagination {
+        bottom: 0.4rem;
+      }
+
+      .careers-stickywrapper .careers-navigation {
+        top: 6.3rem;
+      }
+
+      &.setZoom>.cmp-container,
+      &.textSetZoom {
+        zoom: 92%;
+      }
+    }
+
+    section.pt-5.cl-cards_mainrapp {
+      padding-bottom: 0;
+      padding-top: 60px;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .homeloan-solutions_wrapper.looking-options_wrapper {
+      padding-top: 5rem;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .loan-interest .cmp-container .uniq-tabsWrap .cmp-tabs .cmp-tabs__tablist .cmp-tabs__tab .cmp-tabs__tab-tile {
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .container section.docsNeeded-tab.type-3>.cmp-container .tab-content_wrap>.cmp-container .teaser {
+      flex: 1 0 31.33%;
+      max-width: 32.33%;
+    }
+
+    .container section.docsNeeded-tab.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      gap: 0 19px;
+    }
+
+    .msme.corporate-page.whats-new.whats-new-type2>.cmp-container .whatsnew-item>.cmp-container .whatsnew-right .cmp-container .whatsnew-btn {
+      margin-top: 0;
+    }
+
+    .msme.corporate-page {
+      &.whats-new {
+        position: relative;
+        padding-top: 0;
+
+        &.whats-new-type2 {
+          padding: 0;
+
+          @include respond-to(defaulttab) {
+            background: linear-gradient(169deg, #eaeef5 51.75%, #e5e9f0 83.95%);
+          }
+
+          @include respond-to(large) {
+            padding-top: 2.5rem;
+            padding-bottom: 0 !important;
+          }
+
+          &.whts-new-height {
+            .sub-title {
+
+              h1,
+              h2,
+              h3,
+              h4,
+              h5,
+              h6,
+              p {
+                color: #292929;
+                opacity: 0.8;
+                font-size: 1.25rem;
+                font-family: $font-openregular;
+                line-height: normal;
+                max-width: 34.8125rem;
+                margin-bottom: 1.375rem;
+                line-height: 150%;
+                min-height: 3.75rem;
+
+                @include respond-to(large) {
+                  margin: 0 auto;
+                  margin-bottom: 1.875rem;
+                  font-size: 1rem;
+                }
+
+                @include respond-to(medium) {
+                  font-size: 1rem;
+                }
+              }
+            }
+          }
+
+          >.cmp-container {
+            .whatsnew-item {
+              display: block;
+              position: relative;
+              z-index: 1;
+
+              >.cmp-container {
+                @include respond-to(large) {
+                  display: flex;
+                  flex-direction: column-reverse;
+                }
+
+                .whatsnew-right {
+                  width: 52%;
+                  z-index: 1;
+                  flex: 0 0 602px;
+                  margin-left: auto;
+                  width: 100%;
+                  max-width: 602px;
+                  // padding: 98px 0;
+                  padding: 115px 0;
+
+                  @include respond-to(mdlaptop) {
+                    flex: 0 0 50%;
+                    max-width: 50%;
+                  }
+
+                  @include respond-to(smdesktop) {
+                    flex: 0 0 50%;
+                    max-width: 50%;
+                  }
+
+                  @include respond-to(large) {
+                    flex: 0 0 100%;
+                    max-width: 100%;
+                    padding: 0;
+                    margin-bottom: 15px;
+                  }
+
+                  &.pt-6 {
+                    // padding-top: 60px;
+                    // padding-bottom: 40px;
+                  }
+
+                  .cmp-container {
+                    @include respond-to(large) {
+                      text-align: center;
+                    }
+
+                    @include respond-to(small) {
+                      padding: 0 1rem;
+                    }
+
+                    .badge {
+                      background: #233876;
+                      color: #fff;
+                      // margin: 0 0 1rem;
+                      padding: 0.125rem 0.75rem;
+                      border-radius: 0.375rem;
+                      display: inline-block;
+                      font-size: 0.875rem;
+                      line-height: normal;
+                      font-family: $font-openregular;
+                      margin-bottom: 1.0625rem;
+                      position: relative;
+                      overflow: hidden;
+
+                      @include respond-to(large) {
+                        text-align: center;
+                      }
+                    }
+
+                    .section-title {
+                      position: relative;
+
+                      h1,
+                      h2,
+                      h3,
+                      h4,
+                      h5,
+                      h6 {
+                        width: 93%;
+                        // margin-bottom: .9375rem;
+                        margin-bottom: 1.375rem;
+                        letter-spacing: -0.03rem;
+
+                        @include respond-to(large) {
+                          margin: auto;
+                          // font-size: 1.75rem;
+                          font-size: 2.375rem;
+                          margin-bottom: 0.9375rem;
+                          width: 100%;
+                        }
+
+                        @include respond-to(medium) {
+                          margin-bottom: 0.75rem;
+                          font-size: 1.75rem;
+                        }
+
+                        @include respond-to(xssmall) {
+                          font-size: 1.5rem;
+                        }
+                      }
+                    }
+
+                    .sub-title {
+
+                      h1,
+                      h2,
+                      h3,
+                      h4,
+                      h5,
+                      h6,
+                      p {
+                        color: #292929;
+                        opacity: 0.8;
+                        font-size: 1.25rem;
+                        font-family: $font-openregular;
+                        line-height: normal;
+                        max-width: 34.8125rem;
+                        margin-bottom: 0;
+                        line-height: 150%;
+                        min-height: 3.75rem;
+
+                        .breakline {
+                          @include respond-to(large) {
+                            display: inline;
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+
+    .container.sticky-top {
+      top: 16.89%;
+    }
+
+    // Blog Pages Zoom Changes Starts //
+    .blogPage {
+      .box-container.container {
+        >.cmp-container {
+          zoom: 92%;
+        }
+      }
+
+      .money-choices.type2 {
+        .mc-card {
+          .cmp-image__image {
+            min-height: unset !important;
+          }
+        }
+      }
+
+      .bl-money-choices {
+        zoom: 92%;
+      }
+
+      .blog-listing .bmc-category-slider,
+      .bmc-category-slider {
+        padding-top: 4.475rem;
+      }
+
+      .blog-details {
+        .bd-money-container {
+          >.cmp-container {
+            zoom: 100%;
+
+            .bd-text {
+              zoom: 92%;
+            }
+          }
+        }
+
+        .money-container {
+          >.cmp-container {
+            zoom: 100%;
+          }
+        }
+      }
+
+      .bmc-video {
+        >.cmp-container {
+          zoom: 100%;
+        }
+      }
+
+      #bmcCarousel {
+        .cmp-teaser {
+          .box-container {
+            >.cmp-container {
+              zoom: 100%;
+            }
+          }
+        }
+      }
+    }
+
+    // Blog Pages Zoom Changes Ends //
+
+    .compare-popup.popup-show .compare-row .card .custom-check-comparepopup input[type="checkbox"]:checked+label::after,
+    .compare-popup.popup-show .selection-filter .custom-check-list input[type="checkbox"]:checked+label::after {
+      left: -17.6px;
+    }
+
+    .compare-popup.popup-show .compare-row .card .custom-check-comparepopup input[type="checkbox"]:checked+label::after {
+      top: -1px;
+    }
+
+    .compare-popup.popup-show .selection-filter .custom-check-list input[type="checkbox"]:checked+label::after {
+      top: 1px;
+    }
+
+    section.preApproved {
+      padding: 3.75rem 0 0;
+    }
+
+    section.loanproduct {
+      padding-top: 0;
+
+      >.cmp-container {
+        padding: 0 0 40px 0 !important;
+      }
+
+      &.personal-loan-category {
+        >.cmp-container {
+          padding: 0 !important;
+        }
+      }
+    }
+
+    section.pursue-dream {
+      >.cmp-container {
+        padding: 0 !important;
+
+        .loan-listing-wrapp {
+          .pannel-imgWrapper {
+            .cmp-image__picture {
+              .cmp-image__image {
+                padding-right: 30px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .category-suggestions .box-container>.cmp-container {
+      zoom: 92%;
+    }
+
+    section.preApproved.mr-16 {
+      margin-bottom: 5rem;
+    }
+
+    .compare .compare-card {
+      top: 6.275rem;
+    }
+
+    .pd-benefit-feature,
+    .pd-features_wrapper {
+      .section-title {
+        line-height: normal;
+      }
+    }
+
+    // Product Details Page Ends //
+    @-moz-document url-prefix() {
+      html section .box-cnt {
+        zoom: 100%;
+      }
+    }
+
+    @supports (-webkit-appearance: none) and (stroke-color: transparent) {
+      html section .box-cnt {
+        zoom: 100%;
+      }
+    }
+
+    body.darkscreen .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+      background: #fff;
+      border-color: #000;
+    }
+
+    .pageWrapper {
+      padding-top: 6.2rem;
+
+      &.msme {
+        padding-top: 6.2rem;
+      }
+
+      &.hni-banner-height {
+        padding-top: 6.2rem;
+      }
+
+      &.homeLoanWrapper {
+        padding-top: 6.2rem;
+      }
+    }
+
+    footer>.box-container>.cmp-container {
+      zoom: 92%;
+    }
+
+    header {
+      zoom: 92%;
+    }
+
+    .footer-bottom>.box-container {
+      zoom: 92%;
+    }
+
+    .search-placeholder>.cmp-container {
+      zoom: 92%;
+    }
+
+    .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+      background: #fff;
+      border-color: #000;
+    }
+
+    .graph_wrap .emi_amt_wrap .rupee {
+      padding-right: 3px;
+    }
+
+    .hdfc-parivahan-container {
+      >.cmp-container .hdfc-parivahan {
+        >.cmp-container {
+          .hdfc-parivahan-wrap {
+            .cmp-teaser {
+              margin-top: 3rem;
+            }
+          }
+        }
+      }
+
+      .videoWrap {
+        .cmp-image {
+          .cmp-image__picture {
+            .cmp-image__image {
+              height: 600px;
+              width: auto;
+            }
+          }
+        }
+      }
+    }
+
+    .needhelp-wrapper.type1 .popularsearches {
+      margin-top: 8.25rem;
+    }
+
+    // Parivartan End
+    // MSME  whats new
+    .msme.whats-new.whats-new-type2>.cmp-container {
+      .whatsnew-slider {
+        .swiper-container {
+          .swiper-wrapper {
+            .swiper-slide {
+              .whatsnew-item {
+                >.cmp-container {
+                  .whatsnew-right {
+                    >.cmp-container {
+                      .whatsnew-btn {
+                        margin-top: 0rem;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          .swiper-btn-wrap {
+            bottom: 3.125rem;
+          }
+        }
+      }
+    }
+
+    // MSME whatslookingFor (Lorem ipsum)
+    .msme.looking-for-cnt>.cmp-container .looking-for-boxcnt>.cmp-container .loan-listing-wrapp>.cmp-container .pannel-imgWrapper .cmp-image .cmp-image__picture img {
+      padding-right: 15px;
+    }
+
+    // .what-are-you-looking-1.nri-high-nethworth {
+    //   >.cmp-container {
+    //     padding-top: 40px;
+    //     padding-bottom: 40px;
+    //   }
+    // }
+    // MSME whatslookingFor (cards)
+    .what-are-you-looking-1 {
+      .cmp-container {
+
+        // padding-top: unset;
+        // padding-bottom: unset;
+        .msme-whatslooking-wrap {
+          >.cmp-container {
+            .buttonwithcolors {
+              .btn {
+                padding: 0.5625rem 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // MSME whatslookingFor (Lorem ipsum)
+    .msme .looking-for-cnt>.cmp-container .looking-for-boxcnt>.cmp-container .loan-listing-wrapp>.cmp-container .pannel-imgWrapper .cmp-image .cmp-image__picture img {
+      padding-right: 15px;
+    }
+
+    // Why Hdfc Bank
+    .msme {
+      &.why-hdfcbank-wrap {
+        >.cmp-container {
+          padding: 3.75rem 7.0625rem 3.75rem;
+
+          .sub-title {
+            padding-bottom: 3.125rem;
+          }
+        }
+      }
+    }
+
+    // MSME Need Help
+    .msme {
+      .needhelp-wrapper {
+        // padding: 2.5rem 0;
+        padding: 2.5rem 0;
+      }
+
+      //hni search zoom
+      .search-placeholder .hni-search-zoom {
+        zoom: 92%;
+      }
+    }
+
+    .hniMainheading-zoom>.cmp-extended-text {
+      zoom: 92%;
+    }
+
+    // .nri-zoom-banner-height.home-banner.nri-banner
+    //   > .cmp-container
+    //   .content_banner {
+    //   zoom: 92%;
+    // }
+
+    .banking-should-nri {
+      >.cmp-container {
+        zoom: 92%;
+
+        .fast-easy {
+          .box-cnt {
+            zoom: unset;
+          }
+        }
+      }
+    }
+
+    // Corporate Banking Services
+    .corporate-page.msme {
+      .split-slide-panel {
+        >.cmp-container {
+          zoom: 100%;
+
+          // .container {
+          //   > .cmp-container {
+          //     .cbs--box-container {
+          //       zoom: 92%;
+          //     }
+          //   }
+          // }
+        }
+      }
+    }
+
+    // Corporate What are you looking for
+    .corporate-looking-section-two {
+      &.corporate-looking-section {
+        >.cmp-container {
+          .corporate-looking-for {
+            >.cmp-container {
+              .swiper {
+                .swiper-btn-wrap {
+                  top: -120px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Banner
+    .corporateBanner.container {
+      >.cmp-container {
+        zoom: unset;
+
+        .swiper {
+          .content_banner {
+            zoom: 92%;
+          }
+        }
+      }
+    }
+
+    // .nri-investment.nri-deposit
+    //   > .cmp-container
+    //   .box-container
+    //   > .cmp-container
+    //   .msme-gloablservice-head
+    //   h2 {
+    //   font-size: 38px;
+    // }
+
+    .nri-currency-converter.nri-currency-converter>.cmp-container {
+      zoom: unset;
+    }
+
+    .nri-currency-converter.nri-currency-converter>.cmp-container>.box-container.content_banner>.cmp-container {
+      zoom: 92%;
+      height: 100%;
+    }
+
+    .agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0 16px;
+      }
+    }
+
+    // Loan listing cards
+
+    .loan-listing.unlock-dream {
+      >.cmp-container {
+        .cl-cards-outer {
+          >.cmp-container {
+            .cl-quicklinks {
+              .cmp-extended-text {
+                padding: 1.5rem 2.25rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .home-banner.interestRateBanner {
+      >.cmp-container {
+        zoom: unset;
+        height: 26.25rem;
+
+        .content_banner.box-container {
+          >.cmp-container {
+            .buttonwithcolors {
+              .btn {
+                padding: 0.5625rem 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // MSME Need Help
+    .msme {
+      .needhelp-wrapper {
+        // padding: 2.5rem 0;
+        padding: 2.5rem 0;
+      }
+
+      //hni search zoom
+      .search-placeholder .hni-search-zoom {
+        zoom: 92%;
+      }
+    }
+
+    .hniMainheading-zoom>.cmp-extended-text {
+      zoom: 92%;
+    }
+
+    // .nri-zoom-banner-height.home-banner.nri-banner
+    //   > .cmp-container
+    //   .content_banner {
+    //   zoom: 92%;
+    // }
+
+    // Corporate What are you looking for
+    // .corporate-page.msme {
+    //   &.corporate-looking-section {
+    //     > .cmp-container {
+    //       .corporate-looking-for {
+    //         > .cmp-container {
+    //           .swiper {
+    //             .swiper-btn-wrap {
+    //               top: -118px;
+    //             }
+    //           }
+    //         }
+    //       }
+    //     }
+    //   }
+    // }
+
+    // .nri-investment.nri-deposit
+    //   > .cmp-container
+    //   .box-container
+    //   > .cmp-container
+    //   .msme-gloablservice-head
+    //   h2 {
+    //   font-size: 38px;
+    // }
+    // Loan listing cards
+
+    .home-banner.interestRateBanner {
+      >.cmp-container {
+        zoom: unset;
+        height: 26.25rem;
+
+        .content_banner.box-container {
+          >.cmp-container {
+            zoom: 92%;
+          }
+        }
+      }
+    }
+
+    // .nri-zoom-banner-height.home-banner.nri-banner
+    //   > .cmp-container
+    //   .content_banner {
+    //   zoom: 92%;
+    // }
+
+    .banking-should-nri {
+      >.cmp-container {
+        .stickysectionWrap {
+          >.cmp-container {
+            .sticky-navwrap {
+              .js_categoryLoan {
+                .container {
+                  zoom: 92%;
+                }
+              }
+            }
+
+            .ll-pannel-outerwrapp {
+              >.cmp-container {
+                .loan-listing-wrapp {
+                  &.type2 {
+                    padding-top: 3.75rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Listing Loan component
+
+    .loan-listing.cl-cards_mainrapp {
+      >.cmp-container {
+        .stickysectionWrap {
+          >.cmp-container {
+            .sticky-navwrap {
+              .js_categoryLoan {
+                .container {
+                  zoom: 92%;
+                }
+              }
+            }
+
+            .ll-pannel-outerwrapp {
+              >.cmp-container {
+                .loan-listing-wrapp {
+                  &.type2 {
+                    padding-top: 3.75rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Pagewrapper
+    .pageWrapper.loan-listing {
+      padding-top: 6.2rem;
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button .cmp-accordion__title {
+      font-size: 1rem;
+      line-height: 1.25rem;
+    }
+
+    // Loan Listing Breadcrum
+    .loan-listing {
+      .loan-listing-breadcrum {
+        >.cmp-container {
+          zoom: 92%;
+        }
+      }
+    }
+
+    .fixedDepo-Container .box-container .fixedDepo-wrap .cmp-container .ineterestrateleftdropdown {
+      max-width: unset;
+      flex: 0 0 28%;
+    }
+
+    .fixedDepo-Container .box-container .fixedDepo-wrap .cmp-container .right-wrap {
+      flex: 0 0 68%;
+    }
+
+    .fixedDepo-Container {
+      .il-senior-citizens {
+        >.cmp-container {
+          zoom: unset;
+        }
+      }
+    }
+
+    .fixedDepo-wrap .right-wrap .fd-teaser .sec-desTitle {
+      font-size: 18px;
+    }
+
+    .fixedDepo-wrap .right-wrap .need-section .fd-teaser .sec-desTitle {
+      font-size: 20px;
+    }
+
+    .fixedDepo-wrap .right-wrap .int-tab-lists .share-wrap>.cmp-container .social-share-wrapper .social-share {
+      .cmp-button__icon {
+        font-size: 1rem;
+        line-height: 1.25rem;
+      }
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button .cmp-accordion__title {
+      font-size: 1rem;
+      line-height: 1.25rem;
+    }
+
+    .nri-high-nethworth {
+      &.what-are-you-looking-1 .msme-whatslooking-wrap>.cmp-container .buttonwithcolors .btn {
+        padding: 0.775rem 1rem;
+      }
+    }
+
+    section.nri-accounts {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.banking-should-nri {
+      padding: 40px 0;
+      padding-bottom: 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.nri-deposit {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.nri-forex-solution {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.nri-users.shape-align.bar-rating {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+
+        .shape3 {
+          img {
+            width: unset;
+          }
+        }
+      }
+    }
+
+    .fixedDepo-wrap .right-wrap .int-tab-lists .share-wrap>.cmp-container .social-share-wrapper .social-share {
+      .cmp-button__icon {
+        font-size: 1rem;
+      }
+    }
+
+    .nri-high-nethworth {
+      &.what-are-you-looking-1 .msme-whatslooking-wrap>.cmp-container .buttonwithcolors .btn {
+        padding: 0.775rem 1rem;
+      }
+    }
+
+    section.nri-accounts {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .pd-benefits_cardouter {
+      .cmp-container {
+        .pd-millennia_cashback {
+          .cmp-container {
+            .pd-beneftis_imgwrapp {
+              width: unset;
+              right: 22px;
+
+              .cmp-image {
+                &::before {
+                  top: -17px;
+                  right: 12px;
+                }
+
+                &::after {
+                  right: 14px;
+                  top: -13px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Kamiyabi ki Kahani
+    .split-panel-kamiyabi {
+      .cmp-container {
+        &:nth-child(1) {
+          .box-container.grid-left-kamiyabi {
+            padding: 0;
+
+            >.cmp-container {
+              position: absolute;
+              top: -4%;
+            }
+          }
+        }
+      }
+    }
+
+    .preApproved .cmp-container .teaser_slider .swiper-pagination {
+      bottom: -2rem;
+    }
+
+    .docsNeeded-sec.type-3.container>.cmp-container .tab-content_wrap>.cmp-container {
+      padding: 0 !important;
+      gap: 0 4.75rem;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap .ll-pannel-outerwrapp.listing-wrap .loan-listing-wrapp>.cmp-container {
+      padding-top: unset;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap>.cmp-container .ll-pannel-outerwrapp>.cmp-container .loan-listing-wrapp {
+      padding-top: 3.75rem;
+
+      &:first-child {
+        padding-top: 0;
+      }
+
+      &:last-child {
+        padding-bottom: 3.75rem;
+      }
+    }
+
+    .split-slide-panel.corporate-bank-service>.cmp-container .cbs--box-container>.cmp-container .grid-wrap {
+      position: unset;
+      top: 0%;
+    }
+
+    .container.agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+    }
+
+    section.storybox-wrap.home-loan-storybox>.cmp-container .cmp-teaser__action-container {
+      bottom: 7.7rem;
+    }
+
+    .corporate-looking-section.corporate-looking-section-two .corporate-looking-for .cmp-container .corporatelookingfor__swiper .swiper-container .swiper-btn-wrap {
+      top: -120px;
+    }
+
+    section.home-loan-storybox.storybox-wrap {
+      >.cmp-container {
+        padding-top: 0;
+        padding-bottom: 40px;
+      }
+    }
+
+    // Loan listing
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap .sticky-navwrap .js_categoryLoan .loan-category-list li a .loan-discription {
+      line-height: 1;
+    }
+
+    .container.box-container-table .cmp-container .cmp-extended-text table thead tr:first-child th:last-child {
+      border-right: 1px solid rgba(41, 41, 41, 0.1);
+    }
+
+    // Vertically center swiper buttons when content is less
+    .what-are-you-looking-1.center-swiper-button {
+      >.cmp-container {
+        .msme-whatslooking-wrap {
+          >.cmp-container {
+            .msmeCardSlider {
+              .swiper-container {
+                .swiper-btn-wrap {
+                  top: -15.5%;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .home-banner>.cmp-container .content_banner {
+      top: 50% !important;
+    }
+  }
+
+  //for max-width 1366px - Note for Information (For Bracket Issue in File)
+  @media (max-width: 1366px) {
+    section.needhelp-wrapper {
+      padding-top: 40px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding-top: 0;
+
+        .service-right-wrap {
+          .cmp-image {
+            // width: 50%;
+            right: 8.5%;
+            bottom: -4px;
+
+            // right: 7.5%;
+            .cmp-image__picture {
+              .cmp-image__image {
+                // width: 612px;
+                // height: 519px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .needhelp-wrapper {
+      >.cmp-container {
+        padding-bottom: 40px;
+        padding-top: 0;
+
+        .service-right-wrap {
+          .cmp-image {
+            width: 50%;
+          }
+        }
+      }
+    }
+
+    .whats-new {
+      padding-top: 60px;
+    }
+
+    .hdfc-parivahan-container {
+      >.cmp-container {
+        .hdfc-parivahan {
+          >.cmp-container {
+            .hdfc-parivahan-wrap {
+              >.cmp-teaser {
+                margin-top: 3rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .search-placeholder>.cmp-container .search-wrap {
+      zoom: 92%;
+    }
+
+    html section.faq-accordion .cmp-container,
+    html section.detailed-accordion>.cmp-container {
+      zoom: 100%;
+    }
+
+    html section.detailed-accordion>.cmp-container {
+      width: 1080px;
+    }
+
+    html section.faq-accordion>.cmp-container .section-title,
+    html section.faq-accordion>.cmp-container .btn-viewmore,
+    html section .money-choices.type2 .moneychoice-tablist,
+    html section.detailed-accordion .btn-viewmore,
+    html .compare-card .cmp-container,
+    html .compare-details .cmp-container {
+      zoom: 92%;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text {
+      padding: 1.5rem 2.25rem;
+    }
+
+    @-moz-document url-prefix() {
+      .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text ul li a::after {
+        height: 0.063rem;
+        bottom: -0.092rem;
+      }
+
+      .cl-cards-outer .cl-quicklinks>.cmp-extended-text ul li {
+        line-height: 1.3;
+
+        a {
+          line-height: 1.4;
+        }
+      }
+    }
+
+    // pdp story box new
+    .storybox-wrap {
+      >.cmp-container {
+        .storybox-bg {
+          >.cmp-teaser {
+            padding: 5.125rem 3rem 7.125rem;
+          }
+        }
+
+        .cmp-teaser__action-container {
+          bottom: 5.1rem;
+        }
+      }
+
+      &.home-loan-storybox {
+        >.cmp-container {
+          .storybox-bg {
+            >.cmp-teaser {
+              padding: 5.125rem 3rem 7.325rem;
+            }
+          }
+
+          .cmp-teaser__action-container {
+            // bottom: 6.1rem;
+          }
+        }
+      }
+    }
+
+    // MSME search Wrap
+    .msme-search-bar {
+      >.cmp-container {
+        .search-wrap {
+          top: -2.5rem;
+        }
+      }
+    }
+
+    // MSME Banner
+    .msme {
+      .home-banner {
+        >.cmp-container {
+          .picture {
+            .cmp-image {
+              .cmp-image__picture {
+                img {
+                  width: 100%;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .housing-loans .faqs-detail .faq-accordion .cmp-container .cl-accordion .cmp-accordion .cmp-accordion__panel .text .accordion-faq_description {
+      font-size: 0.875rem;
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button.active .cmp-accordion__title {
+      font-size: 1rem;
+      line-height: 1.25rem;
+    }
+
+    // .homeloan-cities {
+    //   padding: 3.75rem 0;
+    // }
+
+    // hni 6 cards
+    .container.infiniti.banking-services-wrapper {
+      padding-top: 2rem;
+      padding-bottom: 0;
+
+      >.cmp-container {
+        padding-top: 0;
+      }
+    }
+
+    .home-loan-category .container.box-container.loanproduct {
+      padding-top: 60px;
+    }
+
+    .home-loan-category .container.loanproduct .cmp-container {
+      padding: 0;
+    }
+
+    .home-loan-category .container.want-to-extend .swiper-pagination {
+      bottom: 1.025rem;
+    }
+
+    .home-loan-category .getInstantLoan-sec .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__action-container {
+      padding: 1rem;
+    }
+
+    .home-loan-category .type2.getInstantLoan-sec .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__action-container {
+      padding: 0;
+    }
+
+    // Hni Branch Locator
+    .hni-branch-locator {
+      >.cmp-container {
+        .branch-locator {
+          .picture.image {
+            picture.cmp-image__picture {
+              img {
+                height: unset;
+              }
+            }
+          }
+
+          .teaser {
+            .cmp-teaser__content {
+              .section-title {
+                line-height: normal;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .docsNeeded-sec {
+      >.cmp-container {
+        .text {
+          .cmp-extended-text {
+            .section-title {
+              font-size: 2.375rem;
+            }
+          }
+        }
+      }
+    }
+
+    // giving page wrapper to extend the heirarchy
+    .hl-type3.home-banner.cl-banner>.cmp-container .content_banner {
+      top: 57%;
+    }
+
+    .visiontoreality-outer {
+      padding-top: 3.875rem;
+
+      .cmp-container {
+        padding-top: 0 !important;
+      }
+    }
+
+    .plc-preapproved {
+      margin-bottom: 5rem !important;
+    }
+
+    .split-slide-panel.corporate-bank-service>.cmp-container .cbs--box-container>.cmp-container .grid-wrap {
+      position: unset;
+      top: 0%;
+    }
+
+    .offer-card_content .offer-card_right .offer_description .offer-discount>p {
+      b {
+        font-size: 14px;
+      }
+    }
+
+    // MSME global trade services buttons
+    .msme-global-tradeService {
+      >.cmp-container {
+        .msme-global-trade-service {
+          .cmp-teaser__action-link {
+
+            // margin-right: 2px;
+            &:last-child {
+              margin-right: 0;
+            }
+          }
+        }
+      }
+    }
+
+    .pd-features_wrapper .tabs-blocks .cmp-tabs__wrapper .teaser>.cmp-teaser {
+      min-width: unset;
+    }
+  }
+
+  @media screen and (device-width: 1280px) {
+    html section {
+      @include padding-y(var(--padding-40), var(--padding-40));
+    }
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt,
+    .textSetZoom {
+      zoom: 80%;
+      padding-bottom: 0;
+      padding-top: 0;
+    }
+
+    .want-to-extend.image-padding .teaser_slider .swiper-wrapper {
+      padding-top: 5.9rem;
+    }
+
+    .container.sticky-top {
+      top: 14%;
+    }
+
+    .setZoom.container {
+      padding: 0;
+    }
+
+    html section.our-users {
+      padding-bottom: 0;
+      padding-top: 0;
+
+      >.cmp-container {
+        padding-top: 40px;
+        padding-bottom: 40px;
+      }
+    }
+
+    section.our-users.housing-loan-user {
+      padding-bottom: 40px;
+      padding-top: 40px;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .pageWrapper.container {
+      padding-top: 87px;
+    }
+
+    // .container section.docsNeeded-tab.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+    //   justify-content: space-evenly;
+    //   padding: 0;
+    // }
+
+    .housing-loans .key-feature>.cmp-container {
+      padding: 2.5rem 0;
+    }
+
+    section.hl {
+      padding: 0;
+    }
+
+    .housing-loans .docsNeeded-tab.type-3>.cmp-container .tab-content_wrap>.cmp-container .teaser {
+      max-width: 32.33%;
+    }
+
+    .agritheBestThing.teaser-sec.teaser-thebest-thing .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    .kisanLoans.corporate-bank-service.split-slide-panel .cbs--box-container {
+      padding: 0;
+    }
+
+    section.preApproved>.cmp-container .box-container .teaser-imgwrap .cmp-teaser .cmp-teaser__content {
+      top: 50%;
+    }
+
+    section.loan-listing-wrapp .pannel-imgWrapper {
+      flex: 0 0 40% !important;
+    }
+
+    section.loanproduct {
+      padding-top: 0;
+
+      >.cmp-container {
+        padding: 0 0 40px 0 !important;
+      }
+    }
+
+    section.box-container.agri {
+      padding-bottom: 0;
+    }
+
+    section.preApproved {
+      padding: 2.5rem 0;
+    }
+
+    .home-banner.home-loan-banner>.cmp-container .banner_wrapper .cmp-teaser__content .cmp-teaser__description .banner-text .breakline {
+      display: inline;
+    }
+
+    @-moz-document url-prefix() {
+      html section .box-cnt {
+        zoom: 80%;
+        padding-bottom: 0;
+        padding-top: 0;
+      }
+    }
+
+    .preApproved>.cmp-container {
+      padding: 0;
+    }
+
+    .category-suggestions .box-container>.cmp-container {
+      zoom: 80%;
+    }
+
+    @supports (-webkit-appearance: none) and (stroke-color: transparent) {
+      html section .box-cnt {
+        zoom: 100%;
+      }
+    }
+
+    section.pt-5.cl-cards_mainrapp {
+      padding-top: 60px;
+
+      >.cmp-container {
+        padding-top: 0;
+      }
+    }
+
+    .homeloan-solutions_wrapper.looking-options_wrapper {
+      padding: 0 0 2.5rem;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.visiontoreality-outer {
+      padding-bottom: 0;
+    }
+
+    .category-suggestions .box-container>.cmp-container {
+      zoom: 80%;
+    }
+
+    .compare-popup.popup-show .compare-row .card .custom-check-comparepopup input[type="checkbox"]:checked+label::after {
+      left: -19.25px;
+      top: -1px;
+    }
+
+    .compare-popup.popup-show .selection-filter .custom-check-list input[type="checkbox"]:checked+label::after {
+      left: -17.9px;
+    }
+
+    @supports (-webkit-appearance: none) and (stroke-color: transparent) {
+      html section .box-cnt {
+        zoom: 100%;
+      }
+    }
+
+    section.pt-5.cl-cards_mainrapp {
+      padding-top: 60px;
+
+      >.cmp-container {
+        padding-top: 0;
+      }
+    }
+
+    .homeloan-solutions_wrapper.looking-options_wrapper {
+      padding: 0 0 2.5rem;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text {
+      padding: 1.5rem 2.25rem;
+    }
+
+    .home-loan-cat .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text {
+      padding-bottom: 1rem;
+    }
+
+    // Blog Pages Zoom Changes Starts //
+
+    .blogPage {
+      .money-choices.type2 {
+        .mc-card {
+          .cmp-image__image {
+            min-height: unset !important;
+          }
+        }
+      }
+
+      .blog-details {
+        .faq-accordion {
+          .section-title {
+            zoom: 92%;
+          }
+        }
+
+        .bd-bestThingSlider {
+          >.cmp-container {
+            zoom: 80%;
+          }
+        }
+
+        .full-zoom.money-choices {
+          >.cmp-container {
+            zoom: 100%;
+            padding: 40px 0;
+          }
+        }
+      }
+
+      .bd-container {
+        padding-bottom: 40px;
+
+        >.cmp-container {
+          padding-bottom: 0;
+        }
+      }
+
+      .bmc-signup-newsletter {
+        .teaser-Wrap {
+          .cmp-teaser {
+            border-radius: 1rem !important;
+          }
+        }
+      }
+
+      .money-container {
+        >.cmp-container {
+          zoom: 80%;
+          max-width: 1170px;
+        }
+      }
+
+      .bmc-video {
+        >.cmp-container {
+          zoom: 100%;
+        }
+      }
+
+      .bmc-banner,
+      .category-slider,
+      .bmc-newsletter-sec,
+      .bmc-video {
+        .box-container {
+          >.cmp-container {
+            zoom: 80%;
+          }
+        }
+      }
+
+      .blog-listing {
+        .bl-money-choices {
+          zoom: 80%;
+        }
+      }
+    }
+
+    // Blog Pages Zoom Changes Ends //
+
+    html section.card-stack>.cmp-container {
+      zoom: 100%;
+    }
+
+    html section.card-stack>.cmp-container {
+      margin: 0 auto;
+      width: 940px;
+    }
+
+    html section.card-stack>.cmp-container .card-perks {
+      margin-bottom: 1.2rem;
+      border-radius: 0.8rem;
+
+      >.cmp-teaser {
+        zoom: 80%;
+        width: 100%;
+      }
+    }
+
+    .search-placeholder .search-wrap {
+      zoom: 80%;
+    }
+
+    .search-change {
+      zoom: 75%;
+    }
+
+    .inputSearch-container {
+      max-height: 450px;
+      height: calc(100vh - 130px);
+    }
+
+    .lookingFor-container .customScroll {
+      height: -webkit-calc(100vh - 200px);
+      height: calc(100vh - 200px);
+      max-height: 490px;
+    }
+
+    .mc-block01 {
+      .money-choices.type2 {
+        #mc-block01 {
+          padding: 2.5rem 0;
+        }
+      }
+    }
+
+    .box-container {
+      &.teaser-sec {
+        .cmp-container {
+          padding: 0;
+        }
+      }
+    }
+
+    .suggested-container .searchServices-Mainwrap.customScroll {
+      height: -webkit-calc(100vh - 320px);
+      height: calc(100vh - 320px);
+      max-height: 480px;
+    }
+
+    .icon-mic2::before,
+    .icon-mic::before {
+      position: relative;
+      top: 1px;
+    }
+
+    .loan-category-list a {
+      margin-bottom: 1rem !important;
+    }
+
+    .loan-listing-wrapp .pannel-imgWrapper {
+      -webkit-box-flex: 0;
+      -webkit-flex: 0 0 40% !important;
+      -moz-box-flex: 0;
+      -ms-flex: 0 0 40% !important;
+      flex: 0 0 40% !important;
+    }
+
+    .loan-card {
+      min-height: 5.625rem;
+    }
+
+    .pageWrapper.container {
+      padding-top: 87px;
+    }
+
+    .banner-pad.pageWrapper {
+      padding-top: 87px;
+    }
+
+    .homeLoanWrapper.pageWrapper {
+      padding-top: 87px;
+    }
+
+    header {
+      zoom: 80%;
+    }
+
+    .footer-bottom>.box-container {
+      zoom: 80%;
+    }
+
+    // .search-placeholder>.cmp-container {
+    //   zoom: 92%;
+    // }
+    html .search-placeholder>.cmp-container {
+      zoom: 80%;
+    }
+
+    .hdfc-parivahan-container {
+      .videoWrap {
+        .cmp-image {
+          .cmp-image__picture {
+            .cmp-image__image {
+              height: 510px;
+              width: auto;
+            }
+          }
+        }
+      }
+    }
+
+    // .calc_container.calculate_interest>.cmp-container {
+    //   width: 100%;
+    // }
+
+    .howTo-video-slider {
+      padding: 40px 0;
+      min-height: 34.3125rem;
+    }
+
+    .hdfc-parivahan-wrap {
+      .cmp-teaser {
+        margin-top: 40px;
+      }
+    }
+
+    .margin-wrap {
+      margin-top: 40px;
+    }
+
+    .howTo-video-slider .title {
+      margin-bottom: 30px;
+    }
+
+    .frauds-patrol>.cmp-container .fraudWrapp>.cmp-container {
+      padding: 40px 0 0;
+    }
+
+    footer>.box-container>.cmp-container {
+      zoom: 80%;
+    }
+
+    footer {
+      padding-top: 40px;
+    }
+
+    .hdfc-parivahan-wrap .content-wrap h2 {
+      font-size: 38px;
+      line-height: 42px;
+    }
+
+    .howTo-video-slider .title {
+      font-size: 38px;
+      line-height: 42px;
+    }
+
+    .growing-with-trust {
+      // padding-top: 40px;
+      // padding-bottom: 40px;
+
+      .growing-with-trust-box {
+        .teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__description .section-title {
+          font-size: 38px;
+          line-height: 42px;
+        }
+
+        >.cmp-container {
+          padding-top: 0;
+          padding-bottom: 0;
+        }
+      }
+    }
+
+    .frauds-patrol .section-title {
+      font-size: 38px;
+      line-height: 42px;
+    }
+
+    .howTo-video-slider .hTitleChangeCarousel {
+      height: 3.125rem;
+    }
+
+    .whatsnew-item .whatsnew-card .whatsnew-card--block .whatsnew-h4title {
+      font-size: 14px;
+    }
+
+    .xpressway-panel>.cmp-container .img-wrap {
+      flex: 0 0 35%;
+      max-width: 35%;
+    }
+
+    .frauds-patrol .fraudWrapp .cmp-container .contentWrapp .cmp-teaser .cmp-teaser__image img {
+      height: 6.875rem;
+    }
+
+    .better-money-choices .bmc-category-slider,
+    .blog-listing .bmc-category-slider {
+      padding-top: 3.5rem !important;
+    }
+
+    // .container.home-banner.hl-type4 .banner_wrapper {
+    //   padding-bottom: 2.5rem;
+    //   padding-top: 40px;
+    // }
+
+    /*zoom css*/
+    // html section.calculate_interest .container {
+    //   zoom: inherit;
+    //   width: 940px;
+    // }
+    html section.calc_container>.cmp-container {
+      //change
+      zoom: inherit;
+      // width: 940px;
+    }
+
+    .calculate_interest .section-title {
+      zoom: 80%;
+    }
+
+    .calc_container {
+      >.cmp-container {
+        width: 940px;
+        margin: 0 auto;
+      }
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap {
+    //   padding: 2rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .int_prin .text_cont {
+    //   font-size: 0.675rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .int_prin .amount,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap label,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .max_amt,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .min_amt,
+    // .calcTabs .calculator-tablist .calc_wrap .calculator-tab-item .tab-text,
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap .btn {
+    //   font-size: 0.8rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .inner_form_wrap {
+    //   margin-bottom: 50px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap>.cmp-container div:last-child .inner_form_wrap {
+    //   margin-bottom: 0;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt {
+    //   font-size: 1.025rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt_text {
+    //   font-size: 0.825rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel .pay_amt {
+    //   font-size: 1.075rem;
+    //   line-height: 1.725rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap input,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap .rupee,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap span,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap input {
+    //   font-size: 0.9rem;
+    // }
+
+    // .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap .rupee {
+    // padding-right: 0.625rem;
+    // padding-right: 6px;
+    // }
+
+    // .graph_wrap .emi_amt_wrap .rupee {
+    //   padding-right: 5px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap .btn {
+    //   height: 1.5rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel {
+    //   max-width: 12rem;
+    //   height: 12rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+    //   height: 12px;
+    //   width: 12px;
+    //   border: 3px solid #004c8f;
+    //   top: -4px;
+    // }
+
+    // body.darkscreen .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+    //   border-color: #a3baf9;
+    //   background: #292929;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-target {
+    //   height: 4px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap {
+    //   padding: 15px 0;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap {
+    //   margin-top: 15px;
+    //   padding: 0 1rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .amt_wrap {
+    //   margin-bottom: 10px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_note {
+    //   font-size: 12px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt_text {
+    //   font-size: 12px;
+    //   line-height: 16px;
+    // }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab .tab-text {
+      font-size: 12px !important;
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap {
+    //   margin-right: 1.5rem;
+    // }
+
+    .compare .compare-card {
+      top: 5.475rem;
+      margin-bottom: 15px;
+    }
+
+    html section>.cmp-container.bd-container {
+      zoom: 80%;
+    }
+
+    .needhelp-wrapper.type1>.cmp-container .service-right-wrap>.cmp-image {
+      right: 9.2%;
+      zoom: 80%;
+      align-items: end;
+      width: auto;
+      bottom: -10px;
+
+      .cmp-image__picture img {
+        width: auto;
+        height: 420px;
+      }
+
+      // .cmp-image__picture img{
+
+      // }
+    }
+
+    html section.needhelp-wrapper.type1 {
+      padding-top: 5.875rem;
+      // padding-top: 110px;
+
+      >.cmp-container {
+        padding: 0 0 50px;
+
+        .service-right-wrap>.cmp-image {
+          bottom: 0;
+        }
+      }
+    }
+
+    .bmc-carousel-section {
+      zoom: 80%;
+    }
+
+    #bmcCarousel .carousel-slide img {
+      height: 32.75rem !important;
+    }
+
+    .needhelp-wrapper.type1 .popularsearches {
+      margin-top: 3.25rem;
+    }
+
+    .hni-navigation,
+    .careers-stickywrapper .careers-navigation {
+      top: 5.9rem;
+    }
+
+    .hni-navigationWrap .hni-nav {
+      zoom: 80%;
+    }
+
+    .needhelp-wrapper.type2 {
+      padding: 4rem 0;
+    }
+
+    #floatingCta .cta-wrapper {
+      zoom: 80%;
+      max-width: 788px;
+    }
+
+    .msme-whatslooking-wrap .msmeCardSlider .swiper-wrapper {
+      zoom: 80%;
+    }
+
+    #sidebarChamber {
+      zoom: 80%;
+    }
+
+    // nav .icon-arrow-down {
+    //     top: 2px;
+    // }
+
+    html .compare-card .box-container .cmp-container,
+    .compare-details>.box-container .cmp-container {
+      zoom: 80%;
+    }
+
+    .footer-head {
+      zoom: 80%;
+    }
+
+    .cc-wrap {
+      zoom: 80%;
+    }
+
+    .comparemaincard>.compare-card {
+      margin-bottom: 0;
+    }
+
+    .compare-popup.popup-show {
+      zoom: 80%;
+    }
+
+    .compare-popup .compare-row {
+      zoom: 80%;
+    }
+
+    .compare-popup .btn-wrapper {
+      zoom: 80%;
+    }
+
+    .search-placeholder .search-input {
+      font-size: 16px;
+    }
+
+    .money-choices.type2 .moneychoice-tablist {
+      zoom: 80%;
+    }
+
+    /*neha*/
+    .suggested-container .suggestedResult-bottom {
+      display: flex;
+    }
+
+    .search-change {
+      top: 12rem;
+    }
+
+    .loan-card-wrap {
+      max-height: 310px;
+    }
+
+    .home-loans .looking-options_wrapper>.cmp-container {
+      padding-top: 40px;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text .quicktitle {
+      padding-bottom: 2rem;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text .quicktitle:after {
+      bottom: 1rem;
+    }
+
+    .docsNeeded-sec .section-title {
+      font-size: 2.375rem;
+      max-width: 330px;
+    }
+
+    .docsNeeded-sec .section-header .section-desc {
+      max-width: 637px;
+    }
+
+    .housing-loans .docsNeeded-sec .section-header .section-desc {
+      max-width: 100%;
+    }
+
+    .contactUs-hni .cmp-teaser__callus .callUs-wrap .phone-fill {
+      margin-top: 0.4rem;
+    }
+
+    .home-loan-category .storybox-wrap,
+    .preApproved {
+      padding: 2.5rem 0;
+    }
+
+    .storybox-wrap .numberbox_number .numberbox_highlight {
+      padding-top: 2px;
+    }
+
+    .personal-loan-category .needhelp-wrapper.type1 .service-right-wrap>.cmp-image {
+      zoom: 90%;
+    }
+
+    .bl-money-choices {
+      padding-bottom: 0;
+    }
+
+    .personal-loan-category .detailed-accordion {
+      padding-top: 2.5rem;
+    }
+
+    .faq-accordion {
+      .cl-accordion {
+        .cmp-accordion {
+          padding: 1rem;
+
+          .cmp-accordion__item {
+            .cmp-accordion__button {
+              padding: 0.625rem 2rem 0.625rem 0;
+
+              &::before {
+                margin-top: 0.1rem;
+              }
+
+              &::after {
+                font-size: 0.55rem;
+              }
+            }
+
+            .cmp-accordion__title {
+              font-size: 0.875rem;
+            }
+
+            .cmp-accordion__panel {
+              .accordion-faq_content .accordion-faq_description {
+                font-size: 0.875rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button .cmp-accordion__title {
+      font-size: 1rem;
+      line-height: 1.25rem;
+    }
+
+    .agritheBestThing.teaser-sec .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    .agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0 16px;
+      }
+    }
+
+    /*shailesh end faq*/
+
+    // neha 10-05-2024
+    .housing-loans .docsNeeded-sec .section-title {
+      max-width: 100%;
+    }
+
+    .housing-loans .homeloan-budgets {
+      padding: 2.5rem 0 !important;
+    }
+
+    .money-choices,
+    .housing-loans section,
+    .why-hdfc-bank,
+    .csr .agri-kisanDhan,
+    .csr #csrcontactus.money-choices {
+      padding: 2.5rem 0;
+    }
+
+    .docsNeeded-sec {
+      padding: 2.5rem 0;
+    }
+
+    #mc-block01.money-choices.type2 {
+      padding: 2.5rem 0;
+    }
+
+    // .blog-listing .bmc-newsletter-sec {
+    //   padding: 0 0 2.5rem 0;
+    // }
+
+    .ll-pannel-outerwrapp .ll-pannel-Outer,
+    .deposite-desc section,
+    .home-loan-category .hlc-housing-loan-products,
+    .personal-loan-category.storybox-wrap,
+    .whats-new,
+    .msme-dukandarOverdarft,
+    .corporate .corporate-looking-for {
+      padding-top: 2.5rem;
+    }
+
+    .loan-listing .ll-pannel-outerwrapp .ll-pannel-Outer:last-child,
+    .homeloan-solutions_wrapper .hl-products-wrapp,
+    .home-loans .storybox-wrap {
+      padding-bottom: 2.5rem;
+    }
+
+    .housing-loans .homeloan-budgets h2 {
+      font-size: 2.375rem;
+    }
+
+    .csr-navigation {
+      top: 5.5rem;
+    }
+
+    .cl-cards-outer .cl-quicklinks>.cmp-extended-text {
+      padding-bottom: 1rem;
+    }
+
+    .home-reverse .whatsnew-left .image {
+      right: 0;
+    }
+
+    .category .needhelp-wrapper,
+    .personal-loan-category .needhelp-wrapper,
+    .home-etb .needhelp-wrapper {
+      padding-top: 5.875rem;
+    }
+
+    .looking-options_wrapper>.cmp-container {
+      padding-top: 0;
+    }
+
+    html section.detailed-accordion>.cmp-container {
+      width: 940px;
+    }
+
+    .teaser-thebest-thing .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    html .stickysectionWrap>.container {
+      zoom: 80%;
+    }
+
+    .rightMenu .leftmenuContent .categoriesDDOuter .right-arrow .arrow::before,
+    .rightMenu .leftmenuContent .categoriesDDOuter .left-arrow .arrow::before {
+      font-size: 12px;
+      position: relative;
+      top: 2px;
+      left: 2px;
+    }
+
+    .offer-card_slider .swiper-pagination {
+      bottom: 0.4rem;
+    }
+
+    // .offer-card_right .offer_btn.btn-etb_arrow {
+    //     align-items: flex-end;
+    // }
+
+    .btn-etb_arrow span {
+      line-height: 0;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      align-items: center;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-left {
+      width: 78%;
+      flex: 0 0 78%;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      flex: 0 0 20%;
+      width: 20%;
+      justify-content: flex-end;
+    }
+
+    // pdp Documents needs component
+    .docsNeededContainer {
+      >.cmp-container {
+        .docsNeeded-sec {
+          >.cmp-container {
+            padding: 0;
+          }
+        }
+      }
+    }
+
+    // pdp story box new
+    .storybox-wrap {
+      >.cmp-container {
+        .storybox-bg.teaserwithcards {
+          >.cmp-teaser {
+            .trust-cards-wrap {
+              margin-top: 1.5rem;
+            }
+          }
+        }
+
+        .numberbox-bg1 {
+          top: 0;
+        }
+      }
+    }
+
+    .margin-wrap {
+      margin-top: 40px;
+    }
+
+    .howTo-video-slider .title {
+      margin-bottom: 30px;
+    }
+
+    .frauds-patrol>.cmp-container .fraudWrapp>.cmp-container {
+      padding: 40px 0 0;
+    }
+
+    footer>.box-container>.cmp-container {
+      zoom: 80%;
+    }
+
+    footer {
+      padding-top: 40px;
+    }
+
+    .hdfc-parivahan-wrap .content-wrap h2 {
+      font-size: 38px;
+      line-height: 42px;
+    }
+
+    .howTo-video-slider .title {
+      font-size: 38px;
+      line-height: 42px;
+    }
+
+    .growing-with-trust {
+      padding-top: 40px;
+      padding-bottom: 40px;
+
+      .growing-with-trust-box {
+        .teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__description .section-title {
+          font-size: 38px;
+          line-height: 42px;
+        }
+
+        >.cmp-container {
+          padding-top: 0;
+          padding-bottom: 0;
+        }
+      }
+    }
+
+    .frauds-patrol .section-title {
+      font-size: 38px;
+      line-height: 42px;
+    }
+
+    .howTo-video-slider .hTitleChangeCarousel {
+      height: 3.125rem;
+    }
+
+    .whatsnew-item .whatsnew-card .whatsnew-card--block .whatsnew-h4title {
+      font-size: 14px;
+    }
+
+    .xpressway-panel>.cmp-container .img-wrap {
+      flex: 0 0 35%;
+      max-width: 35%;
+    }
+
+    .frauds-patrol .fraudWrapp .cmp-container .contentWrapp .cmp-teaser .cmp-teaser__image img {
+      height: 6.875rem;
+    }
+
+    .better-money-choices .bmc-category-slider,
+    .blog-listing .bmc-category-slider {
+      padding-top: 3.5rem !important;
+    }
+
+    .container.home-banner.hl-type4 .banner_wrapper {
+      padding-bottom: 2.5rem;
+      padding-top: 40px;
+    }
+
+    /*zoom css*/
+    // html section.calculate_interest .container {
+    //   zoom: inherit;
+    //   width: 940px;
+    // }
+    html section.calc_container>.cmp-container {
+      //change
+      zoom: inherit;
+      // width: 940px;
+    }
+
+    .calculate_interest .section-title {
+      zoom: 80%;
+    }
+
+    .calc_container {
+      >.cmp-container {
+        width: 940px;
+        margin: 0 auto;
+      }
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap {
+    //   padding: 2rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .int_prin .text_cont {
+    //   font-size: 0.675rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .int_prin .amount,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap label,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .max_amt,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .min_amt,
+    // .calcTabs .calculator-tablist .calc_wrap .calculator-tab-item .tab-text,
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap .btn {
+    //   font-size: 0.8rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .inner_form_wrap {
+    //   margin-bottom: 50px;
+    // }
+
+    // .calc_form_wrap>.cmp-container div:last-child .inner_form_wrap {
+    //   margin-bottom: 0;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt {
+    //   font-size: 1.025rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt_text {
+    //   font-size: 0.825rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel .pay_amt {
+    //   font-size: 1.075rem;
+    //   line-height: 1.725rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap input,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap .rupee,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap span,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap input {
+    //   font-size: 0.9rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap .btn {
+    //   height: 1.5rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel {
+    //   max-width: 12rem;
+    //   height: 12rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+    //   height: 12px;
+    //   width: 12px;
+    //   border: 3px solid #004c8f;
+    //   top: -4px;
+    // }
+
+    // body.darkscreen .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+    //   border-color: #a3baf9;
+    //   background: #292929;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-target {
+    //   height: 4px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap {
+    //   margin-top: 15px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .amt_wrap {
+    //   margin-bottom: 10px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_note {
+    //   font-size: 12px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt_text {
+    //   font-size: 12px;
+    //   line-height: 16px;
+    // }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab .tab-text {
+      font-size: 12px !important;
+    }
+
+    .calculator-tablist {
+      margin-bottom: 20px;
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap {
+    //   margin-right: 1.5rem;
+    // }
+
+    .compare .compare-card {
+      top: 5.475rem;
+      margin-bottom: 15px;
+    }
+
+    html section>.cmp-container.bd-container {
+      zoom: 80%;
+    }
+
+    .needhelp-wrapper.type1>.cmp-container .service-right-wrap>.cmp-image {
+      right: 11%;
+      zoom: 80%;
+      align-items: end;
+      width: auto;
+      bottom: -10px;
+
+      .cmp-image__picture img {
+        width: auto;
+        height: 420px;
+      }
+
+      // .cmp-image__picture img{
+
+      // }
+    }
+
+    html section.needhelp-wrapper.type1 {
+      // padding-top: 5.875rem;
+      padding-top: 110px;
+
+      >.cmp-container {
+        padding: 0 0 50px;
+
+        .service-right-wrap>.cmp-image {
+          bottom: 0;
+        }
+      }
+    }
+
+    .bmc-carousel-section {
+      zoom: 80%;
+    }
+
+    #bmcCarousel .carousel-slide img {
+      height: 32.75rem !important;
+    }
+
+    .needhelp-wrapper.type1 .popularsearches {
+      margin-top: 3.25rem;
+    }
+
+    .hni-navigation,
+    .careers-stickywrapper .careers-navigation {
+      top: 5.9rem;
+    }
+
+    .hni-navigationWrap .hni-nav {
+      zoom: 80%;
+    }
+
+    .needhelp-wrapper.type2 {
+      padding: 4rem 0;
+    }
+
+    #floatingCta .cta-wrapper {
+      zoom: 80%;
+    }
+
+    .msme-whatslooking-wrap .msmeCardSlider .swiper-wrapper {
+      zoom: 80%;
+    }
+
+    #sidebarChamber {
+      zoom: 80%;
+    }
+
+    // nav .icon-arrow-down {
+    //     top: 2px;
+    // }
+    html .compare-card .box-container .cmp-container,
+    .compare-details>.box-container .cmp-container {
+      zoom: 80%;
+    }
+
+    .footer-head {
+      zoom: 80%;
+    }
+
+    .cc-wrap {
+      zoom: 80%;
+    }
+
+    .comparemaincard>.compare-card {
+      margin-bottom: 0;
+    }
+
+    .compare-popup.popup-show {
+      zoom: 80%;
+    }
+
+    .compare-popup .compare-row {
+      zoom: 80%;
+    }
+
+    .compare-popup .btn-wrapper {
+      zoom: 80%;
+    }
+
+    .search-placeholder .search-input {
+      font-size: 16px;
+    }
+
+    .money-choices.type2 .moneychoice-tablist {
+      zoom: 80%;
+    }
+
+    /*neha*/
+    .suggested-container .suggestedResult-bottom {
+      display: flex;
+    }
+
+    .search-change {
+      top: 12rem;
+    }
+
+    .loan-card-wrap {
+      max-height: 310px;
+    }
+
+    .home-loans .looking-options_wrapper>.cmp-container {
+      padding-top: 40px;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text .quicktitle {
+      padding-bottom: 2rem;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text .quicktitle:after {
+      bottom: 1rem;
+    }
+
+    .docsNeeded-sec .section-title {
+      font-size: 2.375rem;
+      max-width: 330px;
+    }
+
+    .docsNeeded-sec .section-header .section-desc {
+      max-width: 637px;
+    }
+
+    .housing-loans .docsNeeded-sec .section-header .section-desc {
+      max-width: 100%;
+    }
+
+    .contactUs-hni .cmp-teaser__callus .callUs-wrap .phone-fill {
+      margin-top: 0.4rem;
+    }
+
+    .home-loan-category .storybox-wrap,
+    .preApproved {
+      padding: 2.5rem 0;
+    }
+
+    .storybox-wrap .numberbox_number .numberbox_highlight {
+      padding-top: 2px;
+    }
+
+    .personal-loan-category .needhelp-wrapper.type1 .service-right-wrap>.cmp-image {
+      zoom: 90%;
+    }
+
+    .bl-money-choices {
+      padding-bottom: 0;
+    }
+
+    .personal-loan-category .detailed-accordion {
+      padding-top: 2.5rem;
+    }
+
+    .faq-accordion {
+      .cl-accordion {
+        .cmp-accordion {
+          padding: 1rem;
+
+          .cmp-accordion__item {
+            .cmp-accordion__button {
+              padding: 0.625rem 2rem 0.625rem 0;
+
+              &::before {
+                margin-top: 0.1rem;
+              }
+
+              &::after {
+                font-size: 0.55rem;
+              }
+            }
+
+            .cmp-accordion__title {
+              font-size: 0.875rem;
+            }
+
+            .cmp-accordion__panel {
+              .accordion-faq_content .accordion-faq_description {
+                font-size: 0.875rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button .cmp-accordion__title {
+      font-size: 1rem;
+      line-height: 1.25rem;
+    }
+
+    .agritheBestThing.teaser-sec .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    .agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0 16px;
+      }
+    }
+
+    /*shailesh end faq*/
+
+    // neha 10-05-2024
+    .housing-loans .docsNeeded-sec .section-title {
+      max-width: 100%;
+    }
+
+    .housing-loans .homeloan-budgets {
+      padding: 2.5rem 0 !important;
+    }
+
+    .money-choices,
+    .housing-loans section,
+    .why-hdfc-bank,
+    .csr .agri-kisanDhan,
+    .csr #csrcontactus.money-choices {
+      padding: 2.5rem 0;
+    }
+
+    .docsNeeded-sec {
+      padding: 2.5rem 0;
+    }
+
+    #mc-block01.money-choices.type2 {
+      padding: 2.5rem 0;
+    }
+
+    // .blog-listing .bmc-newsletter-sec {
+    //   padding: 0 0 2.5rem 0;
+    // }
+
+    .ll-pannel-outerwrapp .ll-pannel-Outer,
+    .deposite-desc section,
+    .home-loan-category .hlc-housing-loan-products,
+    .personal-loan-category .storybox-wrap,
+    .whats-new,
+    .msme-dukandarOverdarft,
+    .corporate .corporate-looking-for {
+      padding-top: 2.5rem;
+    }
+
+    .loan-listing .ll-pannel-outerwrapp .ll-pannel-Outer:last-child,
+    .homeloan-solutions_wrapper .hl-products-wrapp,
+    .home-loans .storybox-wrap {
+      padding-bottom: 2.5rem;
+    }
+
+    .housing-loans .homeloan-budgets h2 {
+      font-size: 2.375rem;
+    }
+
+    .csr-navigation {
+      top: 5.5rem;
+    }
+
+    .cl-cards-outer .cl-quicklinks>.cmp-extended-text {
+      padding-bottom: 1rem;
+    }
+
+    .home-reverse .whatsnew-left .image {
+      right: 0;
+    }
+
+    .category .needhelp-wrapper,
+    .personal-loan-category .needhelp-wrapper,
+    .home-etb .needhelp-wrapper {
+      padding-top: 5.875rem;
+    }
+
+    .personal-loan-category .needhelp-wrapper {
+      padding-top: 5.875rem !important;
+    }
+
+    .looking-options_wrapper>.cmp-container {
+      padding-top: 0;
+    }
+
+    html section.detailed-accordion>.cmp-container {
+      width: 940px;
+    }
+
+    .teaser-thebest-thing .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    html .stickysectionWrap>.container {
+      zoom: 80%;
+    }
+
+    .rightMenu .leftmenuContent .categoriesDDOuter .right-arrow .arrow::before,
+    .rightMenu .leftmenuContent .categoriesDDOuter .left-arrow .arrow::before {
+      font-size: 12px;
+      position: relative;
+      top: 2px;
+      left: 2px;
+    }
+
+    .offer-card_slider .swiper-pagination {
+      bottom: 0.4rem;
+    }
+
+    // .offer-card_right .offer_btn.btn-etb_arrow {
+    //     align-items: flex-end;
+    // }
+
+    .btn-etb_arrow span {
+      line-height: 0;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      align-items: center;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-left {
+      width: 78%;
+      flex: 0 0 78%;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      flex: 0 0 20%;
+      width: 20%;
+      justify-content: flex-end;
+    }
+
+    // pdp Documents needs component
+    .docsNeededContainer {
+      >.cmp-container {
+        .docsNeeded-sec {
+          >.cmp-container {
+            padding: 0;
+          }
+        }
+      }
+    }
+
+    // pdp story box new
+    .storybox-wrap {
+      >.cmp-container {
+        .storybox-bg.teaserwithcards {
+          >.cmp-teaser {
+            .trust-cards-wrap {
+              margin-top: 1.5rem;
+            }
+          }
+        }
+      }
+    }
+
+    // MSME kamiyabi ki kahani
+    .split-panel-kamiyabi {
+      .cmp-container {
+        &:nth-child(1) {
+          .box-container.grid-left-kamiyabi {
+            padding: 0;
+
+            >.cmp-container {
+              position: absolute;
+              top: 7%;
+            }
+          }
+        }
+      }
+    }
+
+    // housing loan banner
+    .home-banner .hl-type4 {
+      .box-container {
+        .content-banner {
+          .cmp-container {
+            .banner_wrapper {
+              padding-bottom: 2.5rem;
+              padding-top: 40px;
+            }
+          }
+        }
+      }
+    }
+
+    // .housing-loans compo
+    .housing-loans {
+      .loan-interest {
+        .cmp-container {
+          padding: unset;
+        }
+      }
+    }
+
+    // MSME Global Trade
+    .msme.msme-globaltrade {
+      >.cmp-container {
+        .globaltrade-wrap {
+          >.cmp-container {
+            .teaser {
+              .cmp-teaser__content {
+                .section-title {
+                  line-height: normal;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .housing-loans {
+      .unlock-dream {
+        .cmp-container {
+          padding: unset;
+        }
+      }
+    }
+
+    // .housing-loans {
+    //   .pd-benefits_cardouter {
+    //     .cmp-container {
+    //       padding: unset;
+    //     }
+    //   }
+    // }
+
+    .housing-loans {
+      .docsNeeded-tab.type-3 {
+        >.cmp-container {
+          padding: unset !important;
+        }
+      }
+    }
+
+    .housing-loans {
+      .housing-storybox {
+        padding: 2.5rem;
+      }
+    }
+
+    .housing-loans section.key-feature {
+      padding: unset;
+    }
+
+    // .housing-loans {
+    //   .our-users {
+    //     padding: unset;
+    //   }
+    // }
+
+    // .housing-loans {
+    //   .detailed-accordion {
+    //     padding: unset;
+    //   }
+    // }
+
+    // .whats-new.whats-new-type2.nri-whats-new {
+    //   .whatsnew-h4title {
+    //     font-size: 14px;
+    //   }
+    // }
+
+    .banking-should-nri {
+      >.cmp-container {
+        zoom: 80%;
+
+        .fast-easy {
+          .box-cnt {
+            zoom: unset;
+          }
+        }
+      }
+    }
+
+    .housing-loans {
+      .our-users {
+        .cmp-container {
+          .box-container {
+            .shape2 {
+              .cmp-image__image {
+                width: 91px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .housing-loans .faqs-detail .faq-accordion .cmp-container .cl-accordion .cmp-accordion .cmp-accordion__panel .text .accordion-faq_description {
+      font-size: 0.875rem;
+    }
+
+    // hni you banking needs are special
+    .hniMainheading.hniMainheading-zoom {
+      .cmp-extended-text {
+        zoom: 80%;
+
+        .cmp-title__text {
+          line-height: normal;
+        }
+      }
+    }
+
+    // hni navigation tab
+    .container.hni-navigation {
+      top: 5.9rem;
+    }
+
+    // 6 cards section
+    .container.infiniti.banking-services-wrapper {
+      padding-top: 2rem;
+
+      >.cmp-container {
+        padding-top: 0;
+      }
+    }
+
+    html section {
+      @include padding-y(var(--padding-40), var(--padding-40));
+    }
+
+    .kisanLoans.corporate-bank-service.split-slide-panel .cbs--box-container {
+      padding: 0;
+    }
+
+    section.box-container.agri {
+      padding-bottom: 0;
+    }
+
+    html section.needhelp-wrapper.type1 {
+      &.needhelp-varient {
+        padding-top: 40px;
+      }
+    }
+
+    .agritheBestThing.teaser-sec .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    .agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0 16px;
+      }
+    }
+
+    // Pagewrapper
+    .loan-listing.pageWrapper {
+      padding-top: 5.4375rem;
+    }
+
+    // Loan listing breadcrum
+    .loan-listing {
+      .loan-listing-breadcrum {
+        >.cmp-container {
+          zoom: 80%;
+        }
+      }
+    }
+
+    // Loan Listing Loan Component
+    .loan-listing.cl-cards_mainrapp {
+      padding: 2.5rem 0;
+
+      >.cmp-container {
+        padding: 0;
+
+        .sticky-navwrap {
+          .js_categoryLoan {
+            >.container {
+              zoom: 80%;
+            }
+          }
+        }
+
+        .ll-pannel-outerwrapp {
+          >.cmp-container {
+            .loan-listing-wrapp {
+              &.type2 {
+                padding-top: 2.5rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // MSME dukandar
+    .msme.container.msme-dukandarOverdarft {
+      padding-top: 2.5rem;
+
+      >.cmp-container {
+        padding-top: 0;
+      }
+    }
+
+    // MSME pagewrapper + msme padding
+    .msme.pageWrapper {
+      padding-top: 5.4375rem;
+    }
+
+    // Banking for large corporates
+    .corporate-page.banking-for-large-corporates {
+      >.cmp-container {
+        .container {
+          >.cmp-container {
+            .button {
+              .btn {
+                padding: 0.775rem 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Banking Service
+    .corporate-page {
+      .split-slide-panel {
+        &.corporate-bank-service {}
+
+        >.cmp-container {
+          zoom: 100%;
+
+          .container {
+            >.cmp-container {
+              .cbs--box-container {
+                // zoom: 80%;
+                padding: 0;
+
+                .grid-wrap {
+                  .cmp-container {
+                    .grid-right {
+                      >.cmp-container {
+                        .panelcontainer {
+                          .swiper-container {
+                            .swiper-wrapper {
+                              .beneFeat-cards {
+                                .cmp-teaser {
+                                  .cmp-teaser__content {
+                                    padding: 0.75rem 1.5rem 1.1875rem;
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .pd-features_wrapper .tabs-blocks .teaser>.cmp-teaser {
+      width: 807px;
+      min-width: 100%;
+    }
+
+    // Corporate Trade Component
+    .corporate-page.msme {
+      .corTrade-tab_slider {
+        >.cmp-container {
+          .container {
+            >.cmp-container {
+              .uniq-tabsWrap {
+                .cmp-tabs {
+                  .cmp-tabs_swiper {
+                    .swiper-container {
+                      margin: 0;
+                    }
+                  }
+
+                  .cmp-tabs__tabpanel {
+                    .ka-card-wrapper {
+                      .swiper-container {
+                        .swiper-wrapper {
+                          .swiper-slide {
+                            margin-bottom: 1.5rem;
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate What are you looking
+    .corporate-looking-section-two {
+      &.corporate-looking-section {
+        >.cmp-container {
+          .corporate-looking-for {
+            >.cmp-container {
+              max-width: 1170px;
+
+              .swiper {
+                .swiper-btn-wrap {
+                  top: -120px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Why Hdfc
+    .corporate-page.msme {
+      .why-hdfcbank {
+        >.cmp-container {
+          .container-whyhdfc {
+            >.cmp-container {
+              .why-hdfcbank-wrap {
+                >.cmp-container {
+                  .teaser {
+                    .cmp-teaser {
+                      .cmp-teaser__content {
+                        max-width: 26rem;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Page Banner
+    .container.corporateBanner {
+      >.cmp-container {
+        zoom: unset;
+
+        .swiper {
+          .swiper-container {
+            .swiper-wrapper {
+              .swiper-slide {
+                .home-banner {
+                  .cmp-container {
+                    .content_banner {
+                      zoom: 80%;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Listing Cards
+
+    .loan-listing .unlock-dream {
+      >.cmp-container {
+        .cl-quicklinks {
+          .cmp-extended-text {
+            padding: 2.5rem 2.25rem 1rem;
+          }
+        }
+      }
+    }
+
+    // Loan listing Faq
+    .loan-listing {
+      .faqs-detail {
+        >.cmp-container {
+          .faq-accordion {
+            .cl-accordion {
+              .cmp-accordion {
+                .cmp-accordion__panel {
+                  .text {
+                    font-size: 0.875rem;
+                    color: #292929;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Listing Need Help
+    .loan-listing {
+      .needhelp-wrapper.type1 {
+        padding-top: 2.5rem;
+      }
+    }
+
+    .home-loan-category .home-loan-cat {
+      padding-bottom: 0;
+    }
+
+    .home-loan-category .container.box-container.loanproduct {
+      padding-top: 2.5rem;
+      padding-bottom: 0;
+    }
+
+    .home-loan-category .container.loancat-storybox {
+      padding-bottom: 2.5rem;
+    }
+
+    .home-loan-category .container.getInstantLoan-sec .cmp-container {
+      padding: 0;
+    }
+
+    .home-loan-category .container.getInstantLoan-sec .teaser-Wrap .cmp-teaser .cmp-teaser__content {
+      padding: 2.375rem 3.125rem 3.34rem 2.875rem;
+    }
+
+    .what-are-you-looking-1.nri-high-nethworth {
+      .msmeCardSlider {
+        .swiper-wrapper {
+          zoom: unset;
+        }
+      }
+    }
+
+    .nri-currency-converter-two.nri-currency-converter>.cmp-container {
+      zoom: unset;
+    }
+
+    .nri-currency-converter-two.nri-currency-converter>.cmp-container .box-container.content_banner>.cmp-container {
+      zoom: 80%;
+    }
+
+    .footer-bottom>.box-container,
+    header,
+    html .search-placeholder>.cmp-container {
+      zoom: 80%;
+    }
+
+    .home-banner.interestRateBanner {
+      padding: unset;
+
+      >.cmp-container {
+        zoom: unset;
+
+        .content_banner.box-container {
+          >.cmp-container {
+            zoom: 80%;
+          }
+        }
+      }
+    }
+
+    .fixedDepo-Container {
+      .need-section {
+        padding-bottom: unset;
+
+        >.cmp-container {
+          zoom: unset;
+        }
+      }
+
+      .il-senior-citizens {
+        >.cmp-container {
+          zoom: unset;
+        }
+      }
+    }
+
+    .fixedDepo-wrap .right-wrap .fd-teaser .sec-desTitle {
+      font-size: 18px;
+    }
+
+    .fixedDepo-wrap .right-wrap .need-section .fd-teaser .sec-desTitle {
+      font-size: 20px;
+    }
+
+    .home-loan-category .container.setZoom {
+      padding: unset;
+    }
+
+    .hlc-housing-loan-products .container.setZoom {
+      padding: unset;
+    }
+
+    // corporate page trade component
+    html .corporate-page section.corTrade-tab_slider {
+      >.cmp-container {
+        padding: unset;
+      }
+    }
+
+    // .home-loan-category .calcTabs .calculator-tablist .calc_wrap .cmp-container .graph_wrap {
+    //   padding: unset;
+    // }
+    section.banking-should-nri {
+      padding-bottom: 0;
+      background: linear-gradient(178deg,
+          #bee8ff -26.26%,
+          #d9f1ff 71.01%,
+          #fff 106.38%);
+
+      >.cmp-container {
+        padding: 0;
+        background: unset;
+      }
+    }
+
+    body.darkscreen {
+      section.banking-should-nri {
+        background: #15161a;
+
+        >.cmp-container {
+          background: unset;
+        }
+      }
+    }
+
+    section.nri-deposit>.cmp-container {
+      padding: 0;
+    }
+
+    .teaser-sec.open-nri-container .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    section.nri-forex-solution>.cmp-container {
+      padding: 0;
+    }
+
+    section.nri-currency-converter.nri-currency-converter-two {
+      padding: 0;
+    }
+
+    section.nri-users.shape-align.bar-rating {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+
+        .shape3 {
+          img {
+            width: unset;
+          }
+        }
+      }
+    }
+
+    .nri-loans-container {
+      .cbs--box-container {
+        padding: 0;
+      }
+    }
+
+    //  .nri-loans-container{
+    //   >.cmp-container{
+    //       zoom:unset;
+    //       .box-container.cbs--box-container
+    //       {
+    //         >.cmp-container{
+    //           zoom:80%;
+    //         }
+    //       }
+    //   }
+    //  }
+    body.darkscreen {
+      .home-loan-category {
+        .our-users {
+          background: #000;
+        }
+      }
+    }
+
+    .interest-rate-faq {
+      >.cmp-container {
+        .faq-accordion {
+          .interest-rate-accordian {
+            .cmp-accordion {
+              padding: 1rem;
+            }
+          }
+        }
+      }
+    }
+
+    .interest-rate-faq>.cmp-container .faq-accordion .interest-rate-accordian.cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button {
+      &::after {
+        font-size: 0.55rem;
+      }
+    }
+
+    section.nri-deposit {
+      padding: 40px 0;
+    }
+
+    section.nri-accounts {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .loancat-storybox>.cmp-container .storybox-wrap .numberbox-bg1 {
+      top: 0;
+    }
+
+    section.key-feature {
+      padding-bottom: unset;
+    }
+
+    // MSME Nri Accounts
+    .msme {
+      .msme-account {
+        >.cmp-container {
+          .box-container.container {
+            >.cmp-container {
+              .container {
+                .uniq-tabsWrap {
+                  .cmp-tabs__tabpanel {
+                    .msme-card-wrapper {
+                      .swiper-container {
+                        .swiper-wrapper {
+                          .swiper-slide {
+                            &:last-child {
+                              margin-right: 0;
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // MSME What are you Looking For (1st)
+    section.msme.looking-for-cnt.loanproduct {
+      >.cmp-container {
+        padding-bottom: 0;
+
+        .looking-for-boxcnt {
+          >.cmp-container {
+            .loan-listing-wrapp.type1 {
+              padding-right: 0;
+            }
+          }
+        }
+      }
+    }
+
+    // MSME What are you looking for (2nd)
+    .msme {
+      .container.what-are-you-looking-1 {
+        >.cmp-container {
+          .msme-whatslooking-wrap {
+            >.cmp-container {
+              max-width: 1170px;
+
+              .swiper {
+                padding-right: 15px;
+              }
+
+              .buttonwithcolors {
+                zoom: 80%;
+
+                .btn {
+                  padding: 0.5625rem 1rem;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .msme {
+      .split-panel-kamiyabi {
+        .cmp-container {
+          &:nth-child(1) {
+            .grid-left-kamiyabi {
+              >.cmp-container {
+                position: absolute;
+                top: 17%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    section.pt-5 {
+      padding-top: var(--padding-60);
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.pb-5 {
+      padding-bottom: var(--padding-60);
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.looking-options_wrapper {
+      padding-top: 0;
+    }
+
+    .xpressway-panel {
+      padding: 40px 0 0;
+    }
+
+    .msme {
+      .split-panel-kamiyabi {
+        .cmp-container {
+          &:nth-child(1) {
+            .grid-left-kamiyabi {
+              >.cmp-container {
+                position: absolute;
+                top: 17%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    section.looking-for-cnt.loanproduct {
+      >.cmp-container {
+        padding: 0 !important;
+      }
+    }
+
+    .personal-loan-category .cmp-container .box-container .teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__title,
+    .preApproved .cmp-container .box-container .teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__title {
+      font-size: 2.3125rem;
+    }
+
+    .personal-loan-category .container.plc-storybox .cmp-container {
+      padding: unset;
+    }
+
+    .personal-loan-category .preApproved .cmp-container .box-container .teaser .cmp-teaser,
+    .personalLoan .cmp-container .box-container .teaser .cmp-teaser {
+      height: unset;
+    }
+
+    .personal-loan-category .container.plc-storybox {
+      padding-bottom: unset;
+    }
+
+    .docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      padding: 0 !important;
+    }
+
+    .docsNeededContainer .docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      gap: 0 4.375rem;
+    }
+
+    .container .docsNeeded-tab.docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      gap: 0 35px;
+    }
+
+    .preApproved .cmp-container .box-container .teaser .cmp-teaser {
+      height: auto !important;
+    }
+
+    .preApproved .teaser_slider .swiper-pagination {
+      bottom: 1.9rem;
+    }
+
+    section.nri-currency-converter.nri-currency-converter-two {
+      padding: 0;
+    }
+
+    .msme.whats-new.whats-new-type2 .whatsnew-slider .swiper-container .swiper-wrapper .swiper-slide .whatsnew-item>.cmp-container .whatsnew-right>.cmp-container .cardvarient .whatsnew-card .whatsnew-card--block .whatsnew-h4title {
+      font-size: 14px;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap .sticky-navwrap .js_categoryLoan .loan-category-list li a .loan-discription {
+      line-height: 1;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .ll-pannel-outerwrapp.listing-wrap .loan-card-wrap {
+      max-height: 310px;
+
+      .loan-card {
+        min-height: 5.625rem;
+      }
+    }
+
+    .msme.whats-new.whats-new-type2 .whatsnew-slider .swiper-container .swiper-wrapper .swiper-slide .whatsnew-item>.cmp-container .whatsnew-right>.cmp-container .cardvarient>.cardvarient-content .whatsnew-card .whatsnew-card--block .whatsnew-h4title {
+      font-size: 14px;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap .ll-pannel-outerwrapp.listing-wrap .loan-listing-wrapp>.cmp-container {
+      padding-top: unset;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap>.cmp-container .ll-pannel-outerwrapp>.cmp-container .loan-listing-wrapp {
+      padding-top: 2.5rem;
+
+      &:first-child {
+        padding-top: 0;
+      }
+
+      &:last-child {
+        padding-bottom: 2.5rem;
+      }
+    }
+
+    // Home Loan category pursue dream component
+    section.pursue-dream {
+      >.cmp-container {
+        .loan-listing-wrapp {
+          .pannel-imgWrapper {
+            .cmp-image__picture {
+              .cmp-image__image {
+                padding-right: 30px;
+              }
+            }
+          }
+
+          .panel-wrapper {
+            .loan-card-wrap {
+              .loan-card {
+                min-height: 5.625rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .split-slide-panel.corporate-bank-service>.cmp-container .cbs--box-container>.cmp-container .grid-wrap {
+      position: unset;
+      top: 0%;
+    }
+
+    .container.agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+    }
+
+    .box-container.loanproduct.pursue-dream {
+      >.cmp-container {
+        padding: 0 !important;
+      }
+    }
+
+    .hlc-interest.loan-interest_Rate {
+      >.cmp-container {
+        .box-container {
+          >.cmp-container {
+            .uniq-tabsWrap {
+              .cmp-tabs {
+                .cmp-tabs__tablist {
+                  .cmp-tabs__tab {
+                    .cmp-tabs__tab-tile {
+                      font-size: 0.875rem;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // rmc Hni
+    .container.relationship-manager {
+      >.cmp-container {
+        padding: 3.5rem 0;
+      }
+    }
+
+    .kyc-section-padding.pd-benefits_cardouter>.cmp-container {
+      padding: unset;
+    }
+
+    .corporate-looking-section.corporate-looking-section-two {
+      .cmp-container {
+        .corporate-looking-for {
+          padding: unset;
+        }
+      }
+    }
+
+    section.home-loan-storybox.storybox-wrap {
+      padding-top: 0;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .corporate-page {
+      &.why-hdfcbank {
+        >.cmp-container {
+          .container-whyhdfc {
+            >.cmp-container {
+              .why-hdfcbank-wrap {
+                >.cmp-container {
+                  .teaser {
+                    .cmp-teaser {
+                      .cmp-teaser__content {
+                        max-width: 26rem;
+
+                        .section-title {
+                          line-height: 40px;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    section.storybox-wrap.home-loan-storybox>.cmp-container .cmp-teaser__action-container {
+      bottom: 5.1rem;
+    }
+
+    .pd-features_wrapper {
+      padding: 0;
+
+      >.cmp-container {
+        padding: 40px 0;
+      }
+    }
+
+    .docsNeeded-sec.type-3 .section-title.text-center {
+      max-width: 100%;
+    }
+
+    body.darkscreen .container.msme-account.corporate-page.banking-for-large-corporates {
+      background: #15161a !important;
+
+      .cmp-container {
+        padding: unset;
+      }
+    }
+
+    .msme.whats-new.whats-new-type2 .msme-whatsnew-slider.whatsnew-slider>.swiper-container .swiper-wrapper .swiper-slide .whatsnew-item>.cmp-container .whatsnew-right .cmp-container .cardvarient>.cardvarient-content .whatsnew-card .whatsnew-card--block .whatsnew-h4title {
+      font-size: 14px;
+    }
+
+    // Vertically center swiper buttons when content is less
+    .what-are-you-looking-1.center-swiper-button {
+      >.cmp-container {
+        .msme-whatslooking-wrap {
+          >.cmp-container {
+            .msmeCardSlider {
+              .swiper-container {
+                .swiper-btn-wrap {
+                  top: -16.3%;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .home-banner>.cmp-container .content_banner {
+      top: 50% !important;
+    }
+
+  }
+
+
+  //for max-width 1280 - Note for Information (For Bracket Issue in File)
+  @media screen and (max-width: 1280px) {
+    html section.detailed-accordion>.cmp-container {
+      width: 940px;
+    }
+  }
+
+  //1366 * 768 - 125%
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    html section {
+      @include padding-y(var(--padding-40), var(--padding-40));
+    }
+
+    html section>.cmp-container.calc_container .calc_form_wrap .inner_form_wrap:last-of-type {
+      margin-bottom: 0;
+    }
+
+    section.preApproved {
+      padding: 2.5rem 0;
+    }
+
+    section.preApproved .cmp-container .box-container .teaser .cmp-teaser {
+      height: 100%;
+    }
+
+    section.preApproved>.cmp-container .teaser-sec .cmp-teaser .cmp-teaser__image {
+      position: relative;
+    }
+
+    section.preApproved>.cmp-container .box-container .teaser-imgwrap>.cmp-teaser .cmp-teaser__content {
+      top: 50%;
+    }
+
+    section.visiontoreality-outer {
+      padding-bottom: 0;
+    }
+
+    section.loanproduct {
+      padding: 0 0 40px 0;
+    }
+
+    section.agri {
+      padding-bottom: 0;
+    }
+
+    section.interestRateBanner>.cmp-container>.content_banner>.cmp-container {
+      max-width: 1070px;
+    }
+
+    section.getInstantLoan-sec.type3 .teaser-Wrap.type3 .cmp-teaser .cmp-teaser__content .cmp-teaser__description {
+      padding: 0 0 0 6.9rem;
+    }
+
+    .container.sticky-top {
+      top: 17.2%;
+    }
+
+    .container section.docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container .teaser {
+      flex: 0 0 32.33%;
+      max-width: 32.33%;
+    }
+
+    .docsNeededContainer {
+      >.cmp-container {
+        .docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+          padding: 0;
+          margin: 0;
+          // margin-bottom: 32px;
+          gap: 0;
+          // justify-content: center;
+
+
+          .teaser {
+            margin: 0;
+          }
+        }
+      }
+    }
+
+    .container>.cmp-container .docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      gap: 0 16px;
+    }
+
+    .docsNeededContainer>.cmp-container .docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container .extendedteaser.teaser {
+      margin: 0 0 1rem 0;
+      max-width: 32.33%;
+      flex: 0 0 32.33%;
+    }
+
+    .getInstantLoan-sec.type3 .teaser-Wrap.type3 .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-wrap {
+      top: 0;
+    }
+
+
+    .pd-features_wrapper .tabs-blocks .teaser>.cmp-teaser {
+      min-width: 705.8px;
+    }
+
+    .container.container.kisanLoans.corporate-bank-service.split-slide-panel {
+      section.cbs--box-container {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+    }
+
+    html .pd-features_wrapper {
+      padding: 0;
+
+      >.cmp-container {
+        @include padding-y(var(--padding-60), var(--padding-60));
+      }
+    }
+
+    section.pt-5 {
+      padding-top: var(--padding-60);
+
+      >.cmp-container {
+        padding-top: 0;
+      }
+    }
+
+    section.pb-5 {
+      padding-bottom: var(--padding-60);
+
+      >.cmp-container {
+        padding-bottom: 0;
+      }
+    }
+
+    .pt-5.find-match-wrap>.cmp-container {
+      padding-bottom: 0;
+      padding-top: 0;
+    }
+
+    section.pt-5.cl-cards_mainrapp {
+      padding-bottom: 0;
+    }
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt,
+    .textSetZoom {
+      zoom: 70%;
+      padding-bottom: 0;
+      padding-top: 0;
+    }
+
+    section.docsNeeded-sec.type-3>.cmp-container .tab-content_wrap>.cmp-container {
+      padding: 0;
+    }
+
+    .navtopbar.box-container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .setZoom {
+      padding: 0;
+    }
+
+    .storybox-wrap {
+      padding-bottom: 0;
+    }
+
+    .cl-quicklinks>.cmp-extended-text ul li .viewarrow-icon {
+      top: -1px;
+      vertical-align: middle;
+    }
+
+    section.type2.getInstantLoan-sec>.cmp-container {
+      padding: 0;
+    }
+
+    section.type3.getInstantLoan-sec>.cmp-container {
+      padding: unset;
+    }
+
+    .frauds-patrol .frauds-patrol .setZoom>.cmp-container {
+      zoom: 100%;
+    }
+
+    .search-placeholder>.cmp-container {
+      zoom: 70%;
+    }
+
+    .container section.docsNeeded-tab.type-3>.cmp-container .section-title .cmp-title__text {
+      font-size: 1.75rem;
+    }
+
+    .container section.docsNeeded-tab.type-3>.cmp-container .section-desc .cmp-extended-text {
+      font-size: 1rem;
+    }
+
+    .search-placeholder .search-wrap {
+      zoom: 80%;
+    }
+
+    .search-change {
+      zoom: 70%;
+    }
+
+    .housing-loans .home-banner>.cmp-container {
+      padding: 0;
+    }
+
+    section.hl {
+      padding: 0;
+    }
+
+    section.housing-loans.homeloan-budgets {
+      padding-top: 3.75rem;
+      padding-bottom: 2.5rem;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .inputSearch-container {
+      max-height: 450px;
+      height: calc(100vh - 130px);
+    }
+
+    .lookingFor-container .customScroll {
+      height: calc(100vh - 135px);
+      max-height: 21.475rem;
+    }
+
+    .suggested-container .searchServices-Mainwrap.customScroll {
+      height: calc(100vh - 333px);
+      max-height: 9.25rem;
+    }
+
+    .loan-category-list a {
+      margin-bottom: 1rem !important;
+    }
+
+    .whats-new .whatsnew-item .whatsnew-left.type2 .cmp-image__link {
+      margin-right: 2rem;
+    }
+
+    .loan-listing-wrapp .pannel-imgWrapper {
+      -webkit-box-flex: 0;
+      -webkit-flex: 0 0 40% !important;
+      -moz-box-flex: 0;
+      -ms-flex: 0 0 40% !important;
+      flex: 0 0 40% !important;
+    }
+
+    .loan-card {
+      min-height: 5.625rem;
+    }
+
+    .container.pageWrapper {
+      padding-top: 78px;
+    }
+
+    header {
+      zoom: 70%;
+    }
+
+    .footer-bottom>.box-container {
+      zoom: 70%;
+    }
+
+    .whats-new {
+      padding-top: 60px;
+    }
+
+    .container.home-banner {
+      >.cmp-container {
+        height: 320px;
+      }
+    }
+
+    .hdfc-parivahan-container {
+      .videoWrap {
+        .cmp-image {
+          .cmp-image__picture {
+            .cmp-image__image {
+              height: 440px;
+              width: auto;
+            }
+          }
+        }
+      }
+    }
+
+    .our-users .box-container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .box-container.needhelp-wrapper.type1>.cmp-container {
+      max-width: 1070px;
+      padding: 6.1875rem 0 3.5rem;
+
+      .service-right-wrap .cmp-image {
+        right: 3.5%;
+
+        .cmp-image__picture img {
+          height: 474px;
+        }
+      }
+    }
+
+    .container.home-banner.hni-banner,
+    .container.home-banner.usersegment-banner,
+    .container.home-banner {
+      >.cmp-container {
+        height: 320px;
+      }
+    }
+
+    .container.home-banner.container.hni-banner {
+      height: 320px;
+    }
+
+    .container.home-banner picture img {
+      height: 320px;
+    }
+
+    .container.home-banner.pd-banner>.cmp-container {
+      height: 320px;
+    }
+
+    .container.home-banner.home-loan-banner {
+      >.cmp-container {
+        height: 320px;
+      }
+    }
+
+    .howTo-video-slider {
+      padding: 40px 0;
+      min-height: 34.3125rem;
+    }
+
+    .xpressway-panel {
+      padding-top: 12px;
+    }
+
+    .howTo-video-slider .title {
+      margin-bottom: 30px;
+    }
+
+    .frauds-patrol>.cmp-container .fraudWrapp>.cmp-container {
+      padding: 40px 0 0;
+    }
+
+    .growing-with-trust {
+      // padding-top: 40px;
+      // padding-bottom: 40px;
+
+      .growing-with-trust-box {
+        >.cmp-container {
+          padding-top: 0;
+          padding-bottom: 0;
+        }
+      }
+    }
+
+    .fast-easy {
+      padding-top: 40px;
+    }
+
+    footer>.box-container>.cmp-container {
+      zoom: 70%;
+    }
+
+    footer {
+      padding-top: 40px;
+    }
+
+    .hdfc-parivahan-wrap .content-wrap h2 {
+      font-size: 38px;
+    }
+
+    .howTo-video-slider .title {
+      font-size: 38px;
+    }
+
+    .growing-with-trust .heading {
+      font-size: 38px;
+    }
+
+    .frauds-patrol .section-title {
+      font-size: 38px;
+    }
+
+    // Blog Pages Zoom Changes Starts //
+
+    .blogPage {
+      .money-choices.type2 {
+        .mc-card {
+          .cmp-image__image {
+            min-height: unset !important;
+          }
+        }
+      }
+    }
+
+    .blog-details {
+      .bd-container {
+        padding-top: 0;
+
+        >.cmp-container {
+          max-width: 1070px;
+        }
+      }
+
+      .faq-accordion {
+        >.cmp-container {
+          width: 940px;
+        }
+
+        .section-title {
+          zoom: 70%;
+        }
+
+        .btn-viewmore {
+          zoom: 70%;
+        }
+      }
+
+      .bd-money-container {
+        >.cmp-container {
+          padding: 40px 0;
+        }
+      }
+
+      .bd-bestThingSlider {
+        >.cmp-container {
+          zoom: 70%;
+        }
+      }
+
+      .full-zoom {
+        >.cmp-container {
+          zoom: 100%;
+        }
+      }
+
+      .money-container {
+        >.cmp-container {
+          zoom: 70%;
+          max-width: 1070px;
+        }
+      }
+    }
+
+    .blogPage {
+      .bl-money-choices {
+        zoom: 70%;
+      }
+    }
+
+    // Blog Pages Zoom Changes Ends //
+
+    .looking-options_wrapper.box-container>.cmp-container {
+      max-width: 1070px;
+      width: 740px;
+      zoom: 100%;
+    }
+
+    .home-banner.home-loan-banner>.cmp-container .banner_wrapper .cmp-teaser__content .cmp-teaser__description .banner-text .breakline {
+      display: inline;
+    }
+
+    .box-container {
+      >.cmp-container {
+        max-width: 1070px;
+      }
+
+      &.teaser-sec {
+        .cmp-container {
+          max-width: 1070px;
+          padding: 0;
+        }
+      }
+    }
+
+    .box-container .navLevel2Wrapp {
+      max-width: 1070px;
+    }
+
+    .fast-easy {
+      .box-cnt {
+        max-width: 1070px;
+      }
+    }
+
+    .banking-prod-wrap>.swiper-container {
+      max-width: 1070px !important;
+    }
+
+    .frauds-patrol .fraudWrapp .cmp-container .contentWrapp .cmp-teaser .cmp-teaser__image img {
+      height: 6.875rem;
+    }
+
+    .better-money-choices .bmc-category-slider,
+    .blog-listing .bmc-category-slider {
+      padding-top: 2.9rem !important;
+    }
+
+    .container.home-banner.hl-type4 .banner_wrapper {
+      padding-bottom: 2.5rem;
+      padding-top: 40px;
+    }
+
+    /*calc css*/
+    html section.calculate_interest .container {
+      zoom: inherit;
+      // width: 940px;
+    }
+
+    .calculate_interest {
+      >.cmp-container {
+        zoom: 100%;
+      }
+    }
+
+    .calculate_interest .section-title,
+    .calculate_interest .sub-title {
+      zoom: 70%;
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap {
+    //   padding: 2rem;
+    //   margin-right: 1.5rem;
+    // }
+
+    // .calcTabs .calculator-tablist .graph_wrap {
+    //   width: 40%;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .int_prin .text_cont {
+    //   font-size: 0.675rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .amt_wrap .amount,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap label,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .max_amt,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .min_amt,
+    // .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab,
+    // .graph_wrap .btn_wrap .btn {
+    //   font-size: 0.8rem;
+    // }
+
+    // .graph_wrap .emi_amt_wrap .rupee {
+    //   padding-right: 5px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .inner_form_wrap {
+    //   margin-bottom: 30px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap>.cmp-container div:last-child .inner_form_wrap {
+    //   margin-bottom: 0;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt {
+    //   font-size: 1.025rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt_text {
+    //   font-size: 0.825rem;
+    // }
+
+    .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel .pay_amt {
+      font-size: 1.075rem;
+      line-height: 1.725rem;
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap input,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap .rupee,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .input_wrap span,
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap input {
+    //   font-size: 0.9rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap .btn {
+    //   height: 1.5rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel {
+    //   max-width: 12rem;
+    //   height: 12rem;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+    //   height: 14px;
+    //   width: 14px;
+    //   border: 3px solid #004c8f;
+    //   top: -5px;
+    // }
+
+    body.darkscreen .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+      background: #fff;
+      border-color: #000;
+    }
+
+    // .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-target {
+    //   height: 4px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap {
+    //   padding: 15px 0 15px 0;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .btn_wrap {
+    //   margin-top: 15px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .amt_wrap {
+    //   margin-bottom: 10px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_note {
+    //   font-size: 12px;
+    // }
+
+    // .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt_text {
+    //   font-size: 12px;
+    //   line-height: 16px;
+    // }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab .tab-text {
+      font-size: 12px !important;
+    }
+
+    .calculator-tablist {
+      margin-bottom: 0;
+    }
+
+    // .calc_form_wrap {
+    //   margin-right: 1.5rem;
+    // }
+
+    /*calc css*/
+
+    html section>.cmp-container.bd-container {
+      zoom: 70%;
+    }
+
+    .bmc-carousel-section {
+      zoom: 70%;
+    }
+
+    #bmcCarousel .carousel-slide img {
+      height: 32.75rem !important;
+    }
+
+    .needhelp-wrapper.type1 .popularsearches {
+      margin-top: 3.25rem;
+    }
+
+    .container.hni-navigation {
+      top: 5.9rem;
+    }
+
+    .hni-navigationWrap .hni-nav {
+      zoom: 70%;
+    }
+
+    .needhelp-wrapper.type2 {
+      padding: 4rem 0;
+    }
+
+    #floatingCta .cta-wrapper {
+      zoom: 70%;
+      max-width: 788px;
+    }
+
+    #sidebarChamber {
+      zoom: 70%;
+    }
+
+    nav .icon-arrow-down {
+      top: 2px;
+    }
+
+    .compare-card .cmp-container,
+    .compare-details .cmp-container {
+      zoom: 70%;
+    }
+
+    .footer-head {
+      zoom: 70%;
+    }
+
+    .cc-wrap {
+      zoom: 70%;
+    }
+
+    .comparemaincard .compare-card {
+      top: 4.575rem;
+    }
+
+    .comparemaincard .compare-card {
+      margin-bottom: 15px;
+    }
+
+    .comparemaincard >.compare-card {
+      margin-bottom: 0;
+    }
+
+    .compare-popup.popup-show {
+      zoom: 80%;
+    }
+
+    .compare-popup .compare-row {
+      zoom: 80%;
+    }
+
+    .compare-popup .btn-wrapper {
+      zoom: 80%;
+    }
+
+    .money-choices.type2 .moneychoice-tablist {
+      zoom: 80%;
+    }
+
+    /*neha*/
+    .suggested-container .suggestedResult-bottom {
+      display: flex;
+    }
+
+    .search-change {
+      top: 12rem;
+    }
+
+    .loan-card-wrap {
+      max-height: 310px;
+    }
+
+    .home-loans .looking-options_wrapper>.cmp-container {
+      padding-top: 40px;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text .quicktitle {
+      padding-bottom: 2rem;
+    }
+
+    .cl-cards-outer>.cmp-container .cl-quicklinks>.cmp-extended-text .quicktitle:after {
+      bottom: 1rem;
+    }
+
+    .docsNeeded-sec.type-3 .section-title {
+      font-size: 2.375rem;
+      max-width: 330px;
+    }
+
+    .docsNeeded-sec.type-3 .section-title.text-center {
+      max-width: 100%;
+    }
+
+    .docsNeeded-sec .section-header .section-desc {
+      max-width: 637px;
+    }
+
+    .housing-loans .docsNeeded-sec .section-header .section-desc {
+      max-width: 100%;
+    }
+
+    .docsNeeded-sec .section-header .section-title {
+      font-size: 2.375rem;
+      max-width: 330px;
+    }
+
+    .home-loan-category .storybox-wrap,
+    .preApproved {
+      padding: 2.5rem 0;
+    }
+
+    .storybox-wrap .numberbox_number .numberbox_highlight {
+      padding-top: 2px;
+    }
+
+    .personal-loan-category .needhelp-wrapper.type1 .service-right-wrap>.cmp-image {
+      zoom: 90%;
+    }
+
+    .bl-money-choices {
+      padding-bottom: 0;
+    }
+
+    .personal-loan-category .detailed-accordion {
+      padding-top: 2.5rem;
+    }
+
+    .kisanAccountViewMore .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide:last-child {
+      margin-right: 1rem;
+    }
+
+    .faq-accordion {
+      .cl-accordion {
+        .cmp-accordion {
+          padding: 1rem;
+
+          .cmp-accordion__item {
+            .cmp-accordion__button {
+              padding: 0.625rem 2rem 0.625rem 0;
+
+              &::before {
+                margin-top: 0.1rem;
+              }
+
+              &::after {
+                font-size: 0.55rem;
+              }
+            }
+
+            .cmp-accordion__title {
+              font-size: 0.75rem;
+
+              p {
+                font-size: 0.75rem;
+              }
+            }
+
+            .cmp-accordion__panel {
+              .accordion-faq_content {
+                li {
+                  font-size: 0.75rem;
+                }
+
+                .accordion-faq_description {
+                  font-size: 0.75rem;
+
+                  p {
+                    font-size: 0.75rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    /*shailesh end faq*/
+
+    // neha 10-05-2024
+    .housing-loans .docsNeeded-sec.type-3 .section-title {
+      max-width: 100%;
+    }
+
+    .money-choices,
+    .housing-loans section,
+    .why-hdfc-bank,
+    .csr .agri-kisanDhan,
+    .csr #csrcontactus.money-choices {
+      padding: 2.5rem 0;
+    }
+
+    .docsNeeded-sec.type-3 {
+      padding: 2.5rem 0;
+    }
+
+    #mc-block01.money-choices.type2 {
+      padding: 2.5rem 0;
+    }
+
+    // .blog-listing .bmc-newsletter-sec {
+    //   padding: 0 0 2.5rem 0;
+    // }
+
+    .ll-pannel-outerwrapp .ll-pannel-Outer,
+    .deposite-desc section,
+    .home-loan-category .hlc-housing-loan-products,
+    .personal-loan-category.storybox-wrap,
+    .whats-new,
+    .msme-dukandarOverdarft,
+    .corporate .corporate-looking-for {
+      padding-top: 2.5rem;
+    }
+
+    .loan-listing .ll-pannel-outerwrapp .ll-pannel-Outer:last-child,
+    .homeloan-solutions_wrapper .hl-products-wrapp,
+    .home-loans .storybox-wrap {
+      padding-bottom: 2.5rem;
+    }
+
+    .housing-loans .homeloan-budgets h2 {
+      font-size: 2.375rem;
+    }
+
+    .csr-navigation {
+      top: 5.5rem;
+    }
+
+    .cl-cards-outer .cl-quicklinks>.cmp-extended-text {
+      padding-bottom: 1rem;
+    }
+
+    .home-reverse .whatsnew-left .image {
+      right: 0;
+    }
+
+    .category .needhelp-wrapper,
+    .personal-loan-category .needhelp-wrapper,
+    .home-etb .needhelp-wrapper {
+      padding-top: 5.875rem;
+    }
+
+    .looking-options_wrapper>.cmp-container {
+      padding-top: 0;
+    }
+
+    html section.detailed-accordion>.cmp-container {
+      width: 940px;
+    }
+
+    .teaser-thebest-thing .teaser_slider .swiper-wrapper {
+      padding-top: 5.2rem;
+    }
+
+    html .stickysectionWrap>.container {
+      zoom: 80%;
+    }
+
+    .rightMenu .leftmenuContent .categoriesDDOuter .right-arrow .arrow::before,
+    .rightMenu .leftmenuContent .categoriesDDOuter .left-arrow .arrow::before {
+      font-size: 12px;
+      position: relative;
+      top: 2px;
+      left: 2px;
+    }
+
+    .offer-card_slider .swiper-pagination {
+      bottom: 0.4rem;
+    }
+
+    .btn-etb_arrow span {
+      line-height: 0;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      align-items: center;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-left {
+      width: 78%;
+      flex: 0 0 78%;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      flex: 0 0 20%;
+      width: 20%;
+      justify-content: flex-end;
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-review-sheet {
+      top: -12px;
+    }
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt,
+    .textSetZoom {
+      zoom: 70%;
+    }
+
+    .category-suggestions .box-container>.cmp-container {
+      zoom: 70%;
+    }
+
+    .xpressway-panel.container {
+      padding: 40px 0 0;
+    }
+
+    .storybox-wrap>.cmp-container .numberbox-bg1 {
+      top: 0;
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content {
+      padding: 2.6875rem 3.25rem;
+    }
+
+    .getInstantLoan-sec.type2>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content {
+      padding: 3.55rem 4rem 3rem 2.4194rem;
+    }
+
+    .beneFeat-cards {
+      >.cmp-teaser {
+        height: 32.075rem;
+      }
+    }
+
+    .money-choices.type2 .moneychoice-tablist {
+      zoom: 70%;
+    }
+
+    /*Sainath*/
+    .never-miss-deals.type2 .never-miss-container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .bmc-blog>.cmp-container {
+      padding: 0 !important;
+    }
+
+    .category-slider .box-container>.cmp-container {
+      zoom: 70%;
+    }
+
+    .bmc-banner .box-container>.cmp-container {
+      zoom: 70%;
+    }
+
+    .bmc-signup-newsletter>.cmp-container {
+      zoom: 70%;
+    }
+
+    .money-container>.cmp-container {
+      zoom: 70%;
+    }
+
+    .category-suggestions .box-container>.cmp-container {
+      zoom: 70%;
+    }
+
+    .never-miss-container .neverMiss-tab .swiper-button-prev {
+      left: 0%;
+    }
+
+    .never-miss-container .neverMiss-tab .swiper-button-next {
+      right: -2%;
+    }
+
+    .compare-card .cmp-teaser__action-container {
+      flex-direction: row;
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__action-container .btn.btn-secondary {
+      margin-right: 1.5rem;
+      margin-bottom: 0;
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__action-container {
+      // margin-bottom: 1rem;
+      flex-direction: row;
+    }
+
+    // .graph_wrap .amt_wrap {
+    //   flex-direction: row;
+    // }
+
+    .howTo-video-slider .title {
+      font-size: 3rem;
+    }
+
+    .find-match-wrap .cl-quicklinks>.cmp-extended-text .quicktitle:after {
+      bottom: 1rem;
+    }
+
+    // .graph_wrap .amt_wrap {
+    //   flex-direction: row;
+    // }
+
+    .docsNeeded-sec.type-3 .section-header .section-title {
+      font-size: 2.375rem;
+      max-width: 330px;
+    }
+
+    .contactUs-hni .cmp-teaser__callus .callUs-wrap .phone-fill {
+      margin-top: 0.3rem;
+    }
+
+    .home-loan-category .storybox-wrap {
+      padding: 2.5rem 0;
+    }
+
+    .housing-loans {
+      .storybox-wrap {
+        padding-bottom: 0;
+      }
+
+      .numberbox-plcbg {
+        .cmp-image>.cmp-image__image {
+          object-fit: cover;
+          border-radius: 1rem;
+        }
+      }
+    }
+
+    .faq-accordion .cl-accordion .cmp-accordion__button:before {
+      margin-top: 0.1rem;
+    }
+
+    .storybox-wrap .numberbox_number .numberbox_highlight {
+      padding-top: 2px;
+    }
+
+    .needhelp-wrapper .service-right-wrap {
+      width: inherit;
+    }
+
+    .personal-loan-category .needhelp-wrapper.type1 .service-right-wrap>.cmp-image {
+      zoom: 90%;
+    }
+
+    .bl-money-choices {
+      padding-bottom: 0;
+    }
+
+    .personal-loan-category .detailed-accordion {
+      padding-top: 40px;
+    }
+
+    /*neha*/
+
+    .personal-loan-category .pd-quickList-wrap>.cmp-container {
+      max-height: 24.575rem;
+    }
+
+    // neha 10-05-2024
+    .bmc-signup-newsletter .cmp-teaser__content {
+      padding-left: 0 !important;
+    }
+
+    .housing-loans .docsNeeded-sec.type-3 .section-title {
+      max-width: 100%;
+    }
+
+    .home-loan-category .hlc-housing-loan-products {
+      padding-top: 2.5rem;
+    }
+
+    .preApproved {
+      padding: 2.5rem 0;
+    }
+
+    // ajinkya 11-05-2024
+    .pd-love-offers>.cmp-container {
+      .text {
+        .cmp-extended-text {
+          .section-title {
+            padding-bottom: 0;
+          }
+        }
+      }
+    }
+
+    .pd-beneftis_contentwrap.pd-quickList-wrap>.cmp-container {
+      max-height: 25.25rem;
+    }
+
+    .needhelp-wrapper.type1 {
+      padding: 4.5rem 0 2.5rem;
+    }
+
+    .fraudpatrolSlider .swiper-button-next,
+    .fraudpatrolSlider .swiper-button-prev {
+      zoom: 70%;
+    }
+
+    .detailed-accordion .section-title,
+    html section.faq-accordion>.cmp-container .section-title {
+      zoom: 70% !important;
+    }
+
+    .faq-accordion {
+      .cl-accordion {
+        .cmp-accordion {
+          padding: 1rem;
+        }
+
+        .cmp-accordion__item {
+          .cmp-accordion__title {
+            font-size: 0.875rem;
+          }
+
+          .cmp-accordion__button {
+            padding: 0.625rem 2rem 0.625rem 0;
+
+            &::after {
+              font-size: 0.55rem;
+            }
+          }
+        }
+      }
+
+      .accordion-faq_content {
+        .accordion-faq_description {
+          font-size: 0.875rem;
+        }
+      }
+    }
+
+    .money-choices.type2 .mc-card-title {
+      font-size: 1.125rem !important;
+    }
+
+    .split-slide-panel.corporate-bank-service .grid-right {
+      zoom: 70%;
+    }
+
+    // calculators 13-05-2024
+    html section>.cmp-container.calc_container {
+      zoom: inherit;
+    }
+
+    html section>.cmp-container.calc_container .section-title,
+    html section>.cmp-container.calc_container .sub-title {
+      zoom: 70%;
+    }
+
+    html section>.cmp-container.calc_container .calculator-tablist,
+    .calculate_interest .calculator-tablist .cmp-tabs__tablist {
+      zoom: 85%;
+    }
+
+    html section .calc_container .calc_wrap>.cmp-container {
+      width: 740px;
+      margin: 0 auto;
+    }
+
+    html section>.cmp-container.calc_container .noUi-target {
+      height: 4px;
+    }
+
+    // html section .calc_container .calc_form_wrap .form_control,
+    // html section .calc_container .calc_form_wrap .number_wrap,
+    // html section .calc_container .graph_wrap {
+    //   zoom: 80%;
+    // }
+
+    .calculate_interest.type2 .selection-filter {
+      zoom: 85%;
+      width: 840px;
+    }
+
+    .calculate_interest.type2 .select-block .form-select,
+    .calculate_interest.type2 .select-block .sr-only {
+      font-size: 12px;
+    }
+
+    .calculate_interest.type2 .selection-filter .selector-wraplist .select-btn:before {
+      font-size: 10px;
+    }
+
+    .calculate_interest.type2 .select-block .form-select#loanbookingdate {
+      background-size: 12px;
+    }
+
+    .calculate_interest.type2 .select-block .sr-only {
+      padding: 0.6rem 1rem;
+    }
+
+    html section>.cmp-container.calc_container .noUi-horizontal .noUi-handle {
+      border: 3px solid #004c8f;
+      top: -5px;
+      height: 14px;
+      width: 14px;
+    }
+
+    html section>.cmp-container.calc_container .calc_form_wrap .inner_form_wrap {
+      margin-bottom: 30px;
+    }
+
+    html section>.cmp-container.calc_container .calc_form_wrap .inner_form_wrap:last-of-type {
+      margin-bottom: 0;
+    }
+
+    html body.darkscreen section>.cmp-container .calc_container .noUi-horizontal .noUi-handle {
+      background: #fff;
+      border-color: #000;
+    }
+
+    // calculators 13-05-2024
+    .cc-whatsnew-slider .madeeasy-container,
+    .cc-whatsnew-slider .madeeasy-container #container,
+    .cc-whatsnew-slider .swiper_navigation {
+      zoom: 70%;
+    }
+
+    .kisanAccountViewMore .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide:last-child {
+      margin-right: 1rem;
+    }
+
+    .cc-whatsnew-slider {
+      >.cmp-container {
+        .ccwhatsnewSlider {
+          .swiper-wrapper {
+            .madeeasy-item {
+              >.cmp-container {
+                .bg-whatsnew {
+                  .cmp-image {
+                    .cmp-image__picture {
+                      .cmp-image__image {
+                        max-height: 20rem;
+                      }
+                    }
+                  }
+                }
+
+                .madeeasy-container {
+                  .cmp-teaser {
+                    min-height: 367px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .split-slide-panel.type1 .grid-right {
+      zoom: 70%;
+    }
+
+    .category-suggestions .section-heading {
+      zoom: 70%;
+    }
+
+    .categorySuggestions .category-suggestions {
+      padding-top: 3rem;
+    }
+
+    .suggestor-popup {
+      zoom: 70%;
+    }
+
+    html section.detailed-accordion>.cmp-container {
+      width: 740px !important;
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__title {
+      font-size: 1rem;
+      line-height: 1.25rem;
+    }
+
+    .detailed-accordion .cl-accordion .accordion-content .container.data-content_wrap .accord-content_box .cmp-teaser__content {
+      .sub-title {
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+    }
+
+    .detailed-accordion .cl-accordion .accordion-content .data-content_wrap .accord-content_box .cmp-teaser__description .accordion-description {
+      font-size: 10px;
+      margin-top: 14px;
+    }
+
+    .detailed-accordion .cl-accordion .accordion-content .data-content_wrap .accord-content_box .cmp-teaser__action-container .rmaccordion-link {
+      font-size: 10px;
+    }
+
+    .detailed-accordion .cl-accordion .accordion-content {
+      padding: 1.25rem 0 0;
+    }
+
+    .cl-accordion .accordion-content .accord-subtitle,
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__panel .accord-subtitle .cmp-extended-text p {
+      font-size: 12px;
+      line-height: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__panel .accord-subtitle ul li {
+      font-size: 12px;
+      margin-bottom: 0.5rem;
+    }
+
+    .cl-accordion .accordion-button,
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button,
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button.active {
+      padding: 1rem 1rem;
+    }
+
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button .cmp-accordion__title {
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+    .cl-accordion .accordion-content,
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__panel,
+    .detailed-accordion .cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__panel.active {
+      width: 100%;
+      padding: 0 1rem;
+    }
+
+    .cl-accordion .accordion-item_2 .accordion-button_expand .accordion-title {
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+    .interestRate .cl-accordion .accordion-item_2 .accordion-button_expand .accordion-title {
+      font-size: 0.875rem;
+    }
+
+    .cl-accordion .accordion-button.active {
+      padding: 1rem 1rem;
+    }
+
+    .detailed-accordion .cl-accordion .accordion-content .data-content_wrap .accord-content_box {
+      width: calc(50% - 0.5rem);
+    }
+
+    .data-content_wrap .accord-content_box span.icon-box,
+    .detailed-accordion .cl-accordion .accordion-content .data-content_wrap .accord-content_box>.cmp-teaser span.icon-box {
+      height: 1.6rem;
+      width: 1.6rem;
+      font-size: 1rem;
+    }
+
+    .cl-accordion .accordion-button .icon {
+      font-size: 12px;
+    }
+
+    html section.detailed-accordion .btn-viewmore {
+      zoom: 70%;
+    }
+
+    .split-slide-panel .cmp-teaser__action-container {
+      zoom: 80%;
+    }
+
+    html .compare-card .cmp-container,
+    html .compare-details .cmp-container {
+      zoom: 70% !important;
+    }
+
+    .personal-loan-category .accd-desc .accrd-list {
+      font-size: 0.75rem;
+    }
+
+    .faq-accordion {
+      .cl-accordion {
+        .accordion-faq_content .accordion-faq_description {
+          font-size: 0.75rem;
+        }
+
+        .cmp-accordion__item .cmp-accordion__title {
+          font-size: 0.75rem;
+          line-height: 14px;
+        }
+      }
+    }
+
+    .fdAmount-tablewrap table tbody td {
+      font-size: 12px !important;
+      padding: 8px 10px !important;
+    }
+
+    .fdAmount-tablewrap table thead th {
+      font-size: 0.75rem !important;
+      padding: 8px 10px !important;
+    }
+
+    html section.faq-accordion>.cmp-container {
+      width: 940px;
+      margin: 0 auto;
+    }
+
+    .mediaWrapper .cmp-teaser__image .video-badge {
+      padding: 5px 10px;
+      font-size: 10px;
+      line-height: 10px;
+    }
+
+    .mediaWrapper {
+      .cmp-image__image {
+        height: 124px;
+      }
+    }
+
+    .mediaWrapper .cmp-teaser__image .playManual {
+      width: 1.75rem;
+      height: 1.75rem;
+      line-height: 1.75rem;
+      font-size: 0.75rem;
+    }
+
+    .mediaWrapper {
+      >.cmp-container {
+        margin-bottom: 24px !important;
+      }
+    }
+
+    .fdAmount-tablewrap table .offer-lable {
+      padding: 2px 7px;
+      font-size: 9px;
+      line-height: 14px;
+    }
+
+    .fdAmount-tablewrap table thead tr:first-child th {
+      height: 2.1875rem !important;
+    }
+
+    .comparison-card.show {
+      zoom: 70%;
+    }
+
+    html section.faq-accordion.box-container>.cmp-container .btn-viewmore,
+    html section.detailed-accordion .btn-viewmore {
+      zoom: 70% !important;
+    }
+
+    .offer-card_right .offer_description {
+      font-size: 12px;
+    }
+
+    .suggested-container .searchServices-Mainwrap .inner-left-wrap,
+    .suggested-container .searchServices-Mainwrap .inner-right-wrap {
+      width: inherit;
+    }
+
+    .never-miss-container .neverMiss-tab .swiper-button-prev {
+      left: -2%;
+    }
+
+    .housing-loans section.needhelp-wrapper.type1 {
+      padding: 2.3rem 0;
+    }
+
+    .msme-whatslooking-wrap .msmeCardSlider .swiper-wrapper {
+      zoom: 80%;
+    }
+
+    .offer-card_slider .swiper-pagination {
+      bottom: 0.4rem;
+    }
+
+    .suggested-container .searchServices-Mainwrap .inner-left-wrap {
+      width: 64%;
+    }
+
+    .suggested-container .searchServices-Mainwrap .inner-right-wrap {
+      width: 34%;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-left {
+      width: 78%;
+      flex: 0 0 78%;
+    }
+
+    .suggested-container .suggestedResult-bottom .result-bottom-right {
+      flex: 0 0 20%;
+      width: 20%;
+      justify-content: flex-end;
+    }
+
+    .looking-options_wrapper>.cmp-container,
+    .fixedDepo-Container>.cmp-container {
+      zoom: 100%;
+      width: 740px;
+    }
+
+    .looking-options_wrapper .card-perks_wrap .card-perks,
+    .looking-options_wrapper .title,
+    .looking-options_wrapper .subtitle,
+    .looking-options_wrapper .explore-housing-btn {
+      zoom: 70%;
+    }
+
+    .looking-options_wrapper .card-perks_wrap .card-perks .cmp-image__image {
+      min-height: 383px;
+    }
+
+    .fixedDepo-Container .left-wrap,
+    .fixedDepo-Container .fd-teaser,
+    .fixedDepo-Container .loan-interest,
+    .fixedDepo-Container .il-senior-citizens,
+    .fixedDepo-wrap .right-wrap .sec-title,
+    .fixedDepo-wrap .panelcontainer,
+    // .fixedDepo-Container .cl-accordion,
+    .deposite-desc .sec-description .sub-title,
+    .serviceCharges .ir-account-tab-wrapper .ir-accounts-details {
+      zoom: 70%;
+    }
+
+    .fixedDepo-wrap .right-wrap {
+      flex: 0 0 calc(100% - 220px);
+      max-width: calc(100% - 220px);
+    }
+
+    .cl-quicklink_List .cl-card-item .icon {
+      top: -1px;
+      vertical-align: middle;
+    }
+
+    .csr-banner,
+    .csr-banner picture img {
+      height: 350px;
+    }
+
+    .csr-banner .image-box picture img {
+      height: auto;
+    }
+
+    .csr-navigation .container,
+    .careers-navigation .container {
+      zoom: 70%;
+    }
+
+    .csr-navigation,
+    .careers-stickywrapper .careers-navigation {
+      top: 4.8rem;
+    }
+
+    .getInstantLoan-sec.csr-contactus .teaser-Wrap .teaser-specs {
+      flex: 0 0 65%;
+      max-width: 65%;
+    }
+
+    .form-group label::before {
+      width: 0.785rem;
+    }
+
+    html section.our-users {
+      padding-bottom: 0;
+      padding-top: 0;
+
+      >.cmp-container {
+        padding-top: 40px;
+        padding-bottom: 40px;
+      }
+    }
+
+    .needhelp-wrapper {
+      >.cmp-container {
+        .service-right-wrap {
+          .cmp-image {
+            right: 7.5%;
+          }
+        }
+      }
+    }
+
+    .cl-cards-outer .cl-quicklinks>.cmp-extended-text {
+      padding: 1.5rem 2.25rem;
+    }
+
+    // Category Banner
+    .category-banner {
+      >.cmp-container {
+        .content_banner {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // Find Match Component Category
+
+    html section.find-match-wrap {
+      >.cmp-container {
+        max-width: 1070px;
+
+        .find-match-row {
+          >.cmp-container {
+            .column {
+              >.cmp-container {
+                .cl-quicklinks {
+                  .cmp-extended-text {
+                    .quicktitle {
+                      padding-bottom: 2rem;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    //Category Buisness Payment Method
+    .madeeasy-item {
+      >.cmp-container {
+        .madeeasy-container {
+          max-width: 1070px;
+          width: 100%;
+
+          >.cmp-container {
+            max-width: 100%;
+          }
+        }
+      }
+    }
+
+    .cc-whatsnew-slider {
+      .ccwhatsnewSlider {
+        .swiper-btn-wrap {
+          zoom: 70%;
+        }
+      }
+    }
+
+    // Category whats new card
+    .whats-new-container {
+      >.cmp-container {
+        .category-whatsnew-card {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .wn-card_left {
+              >.cmp-container {
+                max-height: 25.625rem;
+              }
+            }
+
+            .wn-card_right {
+              >.cmp-container {
+                max-height: 25.625rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    //Category uniqueCardsSection
+
+    #uniqueCardsSection {
+      >.cmp-container {
+        .box-container {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // pd-benefits
+    .pd-benefit-feature {
+      >.cmp-container {
+        .box-container {
+          >.cmp-container {
+            .beneFeat-cards {
+              .cmp-teaser {
+                .cmp-teaser__image {
+                  .cmp-image {
+                    .cmp-image__picture {
+                      width: 100%;
+                      height: 100%;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    //pdp Ad component
+    .ads-block-area {
+      padding-top: unset;
+
+      &.ads-block-pb {
+        padding-bottom: 0;
+      }
+    }
+
+    .storybox-wrap {
+      >.cmp-container {
+        .storybox-bg {
+          >.cmp-teaser {
+            .trust-cards-wrap {
+              margin: unset;
+            }
+          }
+        }
+      }
+    }
+
+    // MSME Dukandar
+    .msme.container.msme-dukandarOverdarft {
+      background: #f3f4f6;
+      padding-top: 5.125rem;
+      padding-bottom: 0;
+
+      >.cmp-container {
+        padding-top: 0;
+
+        .dukandarOverdarft-wrap {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // MSME Kissan Account
+    .msme {
+      .kissan-account {
+        >.cmp-container {
+          .box-container {
+            >.cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    // MSME Kamiyabi ki kahani
+    .split-panel-kamiyabi {
+      padding: 0;
+
+      .cmp-container {
+        &:nth-child(1) {
+          .box-container.grid-left-kamiyabi {
+            padding: 0;
+
+            >.cmp-container {
+              position: absolute;
+              left: 5.6%;
+              top: -25%;
+
+              .grid-wrap {
+                position: absolute;
+                left: -4%;
+                top: 43%;
+              }
+            }
+          }
+
+          .grid-right {
+            position: relative;
+
+            >.cmp-container {
+              .userstories {
+                .uc-slider {
+                  .swiper-container {
+                    .uc-wrap {
+                      .mc-card {
+                        // max-width: 197px;
+                        margin-right: 14px !important;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // agri
+
+    .box-container.agri>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .agriBanner {
+      height: 320px;
+    }
+
+    .agriBanner>.cmp-container .home-banner .content_banner>.cmp-container .banner_wrapper .cmp-teaser .cmp-teaser__content .cmp-teaser__description .banner-title {
+      font-size: 2.25rem;
+    }
+
+    .agriBanner>.cmp-container .home-banner .content_banner>.cmp-container {
+      max-width: 1070px;
+    }
+
+    // agriWhatsNew
+    section.agri-what-new {
+      padding: 60px 0px 40px;
+    }
+
+    // kissan account
+    .teaser.ka-card-teaser {
+      width: 100%;
+    }
+
+    .container.kisanLoans.corporate-bank-service.split-slide-panel {
+      padding-top: 40px;
+      padding-bottom: 40px;
+
+      .cmp-container {
+        .grid-right {
+          zoom: unset;
+
+          .beneFeat-cards {
+            .cmp-teaser__title {
+              margin-bottom: 2rem;
+            }
+          }
+        }
+
+        .container.grid-wrap {
+          width: 43%;
+          // justify-content: flex-end;
+
+          .cmp-container {
+            width: 80%;
+            flex: unset;
+            max-width: 100%;
+
+            .grid-left {
+              flex: unset;
+              padding: 0;
+              display: flex;
+              // justify-content: end;
+
+              .cmp-container {
+                width: 80%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .container.kisanLoans.corporate-bank-service.split-slide-panel.other-loans .cmp-container .grid-right .beneFeat-cards .cmp-teaser__title {
+      margin-bottom: 1rem;
+    }
+
+    .whats-new.agri-pay-method>.cmp-container,
+    .kissan-account.type2 .box-container.container>.cmp-container,
+    .agri-kisanDhan .box-container.container>.cmp-container,
+    .agri-kissan-account .box-container.container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .branch-locator .picture.image picture.cmp-image__picture img {
+      height: 37.5rem;
+      object-fit: unset;
+    }
+
+    // MSME Dukandar
+    .msme.msme-dukandarOverdarft {
+      background: #f3f4f6;
+      padding-top: 5.125rem;
+      padding-bottom: 0;
+    }
+
+    // MSME Business Solutions
+    .msme-businessSolutions {
+      >.cmp-container {
+        .msme-solutions-wrap {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // MSME Whats New
+    .msme.whats-new.whats-new-type2 {
+      >.cmp-container {
+        .msme-whatsnew-slider {
+          .swiper-container {
+            .swiper-wrapper {
+              .swiper-slide {
+                .whatsnew-item {
+                  >.cmp-container {
+                    .whatsnew-right {
+                      >.cmp-container {
+                        width: 535px;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+
+            .swiper-btn-wrap {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    // MSME what are you looking (lorem)
+    .msme.looking-for-cnt {
+      >.cmp-container {
+        .looking-for-boxcnt {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .loan-listing-wrapp {
+              padding-right: 0;
+
+              >.cmp-container {
+                .pannel-imgWrapper {
+                  .cmp-image {
+                    .cmp-image__picture {
+                      img {
+                        padding-right: 15px;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .housing-loans {
+      .docsNeeded-tab.type-3 {
+        >.cmp-container {
+          // padding: unset;
+        }
+      }
+
+      .want-to-extend .teaser_slider .swiper-pagination {
+        bottom: 0;
+      }
+
+      .pd-features_wrapper {
+        padding: unset;
+      }
+
+      .pd-benefits_cardouter {
+        // padding: unset;
+        padding-bottom: 2.5rem;
+      }
+
+      .faqs-detail {
+        .faq-accordion {
+          .cmp-container {
+            .cl-accordion {
+              .cmp-accordion {
+                .cmp-accordion__panel {
+                  .text {
+                    .accordion-faq_description {
+                      font-size: 0.75rem !important;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      //HNI
+      .hniMainheading-zoom>.cmp-extended-text {
+        zoom: 70%;
+      }
+    }
+
+    // .pd-beneftis_contentwrap {
+    //   > .cmp-container {
+    //     max-height: 25.25rem;
+    //   }
+    // }
+
+    // MSME Why Hdfc
+    .msme {
+      &.why-hdfcbank {
+        >.cmp-container {
+          .container-whyhdfc {
+            >.cmp-container {
+
+              // MSME what are you looking (cards)
+              .what-are-you-looking-1 {
+                >.cmp-container {
+                  .msme-whatslooking-wrap {
+                    >.cmp-container {
+                      max-width: 1070px;
+
+                      .msmeCardSlider {
+                        .swiper-container {
+                          .swiper-btn-wrap {
+                            top: -18%;
+                          }
+                        }
+                      }
+
+                      .buttonwithcolors {
+                        .btn {
+                          padding: 0.5625rem 1rem;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // MSME SuperFast
+    .msme {
+      .xpressway-panel.xpressway-panel-type2 {
+        >.cmp-container {
+          .xpressway-wrap {
+            >.cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    // MSME Dukandar
+
+    .msme.msme-dukandarOverdarft {
+      background: #f3f4f6;
+      padding-top: 5.125rem;
+      padding-bottom: 0;
+
+      >.cmp-container {
+        padding: 0;
+
+        .dukandarOverdarft-wrap {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // MSME Global Trade
+    .msme.msme-globaltrade {
+      background: #74f5fc;
+      padding-top: 2.5rem;
+      padding-bottom: 0;
+
+      >.cmp-container {
+        padding: 0;
+
+        .globaltrade-wrap {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .teaser {
+              .cmp-teaser {
+                .cmp-teaser__content {
+                  .cmp-teaser__description {
+                    .section-title {
+                      line-height: normal;
+                    }
+                  }
+                }
+              }
+            }
+
+            // MSME Why Hdfc
+            .msme {
+              &.why-hdfcbank {
+                >.cmp-container {
+                  .container-whyhdfc {
+                    >.cmp-container {
+                      max-width: 1070px;
+                    }
+                  }
+                }
+              }
+            }
+
+            .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-review-sheet {
+              top: -12px;
+            }
+
+            .msme {
+              .search-wrap {
+                zoom: 92%;
+              }
+            }
+
+            .hniMainheading-zoom>.cmp-extended-text {
+              zoom: 70%;
+            }
+
+            .nri-zoom-banner-height.home-banner.nri-banner>.cmp-container {
+              height: 320px;
+            }
+
+            .nri-zoom-banner-height.home-banner.nri-banner>.cmp-container .content_banner>.cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-review-sheet {
+      top: -12px;
+    }
+
+    .msme {
+      .search-wrap {
+        zoom: 92%;
+      }
+    }
+
+    .hniMainheading-zoom>.cmp-extended-text {
+      zoom: 70%;
+    }
+
+    .nri-zoom-banner-height.home-banner.nri-banner>.cmp-container {
+      height: 320px;
+    }
+
+    .nri-zoom-banner-height.home-banner.nri-banner>.cmp-container .content_banner>.cmp-container {
+      max-width: 1070px;
+    }
+
+    // .nri-zoom-banner-height.home-banner.nri-banner
+    //   > .cmp-container
+    //   .content_banner {
+    //   zoom: 70%;
+    // }
+
+    .search-placeholder.nri-search-overwrite>.cmp-container {
+      max-width: 1070px;
+    }
+
+    // .whats-new.whats-new-type2.nri-whats-new {
+    //   .whatsnew-item {
+    //     >.cmp-container {
+    //       max-width: 1070px;
+    //     }
+    //   }
+    // }
+
+    .banking-should-nri {
+      >.cmp-container {
+        zoom: 70%;
+
+        .fast-easy {
+          .box-cnt {
+            zoom: unset;
+          }
+        }
+      }
+    }
+
+    .nri-deposit {
+      .cmp-container {
+        .msme-global-trade-service.box-container {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    .nri-forex-solution {
+      .cmp-container {
+        .forex-solutions-row {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    .nri-currency-converter {
+      .cmp-container {
+        .box-container {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // MSME Testimonials
+    .msme {
+      .our-users {
+        >.cmp-container {
+          padding: 0;
+        }
+      }
+    }
+
+    // MSME what are you looking (cards)
+    .what-are-you-looking-1 {
+      >.cmp-container {
+        .msme-whatslooking-wrap {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .msmeCardSlider {
+              .swiper-container {
+                .swiper-btn-wrap {
+                  top: -18%;
+                }
+              }
+            }
+
+            .buttonwithcolors {
+              .btn {
+                padding: 0.5625rem 1rem;
+              }
+            }
+          }
+        }
+
+        .fixedDepo-wrap .right-wrap {
+          flex: 0 0 calc(100% - 220px);
+          max-width: calc(100% - 220px);
+        }
+      }
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-review-sheet {
+      top: -12px;
+    }
+
+    .msme {
+      .search-wrap {
+        zoom: 92%;
+      }
+    }
+
+    .box-container.cl-cards_mainrapp {
+      >.cmp-container {
+        max-width: 1070px;
+      }
+    }
+
+    .housing-loans {
+      .our-users {
+        .cmp-container {
+          .box-container {
+            .shape2 {
+              .cmp-image__image {
+                width: 100px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .housing-loans .faqs-detail .faq-accordion .cmp-container .cl-accordion .cmp-accordion .cmp-accordion__panel .text .accordion-faq_description {
+      font-size: 0.75rem;
+    }
+
+    // MSME Banner (16-07-24)
+    .msme.container.msme-banner {
+      >.cmp-container {
+        .home-banner {
+          .content_banner {
+            max-width: unset;
+
+            .banner_wrapper {
+              >.cmp-container {
+                .teaser {
+                  .cmp-teaser__content {
+                    .cmp-teaser__description {
+                      .banner-text {
+                        width: 88%;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate what are you looking
+    .corporate-page.msme {
+      &.corporate-looking-section {
+        padding: unset;
+
+        >.cmp-container {
+          .corporate-looking-for {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Banking Services
+    .corporate-page.msme {
+      .split-slide-panel {
+        >.cmp-container {
+          zoom: 100%;
+
+          .container {
+            >.cmp-container {
+              .cbs--box-container {
+                // zoom: 70%;
+                padding: 0;
+
+                >.cmp-container {
+                  max-width: 1070px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Whyhdfc
+    .corporate-page.msme {
+      .why-hdfcbank {
+        >.cmp-container {
+          .container-whyhdfc {
+            >.cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    // Corporate Banner
+    .corporateBanner.container {
+      padding: 0;
+
+      >.cmp-container {
+        zoom: unset;
+
+        .swiper {
+          .content_banner {
+            zoom: 70%;
+          }
+        }
+      }
+    }
+
+    // Corporate Search component
+    .corporate-page {
+      .search-placeholder {
+        .search-wrap {
+          zoom: 92%;
+        }
+      }
+    }
+
+    // MSME Banner
+
+    .msme.msme-banner {
+      >.cmp-container {
+        .home-banner {
+          .content_banner {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // MSME Business Solutions
+    .msme-businessSolutions {
+      >.cmp-container {
+        .msme-solutions-wrap {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    .housing-loans {
+      .hl-type4 {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .loan-interest {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .unlock-dream {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .homeloan-cities {
+        padding: 3.75rem !important;
+
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .homeloan-budgets {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .key-feature {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      section.key-feature {
+        padding: unset;
+      }
+
+      .pd-benefits_cardouter {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .docsNeeded-tab {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .pd-cc_application {
+        .cmp-container {
+          .box-container {
+            .cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+
+      .housing-storybox {
+        .cmp-container {
+          max-width: 1070px;
+        }
+      }
+    }
+
+    // Home Loan Banner Component
+    .cmp-container--homeLoanBanner {
+      >.cmp-container {
+        .content_banner {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    // Home Loan Find a Card
+    // .box-container.cl-cards-outer {
+    //   padding: unset;
+    //   > .cmp-container {
+    //     max-width: 1070px;
+    //   }
+    // }
+
+    //  Home Loan Card Container
+
+    // Story Component start
+    .box-container.housing-storybox {
+      >.cmp-container {
+        max-width: 1070px;
+      }
+    }
+
+    // Story Component end
+
+    .card-perks_wrap> {
+      >.cmp-container {
+        .card-perks {
+          >.cmp-teaser {
+            .cmp-teaser__image {
+              .cmp-image {
+                picture {
+                  .cmp-image__image {
+                    min-height: 346px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .nri-zoom-banner-height.home-banner.nri-banner>.cmp-container {
+      height: 320px;
+    }
+
+    .nri-zoom-banner-height.home-banner.nri-banner>.cmp-container .content_banner>.cmp-container {
+      max-width: 1070px;
+    }
+
+    // .nri-zoom-banner-height.home-banner.nri-banner
+    //   > .cmp-container
+    //   .content_banner {
+    //   zoom: 70%;
+    // }
+
+    .search-placeholder.nri-search-overwrite>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .hniMainheading-zoom>.cmp-extended-text {
+      zoom: 70%;
+    }
+
+    // .whats-new.whats-new-type2.nri-whats-new {
+    //   .whatsnew-item {
+    //     >.cmp-container {
+    //       max-width: 1070px;
+    //     }
+    //   }
+    // }
+
+    .banking-should-nri {
+      >.cmp-container {
+        zoom: 70%;
+
+        .fast-easy {
+          .box-cnt {
+            zoom: unset;
+          }
+        }
+      }
+    }
+
+    .nri-deposit {
+      .cmp-container {
+        .msme-global-trade-service.box-container {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    .nri-forex-solution {
+      .cmp-container {
+        .forex-solutions-row {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    .nri-currency-converter {
+      .cmp-container {
+        .box-container {
+          >.cmp-container {
+            max-width: 1070px;
+          }
+        }
+      }
+    }
+
+    .what-are-you-looking-1.nri-high-nethworth {
+      >.cmp-container {
+        >.msme-whatslooking-wrap.box-container.container {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .msmeCardSlider {
+              .swiper-wrapper {
+                zoom: unset;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .msme {
+      .nri-currency-converter.nri-currency-converter-two {
+        padding: unset;
+      }
+    }
+
+    .nri-loans-container.split-slide-panel>.cmp-container .cbs--box-container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .nri-loans-container.split-slide-panel.type1>.cmp-container .grid-right {
+      zoom: unset;
+    }
+
+    .nri-currency-converter.nri-currency-converter-two>.cmp-container {
+      zoom: unset;
+    }
+
+    .nri-currency-converter.nri-currency-converter-two>.cmp-container>.box-container.content_banner>.cmp-container {
+      zoom: 70%;
+    }
+
+    .msme-account.nri-accounts>.cmp-container>.box-container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .nri-deposit.nri-investment .beneFeat-cards .cmp-teaser__content .cmp-teaser__action-link {
+      font-size: 15px;
+    }
+
+    .nri-deposit.nri-investment>.cmp-container .box-container.msme-global-trade-service>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .bar-rating.nri-users.shape-align {
+      >.cmp-container {
+        padding: unset;
+      }
+    }
+
+    .container.home-banner.interestRateBanner {
+      padding: unset;
+
+      >.cmp-container {
+        zoom: unset;
+        height: 320px;
+
+        .content_banner.box-container {
+          >.cmp-container {
+            zoom: 70%;
+          }
+        }
+      }
+    }
+
+    .navtopbar.box-container>.cmp-container {
+      max-width: 1070px;
+    }
+
+    .container.container.kisanLoans.corporate-bank-service.split-slide-panel {
+      section.cbs--box-container {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+    }
+
+    .homeloan-solutions_wrapper {
+      .cmp-container {
+        .card-perks_wrap {
+          .card-perks {
+            .cmp-teaser {
+              .cmp-teaser__image {
+                .cmp-image {
+                  .cmp-image__picture {
+                    .cmp-image__image {
+                      min-height: 321px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .home-loan-category .home-loan-cat {
+      padding-bottom: 0;
+    }
+
+    .home-loan-category .container.box-container.loanproduct {
+      padding-top: 2.5rem;
+      padding-bottom: 0;
+    }
+
+    .home-loan-category .container.loan-interest {
+      // padding-top: 3rem;
+      // padding-bottom: 2.5rem;
+      padding: 2.5rem;
+    }
+
+    .home-loan-category .container.want-to-extend .swiper-pagination {
+      bottom: 1.025rem;
+    }
+
+    .home-loan-category .container.loancat-storybox {
+      padding-bottom: 2.5rem;
+    }
+
+    .home-loan-category .getInstantLoan-sec .cmp-container {
+      max-width: 1070px;
+    }
+
+    .home-loan-category .getInstantLoan-sec .cmp-container .teaser-Wrap .cmp-teaser__content {
+      border-radius: 1.25rem;
+      padding: 3.5rem;
+      background: #84e1bc;
+    }
+
+    .home-loan-category .getInstantLoan-sec .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description {
+      padding-left: 8rem;
+    }
+
+    // .home-loan-category .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-review-sheet {
+    //   padding-left: 1rem;
+    // }
+
+    .home-loan-category .hl-type3 .content_banner .cmp-container {
+      max-width: 1070px;
+    }
+
+    .home-loan-category .search-placeholder .cmp-container {
+      max-width: 1070px;
+      margin: auto;
+    }
+
+    .home-loan-category .container.loanproduct .cmp-container {
+      max-width: 1070px;
+      margin: auto;
+    }
+
+    .home-loan-category .container .box-container .setZoom {
+      padding: 0;
+    }
+
+    // Loan Listing Cards
+
+    .loan-listing .unlock-dream {
+      >.cmp-container {
+        .cl-cards-outer {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .cl-quicklinks {
+              .cmp-extended-text {
+                padding: 1.5rem 2.25rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Listing Banner
+    .loan-listing {
+      .container.home-banner.hni-banner {
+        height: 320px;
+
+        >.cmp-container {
+          .content_banner {
+            >.cmp-container {
+              max-width: 1070px;
+
+              .teaser {
+                .cmp-teaser__description {
+                  .banner-title {
+                    .breakline {
+                      display: block;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Search Wrap
+    .loan-listing {
+      .loan-search-container {
+        >.cmp-container {
+          max-width: 1070px;
+        }
+      }
+    }
+
+    // Loan Listing Component
+    .loan-listing.cl-cards_mainrapp {
+      >.cmp-container {
+        .stickysectionWrap {
+          >.cmp-container {
+            max-width: 1070px;
+
+            .sticky-navwrap {
+              .js_categoryLoan {
+                .container {
+                  zoom: 70%;
+                }
+              }
+            }
+
+            .ll-pannel-outerwrapp {
+              >.cmp-container {
+                .loan-listing-wrapp {
+                  &.type2 {
+                    padding-top: 3.75rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // Loan Listing Breadcrum
+    .loan-listing {
+      .loan-listing-breadcrum {
+        >.cmp-container {
+          zoom: 70%;
+
+          >.container {
+            >.cmp-container {
+              max-width: 1070px;
+            }
+          }
+        }
+      }
+    }
+
+    .home-loan-category .container.box-container.setZoom {
+      padding: 0;
+    }
+
+    .fixedDepo-Container {
+      >.cmp-container {
+        zoom: unset;
+        width: unset;
+
+        .box-container {
+          >.cmp-container {
+            zoom: 100%;
+            width: 740px;
+
+            .fixedDepo-wrap {
+              .ineterestrateleftdropdown {
+                zoom: 70%;
+
+                .left-wrap {
+                  zoom: unset;
+                }
+              }
+
+              .right-wrap {
+                flex: 0 0 calc(100% - 220px);
+                max-width: calc(100% - 220px);
+
+                .fd-teaser {
+                  .cmp-teaser__title {
+                    zoom: 70%;
+                  }
+
+                  .cmp-teaser__description {
+                    .sec-desTitle {
+                      font-size: 18px;
+                    }
+                  }
+                }
+
+                .loan-interest-wrapp {
+                  zoom: 70%;
+                }
+
+                .il-senior-citizens {
+                  >.cmp-container {
+                    zoom: unset;
+
+                    .teaser_slider2 {
+                      .cmp-teaser {
+                        min-height: unset;
+                      }
+
+                      .cmp-teaser__description {
+                        .sub-title {
+                          font-size: 18px;
+                        }
+                      }
+                    }
+                  }
+                }
+
+                .int-tab-lists {
+                  .cmp-tabs__tabpanel {
+                    .fdAmtContent {
+                      .fdAmount-tablewrap {
+                        table {
+                          thead {
+                            tr {
+                              th {
+                                height: unset;
+                                padding: 8px 10px;
+                              }
+                            }
+                          }
+
+                          tbody {
+                            td {
+                              font-size: 12px;
+                              padding: 8px 10px;
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+
+                .detailed-accordion {
+                  .cmp-container {
+                    .interest-rate-accordian {
+                      zoom: unset;
+
+                      .cmp-accordion {
+                        .cmp-accordion__item {
+                          .cmp-accordion__header {
+                            .cmp-accordion__button {
+                              padding: 1rem 1rem;
+                              font-size: 12px;
+
+                              .cmp-accordion__title {
+                                font-size: 14px;
+                              }
+                            }
+                          }
+
+                          .cmp-accordion__panel {
+                            zoom: 70%;
+
+                            .accord-subtitle {
+                              .cmp-extended-text {
+                                p {
+                                  font-size: 16px;
+                                  line-height: normal;
+
+                                  .text-hidden {
+                                    font-size: 16px;
+                                  }
+                                }
+                              }
+
+                              ul {
+                                li {
+                                  font-size: 16px;
+                                }
+                              }
+                            }
+
+                            .accordion-content {
+                              .cmp-container {
+                                .fdAmount-tablewrap {
+                                  table {
+                                    thead {
+                                      tr {
+                                        th {
+                                          height: 2.1875rem;
+                                          font-size: 0.75rem;
+                                          padding: 8px 10px;
+                                        }
+                                      }
+                                    }
+
+                                    tbody {
+                                      td {
+                                        font-size: 12px;
+                                        padding: 8px 10px;
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+
+                .need-section {
+                  padding-bottom: unset;
+
+                  >.cmp-container {
+                    zoom: unset;
+
+                    .fd-teaser {
+                      .cmp-teaser__description {
+                        .sec-desTitle {
+                          font-size: 20px;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    section.nri-deposit>.cmp-container {
+      padding: 0;
+    }
+
+    .nri-forex-solution.forex-solutions-wrap>.cmp-container {
+      padding: 0;
+    }
+
+    html .corporate-page section.our-users {
+      padding: unset;
+    }
+
+    html .corporate-page section.banking-for-large-corporates {
+      padding: unset;
+
+      >.cmp-container {
+        padding: 40px 0px;
+      }
+    }
+
+    html .corporate-page section.corTrade-tab_slider {
+      padding: unset;
+    }
+
+    .corporate-page .corTrade-tab_slider>.cmp-container .container>.cmp-container .uniq-tabsWrap .cmp-tabs .cmp-tabs__tabpanel .container .ka-card-wrapper .swiper-container .swiper-wrapper .swiper-slide {
+      width: 31.5%;
+      margin-bottom: 1rem;
+      margin-right: 1rem;
+    }
+
+    section.nri-users.shape-align.bar-rating>.cmp-container {
+      padding: 0;
+
+      .shape3 {
+        img {
+          width: unset;
+        }
+      }
+    }
+
+    section.nri-users.shape-align.bar-rating {
+      padding: 40px 0;
+    }
+
+    section.banking-should-nri {
+      padding-bottom: 0;
+      background: linear-gradient(178deg,
+          #bee8ff -26.26%,
+          #d9f1ff 71.01%,
+          #fff 106.38%);
+
+      >.cmp-container {
+        padding: 0;
+        background: unset;
+      }
+    }
+
+    .nri-loans-container {
+      >.cmp-container {
+        .box-container.cbs--box-container {
+          padding: 0;
+        }
+
+        .grid-right {
+          >.cmp-container {
+            zoom: 70%;
+          }
+        }
+      }
+    }
+
+    body.darkscreen {
+      section.banking-should-nri {
+        background: #15161a;
+
+        >.cmp-container {
+          background: unset;
+        }
+      }
+    }
+
+    .fixedDepo-wrap .right-wrap .int-tab-lists .share-wrap>.cmp-container .social-share-wrapper .social-share {
+      .cmp-button__icon {
+        font-size: 1rem;
+      }
+    }
+
+    .interest-rate-faq>.cmp-container .faq-accordion .interest-rate-accordian.cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__panel.active .accordion-faq_content .cmp-extended-text p .accordion-faq_description {
+      font-size: 12px;
+    }
+
+    .interest-rate-faq>.cmp-container .faq-accordion .interest-rate-accordian.cl-accordion .cmp-accordion .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button {
+      &::after {
+        font-size: 0.55rem;
+      }
+    }
+
+    section.nri-deposit {
+      padding: 40px 0;
+    }
+
+    section.nri-accounts {
+      padding: 40px 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    body.darkscreen .housing-loans .pd-benefits_cardouter {
+      background: #161616;
+    }
+
+    // MSME Nri Accounts
+    .msme {
+      .msme-account {
+        >.cmp-container {
+          .box-container.container {
+            >.cmp-container {
+              .container {
+                .uniq-tabsWrap {
+                  .cmp-tabs__tabpanel {
+                    .msme-card-wrapper {
+                      .swiper-container {
+                        .swiper-wrapper {
+                          .swiper-slide {
+                            &:last-child {
+                              margin-right: 0;
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // MSME Dukandar overdraft
+    .body.darkscreen {
+      .msme {
+        .msme-dukandarOverdarft {
+          background: #121212;
+        }
+      }
+    }
+
+    .calc_form_wrap>.cmp-container div:last-child .inner_form_wrap {
+      margin-bottom: 0;
+    }
+
+    .nri-high-nethworth {
+      &.what-are-you-looking-1 .msme-whatslooking-wrap>.cmp-container .buttonwithcolors .btn {
+        padding: 0.775rem 1rem;
+      }
+    }
+
+    .msme-banner {
+      .msmewidgets {
+        position: relative;
+        bottom: 4px;
+      }
+    }
+
+    .personal-loan-category .pd-quick_eligibility {
+      >.cmp-container {
+        section.pd-benefits_container {
+          padding-top: unset;
+        }
+      }
+    }
+
+    .storybox-wrap {
+      >.cmp-container {
+        .storybox-bg {
+          >.cmp-teaser {
+            padding: 5.125rem 3rem 6.775rem;
+
+            .cmp-teaser__content {
+              .cmp-teaser__action-container {
+                bottom: 4.5rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    section.pursue-dream {
+      >.cmp-container {
+        .loan-listing-wrapp {
+          .pannel-imgWrapper {
+            .cmp-image__picture {
+              .cmp-image__image {
+                padding-right: 30px;
+              }
+            }
+          }
+
+          .panel-wrapper {
+            .loan-card-wrap {
+              .loan-card {
+                min-height: 5.625rem;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0 16px;
+      }
+    }
+
+    .personal-loan-category section.getInstantLoan-sec.type3 .teaser-Wrap.type3 .cmp-teaser .cmp-teaser__content .cmp-teaser__description {
+      padding: 0 0 0 6.9rem;
+
+      .teaser-title {
+        margin-top: -4px;
+      }
+    }
+
+    .personal-loan-category .container.plc-storybox {
+      padding-top: 3.75rem;
+    }
+
+    .preApproved .cmp-container .box-container .teaser .cmp-teaser .cmp-teaser__image .cmp-image__image {
+      bottom: 0 !important;
+      min-height: unset;
+    }
+
+    .msme.whats-new.whats-new-type2>.cmp-container .whatsnew-slider .swiper-container .swiper-btn-wrap {
+      max-width: 1070px;
+    }
+
+    .preApproved .cmp-container .teaser_slider .swiper-pagination {
+      bottom: -2.2rem;
+    }
+
+    .needhelp-wrapper.type1 .service-right-wrap .cmp-image .cmp-image__picture-second img {
+      min-height: 215px;
+    }
+
+    .personal-loan-category.cl-banner>.cmp-container .content_banner {
+      top: 59.2% !important;
+    }
+
+    section.nri-currency-converter.nri-currency-converter-two {
+      padding: 0;
+    }
+
+    .housing-loans .want-to-extend .teaser_slider .swiper-pagination {
+      // bottom: -55px;
+    }
+
+    .hl-type4 .content-banner .cmp-container .banner_wrapper {
+      padding-top: 40px;
+    }
+
+    section.hl-type4>.cmp-container .content-banner>.cmp-container .banner_wrapper {
+      padding-bottom: 2.5rem;
+      padding-top: 3.39rem;
+    }
+
+    .split-slide-panel.corporate-bank-service>.cmp-container .cbs--box-container>.cmp-container .grid-wrap {
+      position: unset;
+      top: 0%;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .ll-pannel-outerwrapp.listing-wrap .loan-card-wrap {
+      max-height: 310px;
+
+      .loan-card {
+        min-height: 5.625rem;
+      }
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap .sticky-navwrap .js_categoryLoan .loan-category-list li a .loan-discription {
+      line-height: 1;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap .ll-pannel-outerwrapp.listing-wrap .loan-listing-wrapp>.cmp-container {
+      padding-top: unset;
+    }
+
+    .loan-listing.cl-cards_mainrapp>.cmp-container .stickysectionWrap>.cmp-container .ll-pannel-outerwrapp>.cmp-container .loan-listing-wrapp {
+      padding-top: 3.75rem;
+
+      &:first-child {
+        padding-top: 0;
+      }
+
+      &:last-child {
+        padding-bottom: 3.75rem;
+      }
+    }
+
+    .container.agri-pay-method {
+      padding-top: 60px;
+      padding-bottom: 40px;
+    }
+
+    .kyc-section-padding.pd-benefits_cardouter>.cmp-container {
+      padding: unset;
+    }
+
+    // rmc Hni
+    .container.relationship-manager {
+      >.cmp-container {
+        padding: 3.5rem 0;
+      }
+    }
+
+    // Corporate Page
+    .container.corporate-page.banking-for-large-corporates {
+      padding: 2.5rem 0;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    body.darkscreen .container.msme-account.corporate-page.banking-for-large-corporates {
+      .cmp-container {
+        padding: unset;
+      }
+
+      background: #15161a !important;
+    }
+
+    html .corporate-page section.corTrade-tab_slider {
+      >.cmp-container {
+        padding: 3.5rem 0;
+      }
+    }
+
+    .corporate-looking-section.corporate-looking-section-two {
+      padding: 3.75rem 0;
+      padding-bottom: 1.875rem;
+
+      >.cmp-container {
+        .corporate-looking-for.container {
+          padding: unset;
+        }
+      }
+    }
+
+    .corporate-looking-section.corporate-looking-section-two .cmp-container .corporate-looking-for .cmp-container .corporatelookingfor__swiper .swiper-container .red-arrow {
+      padding: unset;
+    }
+
+    section.home-loan-storybox.storybox-wrap {
+      padding-top: 0px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    section.storybox-wrap.home-loan-storybox>.cmp-container .cmp-teaser__action-container {
+      bottom: 5.1rem;
+    }
+
+    .msme .beneFeat-cards>.cmp-teaser .cmp-teaser__content .cmp-teaser__description ul li .icon-right-tick {
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+
+    body.darkscreen .container.msme-global-tradeService {
+      background-color: #161616;
+      color: #fff;
+    }
+
+    section.our-users.housing-loan-user {
+      padding-bottom: 40px;
+      padding-top: 40px;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+
+    .msme.whats-new.whats-new-type2 .msme-whatsnew-slider.whatsnew-slider>.swiper-container .swiper-btn-wrap {
+      max-width: 1070px
+    }
+
+    // Vertically center swiper buttons when content is less
+
+    .what-are-you-looking-1.center-swiper-button {
+      >.cmp-container {
+        .msme-whatslooking-wrap {
+          >.cmp-container {
+            .msmeCardSlider {
+              .swiper-container {
+                .swiper-btn-wrap {
+                  top: -14.5%;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .offer-card_content .offer-card_right .offer_description .offer-discount>p {
+      b {
+        font-size: 14px;
+      }
+    }
+
+    .home-banner>.cmp-container .content_banner {
+      top: 50% !important;
+    }
+
+    .needhelp-wrapper.type1 .service-right-wrap.image .cmp-image .cmp-image__picture-second {
+      top: 1.5rem;
+    }
+
+  }
+
+  @media screen and (min-width: 1152px) and (max-width: 1153px),
+  screen and (min-width: 1280px) and (max-width: 1281px) and (min-resolution: 120dpi) {
+
+    html section>.cmp-container,
+    .setZoom>.cmp-container,
+    html section .box-cnt,
+    .textSetZoom {
+      zoom: 70%;
+    }
+
+    .search-placeholder>.cmp-container {
+      zoom: 70%;
+    }
+
+    .pageWrapper {
+      padding-top: 4.6rem;
+    }
+
+    header {
+      zoom: 70%;
+    }
+
+    .whats-new {
+      padding-top: 4.5625rem;
+    }
+
+    .container.home-banner>.cmp-container {
+      height: 21.25rem;
+    }
+
+    // .hdfc-parivahan .videoWrap img {
+    //   height: 450px;
+    //   width: auto;
+    // }
+
+    .hdfc-parivahan-container {
+      .videoWrap {
+        .cmp-image {
+          .cmp-image__picture {
+            .cmp-image__image {
+              height: 450px;
+              width: auto;
+            }
+          }
+        }
+      }
+    }
+
+    .howTo-video-slider {
+      padding: 2.375rem 0 2.9375rem;
+      min-height: 34.3125rem;
+    }
+
+    /*.btn {
+padding: 0.5rem 1rem;
+font-size: 0.75rem;
+}*/
+    // .banking-product {
+    //     padding: 2.6875rem 0 2.625rem;
+    // }
+
+    .pageWrapper {
+      padding-top: 5.975rem;
+    }
+
+    .desktop-header .xpresshlogo {
+      width: 95px;
+    }
+
+    .desktop-header .navtopbar {
+      padding: 6px 0;
+    }
+
+    .logo img {
+      width: 158px;
+    }
+
+    .desktop-header .mainDopDown,
+    .desktop-header .selectAboutus,
+    .desktop-header .selectedLang {
+      font-size: 0.8125rem;
+    }
+
+    .selectProductList .selectedNav {
+      font-size: 0.75rem;
+    }
+
+    .submenu {
+      top: 45px;
+    }
+
+    .navLevel3 {
+      top: 3.0375rem;
+    }
+
+    .navLevel2 li a {
+      font-size: 0.75rem;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    .loginWrap .btnLogin {
+      font-size: 0.75rem;
+      line-height: 1.3rem;
+      padding-top: 0.15rem;
+      padding-bottom: 0.15rem;
+    }
+
+    .search {
+      height: 30px;
+    }
+
+    nav .icon-arrow-down {
+      font-size: 8px;
+      top: 1px;
+    }
+
+    .swiper-button-next:after,
+    .swiper-button-prev:after {
+      font-size: 0.65rem;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      width: 30px;
+      height: 30px;
+    }
+
+    .container.home-banner .banner_wrapper {
+      padding-top: 1rem;
+    }
+
+    .bannerbox-wrapper {
+      padding-top: 1rem;
+    }
+
+    .container.home-banner>.cmp-container {
+      height: 23.5rem;
+    }
+
+    .container.home-banner .banner_wrapper .banner_text {
+      font-size: 0.875rem;
+    }
+
+    .container.home-banner .banner_wrapper .banner-btn .btn {
+      font-size: 0.875rem;
+      line-height: 1rem;
+    }
+
+    .bannerbox-innerbox {
+      padding: 0.5375rem 1rem;
+    }
+
+    .teaser-sec.box-container>.cmp-container {
+      padding: 0;
+    }
+
+    .rateinterest {
+      font-size: 0.75rem;
+      line-height: 0.8rem;
+    }
+
+    .bannerbox-wrapper {
+      padding-top: 1.5rem;
+    }
+
+    .form-group label {
+      font-size: 0.75rem;
+    }
+
+    .selector-wraplist .select-btn {
+      font-size: 0.75rem;
+      padding: 0.375rem 0.5063rem;
+    }
+
+    .search-input {
+      font-size: 0.75rem;
+      padding: 0.75rem 3.5rem 0.75rem 2.5rem;
+    }
+
+    .whatsnew-left {
+      width: 40%;
+    }
+
+    .whatsnew-left .image {
+      max-width: 280px;
+    }
+
+    .whatsnew-right {
+      width: 70%;
+    }
+
+    .whatsnew-right .badge {
+      font-size: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .whatsnew-right .section-title {
+      margin-bottom: 0.5375rem;
+    }
+
+    .whatsnew-right .subtitle {
+      font-size: 0.85rem;
+      min-height: auto;
+    }
+
+    .whatsnew-card {
+      margin-bottom: 0;
+    }
+
+    .whatsnew-card .whatsnew-card--block {
+      min-height: 4.5rem;
+    }
+
+    .whatsnew-card .whats-img {
+      height: 1.725rem;
+    }
+
+    .whatsnew-btn .btn {
+      min-width: 5rem;
+    }
+
+    .whats-new .swiper-container .swiper-btn-wrap {
+      bottom: 25px;
+    }
+
+    .banking-product .section-title,
+    .frauds-patrol .section-title,
+    .growing-with-trust .heading,
+    .howTo-video-slider .title,
+    .never-miss-deals.type2 .section-title,
+    .right-block .heading,
+    .section-title,
+    .xpressway-wrap .content-wrap .section-title,
+    footer .footer-heading {
+      font-size: 1.5rem;
+      line-height: normal;
+      margin-bottom: 1rem;
+    }
+
+    .banking-product .subtitle,
+    .right-block .sub-heading {
+      font-size: 0.85rem;
+    }
+
+    .never-miss-container .neverMiss-tabs .dealsIcon {
+      font-size: 1.6rem;
+    }
+
+    .never-miss-container .neverMiss-tabs .deal-tab-title {
+      font-size: 0.75rem;
+    }
+
+    .never-miss-container .neverMiss-tabs.swiper-slide {
+      min-width: 7rem;
+    }
+
+    .deals-card-desc {
+      font-size: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .deals-card-btn {
+      font-size: 0.75rem;
+    }
+
+    .deals-card-img-wrap {
+      height: 9rem;
+      margin-bottom: 1rem;
+    }
+
+    .deals-card .branch-logo_imgwrap {
+      margin-bottom: 0.9rem;
+    }
+
+    .deals-card .branch-logo_imgwrap img {
+      max-width: 5.9375rem;
+    }
+
+    .product-tab-item .tab-text {
+      font-size: 0.75rem;
+    }
+
+    .bp-cards {
+      height: 15rem;
+    }
+
+    .bp-cards .bp-card-title {
+      font-size: 1.375rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .product-panel {
+      margin-bottom: 5rem;
+    }
+
+    .bp-btn-wrap .btn-primary,
+    .bp-btn-wrap .outline-btn {
+      font-size: 0.75rem;
+    }
+
+    .calculate_interest {
+      padding-top: 1rem;
+    }
+
+    .calc_form_wrap {
+      padding-top: 60px;
+    }
+
+    .calc_form_wrap .inner_form_wrap {
+      margin-bottom: 2.3rem;
+    }
+
+    .calc_form_wrap label {
+      font-size: 0.75rem;
+    }
+
+    .calc_form_wrap input {
+      font-size: 0.875rem;
+      line-height: 1.125rem;
+    }
+
+    .calc_form_wrap .max_amt,
+    .calc_form_wrap .min_amt {
+      font-size: 0.75rem;
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab .tab-text {
+      font-size: 0.75rem;
+    }
+
+    .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-target {
+      height: 0.3rem;
+    }
+
+    .calcTabs .calculator-tablist .calc_wrap .calc_form_wrap .noUi-horizontal .noUi-handle {
+      height: 0.975rem;
+      width: 0.975rem;
+      top: -0.3375rem;
+    }
+
+    .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel {
+      height: 11.5rem;
+      width: 11.5rem;
+      max-width: 11.5rem;
+    }
+
+    .calcTabs .calculator-tablist .calc_wrap .graph_wrap .emi_amt_wrap .emi_amt,
+    .calcTabs .calculator-tablist .calc_wrap .graph_wrap .graph_panel .pay_amt {
+      font-size: 0.95rem;
+    }
+
+    .graph_wrap .graph_panel .amt_text,
+    .graph_wrap .int_prin .amount,
+    .graph_wrap .int_prin .text_cont {
+      font-size: 0.8rem;
+    }
+
+    .graph_wrap {
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+
+    .graph_wrap .emi_amt_wrap .emi_amt_text {
+      font-size: 0.875rem;
+      line-height: normal;
+    }
+
+    .graph_wrap .btn_wrap .btn {
+      height: 2.5rem;
+    }
+
+    .hdfc-parivahan-wrap .content-wrap .parivartan-logo {
+      width: 130px;
+    }
+
+    .hdfc-parivahan-wrap .content-wrap p {
+      font-size: 0.95rem;
+    }
+
+    .parivahan-well-being-card .card-num {
+      font-size: 1.4rem;
+      margin-bottom: 0;
+    }
+
+    .parivahan-well-being-card .card-desc {
+      font-size: 0.825rem;
+    }
+
+    .howTo-video-slider .hTitleChangeCarousel,
+    .howTo-video-slider .hTitleChangeCarousel .swiper-slide {
+      max-height: 1.82rem;
+    }
+
+    .howTo-video-slider .videoSlider .videoSlider__item .videoSlider__discription {
+      font-size: 1.125rem;
+    }
+
+    .howTo-video-slider {
+      min-height: 35rem;
+    }
+
+    .card-num .numvalue,
+    .trust-cards-wrap .card .trust-value {
+      font-size: 1.8rem;
+      line-height: normal;
+    }
+
+    .trust-cards-wrap .card.one {
+      height: 7rem;
+    }
+
+    .trust-cards-wrap .card.two {
+      height: 5rem;
+    }
+
+    .growkey-item .heading {
+      font-size: 1rem;
+    }
+
+    .contentWrapp .froudlogo {
+      height: 3.875rem;
+    }
+
+    .contentWrapp .vigil-subtitle {
+      font-size: 1.05rem;
+    }
+
+    .contentWrapp .hashtag {
+      font-size: 1.45rem;
+    }
+
+    .frauds-patrol .fraudWrapp .imgWrapp {
+      max-width: 330px;
+    }
+
+    .service-left-wrap .input-wrap input {
+      padding: 0.525rem 5rem 0.525rem 1rem;
+    }
+
+    .popularsearches {
+      margin-top: 3.25rem;
+    }
+
+    .listTitle {
+      font-size: 0.975rem;
+      line-height: normal;
+      margin-bottom: 0;
+    }
+
+    .ulgroup .nhlist {
+      line-height: 0.0125rem;
+      font-size: 0.775rem;
+    }
+
+    .needhelp-wrapper {
+      padding: 3.95rem 0;
+    }
+
+    .xpressway-wrap .content-wrap .xpressway-logo {
+      max-width: 150px;
+    }
+
+    .viewmorebtn {
+      font-size: 0.775rem;
+      margin-top: 0.5rem;
+    }
+
+    .fast-easy {
+      padding-top: 2rem;
+    }
+
+    .superfast_listwrap .cmp-list .xpressway_listitem .cmp-list__item-title {
+      font-size: 0.825rem;
+    }
+
+    .cl-cards-outer .cl-quicklinks>.cmp-extended-text {
+      min-height: 100%;
+    }
+
+    .calculate_interest .sub-title,
+    .money-choices .sub-title {
+      font-size: 0.825rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .money-choices .moneychoice-tabs {
+      font-size: 0.95rem;
+    }
+
+    .money-choices .mc-card-title {
+      font-size: 1.075rem !important;
+    }
+
+    .money-choices .mc-card-desc {
+      font-size: 0.85rem;
+      line-height: normal;
+    }
+
+    .money-choices .card-date,
+    .money-choices .card-time {
+      font-size: 0.675rem;
+      line-height: normal;
+    }
+
+    .ft-list-wrap .ft-list li .ft-link,
+    .ft-list-wrap .ft-list-title {
+      font-size: 0.75rem;
+      line-height: normal;
+      padding-bottom: 0.5rem;
+    }
+
+    .top-actions .ft-action-box {
+      font-size: 0.75rem;
+      line-height: normal;
+    }
+
+    .top-actions li {
+      width: 6.75rem;
+    }
+
+    .howTo-video-slider .videoSlider .videoSlider__item img {
+      height: 320px;
+      object-position: bottom center;
+    }
+
+    footer>.box-container>.cmp-container {
+      zoom: 70%;
+    }
+  }
+
+  @media screen and (min-width: 1920px) and (min-resolution: 120dpi) {
+
+    html section>.cmp-container,
+    html section .box-cnt {
+      zoom: 80%;
+    }
+  }
+
+  @media screen and (min-width: 1011px) and (max-width: 1025px) {
+    .needhelp-wrapper>.cmp-container {
+      .service-right-wrap {
+        .cmp-image {
+          .cmp-image__picture {
+            .cmp-image__image {
+              width: 470px;
+              height: auto;
+            }
+          }
+
+          .cmp-image__picture-second {
+            width: 12.5rem;
+            height: auto;
+          }
+        }
+      }
+    }
+
+    .getInstantLoan-sec>.cmp-container .teaser-Wrap .cmp-teaser .cmp-teaser__content .cmp-teaser__description .icon-review-sheet {
+      top: -12px;
+    }
+
+    .msme {
+      .search-wrap {
+        zoom: 92%;
+      }
+    }
+
+    .needhelp-wrapper.type1>.cmp-container {
+      .service-right-wrap {
+        .cmp-image {
+          .cmp-image__picture {
+            .cmp-image__image {
+              width: unset;
+              height: auto;
+            }
+          }
+        }
+      }
+    }
+
+    .looking-options_wrapper {
+      padding-top: 40px;
+      padding-bottom: 40px;
+
+      >.cmp-container {
+        padding: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,173 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.accordionStickyContainer {
+    .accordion-sticky {
+        position: fixed;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%, 0);
+        z-index: 999;
+        transition: all .8s linear;
+        width: 328px;
+
+        @include respond-to(medium) {
+            width: 342px;
+        }
+
+        .cmp-accordion {
+            // width: 328px;
+            transition: all .8s linear;
+
+            // @include respond-to(medium) {
+            //     width: 342px;
+            // }
+
+            .cmp-accordion__button {
+                position: relative;
+                cursor: pointer;
+                text-decoration: none;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                font-size: 14px;
+                font-weight: 600;
+                font-family: $font-opensemibold;
+                padding: 1rem;
+                border-radius: 4px 4px 0 0;
+                background: linear-gradient(88deg, #1E4B99 -3.87%, #107BD4 122.9%);
+                transition: all .8s linear;
+                width: 100%;
+
+                .cmp-accordion__title,
+                .cmp-accordion__icon {
+                    color: $white;
+                }
+
+                .cmp-accordion__icon {
+                    font-family: "icomoon", sans-serif !important;
+                    speak: never;
+                    font-style: normal;
+                    font-weight: normal;
+                    font-variant: normal;
+                    text-transform: none;
+                    line-height: 1;
+                    transform: rotate(90deg);
+                    transition: all .8s linear;
+
+                    &::after {
+                        color: $white;
+                        content: "\e926";
+                    }
+                }
+
+                &.active .cmp-accordion__icon {
+                    transform: rotate(-90deg);
+                    transition: all .8s linear;
+                }
+            }
+
+            .cmp-accordion__panel {
+                // display: block;
+                // transition: all .8s linear !important;
+
+                &.active {
+                    overflow: hidden;
+                    background: #F5F6F8;
+                    padding: 20px 1rem;
+                    backdrop-filter: blur(2px);
+                    transition: .4s cubic-bezier(0.4, 0, 0.2, 1);
+                    transition-property: opacity, height, padding;
+                    will-change: opacity, contents;
+
+                }
+
+                &:not(.active) {
+                    transition: all .3s linear;
+                    height: 0;
+                    opacity: 0;
+                    padding: 0;
+                }
+
+                &.cmp-accordion__panel--hidden {
+                    display: block;
+                }
+
+                .accordionStickTeaser {
+                    .cmp-teaser {
+
+                        // padding: 20px 1rem;
+                        .cmp-teaser__content {
+                            p {
+                                font-size: 12px;
+                                font-weight: 400;
+                                font-family: $font-openregular;
+                                margin-bottom: 1rem;
+                            }
+                        }
+                    }
+                }
+
+                // .accordion-para {
+                //     font-size: 12px;
+                //     font-weight: 400;
+                //     font-family: $font-openregular;
+                //     margin-bottom: 1rem;
+                // }
+
+                .btn {
+                    font-size: 14px;
+                    // font-weight: 600;
+                }
+            }
+        }
+    }
+}
+
+// .accordion-faq-block .collapsing {
+//     overflow: hidden;
+//     transition: height 0.3s ease;
+// }
+
+body.darkscreen {
+    .accordion-sticky .cmp-accordion {
+        .cmp-accordion__button {
+            background: linear-gradient(88deg, #4D6DC6 -3.87%, #A3BAF9 122.9%);
+        }
+
+        .cmp-accordion__panel.active {
+            background: #1D1D1D;
+
+            .accordionStickTeaser {
+                .cmp-teaser__content {
+                    p {
+                        color: $white;
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+@media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .accordion-sticky .cmp-accordion .cmp-accordion__button {
+        zoom: 70%;
+    }
+
+    .accordion-sticky .cmp-accordion .cmp-accordion__panel {
+        zoom: 70%;
+    }
+}
+@media screen and (max-width: 990px) {
+    .accordion-sticky.accordionOnSideChamber .cmp-accordion__button{
+        bottom: 66px;
+    }
+    .accordion-sticky.accordionOnSideChamber .cmp-accordion__button.active{
+        bottom: 0px;
+    }
+    .accordionStickyContainer .accordion-sticky.accordionOnSideChamber .cmp-accordion .cmp-accordion__panel.active{
+        margin-bottom: 66px;
+    }
+
+}   

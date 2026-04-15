@@ -1,0 +1,107 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .calculate_interest {
+        background: #161616;
+
+        .sub-title,
+        .section-title,
+        .section-title,
+        .cmp-extended-text p {
+            color: $white;
+        }
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab .tab-text .icon,
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab {
+        color: $white;
+
+        &.cmp-tabs__tab--active {
+            color: #a3baf9;
+
+            .icon {
+                color: #a3baf9;
+            }
+        }
+
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab {
+
+        &:hover {
+            color: #a3baf9;
+
+            &::after {
+                background-color: #a3baf9;
+            }
+
+            .icon {
+                color: #a3baf9;
+            }
+        }
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab {
+        &::after {
+            background-color: $white;
+        }
+
+        &.cmp-tabs__tab--active {
+            &::after {
+                background-color: #a3baf9;
+            }
+        }
+    }
+
+    .calculate_interest.type2 {
+        .select-block .form-select {
+            background: #1b1b1b;
+            border: 1px solid rgba($color: $white, $alpha: 20%);
+            color: #fff;
+
+            &#loanbookingdate,
+            &#statementdate {
+                background-color: #1b1b1b;
+            }
+        }
+
+        .selection-filter .selector-wraplist .select-btn:before {
+            color: $neutral100;
+        }
+
+        .selection-filter {
+            @include respond-to(large) {
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                background: #1b1b1b;
+            }
+        }
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: contrast(0);
+    }
+
+    .selector-wraplist .options {
+        background: #1b1b1b;
+        color: #fff;
+    }
+
+    .selector-wraplist .options .select-option:hover {
+        color: $neutral100;
+    }
+
+    //changes//
+    .calculate_interest.type2 .select-block .sr-only {
+        color: $white;
+        background: #1b1b1b;
+    }
+
+}
+
+body.darkscreen {
+    .calculate_interest.type2 .select-block .sr-only {
+        color: $white;
+        background: #1b1b1b;
+    }
+}

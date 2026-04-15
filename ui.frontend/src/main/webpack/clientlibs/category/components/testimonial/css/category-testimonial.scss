@@ -1,0 +1,351 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.our-users {
+
+&.linear-gradient{
+  background-color: #fcf9f1;
+}
+
+  .container {
+    overflow: visible;
+
+    .cmp-container {
+      .text {
+        p:nth-child(2) {
+          text-align: center;
+
+          > .sub-sec-heading {
+            color: $colorgray;
+            text-align: center;
+            font-family: $font-openregular;
+            font-size: 1.25rem;
+            line-height: normal;
+          }
+        }
+        .cmp-extended-text{
+          p:nth-child(2) {
+            text-align: center;
+            margin-bottom: unset;
+  
+            > .sub-sec-heading {
+              color: $colorgray;
+              text-align: center;
+              font-family: $font-openregular;
+              font-size: 1.25rem;
+              line-height: normal;
+              @include respond-to(defaulttab) {
+                font-size: 1rem;
+              }
+            }
+          }
+        }
+      }
+
+      .shape2 {
+        position: absolute;
+        left: 0;
+        @include respond-to(defaulttab){
+          display: none
+        }
+      }
+    }
+  }
+
+  .section-title {
+    text-align: center;
+    display: block;
+
+    @include respond-to(medium) {
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  .sub-sec-heading {
+    color: $colorgray;
+    text-align: center;
+    font-family: $font-openregular;
+    font-size: 1.25rem;
+    line-height: normal;
+    margin-bottom: 2.5rem;
+    display: block;
+
+    @include respond-to(medium) {
+      margin-bottom: 2.3125rem;
+      font-size: 1rem;
+    }
+  }
+
+  .subtitle {
+    color: $colorgray;
+    text-align: center;
+    font-family: $font-openregular;
+    font-size: 1.25rem;
+    line-height: normal;
+    margin-bottom: 2.5rem;
+    display: block;
+
+    @include respond-to(medium) {
+      margin-bottom: 2.3125rem;
+      font-size: 1rem;
+    }
+  }
+}
+.housing-loans {
+  &.our-users {
+    @include respond-to(medium){
+      padding: 0;
+    }
+   
+    .cmp-container {
+      .shape3 {
+        position: absolute;
+        right: 0;
+
+        @include respond-to(defaulttab){
+          display: none
+        }
+      }
+
+    }
+  }
+}
+
+.user-cards {
+  @include rounded(0.625rem);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: $white;
+  padding: 1.4375rem 1.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+
+  @include respond-to(medium) {
+    padding: 1rem 1rem;
+    width: 100%;
+    min-height: 8.06rem;
+  }
+
+  .uc-title {
+    color: $colorgray;
+    font-family: $font-opensemibold;
+    font-size: 1.75rem;
+    line-height: normal;
+    margin-bottom: 0.5rem;
+
+    @include respond-to(medium) {
+      font-size: 1rem;
+      margin-bottom: 0.125rem;
+    }
+  }
+
+  .uc-desc {
+    color: $colorDarkGrey900;
+    font-family: $font-openregular;
+    font-size: 1rem;
+    line-height: normal;
+
+    @include respond-to(medium) {
+      font-size: 0.75rem;
+    }
+  }
+
+  .uc-img-wrap {
+    margin-right: 1.5625rem;
+    width: 12.0625rem;
+    height: 12.0625rem;
+    @include rounded(0.8rem);
+
+    @include respond-to(medium) {
+      width: 5.75rem;
+      height: 5.75rem;
+      margin-right: 0.6875rem;
+    }
+
+    img {
+      object-fit: cover;
+    }
+  }
+
+  &.type-2 {
+    padding: 1.5rem 1.5rem 1.5rem 1.5rem;
+
+    @include respond-to(medium) {
+      min-height: 7.75rem;
+      padding: 1rem 1.5rem 1rem 1rem;
+    }
+
+    .rating-wrap {
+      @include rounded(0.5rem);
+      background: rgba(241, 241, 241, 0.7);
+      flex-direction: column;
+      justify-content: center;
+      margin-right: 1.5625rem;
+      width: 12.0625rem;
+      height: 12.0625rem;
+
+      @include respond-to(medium) {
+        width: 6.5625rem;
+        height: 5.9375rem;
+        margin-right: 0.6875rem;
+        padding: 0.75rem 0.75rem 0.75rem;
+      }
+    }
+
+    .rating-num {
+      color: $black;
+      font-family: $font-opensemibold;
+      font-size: 4rem;
+      line-height: normal;
+      margin-bottom: 0;
+      margin-right: 0;
+
+      @include respond-to(medium) {
+        font-size: 2rem;
+        margin-bottom: 0;
+      }
+
+      .num-outoff {
+        font-size: 2.625rem;
+
+        @include respond-to(medium) {
+          font-size: 1.375rem;
+        }
+      }
+    }
+
+    .rating-stars-wrap {
+      .star {
+        @include respond-to(medium) {
+          font-size: 0.75rem;
+          margin-right: 0.2813rem;
+        }
+      }
+    }
+  }
+}
+
+.rating-wrap {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+
+  @include respond-to(medium) {
+    margin-bottom: 0;
+  }
+
+  .rating-num {
+    color: $black;
+    font-family: $font-openbold;
+    font-size: 3rem;
+    line-height: normal;
+    margin-right: 1rem;
+
+    @include respond-to(medium) {
+      font-size: 2rem;
+      margin-right: 0.5rem;
+      line-height: 2.3125rem;
+    }
+  }
+
+  .rating-stars-wrap {
+    display: flex;
+    align-items: center;
+    padding-top: 0.9375rem;
+
+    @include respond-to(medium) {
+      padding-top: 0.625rem;
+    }
+
+    .star,
+    .half-star .star {
+      font-size: 1.4375rem;
+      margin-right: 0.5625rem;
+      color: #ffbf1c;
+
+      @include respond-to(extralarge) {
+        font-size: 1.125rem;
+      }
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        margin-right: 0.3125rem;
+      }
+    }
+
+    .star {
+      &:last-child {
+        margin-right: 0;
+      }
+
+      &.empty {
+        color: rgb(218, 218, 218);
+
+        &::before {
+          color: rgb(218, 218, 218);
+        }
+      }
+    }
+
+    .half-star {
+      display: flex;
+      position: relative;
+
+      .star {
+        margin: 0;
+        color: rgba(218, 218, 218, 1);
+
+        &.icon-half-star-left {
+          color: #ffbf1c;
+
+          @include respond-to(medium) {
+            margin-right: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+// swiper button
+.our-users {
+  .swiper-btn-wrap {
+    margin-top: 2.5rem;
+
+    @include respond-to(medium) {
+      display: none;
+    }
+  }
+}
+
+.uc-slider {
+  @include respond-to(small) {
+    margin: 0 -1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .swiper-pagination {
+    position: static;
+    margin-top: 2.125rem;
+    display: none;
+
+    @include respond-to(medium) {
+      display: block;
+      margin-top: 1.5rem;
+    }
+  }
+  .swiper-pagination-bullet {
+    background: #b1d5f4;
+    opacity: 1;
+  }
+  .swiper-pagination-bullet-active {
+    background: $colorPrimary;
+  }
+}
+
+.msme {
+  .our-users {
+    padding: 2.5rem 0;
+  }
+}
+
+@import "category-testimonial-darkmode.scss";

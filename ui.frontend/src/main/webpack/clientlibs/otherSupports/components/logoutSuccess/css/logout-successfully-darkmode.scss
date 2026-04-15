@@ -1,0 +1,57 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+body.darkscreen {
+    .logout-success {
+        .logout-success-row {
+            .logout-success-item {
+                .item-box.right-box {
+                    .website-under-maintenance {
+                        background: #1b1b1b;
+                        border: 1px solid rgba(255, 255, 255, 0.2);
+
+                        
+                            .sec-title {
+                                color: #fff;
+                            }
+                        
+
+                        
+                            .section-desc {
+                                color: #fff;
+                            }
+                        
+
+                        .timer {
+                            .timer-box {
+                                background: #a3baf9;
+
+                                .number,
+                                .content-text {
+                                    color: #292929;
+                                }
+                            }
+
+                            .dot {
+                                color: rgba(163, 186, 249, 0.2);
+                            }
+                        }
+                    }
+                }
+                .item-box.left-box{
+                    .cmp-teaser{
+                        .cmp-teaser__content{
+                            .cmp-teaser__action-container{
+                                .cmp-teaser__action-link.btn.btn-primary-outline{
+                                    
+                                        color: #292929;
+                                    
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

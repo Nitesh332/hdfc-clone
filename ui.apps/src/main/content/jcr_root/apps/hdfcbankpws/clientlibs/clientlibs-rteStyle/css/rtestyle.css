@@ -1,0 +1,5 @@
+
+  .rte-ui .rte-popover .coral3-BasicList.coral3-ButtonList.rte-toolbar-list {
+    height: 10rem !important;
+    overflow-y: scroll !important;
+  }

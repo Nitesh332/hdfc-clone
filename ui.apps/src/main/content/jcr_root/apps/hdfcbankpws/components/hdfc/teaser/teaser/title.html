@@ -1,0 +1,10 @@
+<sly data-sly-template.title="${@ teaser}">
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.teaserObj="${caConfig.getCAProperties}">
+        <h2 class="cmp-teaser__title" aria-label="${teaserObj.jcr:title @context='html'}" data-labeltext="${teaserObj.jcr:title @context='html'}" data-sly-test.title="${teaser.title}" data-sly-element="${teaserObj.type}">
+            <a class="cmp-teaser__title-link"
+               data-cmp-clickable="${teaser.data ? true : false @context='text'}" rel="${teaserObj.enableNofollow @context='text'}" data-sly-attribute="${teaser.link.htmlAttributes}"
+               data-sly-unwrap="${!teaser.link.valid || teaser.actions.empty}">${teaserObj.jcr:title}</a>
+        </h2>
+    </sly>
+</sly>

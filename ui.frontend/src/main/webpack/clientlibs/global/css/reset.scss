@@ -1,0 +1,57 @@
+*,
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+div,
+p,
+section,
+ul,
+ol,
+li,
+a,
+span,
+strong,
+table,
+tbody,
+thead,
+th,
+td,
+button,
+i,
+img,
+small {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: none;
+    box-sizing: border-box;
+    line-height: initial;
+    color: inherit;
+}
+
+a:hover {
+    color: inherit;
+    border-color: inherit;
+    text-decoration: inherit
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+a {
+    text-decoration: none;
+    color: #004C8F;
+}
+ul {
+    list-style: none;
+}
+
+body.darkscreen a{
+    color: #A3BAF9;
+}

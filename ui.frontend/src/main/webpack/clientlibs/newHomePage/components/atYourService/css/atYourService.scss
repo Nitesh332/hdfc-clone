@@ -1,0 +1,1356 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+// .at-your-service-wrapper {
+//     .cmp-container {
+//         .kisanLoans {
+//             .cmp-container {
+//                 .cbs--box-container {
+//                     .cmp-container {
+//                         .grid-wrap {
+//                             .cmp-container {
+//                                 .grid-left {
+//                                     .cmp-container {
+//                                         .section-title {
+//                                             width: 249px;
+//                                             color: #A78A60;
+//                                             line-height: 43px;
+//                                         }
+//                                     }
+//                                 }
+//                             }
+//                         }
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
+
+
+.at-your-service-wrapper {
+    >.cmp-container {
+        @include respond-to(defaulttab) {
+            background-image: none !important;
+            background-color: black;
+        }
+
+        .kisanLoans {
+            .grid-left {
+
+                .section-title {
+                    color: #A78A60;
+                    max-width: 282px;
+                    line-height: 61px;
+                    width: 100%;
+                    font-size: 4rem;
+                    font-family: Arial, Helvetica, sans-serif;
+
+                    @include respond-to(small) {
+                        // width: 249px;
+                        width: 100%;
+                        color: #A78A60;
+                        line-height: 36px;
+                        font-size: 2.81rem;
+                        max-width: 91%;
+                    }
+
+                    @include respond-to(xssmall) {
+                        max-width: 100%;
+                    }
+                }
+
+            }
+
+        }
+
+    }
+}
+
+
+
+
+.at-your-service-wrapper {
+    .cmp-container {
+        .kisanLoans {
+            .cmp-container {
+                .cbs--box-container {
+                    // position: relative;
+                    // top: 38px;
+
+                    @include respond-to(defaulttab) {
+                        top: 0;
+                    }
+
+                    .cmp-container {
+                        position: unset;
+                        gap: 3.125rem;
+
+                        @include respond-to(medium) {
+                            flex-direction: column;
+                        }
+
+                        .grid-wrap {
+                            position: unset;
+
+                            .cmp-container {
+                                @include respond-to(medium) {
+                                    flex: unset;
+                                    max-width: 447px;
+                                }
+
+                                .grid-left {
+                                    // position: absolute;
+
+                                    @include respond-to(defaulttab) {
+                                        position: relative;
+                                        bottom: 0;
+                                        top: unset;
+                                    }
+
+                                    .cmp-container {
+                                        .text {
+                                            margin-top: 2rem;
+
+
+                                            .cmp-extended-text {
+
+                                                @include respond-to(medium) {
+                                                    display: flex;
+                                                    flex-direction: column;
+                                                    justify-content: center;
+                                                    align-items: center;
+                                                }
+
+                                                .sub-title {
+                                                    color: white;
+                                                    max-width: 22.68rem;
+                                                    width: 100%;
+                                                    font-size: 1.9rem;
+                                                    line-height: 2rem;
+                                                    font-weight: 100;
+                                                    font-family: Arial, Helvetica, sans-serif;
+
+                                                    @include respond-to(medium) {
+                                                        color: white;
+                                                        font-size: 20px;
+                                                        line-height: 20px;
+                                                        font-weight: 100;
+                                                        position: relative;
+                                                        width: 100%;
+                                                        max-width: 16.5rem;
+                                                        margin-bottom: 0;
+                                                        margin-top: 1rem;
+                                                    }
+
+                                                    @include respond-to(xssmall) {
+                                                        max-width: 17.8rem;
+                                                    }
+
+                                                }
+                                            }
+
+
+                                        }
+
+                                        .buttonwithcolors {
+                                            margin-top: 3.5rem;
+
+                                            @include respond-to(medium) {
+                                                margin-top: 2.5rem;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.at-your-service-wrapper {
+    .cmp-container {
+        .kisanLoans {
+            .cmp-container {
+                .cbs--box-container {
+                    .cmp-container {
+                        .grid-wrap {
+                            .cmp-container {
+                                .grid-left {
+                                    .cmp-container {
+                                        .cmp-button-cta {
+                                            background: linear-gradient(#87703B81, #F4DEB980);
+                                            border: 1px solid white;
+                                            color: white;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.at-your-service-wrapper {
+    .cmp-container {
+        .kisanLoans {
+            .cmp-container {
+                .grid-right {
+                    max-width: 100%;
+
+                    .cmp-container {
+                        .msme-gloabltrade-slider {
+                            .swiper-container {
+                                .swiper-wrapper {
+                                    .swiper-slide {
+                                        .beneFeat-cards {
+                                            position: relative;
+
+                                            .cmp-teaser {
+                                                background: none;
+                                            }
+
+                                            .cmp-teaser__content {
+                                                position: absolute;
+                                                z-index: 11;
+                                                // left: 34px;
+
+                                                b {
+                                                    color: #fff;
+                                                    display: block;
+                                                    width: 211px;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+
+.at-your-service-wrapper {
+    .cmp-container {
+        .kisanLoans {
+            .cmp-container {
+                .grid-right {
+                    .cmp-container {
+                        .msme-gloabltrade-slider {
+                            .swiper-container {
+                                .swiper-wrapper {
+                                    .swiper-slide {
+                                        .at-your-service-teaser {
+                                            position: relative;
+
+                                            .cmp-teaser {
+                                                background: none;
+
+                                                @include respond-to(defaulttab) {
+                                                    position: relative;
+                                                }
+
+                                            }
+
+                                            .cmp-teaser__content {
+                                                // position: absolute;
+                                                // top: 268px;
+                                                // z-index: 11;
+                                                // left: 34px;
+
+                                                @include respond-to(defaulttab) {
+                                                    // top: 0;
+                                                    bottom: 0;
+
+                                                    .cmp-teaser__description {
+                                                        position: absolute;
+                                                        bottom: 0;
+                                                    }
+                                                }
+
+                                                .teaser-title {
+                                                    color: #fff;
+                                                    width: 179px;
+                                                    display: block;
+
+                                                    @include respond-to(defaulttab) {
+                                                        color: #fff;
+                                                        width: 274px;
+                                                        display: block;
+                                                        position: relative;
+                                                        left: 34px;
+                                                        font-size: 26px;
+                                                        bottom: 20px;
+
+                                                        .cmp-teaser__description {
+                                                            position: absolute;
+                                                            bottom: 0;
+                                                        }
+                                                    }
+
+                                                }
+                                            }
+                                        }
+
+                                        // glassmorphism effect
+                                        .at-your-service-teaser.glass-overlay {
+                                            .cmp-teaser__content {
+                                                background: rgba(255, 255, 255, 0.2);
+                                                box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+                                                backdrop-filter: blur(2px);
+                                                -webkit-backdrop-filter: blur(5px);
+                                                width: 100%;
+                                                left: 0;
+                                                padding: 0;
+                                                bottom: 0;
+
+                                                .cmp-teaser__description {
+                                                    margin-left: 2.5rem;
+                                                    margin-bottom: 1.8rem;
+
+                                                    @include respond-to(small) {
+                                                        margin-bottom: 1rem;
+                                                    }
+
+                                                    .cmp-teaser__title {
+                                                        margin-bottom: .5rem;
+
+                                                        b {
+                                                            font-size: 25px;
+                                                            line-height: 1;
+                                                            width: 80%;
+
+                                                            @include respond-to(small) {
+                                                                font-size: 22px;
+                                                            }
+
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+
+
+
+.at-your-service-wrapper {
+    .cmp-container {
+        .kisanLoans {
+            .cmp-container {
+                .grid-right {
+                    .cmp-container {
+                        .msme-gloabltrade-slider {
+                            padding-top: 2.5rem;
+
+                            @include respond-to(small) {
+                                padding-top: 0;
+                            }
+
+                            .swiper-container {
+                                .swiper-wrapper {
+                                    .swiper-slide {
+                                        .beneFeat-cards {
+                                            position: relative;
+                                            max-width: 418px;
+                                            // max-height: 409px;
+
+                                            .cmp-teaser {
+                                                height: unset;
+                                                border-radius: 2.5rem;
+
+                                                .cmp-teaser__image {
+                                                    padding: 0;
+
+                                                    img {
+                                                        width: 100%;
+                                                        object-fit: cover;
+                                                        height: 100%;
+
+                                                        @include respond-to(defaulttab) {
+                                                            height: auto;
+                                                        }
+
+                                                    }
+                                                }
+
+                                            }
+
+                                        }
+
+
+                                        .swiper-slide-next,
+                                        .swiper-slide-prev {
+                                            transform: scale(0.9);
+                                            transition: transform 0.3s;
+                                        }
+
+                                    }
+
+                                    // .swiper-slide-active {
+                                    //         .beneFeat-cards{
+                                    //             .cmp-teaser{
+                                    //                 border-radius: unset;
+                                    //             }
+                                    //         }
+                                    //     }
+                                }
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+
+.at-your-service-wrapper {
+    .cmp-container {
+        .kisanLoans {
+            .cmp-container {
+                .grid-right {
+                    .cmp-container {
+                        .msme-gloabltrade-slider {
+                            .swiper-container {
+                                .swiper-wrapper {
+                                    .swiper-slide {
+                                        .at-your-service-teaser {
+                                            position: relative;
+
+                                            .cmp-teaser__image {
+                                                // width: 450px;
+                                                // height: 397px;
+                                                overflow: hidden;
+                                                /* hide overflow just in case */
+                                                display: flex;
+                                                /* center the image */
+                                                align-items: center;
+                                                justify-content: center;
+                                                background-color: #f0f0f0;
+                                                /* optional – visible background behind image */
+                                                border-radius: 8px;
+                                                padding: 0;
+
+                                                img {
+                                                    // width: 100%;
+                                                    // object-fit: cover;
+                                                    // height: 64%;
+                                                    max-width: 100%;
+                                                    max-height: 100%;
+                                                    width: auto;
+                                                    height: auto;
+                                                    object-fit: cover;
+                                                    /* ensures entire image fits inside */
+                                                    display: block;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+
+
+.kisanLoans.corporate-bank-service.split-slide-panel .grid-right {
+    .swiper-btn-wrap {
+        position: absolute;
+        right: 27.63rem;
+        bottom: -8.25rem;
+        z-index: 99;
+    }
+
+}
+
+.kisanLoans.corporate-bank-service.split-slide-panel {
+    .msme-gloabltrade-slider {
+        .swiper-btn-wrap {
+
+            .swiper-button-prev.swiper-button-disabled,
+            .swiper-button-next.swiper-button-disabled,
+            .swiper-button-prev,
+            .swiper-button-next,
+            .swiper-button-disabled {
+                background: #FFD79580;
+                opacity: 1;
+            }
+        }
+    }
+
+}
+
+.kisanLoans.corporate-bank-service.split-slide-panel {
+    .swiper-btn-wrap {
+        .swiper-button-disabled {
+            background: #FFD79580;
+            opacity: 1;
+        }
+
+    }
+
+}
+
+
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+
+    //1280 x 800 (100%)
+    @media screen and (device-width: 1280px) {
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .cbs--box-container {
+                            .cmp-container {
+                                .grid-wrap {
+                                    .cmp-container {
+                                        .grid-left.text-md-center {
+                                            top: 42px;
+
+                                            .cmp-container {
+                                                .text {
+                                                    margin-top: 0;
+
+                                                    .cmp-extended-text {
+                                                        .section-title {
+                                                            width: 100%;
+                                                            color: #A78A60;
+                                                            line-height: 50px;
+                                                        }
+
+                                                        .sub-title {
+                                                            max-width: 20rem;
+                                                        }
+                                                    }
+
+                                                }
+
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .grid-right {
+                            .cmp-container {
+                                .msme-gloabltrade-slider {
+                                    .swiper-container {
+                                        .swiper-wrapper {
+                                            .swiper-slide {
+                                                .beneFeat-cards {
+                                                    position: relative;
+
+                                                    .cmp-teaser {
+                                                        background: none;
+                                                    }
+
+                                                    .cmp-teaser__content {
+                                                        position: absolute;
+                                                        top: 219px;
+                                                        z-index: 11;
+                                                        left: 34px;
+
+                                                        b {
+                                                            color: #fff;
+                                                            display: block;
+                                                            width: 211px;
+                                                            position: relative;
+                                                            bottom: 27px;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .grid-right {
+                            .cmp-container {
+                                .msme-gloabltrade-slider {
+                                    .swiper-container {
+                                        .swiper-wrapper {
+                                            padding: 0 0 85px 0;
+
+                                            .swiper-slide {
+                                                .at-your-service-teaser.glass-overlay {
+                                                    position: relative;
+
+                                                    .cmp-teaser__content {
+                                                        padding: 0;
+                                                        top: 248px;
+
+                                                        .cmp-teaser__description {
+                                                            margin: 0;
+
+                                                            b {
+                                                                bottom: 0;
+                                                                margin-left: 2.5rem;
+                                                            }
+                                                        }
+                                                    }
+
+                                                    .cmp-teaser__image {
+                                                        img.cmp-image__image {
+                                                            width: 100%;
+                                                            object-fit: cover;
+                                                            height: 100%;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        .swiper-btn-wrap {
+                                            right: 25rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+
+
+        // .other-loans.kisanLoans.corporate-bank-service.split-slide-panel {
+        //     .swiper-btn-wrap {
+        //         position: absolute;
+        //         right: 86px;
+        //         // bottom: 0px;
+        //         z-index: 99;
+        //         top: 384px;
+        //     }
+
+        // }
+    }
+
+    // 1366 x 768 (100%)
+    @media (max-width: 1366px) {
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .cbs--box-container {
+                            position: relative;
+                            top: 4px;
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .grid-right {
+                            .cmp-container {
+                                .msme-gloabltrade-slider {
+                                    .swiper-container {
+                                        .swiper-wrapper {
+                                            .swiper-slide {
+                                                .beneFeat-cards {
+                                                    position: relative;
+
+                                                    .cmp-teaser {
+                                                        background: none;
+                                                    }
+
+                                                    .cmp-teaser__content {
+                                                        position: absolute;
+                                                        top: 290px;
+                                                        z-index: 11;
+                                                        left: 54px;
+
+                                                        b {
+                                                            color: #fff;
+                                                            display: block;
+                                                            width: 211px;
+                                                            position: relative;
+                                                            // bottom: 27px;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+
+
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .cbs--box-container {
+                            .cmp-container {
+                                .grid-wrap {
+                                    .cmp-container {
+                                        .grid-left {
+                                            position: absolute;
+                                            top: 75px;
+
+                                            .cmp-container {
+                                                .section-title {
+                                                    width: 100%;
+                                                    color: #A78A60;
+                                                    line-height: 52px;
+                                                }
+
+                                                .sub-title {
+                                                    max-width: 20rem;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .at-your-service-wrapper {
+        .cmp-container {
+            .kisanLoans {
+                .cmp-container {
+                    .grid-right {
+                        .cmp-container {
+                            .msme-gloabltrade-slider {
+                                .swiper-container {
+                                    .swiper-wrapper {
+                                        padding: 0 0 85px 0;
+
+                                        .swiper-slide {
+                                            .at-your-service-teaser {
+                                                position: relative;
+
+                                                .cmp-teaser__image {
+                                                    img {
+                                                        width: 100%;
+                                                        object-fit: cover;
+                                                        height: 64%;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+
+
+    //1366 x 768 (125%)
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .at-your-service-wrapper {
+            >.cmp-container {
+                .kisanLoans {
+                    >.cmp-container {
+                        .cbs--box-container {
+                            >.cmp-container {
+                                .grid-wrap {
+                                    >.cmp-container {
+                                        .grid-left {
+                                            position: unset;
+
+                                            >.cmp-container {
+                                                // width: 100%;
+
+                                                .text {
+                                                    .cmp-extended-text{
+                                                        .sub-title {
+                                                            font-size: 1.5rem;
+                                                        }
+                                                    }  
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .at-your-service-wrapper {
+            .cmp-container {
+                .kisanLoans {
+                    .cmp-container {
+                        .grid-right {
+                            .cmp-container {
+                                .msme-gloabltrade-slider {
+                                    .swiper-container {
+                                        .swiper-wrapper {
+                                            .swiper-slide {
+                                                .beneFeat-cards {
+                                                    position: relative;
+
+                                                    .cmp-teaser {
+                                                        background: none;
+                                                    }
+
+                                                    .cmp-teaser__content {
+                                                        position: absolute;
+                                                        top: 215px;
+                                                        z-index: 11;
+                                                        left: 54px;
+
+                                                        b {
+                                                            color: #fff;
+                                                            display: block;
+                                                            width: 211px;
+                                                            position: relative;
+                                                            // bottom: 27px;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+
+                                        .swiper-btn-wrap {
+                                            right: 22rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+
+        .container.other-loans.kisanLoans.corporate-bank-service.split-slide-panel{
+            >.cmp-container{
+                .container.grid-wrap {
+                    >.cmp-container {
+                        width: 100%;
+
+                        .grid-left{
+                            >.cmp-container{
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }  
+    }
+
+
+    //     .at-your-service-wrapper {
+    //         .cmp-container {
+    //             .kisanLoans {
+    //                 .cmp-container {
+    //                     .cbs--box-container {
+    //                         .cmp-container {
+    //                             .grid-wrap {
+    //                                 .cmp-container {
+    //                                     .grid-left {
+    //                                         position: absolute;
+    //                                         top: 2.8rem;
+
+    //                                         .cmp-container {
+    //                                             .section-title {
+    //                                                 width: 140px;
+    //                                                 color: #A78A60;
+    //                                                 line-height: 43px;
+    //                                             }
+    //                                         }
+    //                                     }
+    //                                     // .grid-right{
+    //                                     //     .swiper-btn-wrap{
+    //                                     //         right: 14.63rem;
+    //                                     //         bottom: -12.25rem;
+    //                                     //     }
+
+    //                                     // }   
+    //                                 }
+    //                             }
+    //                         }
+    //                     }
+    //                 }
+    //             }
+    //         }
+    //     }
+
+
+    //     .at-your-service-wrapper {
+    //         .cmp-container {
+    //             .kisanLoans {
+    //                 .cmp-container {
+    //                     .grid-right {
+    //                         .cmp-container {
+    //                             .msme-gloabltrade-slider {
+    //                                 .swiper-container {
+    //                                     .swiper-wrapper {
+    //                                         .swiper-slide {
+    //                                             .beneFeat-cards {
+    //                                                 position: relative;
+
+    //                                                 .cmp-teaser {
+    //                                                     background: none;
+    //                                                 }
+
+    //                                                 .cmp-teaser__content {
+    //                                                     position: absolute;
+    //                                                     // top: 140px;
+    //                                                     z-index: 11;
+    //                                                     left: 34px;
+
+    //                                                     b {
+    //                                                         color: #fff;
+    //                                                         display: block;
+    //                                                         width: 211px;
+    //                                                         position: relative;
+    //                                                         // bottom: 27px;
+    //                                                     }
+    //                                                 }
+    //                                             }
+    //                                         }
+    //                                     }
+    //                                 }
+    //                             }
+    //                         }
+    //                     }
+
+    //                 }
+    //             }
+    //         }
+    //     }
+
+
+    //     .at-your-service-wrapper {
+    //         .cmp-container {
+    //             .kisanLoans {
+    //                 .cmp-container {
+    //                     .grid-right {
+    //                         .cmp-container {
+    //                             .msme-gloabltrade-slider {
+    //                                 .swiper-container {
+    //                                     .swiper-wrapper {
+    //                                         .swiper-slide {
+    //                                             .beneFeat-cards {
+    //                                                 position: relative;
+
+    //                                                 .cmp-teaser__image {
+    //                                                     img {
+    //                                                         width: 100%;
+    //                                                         object-fit: cover;
+    //                                                         height: 90%;
+    //                                                     }
+    //                                                 }
+    //                                             }
+    //                                         }
+    //                                     }
+    //                                 }
+    //                             }
+    //                         }
+    //                     }
+
+    //                 }
+    //             }
+    //         }
+    //     }
+
+    //     .kisanLoans.corporate-bank-service.split-slide-panel .grid-right .swiper-btn-wrap{
+    //         right: 14.63rem;
+    //         bottom: -12.25rem;
+    //         zoom: 70%;
+    //     }
+    // }
+}
+
+
+// The below style is for the tabs ***********************************************************************************************************
+
+
+.at-your-service-tabs {
+    >.cmp-container {
+        background: black;
+
+        @include respond-to(defaulttab) {
+            background-image: none !important;
+            background-color: black;
+        }
+
+        .be-spoke-teaser {
+            .cmp-teaser__content {
+
+                .section-title {
+                    width: 249px;
+                    color: #A78A60;
+                    line-height: 43px;
+
+                    @include respond-to(defaulttab) {
+                        width: 249px;
+                        color: #A78A60;
+                        line-height: 28px;
+                        font-size: 30px;
+                    }
+                }
+
+            }
+
+        }
+
+        .be-spoke-teaser {
+            .cmp-teaser__content {
+
+                .sub-title {
+                    color: white;
+                    width: 263px;
+                    font-size: 25px;
+                    line-height: 26px;
+                    font-weight: 100;
+
+                    @include respond-to(defaulttab) {
+                        width: 249px;
+                        color: #A78A60;
+                        line-height: 28px;
+                        font-size: 30px;
+                    }
+                }
+
+            }
+
+        }
+    }
+}
+
+
+
+
+.at-your-service-tabs {
+    .box-container {
+        .cmp-container {
+            display: flex;
+        }
+    }
+}
+
+
+
+.at-your-service-tabs {
+    >.cmp-container {
+        @include respond-to(defaulttab) {
+            background-image: none !important;
+            background-color: black;
+        }
+
+        .cmp-extended-text {
+            p {
+
+                .sub-title {
+                    color: white;
+                    width: 263px;
+                    font-size: 25px;
+                    line-height: 26px;
+                    font-weight: 100;
+
+                    @include respond-to(defaulttab) {
+                        width: 249px;
+                        color: #A78A60;
+                        line-height: 28px;
+                        font-size: 30px;
+                    }
+                }
+
+            }
+
+        }
+    }
+}
+
+
+.at-your-service-tabs {
+    .cbs--box-container {
+        .cmp-container {
+            position: relative;
+            justify-content: flex-end;
+
+            .grid-left {
+                position: absolute;
+                z-index: 2;
+                top: 119px;
+                left: -62px;
+            }
+        }
+    }
+}
+
+
+.bespoke-tabs {
+    .cmp-tabs {
+        width: 751px;
+
+        .cmp-tabs__tablist {
+            position: relative;
+            left: 79px;
+            color: rgba(167, 138, 96, 1);
+
+            .cmp-tabs__tab--active {
+                color: #fff;
+            }
+        }
+
+    }
+}
+
+
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .cmp-teaser__content {
+            .cmp-teaser__title {
+                color: #fff;
+            }
+        }
+    }
+}
+
+
+
+// .at-your-service-tabs {
+//     .at-your-service-teaser {
+//         position: relative;
+//         right: 271px;
+
+//         .cmp-teaser__content {
+//             position: absolute;
+//             top: 248px;
+//             z-index: 500;
+//             /* right: 75px; */
+//             left: 63px;
+//         }
+//     }
+//     .at-your-service-tab-teaser{
+//         position: static;
+//     }
+// }
+
+
+.at-your-service-tabs {
+    .be-spoke-teaser {
+        .cmp-teaser__content {
+            .cmp-teaser__pretitle {
+                font-size: 40px;
+                line-height: 37px;
+                color: #A78A60;
+                width: 180px;
+            }
+        }
+
+    }
+}
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-wrapper {
+            .swiper-slide-next {
+                transform: translateX(-208px);
+            }
+        }
+    }
+}
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .cmp-teaser__content {
+            position: relative;
+
+            .cmp-teaser__description {
+                .cmp-teaser__title {
+                    width: 150px;
+                    display: block;
+                    position: absolute;
+                    bottom: 45px;
+                    z-index: 999;
+                    right: 95px;
+                }
+            }
+        }
+    }
+}
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-container:has(> .swiper-wrapper:last-child:has(.swiper-slide-active)) {
+            background-color: red;
+        }
+    }
+}
+
+
+.your-service-tabs {
+    .cbs--box-container {
+        >.cmp-container {
+            position: relative;
+            justify-content: flex-end;
+        }
+    }
+}
+
+.at-your-service-tabs {
+    .cbs--box-container {
+        .text-md-center {
+            .be-spoke-teaser.extendedteaser {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 8px;
+                        position: relative;
+                        top: -17px;
+                        left: 31.938rem;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .benefit-slider-container-pagination {
+            margin-left: 16rem;
+            margin-bottom: 0rem;
+            margin-top: 4rem;
+
+        }
+
+    }
+}
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-btn-wrap {
+            margin-left: 22rem;
+            margin-top: 23px;
+        }
+
+    }
+}
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-button-prev {
+            background: rgba(167, 138, 96, 1);
+            opacity: 1;
+        }
+    }
+}
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-button-prev::after {
+            color: white;
+        }
+    }
+}
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-button-next {
+            background: rgba(167, 138, 96, 1);
+            opacity: 1;
+        }
+    }
+}
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-button-next::after {
+            color: white;
+        }
+    }
+}
+
+
+.at-your-service-tabs {
+    .msme-gloabltrade-slider {
+        .swiper-pagination-bullet-active {
+            background: white;
+        }
+    }
+}

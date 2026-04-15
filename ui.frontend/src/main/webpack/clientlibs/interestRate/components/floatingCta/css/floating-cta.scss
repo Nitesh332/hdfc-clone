@@ -1,0 +1,275 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+
+#floatingCta {
+    position: fixed;
+    // top: 100%;
+    bottom: -200px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    padding: 0;
+    z-index: 7;
+    max-width: 788px;
+    @include transition(all, 0.8s, linear);
+
+    @include respond-to(small) {
+        max-width: 280px;
+    }
+    .cta-wrapper {
+        margin: auto;
+        background-color: $colorPrimary;
+        padding: 1.5rem;
+        border-radius: 8px;
+        border: 1px solid rgba(41, 41, 41, 0.1);
+        box-shadow: 0px 17px 90.4px 0px rgba(0, 0, 0, 0.08);
+
+        @include respond-to(small) {
+            padding: 0.5rem 1.3125rem;
+        }
+
+        >.cmp-container {
+            @include respond-to(xssmall){
+                flex-direction: column;
+            }
+            @include respond-to(small){
+                flex-direction: column;
+            }
+            @include respond-to(medium){
+                flex-direction: column;
+            }
+            @include respond-to(large){
+                flex-direction: column;
+            }
+        }
+        .closeCta {
+            position: fixed;
+            bottom: 0;
+            background: $colorPrimary;
+            padding: 8px;
+            line-height: 1;
+            left: 0;
+            right: 0;
+            width: 30px;
+            margin: auto;
+            border-radius: 8px 8px 0 0;
+            color: $white;
+            cursor: pointer;
+
+            .icon {
+                transition: all 0.2s ease-in-out;
+                transform: rotateZ(180deg);
+                display: block;
+            }
+        }
+        .closeCtaWithSideChamber {
+            @include respond-to(medium){
+                bottom: 56px;
+                background: $colorPrimary;
+                padding: 8px;
+                line-height: 1;
+                left: 0;
+                right: 0;
+                width: 30px;
+                margin: auto;
+                border-radius: 8px 8px 0 0;
+                color: $white;
+                cursor: pointer;
+                position: fixed;
+            }
+
+            .icon {
+                @include respond-to(medium){
+                    transition: all 0.2s ease-in-out;
+                    transform: rotateZ(180deg);
+                    display: block;
+                }
+            }
+        }
+        .closeCtaWithNavigation {
+            @include respond-to(medium){
+                bottom: 68px;
+                background: $colorPrimary;
+                padding: 8px;
+                line-height: 1;
+                left: 0;
+                right: 0;
+                width: 30px;
+                margin: auto;
+                border-radius: 8px 8px 0 0;
+                color: $white;
+                cursor: pointer;
+                position: fixed;
+            }
+
+            .icon {
+                @include respond-to(medium){
+                    transition: all 0.2s ease-in-out;
+                    transform: rotateZ(180deg);
+                    display: block;
+                }
+            }
+        }
+        .textButtonContainerWrapper{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            .cta-content {
+                color: $white;
+                font-size: 1.125rem;
+                line-height: 1.5rem;
+                max-width: 424px;
+                padding-right: 15px;
+    
+                @include respond-to(medium) {
+                    font-size: 0.75rem;
+                    margin-bottom: 0.4375rem;
+                }
+            }
+    
+            @include respond-to(medium) {
+                flex-direction: column;
+                text-align: center;
+            }
+    
+            .btn {
+                @include respond-to(medium) {
+                    margin: 0 auto;
+                }
+            }
+    
+            
+        }
+        
+        
+    }
+    &.shown {
+        top: auto;
+        bottom: 0;
+
+        @include respond-to(medium) {
+            bottom: 55px;
+        }
+
+        .closeCta {
+            position: absolute;
+            top: -28px;
+            bottom: 100%;
+            @include respond-to(large)
+            {
+                bottom:98%;
+            }
+            .icon {
+                transform: rotateZ(0deg);
+            }
+        }
+    }
+
+}
+
+#floatingCta.shownNavigation.shown {
+    @include respond-to(medium){
+        top: auto;
+        bottom: 0;
+    }
+}
+
+#floatingCta.shownNavigationTwo.shown {
+    @include respond-to(medium){
+        bottom: 67px !important;
+    }
+}
+
+#floatingCta.shownTwo.shown {
+    top: auto;
+    bottom: 0 !important;
+
+    .closeCta {
+        position: absolute;
+        top: -28px;
+        bottom: 100%;
+
+        .icon {
+            transform: rotateZ(0deg);
+        }
+    }
+}
+#floatingCta.shownTwo.shown {
+    top: auto;
+    bottom: 0;
+
+    @include respond-to(medium) {
+        bottom: 0px;
+    }
+
+    .closeCta {
+        position: absolute;
+        top: -28px;
+        bottom: 100%;
+
+        .icon {
+            transform: rotateZ(0deg);
+        }
+    }
+}
+
+body.darkscreen {
+    #floatingCta .cta-wrapper {
+        background-color: #292929;
+        background: #a3baf9;
+        border: 0;
+    }
+    #floatingCta .cta-wrapper .closeCta{
+        background:#292929 ;
+        border: 1px solid rgba(255, 255, 255, .66);
+        border-bottom: unset;
+    } 
+
+    #floatingCta .cta-wrapper .closeCta {
+        background: #a3baf9;
+        border: 0;
+    }
+
+    #floatingCta .cta-wrapper .closeCta .icon {
+        color: #292929;
+    }
+
+    #floatingCta .cta-wrapper .cta-content {
+        color: #292929;
+    }
+}
+
+#floatingCta .cta-wrapper .textButtonContainerWrapper .cta-content {
+    @media screen and (max-width: 580px) {
+        padding-right: unset;
+ }
+}
+
+#floatingCta.cmp-container {
+    @media screen and (max-width: 991px) {
+            max-width: 720px;
+        }
+    @media screen and (max-width: 767px) {
+            max-width: 540px;
+        }
+    @media screen and (max-width: 580px) {
+           max-width: 280px;
+    }
+
+    .buttonwithcolors.button{
+        margin-bottom: auto;
+    }
+
+
+}
+
+
+@media screen and (max-width: 990px) {
+  #floatingCta.shownNavigationTwo.shown.stickFloatingBottom {
+    bottom: 0px !important;
+  }
+
+  #floatingCta.stickFloatingBottom.shownNavigationTwo.shownTwo .closeCtaWithNavigation {
+    bottom: 0px !important;
+  }
+}

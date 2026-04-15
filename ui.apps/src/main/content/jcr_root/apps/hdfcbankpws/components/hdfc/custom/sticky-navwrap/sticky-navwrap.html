@@ -1,0 +1,28 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<div class="js_categoryLoan category-loan">
+	<div class="container">
+		<ul class="loan-category-list">
+			<sly data-sly-list.caData="${caConfig.getCAResource.children}">
+				<sly data-sly-test="${caData.name == 'addLoan'}">
+					<sly data-sly-list.loans="${caData.children}">
+						<li>
+							<a href="#${loans.loanLinkId}" aria-label="vehicle loan"
+								class="js_clicktoScroll ${loans.loanType} ${loans.loanActive == 'true' ? 'active' : ''}">
+								<div class="cirlce-category">
+									<span class="icon vehicle ${loans.loanActive}">
+										<sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=loans.loanImg, imageFormat=loans.dmPreset}" />
+										<img data-src="${dmService.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="${loans.alt}"
+											alt="${loans.alt}" srcset=""  itemprop="contentUrl"
+											width="${loans.width}" height="${loans.height}" class="cmp-image__image lozad">
+									</span>
+								</div>
+
+								${loans.desc @context='html'}
+							</a>
+						</li>
+					</sly>
+				</sly>
+			</sly>
+		</ul>
+	</div>
+</div>

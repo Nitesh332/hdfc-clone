@@ -1,0 +1,263 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.pd-love-offers {
+    overflow: hidden;
+
+    .pd-loveoffers-slide-wrap {
+        overflow: visible;
+
+        @include respond-to(medium) {
+            max-width: 20rem;
+
+          
+            .swiper-slide {
+                opacity: 0;
+                max-width: 100%;
+            }
+            .swiper-slide-prev,
+            .swiper-slide-next {
+                opacity: 0.5 ;
+            }
+
+        
+            .swiper-slide-visible {
+                opacity: 0.5;
+
+            }
+            .swiper-slide-active {
+                opacity: 1;
+            }
+    
+        }
+    }
+
+    .section-title {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding-bottom: 2.1875rem;
+
+        @include respond-to(medium) {
+            font-size: 1.5rem;
+            padding-bottom: 2rem;
+            margin-bottom: 0;
+        }
+    }
+
+    @include respond-to(medium) {
+
+
+        .swiper-slide-prev,
+        .swiper-slide-next {
+            position: relative;
+            overflow: hidden;
+
+        }
+    }
+
+    .swiper-pagination {
+        display: none;
+
+        @include respond-to(medium) {
+            bottom: -2.1rem;
+            display: block;
+        }
+    }
+
+    &.cl-cards_mainrapp {
+        .cmp-container {
+            .swiper-pagination {
+                display: block;
+            }
+        }
+    }
+
+    .swiper-btn-wrap {
+        @include respond-to(medium) {
+            display: none;
+        }
+    }
+
+    .btn {
+        text-align: center;
+        align-items: baseline;
+
+        @include respond-to(medium) {
+            margin-top: 4rem;
+        }
+    }
+
+    .swiper-btn-wrap {
+        margin-top: 1.875rem;
+        margin-bottom: 2rem;
+    }
+
+    .pd-loveoffers-item {
+        @include respond-to(medium) {
+            max-width: 100%;
+            opacity: 0;
+
+            &.swiper-slide-visible {
+                opacity: 0.5;
+
+                &.swiper-slide-active {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+
+    .pd-loveoffersslide {
+        .cmp-teaser__content {
+
+            position: relative;
+            padding: 1.5rem 1.875rem;
+            border: rgba(0, 0, 0, 0.1) 0.0625rem solid;
+            opacity: 10;
+            height: 7.375rem;
+            border-radius: 0.5rem;
+            background: $white;
+            border-top: 0;
+
+            @include respond-to(mdlaptop) {
+                padding: 1.56rem 0.93rem;
+            }
+
+            @include respond-to(medium) {
+                padding: 1rem 1.5rem;
+                height: auto;
+                min-height: 6.125rem;
+            }
+
+            &:after {
+                background-color: #fff;
+                border-radius: 100%;
+                content: "";
+                height: 1.875rem;
+                position: absolute;
+                top: -1rem;
+                width: 1.875rem;
+                z-index: 9;
+                right: -0.8125rem;
+                box-shadow: 0.0625rem 0 0.0625rem rgba(0, 0, 0, 0.1);
+                transform: rotate(180deg);
+
+                @include respond-to(medium) {
+                    background-color: #e1e1e1;
+                }
+            }
+
+            &:before {
+                background-color: #fff;
+                border-radius: 100%;
+                content: "";
+                height: 1.875rem;
+                position: absolute;
+                top: -1rem;
+                width: 1.875rem;
+                z-index: 9;
+                left: -0.8125rem;
+                box-shadow: 0.0625rem 0 0.0625rem rgba(0, 0, 0, 0.1);
+
+                @include respond-to(medium) {
+                    background-color: #e1e1e1;
+                }
+            }
+
+            p,
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            h6 {
+                line-height: 0;
+                font-weight: 400;
+
+                .pd-loveoffer-title {
+                    font-size: 1rem;
+                    font-family: $font-openregular;
+                    line-height: 1.375rem;
+
+                    @include respond-to(mdlaptop) {
+                        font-size: 0.875rem;
+                    }
+
+                    @include respond-to(medium) {
+                        font-size: 1rem;
+                    }
+
+                    a {
+                        display: inline-block;
+                    }
+
+                }
+            }
+
+            .percent {
+                font-family: $font-opensemibold;
+                color: $colorPrimary;
+
+                a {
+                    color: $colorPrimary;
+                }
+            }
+
+        }
+    }
+
+    .loveoffers-imgWrapp {
+        position: relative;
+
+        .cmp-image__picture {
+            img {
+                position: absolute;
+                left: 2.25rem;
+                top: 50%;
+                transform: translateY(-50%);
+
+                @include respond-to(extralarge) {
+                    left: 1.25rem;
+                    top: 40%;
+                    width: 5.625rem;
+                }
+
+                @include respond-to(smdesktop) {
+                    top: 35%;
+                    left: 0.9375rem;
+                    // width: 100px;
+                }
+
+                @include respond-to(large) {
+                    width: auto;
+                }
+
+            }
+        }
+
+
+        img {
+            display: block;
+            border-radius: 0.5rem;
+        }
+
+        .cmp-image__picture-second {
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    .swiper-pagination-bullet {
+        background: $primary100;
+        opacity: 1;
+    }
+
+    .swiper-pagination-bullet-active {
+        background: $colorPrimary;
+    }
+}
+
+//darkmode
+@import "pd-love-offers-darkmode";

@@ -1,0 +1,8 @@
+<sly data-sly-template.description="${@ teaser}">
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <sly data-sly-list.teaserObj="${caConfig.getCAProperties}">
+        <div class="cmp-teaser__description" data-sly-test.description="${teaserObj.jcr:description}"
+            data-label='${teaserObj.jcr:description @ context="text"}'>${teaserObj.jcr:description @context='html'}</div>
+    </sly>
+</sly>
+</sly>

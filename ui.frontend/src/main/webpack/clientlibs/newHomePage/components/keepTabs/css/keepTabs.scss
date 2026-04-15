@@ -1,0 +1,1473 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+// .keep-tabs-main {
+//     // margin-bottom: 7rem;
+
+//     .cmp-container {
+//         background: black;
+//         padding-bottom: 40px;
+//     }
+// }
+
+
+// .keep-tabs-text {
+//     p {
+//         font-size: 44px;
+//         width: 280px;
+//         color: #A78A60;
+//         position: relative;
+//         left: 26px;
+//         line-height: 40px;
+//         top: 29px;
+//     }
+
+// }
+
+
+
+// .keep-tabs-container {
+//     .cmp-container {
+//         display: grid;
+//         grid-template-columns: auto auto auto;
+//         gap: 10px;
+//         padding: 10px;
+//         position: relative;
+//         top: 75px;
+
+//         @include respond-to(xssmall) {
+//             display: grid;
+//             grid-template-columns: auto auto auto;
+//             gap: 10px;
+//             padding: 10px;
+//             position: relative;
+//         }
+
+//         @include respond-to(small) {
+//             display: grid;
+//             grid-template-columns: auto auto auto;
+//             gap: 10px;
+//             padding: 10px;
+//             position: relative;
+//         }
+
+//         @include respond-to(tabonly) {
+//             display: grid;
+//             grid-template-columns: auto auto auto;
+//             gap: 10px;
+//             padding: 10px;
+//             position: relative;
+//             top: 75px;
+//         }
+
+//     }
+
+// }
+
+// .keep-tabs-one {
+//     grid-row-start: 1;
+//     grid-row-end: 3;
+
+//     .cmp-teaser {
+//         position: relative;
+
+//         .cmp-teaser__content {
+//             position: absolute;
+//             color: white;
+//             z-index: 3;
+//             display: flex;
+//             flex-direction: column;
+//             gap: 88px;
+//             top: 274px;
+
+//             @include respond-to(xssmall) {
+//                 position: absolute;
+//                 color: white;
+//                 z-index: 3;
+//                 display: flex;
+//                 flex-direction: column;
+//                 gap: 60px;
+//                 top: 0px;
+//             }
+
+//             @include respond-to(small) {
+//                 position: absolute;
+//                 color: white;
+//                 z-index: 3;
+//                 display: flex;
+//                 flex-direction: column;
+//                 gap: 60px;
+//                 top: 0px;
+//             }
+
+//             @include respond-to(tabonly) {
+//                 position: absolute;
+//                 color: white;
+//                 z-index: 3;
+//                 display: flex;
+//                 flex-direction: column;
+//                 gap: 80px;
+//                 top: 56px;
+//             }
+
+
+//             .cmp-teaser__pretitle {
+//                 position: relative;
+//                 left: 34px;
+//                 top: 132px;
+//                 // font-size: 34px;
+//                 font-size: 3.125rem;
+//                 // width: 154px;
+//                 width: 100%;
+//                 font-weight: 500;
+//                 line-height: 1;
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     left: 14px;
+//                     top: 43px;
+//                     font-size: 23px;
+//                     width: 0;
+//                     font-weight: 500;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     left: 14px;
+//                     top: 43px;
+//                     font-size: 23px;
+//                     width: 0;
+//                     font-weight: 500;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     left: 34px;
+//                     top: 132px;
+//                     font-size: 34px;
+//                     width: 154px;
+//                     font-weight: 500;
+//                 }
+
+//             }
+
+//             .cmp-teaser__title {
+//                 position: relative;
+//                 top: 58px;
+//                 width: 99px;
+//                 left: 35px;
+//                 font-weight: 100;
+//                 font-size: 14px;
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     top: 5px;
+//                     width: 82px;
+//                     left: 18px;
+//                     font-weight: 100;
+//                     font-size: 9px;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     top: 5px;
+//                     width: 82px;
+//                     left: 18px;
+//                     font-weight: 100;
+//                     font-size: 9px;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     top: 58px;
+//                     width: 99px;
+//                     left: 35px;
+//                     font-weight: 100;
+//                     font-size: 14px;
+//                 }
+
+//             }
+
+//             .cmp-teaser__description{
+//                 .teaser-desc{
+//                     position: absolute;
+//                     left: 35px;
+
+//                     a{
+//                         font-size: 14px;
+//                         text-decoration: underline;
+//                         color: rgb(255, 255, 255);
+
+//                     @include respond-to(tabonly) {
+//                         color: rgb(255, 255, 255);
+//                         position: relative;
+//                         left: 33px;
+//                         font-size: 14px;
+//                         display: block;
+//                         bottom: 23px;
+//                         border: none;
+//                     }
+
+//                     @include respond-to(small) {
+//                         color: rgb(255, 255, 255);
+//                         position: relative;
+//                         left: -17px;
+//                         font-size: 7px;
+//                         display: block;
+//                         bottom: 39px;
+//                         border: none;
+//                     }
+
+//                     @include respond-to(xssmall) {
+//                         color: rgb(255, 255, 255);
+//                         position: relative;
+//                         left: -17px;
+//                         font-size: 7px;
+//                         display: block;
+//                         bottom: 39px;
+//                         border: none;
+//                     }
+//                     }
+//                 }
+//             }
+
+//             // .cmp-teaser__action-container {
+//             //     .cmp-teaser__action-link {
+//             //         color: rgb(255, 255, 255);
+//             //         position: relative;
+//             //         left: 33px;
+//             //         font-size: 14px;
+//             //         width: 92px;
+//             //         display: block;
+//             //         text-decoration: underline;
+
+
+
+//             //         @include respond-to(tabonly) {
+//             //             color: rgb(255, 255, 255);
+//             //             position: relative;
+//             //             left: 33px;
+//             //             font-size: 14px;
+//             //             display: block;
+//             //             bottom: 23px;
+//             //             border: none;
+//             //         }
+
+//             //         @include respond-to(small) {
+//             //             color: rgb(255, 255, 255);
+//             //             position: relative;
+//             //             left: 17px;
+//             //             font-size: 7px;
+//             //             display: block;
+//             //             bottom: 39px;
+//             //             border: none;
+//             //         }
+
+//             //         @include respond-to(xssmall) {
+//             //             color: rgb(255, 255, 255);
+//             //             position: relative;
+//             //             left: 17px;
+//             //             font-size: 7px;
+//             //             display: block;
+//             //             bottom: 39px;
+//             //             border: none;
+//             //         }
+//             //     }
+//             // }
+
+
+
+//         }
+
+
+
+//         .cmp-teaser__image {
+//             position: relative;
+
+//             img {
+//                 height: 863px;
+
+//                 @include respond-to(xssmall) {
+//                     height: 226px;
+//                 }
+
+//                 @include respond-to(small) {
+//                     height: 226px;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     height: 479px;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .keep-tabs-two {
+//     .cmp-teaser {
+//         position: relative;
+//         .cmp-teaser__content {
+//             position: absolute;
+//             color: white;
+//             z-index: 3;
+//             display: flex;
+//             flex-direction: column;
+//             // gap: 237px;
+//             justify-content: space-between;
+//             height: 100%;
+
+//             @include respond-to(xssmall) {
+//                 color: white;
+//                 z-index: 3;
+//                 display: flex;
+//                 flex-direction: column;
+//                 // gap: 237px;
+//             }
+
+//             @include respond-to(small) {
+//                 color: white;
+//                 z-index: 3;
+//                 display: flex;
+//                 flex-direction: column;
+//                 // gap: 237px;
+//             }
+
+//             @include respond-to(tabonly) {
+//                 color: white;
+//                 z-index: 3;
+//                 display: flex;
+//                 flex-direction: column;
+//                 // gap: 237px;
+//             }
+
+//             .cmp-teaser__title {
+//                 position: relative;
+//                 top: 58px;
+//                 width: 100%;
+//                 max-width: 270px;
+//                 left: 35px;
+//                 font-weight: 400;
+//                 font-size: 3.125rem;
+//                 line-height: 1;
+
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     top: 6px;
+//                     width: 40px;
+//                     left: 11px;
+//                     font-weight: 400;
+//                     font-size: 16px;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     top: 6px;
+//                     width: 40px;
+//                     left: 11px;
+//                     font-weight: 400;
+//                     font-size: 18px;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     top: 16px;
+//                     width: 130px;
+//                     left: 19px;
+//                     font-weight: 400;
+//                     font-size: 34px;
+//                     line-height: 30px;
+//                 }
+
+//             }
+
+//             .cmp-teaser__description{
+//                 .teaser-desc{
+//                     position: absolute;
+//                     left: 35px;
+
+//                     a{
+//                         font-size: 14px;
+//                         text-decoration: underline;
+//                         color: rgb(255, 255, 255);
+
+//                 @include respond-to(xssmall) {
+//                     color: rgb(255, 255, 255);
+//                     position: relative;
+//                     left: -22px;
+//                     font-size: 8px;
+//                     width: 62px;
+//                     display: block;
+//                     bottom: 214px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(small) {
+//                     color: rgb(255, 255, 255);
+//                     position: relative;
+//                     left: -22px;
+//                     font-size: 8px;
+//                     width: 62px;
+//                     display: block;
+//                     bottom: 214px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     color: rgb(255, 255, 255);
+//                     position: relative;
+//                     left: 21px;
+//                     font-size: 14px;
+//                     width: 92px;
+//                     display: block;
+//                     bottom: 159px;
+//                     border: none;
+//                 }
+//                     }
+//                 }
+//             }
+
+//         }
+
+//         // .cmp-teaser__action-container {
+//         //     .cmp-teaser__action-link {
+//         //         color: rgb(255, 255, 255);
+//         //         position: relative;
+//         //         left: 33px;
+//         //         font-size: 14px;
+//         //         width: 92px;
+//         //         display: block;
+//         //         text-decoration: underline;
+
+//         //         @include respond-to(xssmall) {
+//         //             color: rgb(255, 255, 255);
+//         //             position: relative;
+//         //             left: 12px;
+//         //             font-size: 8px;
+//         //             width: 62px;
+//         //             display: block;
+//         //             bottom: 214px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(small) {
+//         //             color: rgb(255, 255, 255);
+//         //             position: relative;
+//         //             left: 12px;
+//         //             font-size: 8px;
+//         //             width: 62px;
+//         //             display: block;
+//         //             bottom: 214px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(tabonly) {
+//         //             color: rgb(255, 255, 255);
+//         //             position: relative;
+//         //             left: 21px;
+//         //             font-size: 14px;
+//         //             width: 92px;
+//         //             display: block;
+//         //             bottom: 159px;
+//         //             border: none;
+//         //         }
+//         //     }
+//         // }
+
+//         .cmp-teaser__image {
+//             position: relative;
+//         }
+//     }
+// }
+
+// .keep-tabs-three {
+//     .cmp-teaser {
+//         position: relative;
+//         .cmp-teaser__content {
+//             position: absolute;
+//             color: white;
+//             z-index: 3;
+//             display: flex;
+//             flex-direction: column;
+//             // gap: 191px;
+//             justify-content: space-between;
+//             height: 100%;
+
+//             .cmp-teaser__title {
+//                 position: relative;
+//                 top: 58px;
+//                 width: 100%;
+//                 max-width: 309px;
+//                 left: 35px;
+//                 font-weight: 400;
+//                 font-size: 3.125rem;
+//                 line-height: 1;
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     top: 5px;
+//                     width: 95px;
+//                     left: 12px;
+//                     font-weight: 400;
+//                     font-size: 18px;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     top: 5px;
+//                     width: 95px;
+//                     left: 12px;
+//                     font-weight: 400;
+//                     font-size: 18px;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     top: 12px;
+//                     width: 137px;
+//                     left: 35px;
+//                     font-weight: 400;
+//                     font-size: 28px;
+//                     line-height: 30px;
+//                 }
+//             }
+
+//             .cmp-teaser__description{
+//                 .teaser-desc{
+//                     position: absolute;
+//                     left: 35px;
+
+//                     a{
+//                         font-size: 14px;
+//                         text-decoration: underline;
+//                         color: rgb(255, 255, 255);
+
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     left: -19px;
+//                     font-size: 8px;
+//                     width: 54px;
+//                     display: block;
+//                     bottom: 172px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     left: -19px;
+//                     font-size: 8px;
+//                     width: 54px;
+//                     display: block;
+//                     bottom: 218px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     left: 33px;
+//                     font-size: 14px;
+//                     width: 94px;
+//                     display: block;
+//                     bottom: 165px;
+//                     border: none;
+//                 }
+//                     }
+//                 }
+//             }
+//         }
+
+//         // .cmp-teaser__action-container {
+//         //     .cmp-teaser__action-link {
+//         //         color: rgb(255, 255, 255);
+//         //         position: relative;
+//         //         left: 33px;
+//         //         font-size: 14px;
+//         //         width: 94px;
+//         //         display: block;
+//         //         bottom: 46px;
+//         //         text-decoration: underline;
+
+//         //         @include respond-to(xssmall) {
+//         //             position: relative;
+//         //             left: 14px;
+//         //             font-size: 8px;
+//         //             width: 54px;
+//         //             display: block;
+//         //             bottom: 218px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(small) {
+//         //             position: relative;
+//         //             left: 14px;
+//         //             font-size: 8px;
+//         //             width: 54px;
+//         //             display: block;
+//         //             bottom: 218px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(tabonly) {
+//         //             position: relative;
+//         //             left: 33px;
+//         //             font-size: 14px;
+//         //             width: 94px;
+//         //             display: block;
+//         //             bottom: 165px;
+//         //             border: none;
+//         //         }
+//         //     }
+//         // }
+
+//         .cmp-teaser__image {
+//             position: relative;
+//         }
+//     }
+// }
+
+// .keep-tabs-four {
+//     .cmp-teaser {
+//         position: relative;
+//         .cmp-teaser__content {
+//             position: absolute;
+//             color: white;
+//             z-index: 3;
+//             display: flex;
+//             flex-direction: column;
+//             // gap: 237px;
+//             justify-content: space-between;
+//             height: 100%;
+
+//             @include respond-to(xssmall) {
+//                 height: 0;
+//             }
+
+//             .cmp-teaser__title {
+//                 position: relative;
+//                 top: 58px;
+//                 width: 100%;
+//                 // width: 164px;
+//                 max-width: 254px;
+//                 left: 35px;
+//                 font-weight: 400;
+//                 font-size: 3.125rem;
+//                 line-height: 1;
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     top: 8px;
+//                     width: 73px;
+//                     left: 16px;
+//                     font-weight: 400;
+//                     font-size: 17px;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     top: 8px;
+//                     width: 73px;
+//                     left: 16px;
+//                     font-weight: 400;
+//                     font-size: 17px;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     top: 25px;
+//                     width: 164px;
+//                     left: 35px;
+//                     font-weight: 400;
+//                     font-size: 34px;
+//                 }
+//             }
+
+//             .cmp-teaser__description{
+//                 .teaser-desc{
+//                     position: absolute;
+//                     left: 35px;
+
+//                     a{
+//                         font-size: 14px;
+//                         text-decoration: underline;
+//                         color: rgb(255, 255, 255);
+
+
+                        
+//                 @include respond-to(xssmall) {
+//                     color: rgb(255, 255, 255);
+//                     position: relative;
+//                     left: -18px;
+//                     font-size: 9px;
+//                     width: 92px;
+//                     display: block;
+//                     bottom: 198px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(small) {
+//                     color: rgb(255, 255, 255);
+//                     position: relative;
+//                     left: -18px;
+//                     font-size: 9px;
+//                     width: 92px;
+//                     display: block;
+//                     bottom: 198px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     color: rgb(255, 255, 255);
+//                     position: relative;
+//                     left: 33px;
+//                     font-size: 14px;
+//                     width: 92px;
+//                     display: block;
+//                     bottom: 174px;
+//                     border: none;
+//                 }
+//                     }
+//                 }
+//             }
+
+//         }
+
+//         // .cmp-teaser__action-container {
+//         //     .cmp-teaser__action-link {
+//         //         color: rgb(255, 255, 255);
+//         //         position: relative;
+//         //         left: 33px;
+//         //         font-size: 14px;
+//         //         width: 92px;
+//         //         display: block;
+//         //         text-decoration: underline;
+//         //         bottom: 36px;
+
+//         //         @include respond-to(xssmall) {
+//         //             color: rgb(255, 255, 255);
+//         //             position: relative;
+//         //             left: 17px;
+//         //             font-size: 9px;
+//         //             width: 92px;
+//         //             display: block;
+//         //             bottom: 198px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(small) {
+//         //             color: rgb(255, 255, 255);
+//         //             position: relative;
+//         //             left: 17px;
+//         //             font-size: 9px;
+//         //             width: 92px;
+//         //             display: block;
+//         //             bottom: 198px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(tabonly) {
+//         //             color: rgb(255, 255, 255);
+//         //             position: relative;
+//         //             left: 33px;
+//         //             font-size: 14px;
+//         //             width: 92px;
+//         //             display: block;
+//         //             bottom: 174px;
+//         //             border: none;
+//         //         }
+//         //     }
+//         // }
+
+//         .cmp-teaser__image {
+//             position: relative;
+//         }
+//     }
+// }
+
+// .keep-tabs-five {
+//     .cmp-teaser {
+//         position: relative;
+//         .cmp-teaser__content {
+//             position: absolute;
+//             color: white;
+//             z-index: 3;
+//             display: flex;
+//             flex-direction: column;
+//             // gap: 237px;
+//             justify-content: space-between; 
+//             height: 100%;
+
+//             @include respond-to(xssmall) {
+//                 height: 0;
+//             }
+
+//             .cmp-teaser__title {
+//                 position: relative;
+//                 top: 58px;
+//                 width: 100%;
+//                 // width: 184px;
+//                 max-width: 328px;
+//                 left: 35px;
+//                 font-weight: 400;
+//                 font-size: 3.125rem;
+//                 line-height: 1;
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     top: 8px;
+//                     width: 0px;
+//                     left: 17px;
+//                     font-weight: 400;
+//                     font-size: 18px;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     top: 8px;
+//                     width: 0px;
+//                     left: 17px;
+//                     font-weight: 400;
+//                     font-size: 18px;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     top: 18px;
+//                     width: 184px;
+//                     left: 35px;
+//                     font-weight: 400;
+//                     font-size: 34px;
+//                 }
+//             }
+//             .cmp-teaser__description{
+//                 .teaser-desc{
+//                     position: absolute;
+//                     left: 35px;
+
+//                     a{
+//                         font-size: 14px;
+//                         text-decoration: underline;
+//                         color: rgb(255, 255, 255);
+
+
+//                 @include respond-to(xssmall) {
+//                     position: relative;
+//                     left: -17px;
+//                     font-size: 9px;
+//                     width: 53px;
+//                     display: block;
+//                     bottom: 201px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(small) {
+//                     position: relative;
+//                     left: -17px;
+//                     font-size: 9px;
+//                     width: 53px;
+//                     display: block;
+//                     bottom: 201px;
+//                     border: none;
+//                 }
+
+//                 @include respond-to(tabonly) {
+//                     position: relative;
+//                     left: 33px;
+//                     font-size: 14px;
+//                     width: 92px;
+//                     display: block;
+//                     bottom: 172px;
+//                     border: none;
+//                 }
+//                     }
+//                 }
+//             }
+
+//         }
+
+//         // .cmp-teaser__action-container {
+//         //     .cmp-teaser__action-link {
+//         //         color: rgb(255, 255, 255);
+//         //         position: relative;
+//         //         left: 33px;
+//         //         font-size: 14px;
+//         //         width: 92px;
+//         //         display: block;
+//         //         text-decoration: underline;
+//         //         bottom: 36px;
+
+//         //         @include respond-to(xssmall) {
+//         //             position: relative;
+//         //             left: 18px;
+//         //             font-size: 9px;
+//         //             width: 53px;
+//         //             display: block;
+//         //             bottom: 201px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(small) {
+//         //             position: relative;
+//         //             left: 18px;
+//         //             font-size: 9px;
+//         //             width: 53px;
+//         //             display: block;
+//         //             bottom: 201px;
+//         //             border: none;
+//         //         }
+
+//         //         @include respond-to(tabonly) {
+//         //             position: relative;
+//         //             left: 33px;
+//         //             font-size: 14px;
+//         //             width: 92px;
+//         //             display: block;
+//         //             bottom: 172px;
+//         //             border: none;
+//         //         }
+//         //     }
+//         // }
+
+//         .cmp-teaser__image {
+//             position: relative;
+//         }
+//     }
+// }
+
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    //1280 x 800 (100%)
+     @media screen and (device-width: 1280px) {
+
+    //     .keep-tabs-one {
+    //         .cmp-teaser {
+    //             .cmp-teaser__content {
+    //                 position: absolute;
+    //                 color: white;
+    //                 z-index: 3;
+    //                 display: flex;
+    //                 gap: 88px;
+    //                 top: 331px;
+    //             }
+    //         }
+    //     }
+
+
+    //     .keep-tabs-one {
+    //         .cmp-teaser {
+    //             .cmp-teaser__content {
+    //                 .cmp-teaser__title {
+    //                     position: relative;
+    //                     top: 109px;
+    //                     width: 185px;
+    //                     left: 92px;
+    //                     font-weight: 100;
+    //                     font-size: 22px;
+    //                 }
+    //             }
+    //         }
+    //     }
+
+    //     .keep-tabs-one {
+    //         .cmp-teaser {
+    //             .cmp-teaser__content {
+    //                 .cmp-teaser__pretitle {
+    //                     position: relative;
+    //                     left: 88px;
+    //                     top: 158px;
+    //                     font-size: 47px;
+    //                     width: 209px;
+    //                     font-weight: 500;
+    //                     line-height: 36px;
+    //                 }
+    //             }
+    //         }
+    //     }
+
+        .keep-tabs-main{
+            .keep-tabs-container{
+                >.cmp-container{
+                    .keep-tabs-left{
+                        .teaser.keep-tabs-one {
+                            .cmp-teaser {
+                                .cmp-teaser__content {
+                                    .cmp-teaser__description{
+                                        .cp-content_title{
+                                            font-size: 4rem;
+                                        }
+                                        .cp_description{
+                                            font-size: 1.5rem;
+                                        }
+                                        .teaser-desc{
+                                            a{
+                                                font-size: 1rem;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .container.keep-tabs-right{
+                        >.cmp-container {
+                                .keep-tabs-two,.keep-tabs-three,.keep-tabs-four,.keep-tabs-five{
+                                    .cmp-teaser{
+                                        .cmp-teaser__content{
+                                            .cmp-teaser__title{
+                                                font-size: 4rem;
+                                            }
+                                            .cmp-teaser__description{
+                                                .teaser-desc{
+                                                    a{
+                                                        font-size: 1rem;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                            }
+                        }     
+                    }
+                }
+            }
+        }
+
+
+    //     .keep-tabs-two {
+    //         .cmp-teaser {
+    //             .cmp-teaser__content {
+    //                 .cmp-teaser__title {
+    //                     position: relative;
+    //                     top: 58px;
+    //                     width: 329px;
+    //                     left: 35px;
+    //                     font-weight: 400;
+    //                     font-size: 58px;
+    //                     line-height: 46px;
+    //                 }
+    //             }
+    //         }
+
+    //     }
+
+
+    //     .keep-tabs-two {
+    //         .cmp-teaser {
+    //             .cmp-teaser__action-container {
+    //                 .cmp-teaser__action-link {
+    //                     color: rgb(255, 255, 255);
+    //                     position: relative;
+    //                     left: 33px;
+    //                     font-size: 22px;
+    //                     width: 155px;
+    //                     display: block;
+    //                     /* border-bottom: 1px solid white; */
+    //                     /* bottom: 0px; */
+    //                     text-decoration: underline;
+    //                 }
+    //             }
+    //         }
+    //     }
+
+
+    //     .keep-tabs-four {
+    //         .cmp-teaser {
+    //             .cmp-teaser__content {
+    //                 .cmp-teaser__title {
+    //                     position: relative;
+    //                     top: 58px;
+    //                     width: 218px;
+    //                     left: 35px;
+    //                     font-weight: 400;
+    //                     font-size: 60px;
+
+    //                 }
+
+    //             }
+
+    //         }
+    //     }
+
+
+
+    //     .keep-tabs-four {
+    //         .cmp-teaser {
+    //             .cmp-teaser__action-container {
+    //                 .cmp-teaser__action-link {
+    //                     color: rgb(255, 255, 255);
+    //                     position: relative;
+    //                     left: 33px;
+    //                     font-size: 22px;
+    //                     width: 148px;
+    //                     display: block;
+    //                     /* border-bottom: 1px solid white; */
+    //                     bottom: 80px;
+    //                     text-decoration: underline;
+    //                 }
+    //             }
+    //         }
+
+    //     }
+
+
+
+    //     .keep-tabs-container {
+    //         .keep-tabs-five {
+    //             .cmp-teaser {
+    //                 .cmp-teaser__content {
+    //                     .cmp-teaser__title {
+    //                         position: relative;
+    //                         top: 58px;
+    //                         width: 184px;
+    //                         left: 35px;
+    //                         font-weight: 400;
+    //                         font-size: 58px;
+    //                     }
+    //                 }
+    //             }
+
+    //         }
+
+
+    //     }
+
+    //     .keep-tabs-five {
+    //         .cmp-teaser {
+    //             .cmp-teaser__action-container {
+    //                 .cmp-teaser__action-link {
+    //                     color: rgb(255, 255, 255);
+    //                     position: relative;
+    //                     left: 33px;
+    //                     font-size: 22px;
+    //                     width: 159px;
+    //                     display: block;
+    //                     /* border-bottom: 1px solid white; */
+    //                     bottom: 72px;
+    //                     text-decoration: underline;
+    //                 }
+
+    //             }
+    //         }
+
+    //     }
+
+
+    //     // 1366 x 768 (100%)
+    //     @media (max-width: 1366px) {}
+
+
+     }
+
+    // 1366 x 768 (125%)
+    // @media screen and (min-width: 1080px) and (max-width: 1094px) {
+
+
+    //     .keep-tabs-container {
+    //         // .keep-tabs-three {
+    //         //     .cmp-teaser {
+    //         //         .cmp-teaser__content {
+    //         //             .cmp-teaser__action-container {
+    //         //                 .cmp-teaser__action-link {
+    //         //                     color: rgb(255, 255, 255);
+    //         //                     position: relative;
+    //         //                     left: 33px;
+    //         //                     font-size: 22px;
+    //         //                     width: 155px;
+    //         //                     display: block;
+    //         //                     text-decoration: underline;
+    //         //                     bottom: 34px;
+    //         //                 }
+    //         //             }
+    //         //         }
+    //         //     }
+    //         // }
+
+    //         .keep-tabs-two {
+    //             .cmp-teaser {
+    //                 .cmp-teaser__content {
+    //                     .cmp-teaser__action-container {
+    //                         .cmp-teaser__action-link {
+    //                             color: rgb(255, 255, 255);
+    //                             position: relative;
+    //                             left: 33px;
+    //                             font-size: 21px;
+    //                             width: 141px;
+    //                             display: block;
+    //                             /* border-bottom: 1px solid white; */
+    //                             bottom: 80px;
+    //                             text-decoration: underline;
+    //                         }
+    //                     }
+    //                 }
+    //             }
+    //         }
+
+    //         .keep-tabs-three {
+    //             .cmp-teaser {
+    //                 .cmp-teaser__content {
+    //                     .cmp-teaser__title {
+    //                         position: relative;
+    //                         top: 58px;
+    //                         width: 254px;
+    //                         left: 35px;
+    //                         font-weight: 400;
+    //                         font-size: 58px;
+    //                         line-height: 59px;
+    //                     }
+
+    //                     .cmp-teaser__action-container {
+    //                         .cmp-teaser__action-link {
+    //                             color: rgb(255, 255, 255);
+    //                             position: relative;
+    //                             left: 33px;
+    //                             font-size: 21px;
+    //                             width: 141px;
+    //                             display: block;
+    //                             /* border-bottom: 1px solid white; */
+    //                             bottom: 155px;
+    //                             text-decoration: underline;
+    //                         }
+    //                     }
+    //                 }
+    //             }
+    //         }
+
+    //     }
+
+
+    // }
+}
+
+
+////// My New Code
+
+
+.keep-tabs-main{
+    .keep-tabs-text{
+        .section-title{
+            color: #A78A60;
+            font-size: 4rem;
+            max-width: 519px;
+            line-height: 65px;
+            width: 100%;
+            margin-bottom: 3rem;
+            font-family: Arial, Helvetica, sans-serif;
+
+            @include respond-to(medium) {
+                max-width: 100%;
+                font-size: 2rem;
+                text-align: center;
+            }
+
+            @include respond-to(small) {
+                font-size: 2.8rem;
+                line-height: 2.5rem;
+                margin-bottom: 1.5rem;
+            }
+        }
+        
+    }
+
+    // Main container for keep tabs
+    .keep-tabs-container{
+        >.cmp-container{
+            display: flex;
+            gap: 5px;
+
+            @include respond-to(small){
+                gap: 3px;
+            }
+
+            .keep-tabs-left{
+                .keep-tabs-one{
+                    position: relative;
+
+                    .cmp-teaser{
+                        .cmp-teaser__content{
+                                position: absolute;
+                                bottom: 12%;
+                                left: 12%;
+
+                                @include respond-to(small){
+                                    bottom: 0%;
+                                }
+
+                                @include respond-to(xssmall) {
+                                    bottom: 0%;
+                                    left: 5%;
+                                }
+                            
+                                .cmp-teaser__description{
+                                    p:has(.cp-content_title){
+                                        max-width: 100%;
+                                        margin-bottom: 1.5rem;
+
+                                        @include respond-to(xssmall){
+                                            max-width: 88%;
+                                            margin-bottom: .6rem;
+                                        }
+                                    }
+                                    .cp-content_title{
+                                        // font-size: 3rem;
+                                        // font-size: clamp(1.5rem, 3vw, 3rem);
+                                        font-size: 4.375rem;
+                                        color: #fff;
+                                        line-height: 70px;
+
+                                        @include respond-to(small) {
+                                            font-size: 2.5rem;
+                                            line-height: 28px;
+                                        }
+
+                                        @include respond-to(xssmall) {
+                                            font-size: 1.8rem;
+                                            line-height: 20px;
+                                        }
+                                    }
+                                    p:has(.cp_description){
+                                        max-width: 72%;
+                                        margin-bottom: 1.5rem;
+
+                                        @include respond-to(small) {
+                                            max-width: 78%;
+                                            line-height: 3px;
+                                        }
+
+                                        @include respond-to(xssmall) {
+                                            max-width: 77%;
+                                            margin-bottom: .6rem;
+                                        }
+                                    }
+                                    .cp_description{
+                                        // font-size: 1.125rem;
+                                        color: #fff;
+                                        line-height: 25px;
+                                        font-size: 30px;
+                                        // font-size: clamp(0.7rem, 1.5vw, 1.125rem);
+
+                                        @include respond-to(small) {
+                                            font-size: 15px;
+                                            line-height: 15px;
+                                        }
+
+                                        @include respond-to(xssmall) {
+                                            font-size: 12px;
+                                            line-height: 13px;
+                                        }
+                                    }
+
+                                    .teaser-desc{
+                                        a{
+                                            color: #fff;
+                                            text-decoration: underline;
+                                            font-size: 1.5rem;
+
+                                            @include respond-to(small) {
+                                                font-size: 10px;
+                                            }
+
+                                            @include respond-to(xssmall) {
+                                                font-size: 9px;
+                                            }
+
+                                            br{
+                                                @include respond-to(small) {
+                                                    display: none;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                        }
+                    }
+                }
+            }
+
+            .keep-tabs-right{
+                >.cmp-container{
+                    display: flex;
+                    gap: 5px;
+
+                    @include respond-to(small){
+                        gap: 3px;
+                    }
+
+                    .keep-tabs-five,.keep-tabs-four,.keep-tabs-three,.keep-tabs-two{
+                        >.cmp-teaser{
+                            position: relative;
+
+                            .cmp-teaser__content {
+                                position: absolute;
+                                display: flex;
+                                // justify-content: space-between;
+                                height: 100%;
+                                flex-direction: column;
+                                inset: 0;
+                                padding: 2rem;
+                                // padding: clamp(1rem, 2vw, 3rem);
+                                // left: 10%;
+                                // top: 15%;
+
+                                @include respond-to(small){
+                                    padding: .6rem;
+                                }
+
+                                .cmp-teaser__title{
+                                    // font-size: 2.9rem;
+                                    // font-size: clamp(1.9rem, 2.5vw, 4.3rem);
+                                    font-size: 70px;
+                                    color: #fff;
+                                    max-width: 100%;
+                                    line-height: 60px;
+                                    word-wrap: break-word;
+                                    font-family: Arial, Helvetica, sans-serif;
+                                    font-weight: 400;
+
+                                    @include respond-to(small) {
+                                        font-size: 31px;
+                                        line-height: 27px;
+                                        max-width: 100%;
+                                    }
+
+                                    @include respond-to(xssmall) {
+                                        font-size: 18px;
+                                        line-height: 18px;
+                                    }
+                                }
+
+                                .cmp-teaser__description{
+                                    margin-top: auto;
+
+                                    @include respond-to(small) {
+                                        margin-bottom: 1rem;
+                                    }
+
+                                    @include respond-to(xssmall) {
+                                        margin-bottom: .5rem;
+                                    }
+
+                                    .teaser-desc{
+                                        a{
+                                            color: #fff;
+                                            text-decoration: underline;
+                                            font-size: 1.5rem;
+
+                                            @include respond-to(small) {
+                                                font-size: .6rem;
+                                                line-height: 1;
+                                                display: block;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            .cmp-teaser__image{
+                                max-width: 412px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

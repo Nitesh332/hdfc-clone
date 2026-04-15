@@ -1,0 +1,22 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.popupObj="${caConfig.getCAProperties}">
+  <div class="video-popup-wrap">
+    <button class="${popupObj.videopopupCloseBtnClassname}">
+      <sly data-sly-test="${popupObj.videopopupCloseBtn}">
+        ${popupObj.audiopopupCloseBtn}
+      </sly>
+
+        <img src="${popupObj.fileReference}" alt="${popupObj.imageAltText}" class="${popupObj.videopopupCloseBtnClassname}"
+             data-sly-test="${!popupObj.audiopopupCloseBtn && popupObj.fileReference}" />
+
+      <sly data-sly-test="${!popupObj.videopopupCloseBtn && !popupObj.fileReference}">
+        close
+      </sly>
+    </button>
+  <video controls="">
+    <source id="video-src" src="" type="video/mp4" />
+  </video>
+  <iframe id="iframe-src" src="" title="Video iFrame"></iframe>
+</div>
+</sly>
+</sly>

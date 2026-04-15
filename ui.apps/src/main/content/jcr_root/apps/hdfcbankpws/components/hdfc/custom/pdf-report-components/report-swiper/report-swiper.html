@@ -1,0 +1,226 @@
+<sly data-sly-use.impactReportObj="${'com.hdfcbank.pws.core.models.NewsPDFRowModel'}">
+    <sly data-sly-test.impactObjCfData="${impactReportObj.getMediaRoomPdf}" />
+
+        <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+            <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+            <sly data-sly-list.swiperObj="${caConfig.getCAProperties}">
+        
+            <div id="${swiperModel.id}" class="cmp-carousel swiper-container"
+            data-swiperContainerClass="${properties.swiperContainerClass @context = 'text'}" role="group"
+            aria-label="${swiperModel.accessibilityLabel}" aria-live="polite" aria-roledescription="carousel"
+            data-cmp-is="carousel" data-cmp-autoplay="${(wcmmode.edit || wcmmode.preview) ? '' : swiperModel.autoplay}"
+            data-cmp-delay="${swiperModel.delay @ context='attribute'}" data-cmp-autopause-disabled="${swiperModel.autopauseDisabled @ context='text'}"
+            data-placeholder-text="${wcmmode.edit && 'Please add Carousel components here' @ i18n}"
+            data-aos="${swiperObj.aosEffect @context='text'}" data-aos-duration="${swiperObj.aosDuration @context='text'}"
+            data-aos-delay="${swiperObj.aosDelay @context='text'}" data-aos-offset="${swiperObj.aosOffset @context='text'}"
+            data-aos-anchor="${swiperObj.aosAnchor @context='text'}" jsname="aosInit" data-onparent="${swiperObj.listApplyParent @ context='text'}"
+            data-delaystep="${swiperObj.aosDelayStep @context='text'}" data-durationstep="${swiperObj.aosDurationStep @context='text'}"
+            data-aos-anchor-placement="${swiperObj.aosnchorPlacement @context='text'}">
+        
+                <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'childAosField'}">
+                    <sly data-sly-list.childAosItems="${caData.children}">
+                        <input type="hidden" data-aoselements="${childAosItems.aosChildElementName @context = 'text'}"
+                        data-multiple="${childAosItems.applyOnMultiple @context = 'text'}" />
+                    </sly>
+                    </sly>
+                </sly>
+        
+        
+            <sly data-sly-call="${controlsTemplate.controls @ swiperModel=swiperModel}"
+                data-sly-test="${swiperModel.controlsPrepended}">
+            </sly>
+        
+            <div class="input_get_div" data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                data-autoheight="${properties.isAutoHeight @context='html'}"
+                data-autowidth="${properties.isAutoWidth @context='html'}"
+                data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                data-infinite="${swiperModel.getInfinite @context='html'}"
+                data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                data-delay="${swiperModel.getIsdelay @context='html'}" data-speed="${swiperModel.getIsSpeed @context='html'}"
+                data-direction="${swiperModel.getDirection @context='html'}"
+                data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                data-watchState="${swiperModel.getWatchState @context='html'}"
+                data-mousewheelenable="${properties.enableMouseWheel @context='html'}"
+                data-enabled="${swiperModel.getEnabled @context='html'}"
+                data-keepQuery="${swiperModel.getKeepQuery @context='html'}" data-key="${swiperModel.getKey @context='html'}"
+                data-control="${swiperModel.getControl @context = 'html'}" data-inverse="${swiperModel.inverse @context = 'html'}"
+                data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                data-effectmobile="${properties.indicatoreffectsMobile @context = 'html'}" data-shadow="${swiperModel.getShadow @context='html'}"
+                data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                data-next="${swiperModel.getNext @context='html'}" data-prev="${swiperModel.getPrev @context='html'}"
+                data-perspective="${swiperModel.getPerspective  @context='html'}"
+                data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                data-crossFade="${swiperModel.getCrossFade @context='html'}" data-depth="${swiperModel.getDepth  @context='html'}"
+                data-modifier="${swiperModel.getModifier  @context='html'}"
+                data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                data-stretch="${swiperModel.getStretch @context='html'}" data-scale="${swiperModel.getScale @context='html'}"
+                data-accessibility="${swiperModel.accessibility @context = 'html'}"
+                data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                data-root="${swiperModel.getRoot  @context='html'}"
+                data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                data-centeredSlidesMobile="${properties.centeredSlidesMobile @context = 'html'}"
+                data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                data-autofocusslide="${swiperObj.autoFocusSlide @context='html'}"
+                data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                data-scaleMobile="${swiperModel.getScaleMobile @context='html'}" data-ismobilecheck="${properties.isMobile @context = 'html'}"
+                data-isdesktop="${properties.isDesktop @context = 'html'}" data-breakpointmobile="${properties.breakpointMobile @context = 'html'}"
+                data-enablePreLoad="${properties.enablePreLoad @context = 'html'}"
+                data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile @context = 'html'}"
+                data-infiniteDifferentEffect="${properties.infiniteSecondEffect @context = 'html'}" data-jsonObject="${swiperModel.jsonObject @context = 'html'}"
+                data-slideindicator="${properties.slideIndicator @context = 'html'}">
+            </div>
+        
+            <div class="swiper-wrapper" >
+                <sly data-sly-list.impactReportData="${impactObjCfData}">
+                    <div class="swiper-slide project-box">
+                        <div aria-label="${impactReportData.description}" tabindex="0" class="pdf-icon">
+                            <sly data-sly-use.dmService="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=swiperObj.pdfImageTest, imageFormat=swiperObj.dmPreset}" />
+                            <img data-src="${dmService.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" alt="Download Pdf ${swiperObj.pdfImageAltText}" class="lozad"></div>
+                        <div class="content-box">
+                            <h5 tabindex="0" class="pdf-title">${impactReportData.description @context = 'html'}</h5>
+                            <span tabindex="0" class="pdf-detail">
+                                ${impactReportData.pdfTitle @context='html'}
+                            </span>
+                            <div class="btn-box social-content-wrapper" >
+                                <a class="cmp-button-cta ${swiperObj.classname ? swiperObj.classname : 'all-btn view-report'}"
+                                   title="${impactReportData.description}" 
+                                   target="${swiperObj.target ? '_blank' : '_self'}"
+                                   href="${impactReportData.pdfUrl}"
+                                   data-bgcolor="${swiperObj.backgroundColor @context='attribute'}"
+                                   data-textcolor="${swiperObj.textColor @context='attribute'}"
+                                   data-bordercolor="${swiperObj.borderColor @context='attribute'}"
+                                   data-hoverbgcolor="${swiperObj.hoverBackgroundColor @context='attribute'}"
+                                   data-hovertextcolor="${swiperObj.hoverTextColor @context='attribute'}" 
+                                   data-iconcolor="${swiperObj.iconColor @context='attribute'}"
+                                   data-iconcolorhover="${swiperObj.iconColorHover @context='attribute'}"
+                                   data-labeltext="${swiperObj.ctaText @context='attribute'}"
+                                   data-sly-attribute.disabled="${impactReportData.disablePdfPreview == 'true'}"
+                                   data-sly-test="${impactReportData.isPreviewAvaliable}">
+                                    <p>${swiperObj.ctaText}</p>
+                                    <span class="cmp-button__icon ${swiperObj.icon ? swiperObj.icon : 'report-icon icon-share-external'}"></span>
+                                </a>
+                                <a aria-label="Download pdf ${impactReportData.pdfTitle}" href="${impactReportData.pdfUrl}"
+                                    class="all-btn download-btn"
+                                    data-sly-attribute.download="${impactReportData.isPdfDowloadable == 'true'}"
+                                    data-sly-attribute.disabled="${impactReportData.disablePdfDownload == 'true'}"
+                                    data-sly-test="${impactReportData.isPdfDowloadable}">
+                                        <span class="icon-download2"></span>
+                                </a>
+                                <div class="sharedropdown">
+                                    <ul class="list-share">
+                                        <sly data-sly-use.pdfUrl="${'urlEncoder.js' @data=impactReportData.pdfUrl,scheme=request.scheme,serverName=request.serverName}" />
+                                        <li data-sly-test="${swiperObj.whatsappClass}">
+                                            <a aria-label="whatsapp link" href="" class="${swiperObj.whatsappClass}">
+                                                <span class="icon icon-whatsapp-filled"></span>
+                                            </a>
+                                        </li>
+                                        <li data-sly-test="${swiperObj.linkdlnClass}">
+                                            <a aria-label="linkedin link" class="${swiperObj.linkdlnClass}">
+                                                <span class="icon icon-linkedin"></span>
+                                            </a>
+                                        </li>
+                                        <li data-sly-test="${swiperObj.twitterClass}">
+                                            <a aria-label="twitterX link" href="" class="${swiperObj.twitterClass}">
+                                                <span class="icon icon-twitter-square"></span>
+                                            </a>
+                                        </li>
+                                        <li data-sly-test="${swiperObj.printClass}">
+                                            <a aria-label="print" href="" class="${swiperObj.printClass}">
+                                                <span class="icon icon-print"></span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <a aria-label="Share pdf ${impactReportData.pdfTitle}" class="all-btn share-box social-share social-share-links"
+                                    data-sly-test="${impactReportData.isSocialShareable}"
+                                    data-sly-attribute.disabled="${impactReportData.disableSocialShare == 'true'}">
+                                    <span class="icon-share"></span>
+                                </a>
+                            </div>  
+                        </div>
+                    </div>
+                </sly>
+            </div>
+        
+            <div class="swiper-pagination ${properties.swiperContainerClass}-pagination"
+                data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+
+            <div class="swiper-btn-wrap" data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+                <div class="swiper-button-prev ${properties.swiperContainerClass}-prev"
+                data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+                <div class="slide-indicator" data-sly-test="${properties.slideIndicator}"></div>
+                <div class="swiper-button-next ${properties.swiperContainerClass}-next"
+                data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+            </div>
+            <sly
+                data-sly-resource="${resource.path @ resourceType='wcm/foundation/components/parsys/newpar', appendPath='/*', decorationTagName='div', cssClassName='new section aem-Grid-newComponent'}"
+                data-sly-test="${(wcmmode.edit || wcmmode.preview) && swiperModel.items.size < 1}"></sly>
+        
+            <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints @context = 'html'}"
+                data-centeredslidemobile="${responsiveList.centeredSlidemobile @context = 'html'}"
+                data-offsetafter="${responsiveList.offsetAfter @context = 'html'}" data-freemode="${responsiveList.freeMode @context = 'html'}" data-shortswipes="${responsiveList.shortSwipes @context = 'html'}"
+                data-watchslidesprogress="${responsiveList.watchSlidesProgress @context = 'html'}" data-slidepergroup="${responsiveList.slidesPerGroup @context = 'html'}"
+                data-sliderperview="${responsiveList.sliderperview @context = 'html'}" data-spaceBetween="${responsiveList.spaceBetween @context = 'html'}"
+                data-isArrowMulti="${responsiveList.isArrowMulti @context = 'html'}" data-IsdotsMulti="${responsiveList.isDotMulti @context = 'html'}"
+                data-direction="${responsiveList.directionResponsive @context = 'html'}" data-centeredSlidesMobile="${responsiveList.centeredSlidesMobile @context = 'html'}">
+        
+                </div>
+            </sly>
+            </div>
+            </sly>
+        </sly>
+
+</sly>

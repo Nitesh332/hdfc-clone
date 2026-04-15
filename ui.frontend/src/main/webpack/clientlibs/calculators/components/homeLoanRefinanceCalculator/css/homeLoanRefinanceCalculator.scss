@@ -1,0 +1,35 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.home-loan-refinance.calculatorsWrapper {
+    >.cmp-container {
+        @include respond-to(xssmall) {
+            padding: 30px 16px;
+        }
+    }
+
+    .home-loan-refinance-container {
+        .calc_form_wrap {
+            >p.heading,
+            >div.heading {
+                font-size: 1rem;
+                font-family: OpenSans_Semibold,sans-serif;
+                line-height: 1.25rem;
+                color: #004c8f;
+                margin: 0 0 2rem;
+            }
+        }
+    }
+}
+
+body.darkscreen {
+    .home-loan-refinance.calculatorsWrapper {
+        .home-loan-refinance-container {
+            .calc_form_wrap {
+                >p.heading,
+                >div.heading {
+                    color: #a3baf9;
+                }
+            }
+        }
+    }
+}

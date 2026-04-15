@@ -1,0 +1,14 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.report-section {
+    .report-row.logout-cards {
+        .report-box {
+            .teaser-title {
+                @include respond-to(small) {
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+}

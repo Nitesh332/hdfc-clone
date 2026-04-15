@@ -1,0 +1,228 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.grievance-digital-product-detail {
+    .card.pd-benefits_container {
+
+        >.cmp-container {
+            align-items: start;
+
+            @include respond-to(large) {
+                display: flex;
+                align-items: start;
+            }
+
+            @include respond-to(medium) {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            @include respond-to(small) {
+                padding: 30px 20px;
+            }
+        }
+
+        .pd-beneftis_contentwrap {
+            .cmp-teaser__content {
+                .section-title {
+                    font-size: 2.25rem;
+
+                    @include respond-to(medium) {
+                        font-size: 1.625rem;
+                        margin-bottom: .75rem;
+                    }
+                }
+
+                .sub-title {
+                    font-size: 1.25rem;
+                    font-family: $font-openbold;
+                    margin-bottom: .75rem;
+
+                    @include respond-to(medium) {
+                        font-size: 14px;
+                    }
+
+                    .description {
+                        @include respond-to(xssmall) {
+                            line-height: normal;
+                        }
+
+                        .breakline {
+                            @include respond-to(medium) {
+                                display: inline;
+                            }
+                            @include respond-to(xssmall){
+                                display: block;
+                            }
+                        }
+                    }
+                }
+
+                ul {
+                    li {
+
+                        color: #535353;
+
+                        @include respond-to(medium){
+                            font-size: 14px;
+                        }
+
+                        .icon {
+                            color: #004c8f;
+                        }
+
+                        .h-line{
+                            margin-bottom: 0;
+                            height: 4px;
+                        }
+
+                        a {
+                            color: #535353;
+                            @include respond-to(medium){
+                                font-size: 14px;
+                            }
+                        }
+
+                        .item-heading{
+                            color: #535353;
+                            @include respond-to(medium){
+                                font-size: 14px;
+                            }
+                        }
+
+                        .icon-right-tick {
+                            color: #31c48d;
+                        }
+
+                        br {
+                            @include respond-to(small) {
+                                display: none;
+                            }
+                        }
+
+                        .breakline {
+                            @include respond-to(medium) {
+                                display: inline;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .pd-beneftis_imgwrapp {
+            margin-bottom: 0;
+
+            @include respond-to(small) {
+                margin-bottom: 0;
+            }
+        }
+    }
+}
+
+.tab-item-component.pd-benefits_cardouter{
+    .pd-benefits_container{
+        .teaser{
+            .cmp-teaser__content{
+                .cmp-teaser__description{
+                    .sub-title{
+                        .description{
+                            @include respond-to(medium){
+                                font-size: 1rem;
+                            }
+                            .breakline{
+                                display: block;
+                            }
+                        }
+                    }
+
+                    ul{
+                        li{
+                            @include respond-to(xssmall){
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+                
+            }
+        }   
+    }
+}
+
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        
+    }
+
+    // 1366 x 100%
+    @media (max-width: 1366px) {
+        
+    }
+
+    // 1366 x 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .grievance-digital-product-detail{
+            .card.pd-benefits_container{
+                >.cmp-container{
+                    max-width: 1070px;
+                }
+                .pd-beneftis_contentwrap{
+                    padding-right: 20px;
+                    .cmp-teaser__content{
+                        .sub-title{
+                            .description{
+                                .breakline{
+                                    display: block;
+                                }
+                            }
+                        }
+                        ul{
+                            li{
+                                font-size: 14px;
+
+                                a{
+                                    font-size: 14px;
+                                }
+
+                                .item-heading{
+                                    font-size: 14px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+body.darkscreen {
+    .grievance-digital-product-detail {
+        .quick-benefit_list.pd-beneftis_contentwrap {
+            .cmp-teaser__content {
+                ul {
+                    li {
+                        color: #fff;
+
+                        .icon {
+                            color: #a3baf9;
+
+                            &.icon-right-tick{
+                                color: #31c48d;
+                            }
+                        }
+
+                        a {
+                            color: #fff;
+                        }
+                        .item-heading{
+                            color: #fff;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

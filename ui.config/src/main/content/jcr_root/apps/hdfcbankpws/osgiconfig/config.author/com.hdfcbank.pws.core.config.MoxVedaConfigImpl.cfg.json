@@ -1,0 +1,26 @@
+{
+  "notificationHeader": "AuthKey",
+  "apiPath": "/content/dam/hdfcbankpws/in/en/publish-page-data",
+  "notificationAuthenticationKey": "6FEA-FE74-160E-9586-0ADC-9399-C85A-1DC0",
+  "siteRootPath": "/content/hdfcbankpws/in/en",
+  "enabledProcessNinePath": true,
+  "count": "3",
+  "apiMethod": "Post",
+  "enabled": false,
+  "languages": [
+    "hindi",
+    "malayalam",
+    "kannada",
+    "tamil",
+    "telugu"
+  ],
+  "processNineAPIURL": "https://process9-hdfcsites-sit.adobecqms.net/hindi/processpage",
+  "set": "50",
+  "processNineAuthenticationKey": "CF4B-2BCF-BDC8-186F-498D-141A-4CB9-604D",
+  "notificationAPIURL": "https://pws-hdfcsites-sit.adobecqms.net/hindi/processpage",
+  "hdfcPWSDomainUrl": "https://pws-hdfcsites-sit.adobecqms.net",
+  "homePagePath": "/content/hdfcbankpws/in/en/personal-banking",
+  "moxVedaDomainUrl": "https://process9-hdfcsites-sit.adobecqms.net",
+  "processNineHeader": "AuthKey",
+  "delay": "30"
+}

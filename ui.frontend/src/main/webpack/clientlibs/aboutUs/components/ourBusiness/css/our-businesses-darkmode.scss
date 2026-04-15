@@ -1,0 +1,58 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+  .our-businesses {
+    .cmp-container {
+      .our-business-card {
+        background: #1b1b1b;
+        border: 1px solid rgba(255, 255, 255, .2);
+        color: #fff;
+
+        .cmp-teaser {
+          .cmp-teaser__title {
+            color: #fff;
+            border-bottom: 1px solid rgba(255, 255, 255, .2);
+            background: #1b1b1b;
+          }
+
+          .badge {
+            a {
+              color: #A3BAF9;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .our-businesses.pd-features_wrapper>.cmp-container .section-title {
+    color: #fff !important;
+  }
+
+  .our-businesses .cmp-container .our-business-card .cmp-teaser__content .cmp-teaser__description {
+    color: #fff;
+    border: unset;
+  }
+
+  .our-businesses .cmp-container .our-business-card .cmp-teaser__content .cmp-teaser__description ul li::before {
+    color: #fff;
+  }
+
+  .our-businesses .tabs-blocks>.cmp-tabs .cmp-tabs_swiper .swiper-btn-wrap .swiper-button-next::after,
+  .our-businesses .tabs-blocks>.cmp-tabs .cmp-tabs_swiper .swiper-btn-wrap .swiper-button-prev::after {
+    color: #A3BAF9;
+  }
+
+  .our-businesses .cmp-container .our-business-card .cmp-teaser__content .cmp-teaser__description::-webkit-scrollbar-thumb {
+    background: #a3baf9;
+  }
+
+  .our-businesses .cmp-container .our-business-card .cmp-teaser__content .cmp-teaser__description::-webkit-scrollbar-track {
+    background: #616161;
+  }
+
+  .our-businesses .tabs-blocks .cmp-tabs .swiper-button-prev.swiper-button-disabled::after,
+  .our-businesses .tabs-blocks .cmp-tabs .swiper-button-next.swiper-button-disabled::after {
+    color: rgba(255, 255, 255, 0.3) !important;
+  }
+}

@@ -1,0 +1,453 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+  <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @context='html'}">
+    <div class="tabs panelcontainer">
+      <div
+        data-cmp-data-layer="{&quot;tabs-calculator&quot;:{&quot;shownItems&quot;:[&quot;tabs-calculator-item-b1519842b7cmp&quot;],&quot;@type&quot;:&quot;core-components-examples/components/tabs&quot;}}"
+        data-placeholder-text="false" class="cmp-tabs">
+        <div
+          data-cmp-data-layer="{&quot;tabs-choice-item-c2ef7f1373&quot;:{&quot;@type&quot;:&quot;core-components-examples/components/tabs/item&quot;,&quot;dc:title&quot;:&quot;FixedDeposit&quot;}}"
+          data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-hidden="true"
+          aria-labelledy="tabs-calculator-item-b1519842b7-tab" class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+          <div class="calc_wrap">
+            <form autocomplete="off" class="calc_form_wrap">
+              <h3  class="rangeMainTitle">${calcValues.mainTitle}</h3>
+              <div class="range_container">
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfTaxPay} slider-icon">
+                      <img src="${calcValues.fileReferenceOfTaxPay}" alt="icon"
+                        data-sly-test="${calcValues.fileReferenceOfTaxPay}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCTaxPayment-Amt">${calcValues.titleOfTaxPay @context= "html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfTaxPay}</span>
+                        <input id="bDCTaxPayment-Amt" name="bDCTaxPayment-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfTaxPay}"
+                          value="${calcValues.defaultValueOfTaxPay}" maxlength="${calcValues.maxLengthOfTaxPay}"
+                          inputmode="numeric" type="tel" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfTaxPay}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCTaxPaymentRange" name="bDCTaxPayment_slider" type="range"
+                        min="${calcValues.minAmtOfTaxPay}" aria-label="${calcValues.titleOfTaxPay @context= 'text'}"
+                        max="${calcValues.maxAmtOfTaxPay}" step="${calcValues.stepsOfTaxPay}"
+                        value="${calcValues.defaultValueOfTaxPay}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfTaxPay}
+                        ${calcValues.minAmtLabelOfTaxPay}</span>
+                      <span class="max_amt">${calcValues.currencySymbolOfTaxPay}
+                        ${calcValues.maxAmtLabelOfTaxPay}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfTelUtility} slider-icon">
+                      <img src="${calcValues.fileReferenceOfTelUtility}" alt="Telecom and Utility" width="45"
+                        height="12" data-sly-test="${calcValues.fileReferenceOfTelUtility}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCTelUtility-Amt">${calcValues.titleOfTelUtility @context=
+                        "html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfTelUtility}</span>
+                        <input id="bDCTelUtility-Amt" name="bDCTelUtility-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfTelUtility}"
+                          value="${calcValues.defaultValueOfTelUtility}" maxlength="${calcValues.maxLengthOfTelUtility}"
+                          inputmode="numeric" type="tel" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfTelUtility}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCTelUtilityRange" name="bDCTelUtility_slider" type="range"
+                        aria-label="${calcValues.titleOfTelUtility @context= 'text'}"
+                        min="${calcValues.minAmtOfTelUtility}" max="${calcValues.maxAmtOfTelUtility}"
+                        step="${calcValues.stepsOfTelUtility}" value="${calcValues.defaultValueOfTelUtility}"
+                        class="slider"></div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfTelUtility}
+                        ${calcValues.minAmtLabelOfTelUtility}</span>
+                      <span class="max_amt">${calcValues.currencySymbolOfTelUtility}
+                        ${calcValues.maxAmtLabelOfTelUtility}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfMarket} slider-icon">
+                      <img src="${calcValues.fileReferenceOfMarket}" alt="Super Market" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfMarket}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCGroceries-Amt">${calcValues.titleOfMarket @context= "html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfMarket}</span>
+                        <input id="bDCGroceries-Amt" name="bDCGroceries-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfMarket}"
+                          value="${calcValues.defaultValueOfMarket}" maxlength="${calcValues.maxLengthOfMarket}"
+                          inputmode="numeric" type="tel" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfMarket}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCGroceriesRange" name="bDCGroceries_slider" type="range"
+                        aria-label="${calcValues.titleOfMarket @context= 'text'}" min="${calcValues.minAmtOfMarket}"
+                        max="${calcValues.maxAmtOfMarket}" step="${calcValues.stepsOfMarket}"
+                        value="${calcValues.defaultValueOfMarket}" class="slider">
+                      </div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfMarket}
+                        ${calcValues.minAmtLabelOfMarket}</span>
+                      <span class="max_amt">${calcValues.currencySymbolOfMarket}
+                        ${calcValues.maxAmtLabelOfMarket}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfRestro} slider-icon">
+                      <img src="${calcValues.fileReferenceOfRestro}" alt="Restaurant" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfRestro}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCRestaurant-Amt">${calcValues.titleOfRestro
+                        @context= "html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfRestro}</span>
+                        <input id="bDCRestaurant-Amt" name="bDCRestaurant-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfRestro}"
+                          value="${calcValues.defaultValueOfRestro}" maxlength="${calcValues.maxLengthOfRestro}"
+                          inputmode="numeric" type="tel" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfRestro}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCRestaurantRange" name="bDCRestaurant_slider" type="range" aria-label="${calcValues.titleOfRestro
+                        @context= 'text'}" min="${calcValues.minAmtOfRestro}" max="${calcValues.maxAmtOfRestro}"
+                        step="${calcValues.stepsOfRestro}" value="${calcValues.defaultValueOfRestro}" class="slider">
+                      </div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfRestro}
+                        ${calcValues.minAmtLabelOfRestro}</span>
+                      <span class="max_amt">${calcValues.currencySymbolOfRestro}
+                        ${calcValues.maxAmtLabelOfRestro}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfEntertainment} slider-icon">
+                      <img src="${calcValues.fileReferenceOfEntertainment}" alt="" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfEntertainment}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCEntertainment-Amt">${calcValues.titleOfEntertainment
+                        @context="html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfEntertainment}</span>
+                        <input id="bDCEntertainment-Amt" name="bDCEntertainment-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfEntertainment}"
+                          value="${calcValues.defaultValueOfEntertainment}"
+                          maxlength="${calcValues.maxLengthOfEntertainment}" inputmode="numeric" type="tel"
+                          class="numericOnly">
+                        <span style="display:none;" class="tooltip">${calcValues.errMsgOfEntertainment}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCEntertainmentRange" name="bDCEntertainment_slider" type="range"
+                        aria-label="${calcValues.titleOfEntertainment @context='text'}"
+                        min="${calcValues.minAmtOfEntertainment}" max="${calcValues.maxAmtOfEntertainment}"
+                        step="${calcValues.stepsOfEntertainment}" value="${calcValues.defaultValueOfEntertainment}"
+                        class="slider"></div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfEntertainment}
+                        ${calcValues.minAmtLabelOfEntertainment}</span>
+                      <span class="max_amt">${calcValues.currencySymbolOfEntertainment}
+                        ${calcValues.maxAmtLabelOfEntertainment}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfsmartbuy} slider-icon">
+                      <img src="${calcValues.fileReferenceOfsmartbuy}" alt="" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfsmartbuy}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCPaySmart-Amt">${calcValues.titleOfsmartbuy
+                        @context= "html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfsmartbuy}</span>
+                        <input id="bDCPaySmart-Amt" name="bDCPaySmart-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfsmartbuy}"
+                          value="${calcValues.defaultValueOfsmartbuy}" maxlength="${calcValues.maxLengthOfsmartbuy}"
+                          inputmode="numeric" type="tel" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfsmartbuy}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCPaySmartRange" name="bDCPaySmart_slider" type="range" aria-label="${calcValues.titleOfsmartbuy
+                        @context= 'text'}" min="${calcValues.minAmtOfsmartbuy}" max="${calcValues.maxAmtOfsmartbuy}"
+                        step="${calcValues.stepsOfsmartbuy}" value="${calcValues.defaultValueOfsmartbuy}"
+                        class="slider"></div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfsmartbuy}
+                        ${calcValues.minAmtLabelOfsmartbuy}</span>
+                      <span class="max_amt">${calcValues.currencySymbolOfsmartbuy}
+                        ${calcValues.maxAmtLabelOfsmartbuy}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfautopay} slider-icon">
+                      <img src="${calcValues.fileReferenceOfautopay}" alt="" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfautopay}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="bDCAutopayDCard-Amt">${calcValues.titleOfautopay @context="html"}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfautopay}</span>
+                        <input id="bDCAutopayDCard-Amt" name="bDCAutopayDCard-Amt"
+                          placeholder="${calcValues.PlaceholderValueOfautopay}"
+                          value="${calcValues.defaultValueOfautopay}" maxlength="${calcValues.maxLengthOfautopay}"
+                          inputmode="numeric" type="tel" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfautopay}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="bDCAutopayDCardRange" name="bDCAutopayDCard_slider" type="range"
+                        aria-label="${calcValues.titleOfautopay @context='text'}" min="${calcValues.minAmtOfautopay}"
+                        max="${calcValues.maxAmtOfautopay}" step="${calcValues.stepsOfautopay}"
+                        value="${calcValues.defaultValueOfautopay}" class="slider">
+                      </div>
+                    </div>
+                    <div class="number_wrap">
+                      <span class="min_amt">${calcValues.currencySymbolOfautopay} ${calcValues.minAmtLabelOfautopay}
+                      </span>
+                      <span class="max_amt">${calcValues.currencySymbolOfautopay}
+                        ${calcValues.maxAmtLabelOfautopay}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="bDCSavings" bDCTaxPayCashbackDataVal="${calcValues.bDCTaxPayCashbackDataVal}"
+                  bDCTelUtilitiesCashbackDataVal="${calcValues.bDCTelUtilitiesCashbackDataVal}"
+                  bDCGroceryCashbackDataVal="${calcValues.bDCGroceryCashbackDataVal}"
+                  bDCRestaurantsCashbackDataVal="${calcValues.bDCRestaurantsCashbackDataVal}"
+                  bDCEntertainmentCashbackDataval="${calcValues.bDCEntertainmentCashbackDataval}"
+                  bDCSmartBuyCashbackDataVal="${calcValues.bDCSmartBuyCashbackDataVal}"
+                  bDCAutoPayDcCashbackDataVal="${calcValues.bDCAutoPayDcCashbackDataVal}"
+                  categoriesSumDataVal="${calcValues.categoriesSumDataVal}"
+                  bDCTotalSmartBuyCashbackDataVal="${calcValues.bDCTotalSmartBuyCashbackDataVal}"
+                  bDCTotalAutoPayDcCashbackDataVal="${calcValues.bDCTotalAutoPayDcCashbackDataVal}"
+                  class="inner-content"></div>
+              </div>
+            </form>
+            <div id="secndClm" class="graph_wrap">
+              <div id="total-mSpend-section" class="total-mSpend-section">
+                <sly
+                  data-sly-use.dmServiceLevelOne="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceLevelOne, imageFormat=calcValues.dmPreset}" />
+                <img class="creditCard-img ${calcValues.disableLazyLoadingLevelOneImg ? '' : 'lozad'}"
+                  data-src="${calcValues.disableLazyLoadingLevelOneImg ? '' : dmServiceLevelOne.getDMURL @context='html'}"
+                  src="${calcValues.disableLazyLoadingLevelOneImg ?  dmServiceLevelOne.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                  alt="${calcValues.altTextLevelOne}" data-sly-test="${calcValues.fileReferenceLevelOne}">
+
+                <div class="totalcalc-card">
+                  <div class="calc-title" aria-live="polite" role="status"><span aria-label="Your total monthly spends are"
+                      class="emi_amt_text">${calcValues.levelOneLabel}</span>
+                    <p  aria-label="10,747" class="emi_amt"><span
+                        class="rupee">${calcValues.levelOneSymbol}</span><span id="bDCTotalMSpends">3,20,000</span></p>
+                  </div>
+                  <div class="btn-wrap">
+                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                      <sly data-sly-test="${caData.name == 'levelOneactions'}">
+                        <sly data-sly-list.action="${caData.children}">
+                          <button class="cmp-teaser__action-link ${action.ctaClassName}" id="${action.idAction}"
+                            href="${action.link}" target='${action.linkTarget}'
+                            title="${action.linkAltText ? action.linkAltText : action.text}"
+                            rel="${action.enableNofollow}" data-textcolor='${action.textColor @ context="text"}'
+                            data-bgcolor='${action.bgColor @ context="text"}'
+                            data-bordercolor='${action.borderColor @ context="text"}'
+                            data-hoverbgcolor='${action.hoverBgColor @ context="text"}'
+                            data-hovertextcolor='${action.hoverTextColor @ context="text"}'
+                            data-iconcolor="${action.iconColor @ context='text'}"
+                            data-iconcolorhover="${action.iconColorHover @ context='text'}"
+                            data-labeltext="${action.text @ context='text'}"
+                            data-sly-element="${action.link ? 'a' : 'button'}"
+                            data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                            <span class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                              data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                          </button>
+                        </sly>
+                      </sly>
+                    </sly>
+                  </div>
+                  <div id="errorMessageIfZero">${calcValues.levelOneErrorMessage ? calcValues.levelOneErrorMessage :
+                    "Please update your expenses"}</div>
+                </div>
+              </div>
+            </div>
+
+            <div id="anuallSaving" class="graph_wrap">
+              <div id="saving-calc-section" class="saving-calc-section compactContainerWidth">
+                <div class="main_emi_amt_wrap">
+                  <div class="emi_amt_wrap">
+                    <div class="amt_txt_wrap" aria-live="polite" role="status"><span  aria-label="You can save up to"
+                        class="emi_amt_text">${calcValues.levelTwoLabel}</span>
+                      <p  aria-label="10,747" class="emi_amt"><span
+                          class="rupee">${calcValues.levelTwoSymbol}</span><span
+                          id="totalBDCAnnualSvg">3,20,000</span><span  aria-label="Annually"
+                          class="emi_amt_text">${calcValues.levelTwoUnit}</span></p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="btn_wrap">
+                  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'levelTwoActionsField'}">
+                      <sly data-sly-list.action="${caData.children}">
+                        <button class="cmp-teaser__action-link ${action.ctaClassNameLevelTwo}"
+                          id="${action.idActionLevelTwo}" href="${action.linkLevelTwo}"
+                          target='${action.linkTargetLevelTwo}'
+                          title="${action.linkAltTextLevelTwo ? action.linkAltTextLevelTwo : action.levelTwoText}"
+                          rel="${action.enableNofollowLevelTwo}"
+                          data-textcolor='${action.textColorLevelTwo @ context="text"}'
+                          data-bgcolor='${action.bgColorLevelTwo @ context="text"}'
+                          data-bordercolor='${action.borderColorLevelTwo @ context="text"}'
+                          data-hoverbgcolor='${action.hoverBgColorLevelTwo @ context="text"}'
+                          data-hovertextcolor='${action.hoverTextColorLevelTwo @ context="text"}'
+                          data-iconcolor="${action.iconColorLevelTwo @ context='text'}"
+                          data-iconcolorhover="${action.iconColorHoverLevelTwo @ context='text'}"
+                          data-labeltext="${action.levelTwoText @ context='text'}"
+                          data-sly-element="${action.linkLevelTwo ? 'a' : 'button'}"
+                          data-sly-attribute.download="${action.downloadAssetsLevelTwo?'true':''}">${action.levelTwoText}
+                          <span class="${action.iconClassNameLevelTwo @context='html'} cmp-teaser__action-link-icon"
+                            data-unicode="${action.checkForCodeLevelTwo ? action.unicodeLevelTwo : '' @context='html'}"></span>
+                        </button>
+                      </sly>
+                    </sly>
+                  </sly>
+                </div>
+
+                <div class="disclaimerText">
+                  <p 
+                    aria-label="The savings mentioned are estimates and actual savings may vary based on the individual spending pattern.">
+                    ${calcValues.levelTwoDisclaimer}</p>
+                </div>
+                <div class="left-animate gif-animation"><img src="${calcValues.fileReferenceLevelTwoImageOne}"
+                    alt="One-time GIF" class="one-time-gif lozad"></div>
+                <div class="right-animate gif-animation"><img src="${calcValues.fileReferenceLevelTwoImageTwo}"
+                    alt="One-time GIF" class="one-time-gif lozad"></div>
+              </div>
+            </div>
+
+            <div id="thirdClm" class="graph_wrap aos-init aos-animate">
+              <div id="saving-detailed-section" class="saving-detailed-section active">
+                <h3  aria-label="${calcValues.levelThreeTitle}">${calcValues.levelThreeTitle}</h3>
+                <div class="amt_wrap" aria-live="polite" role="status">
+                  <div class="int_prin amount_wrap label-top">
+                    <div class="listleft"><span class="icon ${calcValues.levelThreeIconClassname}"></span>
+                      <div class="label-section">
+                        ${calcValues.textOfLevelThreeOutput @context="html"}
+                        <div class="detail-lables">
+                          <span id="taxPaymentCashBack"  aria-label="${calcValues.levelThreeProTaxPay}"
+                            data-sly-test="${calcValues.levelThreeProTaxPay}">${calcValues.levelThreeProTaxPay}</span>
+                          <span id="telUtilitiesCashback"  aria-label="${calcValues.levelThreeProTele}"
+                            data-sly-test="${calcValues.levelThreeProTele}">${calcValues.levelThreeProTele}</span>
+                          <span id="groceriesCashback"  aria-label="${calcValues.levelThreeProGroc}"
+                            data-sly-test="${calcValues.levelThreeProGroc}">${calcValues.levelThreeProGroc}</span>
+                          <span id="restaurantsCashback"  aria-label="${calcValues.levelThreeProRest}"
+                            data-sly-test="${calcValues.levelThreeProRest}">${calcValues.levelThreeProRest}</span>
+                          <span id="apEntertainmentCashback"  aria-label="${calcValues.levelThreeProAppEnt}"
+                            data-sly-test="${calcValues.levelThreeProAppEnt}">${calcValues.levelThreeProAppEnt}</span>
+                        </div>
+                      </div>
+                    </div>
+                    <p  class="amount"><span
+                        class="rupee">${calcValues.levelThreeCurrencysymbol}</span><span id="bDCCategoryCashback"
+                        class="addCommaDefault">2,500</span></p>
+                  </div>
+
+                  <div class="int_prin amount_wrap">
+                    <div class="listleft"><span class="icon ${calcValues.levelThreeIconClassname}"></span>
+                      ${calcValues.textOfLevelThreeOutputTwo @context="html"}
+                    </div>
+                    <p  class="amount"><span
+                        class="rupee">${calcValues.levelThreeCurrencysymbolTwo}</span><span
+                        id="bDCTotalSmartBuyCashback" class="addCommaDefault">3,000</span></p>
+                  </div>
+
+                  <div class="int_prin interest_wrap">
+                    <div class="listleft"><span class="icon ${calcValues.levelThreeIconClassname}"></span>
+                      ${calcValues.textOfLevelThreeOutputThree @context="html" }
+                    </div>
+                    <p class="amount"><span
+                        class="rupee">${calcValues.levelThreeCurrencysymbolThree}</span><span
+                        id="bDCTotalAutoPayDcCashback" class="addCommaDefault">14,000</span></p>
+                  </div>
+                </div>
+                <div class="btn_wrap">
+                  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'actionsLevelThreeField'}">
+                      <sly data-sly-list.action="${caData.children}">
+                        <button class="cmp-teaser__action-link ${action.ctaClassNameLevelThree}"
+                          id="${action.idActionLevelThree}" href="${action.linkLevelThree}"
+                          target='${action.linkTargetLevelThree}' rel="${action.enableNofollowLevelThree}"
+                          title="${action.linkAltTextLevelThree ? action.linkAltTextLevelThree : action.textLevelThree}"
+                          data-textcolor='${action.textColorLevelThree @ context="text"}'
+                          data-bgcolor='${action.bgColorLevelThree @ context="text"}'
+                          data-bordercolor='${action.borderColorLevelThree @ context="text"}'
+                          data-hoverbgcolor='${action.hoverBgColorLevelThree @ context="text"}'
+                          data-hovertextcolor='${action.hoverTextColorLevelThree @ context="text"}'
+                          data-iconcolor="${action.iconColorLevelThree @ context='text'}"
+                          data-iconcolorhover="${action.iconColorHoverLevelThree @ context='text'}"
+                          data-labeltext="${action.textLevelThree @ context='text'}"
+                          data-sly-element="${action.linkLevelThree ? 'a' : 'button'}"
+                          data-sly-attribute.download="${action.downloadAssetsLevelThree?'true':''}">${action.textLevelThree}
+                          <span class="${action.iconClassNameLevelThree @context='html'} cmp-teaser__action-link-icon"
+                            data-unicode="${action.checkForCodeLevelThree ? action.unicodeLevelThree : '' @context='html'}"></span>
+                        </button>
+                      </sly>
+                    </sly>
+                  </sly>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</sly>

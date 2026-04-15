@@ -1,0 +1,224 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.management-section {
+    &.pb0 {
+        padding-bottom: 0;
+
+        @include respond-to(small) {
+            padding-top: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+    }
+
+    .sub-title {
+        margin: 1rem 0 2.625rem 0;
+        font-weight: 400;
+        font-size: 1.5rem;
+
+        @include respond-to(small) {
+            max-width: 328px;
+            margin: 0 auto;
+            margin-bottom: 24px;
+            font-size: 1rem;
+        }
+    }
+
+    .team-row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -0.75rem;
+
+        @include respond-to(small) {
+            margin: 0 10px;
+            margin-bottom: 0.75rem;
+        }
+
+        .teaser {
+            width: calc(25% - 1.5rem);
+            margin: 0 0.75rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(41, 41, 41, 0.2);
+            border-radius: 0.75rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: ease-in-out 0.3s all;
+
+            &:hover {
+                cursor: pointer;
+                img {
+                    position: relative;
+                    top: 2px;
+                    transform: scale(1.1);
+                }
+
+                .cmp-teaser__content {
+                    transition: ease-in-out 0.3s all;
+                    background: #004c8f;
+                    flex: 1;
+                }
+
+                .cmp-teaser__title {
+                    color: $white;
+                }
+            }
+
+            &:hover {
+                .cmp-teaser__title {
+                    @include respond-to(small) {
+                        color: #292929;
+                    }
+                }
+
+                .cmp-teaser__content {
+                    @include respond-to(small) {
+                        background: none;
+                    }
+                }
+            }
+
+            &.bod-teaser:hover {
+                .cmp-teaser__content {
+                    background: #004c8f;
+
+                    .cmp-teaser__title {
+                        color: #fff;
+                    }
+                }
+            }
+
+            img {
+                &:focus-visible {
+                    outline-offset: -1px;
+                    outline: 1px solid #000;
+                    border-radius: 12px;
+                }
+            }
+
+            @include respond-to(large) {
+                width: calc(33.33% - 24px);
+                flex-grow: 0;
+            }
+
+            @include respond-to(medium) {
+                width: calc(50% - 24px);
+                margin-bottom: 0.75rem;
+            }
+
+            @include respond-to(small) {
+                // max-width: 17.6875rem;
+                // width: 17.6875rem;
+                // margin: 0 auto;
+                // margin-bottom: .75rem;
+                width: calc(50% - 20px);
+                margin: 0 10px;
+                margin-bottom: 20px;
+            }
+
+            @include respond-to(small) {
+                width: 100%;
+                max-width: 100%;
+                // margin: 0 10px;
+            }
+        }
+
+        .cmp-teaser__image {
+            position: relative;
+            overflow: hidden;
+            // border-radius: 0.75rem 0.75rem 0 0;
+            padding-top: 1.1rem;
+            background: #d4d4d4;
+            order: 1;
+
+            img {
+                display: block;
+                transition: ease-in-out 0.3s all;
+                object-fit: cover;
+                background: #d4d4d4;
+                width: 100%;
+                margin: 0 auto;
+                position: relative;
+                top: 1px;
+                // height: 12.25rem;
+            }
+        }
+
+        .cmp-teaser__pretitle {
+            position: absolute;
+            display: inline-block;
+            background-color: #1a74c1;
+            padding: 0.3125rem 1rem;
+            font-size: 0.875rem;
+            color: #fff;
+            left: -1px;
+            bottom: 100%;
+            border-radius: 0 0.25rem 0 0;
+
+            @include respond-to(medium) {
+                font-size: 11.98px;
+            }
+        }
+    }
+
+    .cmp-teaser__content {
+        position: relative;
+        cursor: pointer;
+        padding: 1.0625rem 1rem;
+        border-radius: 0 0 10px 10px;
+        order: 2;
+        flex: 2;
+
+        @include respond-to(medium) {
+            padding: 0.875rem 1rem;
+        }
+
+        .know-more {
+            display: none;
+            font-family: $font-opensemibold;
+            color: #004c8f;
+            margin: 2px 0;
+            font-size: 0.75rem;
+            line-height: 1.125rem;
+
+            @include respond-to(medium) {
+                display: inline-block;
+            }
+        }
+    }
+
+    .cmp-teaser__title {
+        font-size: 1.125rem;
+        color: #292929;
+        font-family: $font-opensemibold;
+
+        @include respond-to(extralarge) {
+            font-size: 1rem;
+        }
+    }
+
+    .btn_wrap {
+        @include respond-to(medium) {
+            margin-top: 4px;
+        }
+    }
+}
+
+body.darkscreen {
+    .management-section {
+
+        .cmp-teaser__title,
+        .cmp-teaser__content .know-more {
+            color: $white;
+        }
+
+        .cmp-teaser__content {
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    }
+
+    .management-section .team-row .teaser:hover .cmp-teaser__title {
+        color: #ffffff;
+    }
+}

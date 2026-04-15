@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Extended Tabs with Swiper"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.commons.editor.dialog.childreneditor.v1,core.wcm.components.tabs.v1.editor]"
+    helpPath="https://www.adobe.com/go/aem_cmp_tabs_v1"
+    trackingFeature="core-components:tabs:v1">
+    <content
+        granite:class="cmp-tabs__editor"
+        jcr:primaryType="nt:unstructured">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs jcr:primaryType="nt:unstructured">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:orderBefore="cq:styles"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        maximized="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <activeItem
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/hidden"
+                                                name="./activeItem">
+                                                <granite:data
+                                                    jcr:primaryType="nt:unstructured"
+                                                    cmp-tabs-v1-dialog-edit-hook="activeItem"/>
+                                            </activeItem>
+                                            <activeSelect
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The item that is active by default."
+                                                fieldLabel="Active Item">
+                                                <granite:data
+                                                    jcr:primaryType="nt:unstructured"
+                                                    cmp-tabs-v1-dialog-edit-hook="activeSelect"/>
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Default"
+                                                        value=""/>
+                                                </items>
+                                            </activeSelect>
+                                            <id
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ID attribute to apply to the component."
+                                                fieldLabel="ID"
+                                                name="./id"
+                                                validation="html-unique-id-validator"/>
+                                              <linkname
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Add the label you want to display in Analytics for links"
+                                                fieldLabel="Link Position Name"
+                                                name="./linkName"
+                                                />
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <swiperCard
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Card Swiper"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        granite:class="cq-RichText-FixedColumn-column"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <tabs
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                                                maximized="{Boolean}true">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <Settings
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="Settings"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                                                        margin="{Boolean}true">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <BreakpointMobile
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription=""
+                                                                fieldLabel="Breakpoint for mobile"
+                                                                name="./breakpointMobile"/>
+                                                            <swiperContainerClass
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription="Enter class name to initialize the slider. Class name should be unique and mandatory for every swiper slide."
+                                                                fieldLabel="Swiper Container Class"
+                                                                name="./swiperContainerClass"
+                                                                required="{Boolean}true"
+                                                                text="swiperContainerClass"/>
+                                                            <direction
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                                fieldDescription="Can be 'horizontal' or 'vertical' (for vertical slider)."
+                                                                fieldLabel="Select Direction"
+                                                                name="./direction">
+                                                                <items jcr:primaryType="nt:unstructured">
+                                                                    <defaultOption
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        selected="{Boolean}true"
+                                                                        text="Please Select"
+                                                                        value="defaultOption"/>
+                                                                    <horizontal
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="Horizontal"
+                                                                        value="horizontal"/>
+                                                                    <vertical
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="Vertical"
+                                                                        value="vertical"/>
+                                                                </items>
+                                                            </direction>
+                                                            <slidesPerView
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription="&#x9;&#xa;Number of slides per view (slides visible at the same time on slider's container)."
+                                                                fieldLabel="slide Per View"
+                                                                name="./slidesPerView"
+                                                                required="{Boolean}true"
+                                                                text="slidesPerView"/>
+                                                            <sliderPerViewAuto
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                checked="${not empty cqDesign.sliderPerViewAuto ? cqDesign.sliderPerViewAuto : false}"
+                                                                fieldDescription="If checked, automatically transition between slides."
+                                                                name="./sliderPerViewAuto"
+                                                                text="Slider"
+                                                                uncheckedValue="false"
+                                                                value="true"/>
+                                                            <spaceBetween
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription="Distance between slides in px."
+                                                                fieldLabel="space between"
+                                                                name="./spaceBetween"
+                                                                text="spaceBetween"/>
+                                                            <delay
+                                                                jcr:primaryType="nt:unstructured"
+                                                                jcr:title="Delay"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription="Delay in SwiperJS sets the time interval between slide transitions, enhancing user experience and synchronization with content."
+                                                                fieldLabel="delay"
+                                                                name="./isdelay"/>
+                                                            <speed
+                                                                jcr:primaryType="nt:unstructured"
+                                                                jcr:title="Speed"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription="Speed in SwiperJS determines the rate at which slides move during transitions, directly impacting the fluidity and responsiveness of the carousel/slider component. (in ms)"
+                                                                fieldLabel="speed"
+                                                                name="./isspeed"/>
+                                                            <intialslide
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                fieldDescription="Initial Slide For Active (By Default When page loads)"
+                                                                fieldLabel="Initial Slide For Active"
+                                                                name="./initialSlide"/>
+                                                            <centeredSlides
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables centered slide to keep cards in center"
+                                                                name="./centeredSlides"
+                                                                text="Centered Slides"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <centeredSlidesMobile
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables centered slide to keep cards in center"
+                                                                name="./centeredSlidesMobile"
+                                                                text="Centered Slides Mobile"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <isMobile
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                name="./isMobile"
+                                                                text="Mobile"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <isDesktop
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                name="./isDesktop"
+                                                                text="Desktop"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <AdaptiveHeight
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables adaptive height for single slide horizontal carousels."
+                                                                name="./isAdaptiveHeight"
+                                                                text="Adaptive Height"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <autofocusslide
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Auto Focus the Slide the Clicked on Particular Slide"
+                                                                name="./autoFocusSlide"
+                                                                text="Auto Focus the Slides"
+                                                                uncheckedValue="false"
+                                                                value="true"/>
+                                                            <autoHeight
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables Auto height for single slide horizontal carousels."
+                                                                name="./isAutoHeight"
+                                                                text="Auto Height"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <autoWidth
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables Auto Width for single slide horizontal carousels."
+                                                                name="./isAutoWidth"
+                                                                text="Auto Width"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <Infinite
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Duplicate last and first items to get loop illusion."
+                                                                name="./isInfinite"
+                                                                text="Infinite"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <autoPlay
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables Autoplay."
+                                                                name="./isautoPlay"
+                                                                text="Autoplay"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <disableOnInteraction
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Set to false and autoplay will not be disabled after user interactions (swipes), it will be restarted every time after interaction."
+                                                                name="./isdisableOnInteraction"
+                                                                text="Disable On Interaction"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <pauseOnMouseEnter
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="When enabled autoplay will be paused on pointer (mouse) enter over Swiper container."
+                                                                name="./ispauseOnMouseEnter"
+                                                                text="Pause On MouseEnter"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <reverseDirection
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enables autoplay in reverse direction"
+                                                                name="./isreverseDirection"
+                                                                text="Reverse Direction"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <stopOnLastSlide
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="Enable this parameter and autoplay will be stopped when it reaches last slide (has no effect in loop mode)"
+                                                                name="./isstopOnLastSlide"
+                                                                text="Stop On LastSlide"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                            <waitForTransition
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                fieldDescription="When enabled autoplay will wait for wrapper transition to continue. Can be disabled in case of using Virtual Translate when your slider may not have transition"
+                                                                name="./iswaitForTransition"
+                                                                text="Wait For Transition"
+                                                                uncheckedValue="{Boolean}false"
+                                                                value="{Boolean}true"/>
+                                                        </items>
+                                                    </Settings>
+                                                    <navigation
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/navigation"/>
+                                                    <effects
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/effects"/>
+                                                    <responsive
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                        path="/apps/hdfcbankpws/components/hdfc/swiper/cq:dialog/content/items/tabs/items/responsive"/>
+                                                </items>
+                                            </tabs>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </swiperCard>
+                    <accessibility
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Accessibility"
+                        sling:orderBefore="cq:styles"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <accessibilityLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Value of an aria-label attribute, which describes the purpose of the set of tabs."
+                                                fieldLabel="Label"
+                                                name="./accessibilityLabel"
+                                                value=""/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </accessibility>
+                    <externalLinks
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Additional Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <target
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldLabel="Target"
+                                                name="./targetValue">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <blank
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="_blank"
+                                                        value="_blank"/>
+                                                </items>
+                                            </target>
+                                            <externallinks
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldLabel="External Link">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./extendedTabSwiperExternalLinksField">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <column
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <redirectUrl
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                                    fieldDescription="Redirect URL You Want in Tab Item"
+                                                                    fieldLabel="Redirect URL"
+                                                                    name="./redirectUrl"/>
+                                                                <target
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                                    fieldLabel="Target"
+                                                                    name="./targetValue">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <def
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="(default)"
+                                                                            value=""/>
+                                                                        <blank
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="_blank"
+                                                                            value="_blank"/>
+                                                                    </items>
+                                                                </target>
+                                                                <activeclass
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="Want tab item to be active checked it"
+                                                                    name="./activeClass"
+                                                                    text="Active Class"
+                                                                    uncheckedValue=""
+                                                                    value="activeClass"/>
+                                                            </items>
+                                                        </column>
+                                                    </items>
+                                                </field>
+                                            </externallinks>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </externalLinks>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

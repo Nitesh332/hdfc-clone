@@ -1,0 +1,409 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.howTo-video-slider {
+    background-color: $bgGrey;
+    overflow: hidden;
+
+    .box-container {
+      >.cmp-container {
+        position: relative;
+      }
+    }
+
+    .how-to-swiper-title-container {
+      position: relative;
+
+      .section-title {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+      }
+
+      .how-to-text {
+        .section-title {
+          width: 60.8%;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 2;
+
+          @include respond-to(defaulttab) {
+            margin-bottom: -5px;
+            width: 100%;
+          }
+        }
+      }
+
+      .how-to-swiper-title {
+        position: absolute;
+        top: 0;
+        left: 37.5%;
+
+        @include respond-to(defaulttab) {
+          position: relative;
+          left: unset;
+          top: unset;
+        }
+
+        .swiper-container {
+          max-height: 4.0625rem;
+          height: auto;
+          margin: 0;
+          text-align: left;
+          top: -2px;
+          overflow: hidden;
+          height: 4.0625rem;
+          pointer-events: none;
+
+          .section-title {
+            @include respond-to(defaulttab) {
+              text-align: center;
+            }
+          }
+        }
+
+        &.add-more-height {
+          .swiper-container {
+            @include respond-to(defaulttab) {
+              max-height: 5.5rem;
+              height: 4.8rem;
+              text-align: center;
+            }
+          }
+        }
+
+        &.no-static-text {
+          position: unset;
+          justify-content: center;
+          display: flex;
+          align-items: center;
+
+          .swiper-container  {
+            .section-title {
+              text-align: center;
+            }
+          }
+        }
+      }
+    }
+
+    .textCarouselWrap {
+        display: inline-block;
+        position: relative;
+        vertical-align: middle;
+        pointer-events: none;
+
+        @include respond-to(medium) {
+            display: block;
+        }
+    }
+
+    .how-to-swiper {
+        position: relative;
+        width: 100%;
+        
+        .swiper-container {
+          max-width: 60.8125rem;
+          padding: 0.9375rem 0 0.9375rem 0;
+          margin: 0 auto;
+          width: 100%;
+          overflow: hidden;
+
+          @include respond-to(extralarge) {
+              max-width: 50.8125rem;
+          }
+  
+          @include respond-to(medium) {
+              padding: 0.9375rem 0 2.875rem 0;
+          }
+        }
+
+        .swiper-slide {
+            text-align: center;
+            font-size: 1.125rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            width: 80rem;
+            transition: all 0 ease-in !important;
+            overflow: hidden;
+            filter: blur(3px);
+            border-radius: 1.25rem;
+
+            &:after {
+                content: "";
+                position: absolute;
+                z-index: 1;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                margin: auto;
+                width: 100%;
+                height: 100%;
+                background: rgba(255, 255, 255, 0.67);
+                transition: transform 0.4s;
+                @include rounded(1.25rem);
+            }
+
+            img {
+                display: block;
+                height: 100%;
+                object-fit: cover;
+                box-shadow: 0px 0.25rem 0.375rem 0px #0000000d;
+                @include rounded(1.25rem);
+            }
+
+            &.swiper-slide-active {
+                filter: blur(0);
+
+                &:after {
+                    display: none;
+                }
+
+                .videoSlider__discription {
+                    opacity: 1;
+                }
+
+                img {
+                    opacity: 1;
+                    border: 1px solid $neutral100;
+                }
+            }
+        }
+    }
+
+    .buttonwrap {
+        text-align: center;
+        margin-top: 0.875rem;
+    }
+
+      .swiper-btn-wrap {
+          position: absolute;
+          top: 55%;
+          display: flex;
+          width: 100%;
+          justify-content: space-between;
+          z-index: 1;
+
+          @include respond-to(medium) {
+              display: none;
+          }
+
+          .swiper-button-prev,
+          .swiper-button-next {
+              height: 2.5rem;
+              width: 2.5rem;
+              margin-top: -1.8125rem;
+              position: absolute;
+              
+              @include respond-to(medium) {
+                  margin: 0 0.75rem;
+                  height: 2rem;
+                  width: 2rem;
+              }
+
+              &::before {
+                  color: $white;
+                  @include transition(all, 0.3s, ease-out);
+              }
+
+              &:hover {
+                  @include transition(all, 0.3s, ease-in);
+
+                  &:before {
+                      @include transform(scale(1.2));
+                  }
+              }
+          }
+      }
+
+      .swiper-pagination {
+          bottom: 0.325rem;
+          display: none;
+
+          @include respond-to(medium) {
+            display: block !important;
+          }
+      }
+
+      .brightcoveplayer {
+        width: 100%;
+
+        .brightcove-container {
+          width: 100% !important;
+          border-radius: 1.25rem;
+          margin: 0 auto !important;
+         
+          .vjs-poster {
+            border-radius: 1.25rem;
+          }
+
+        }
+      }
+
+    .heading-wrap {
+        position: relative;
+        max-width: 41.875rem;
+        margin: 0 auto 3.75rem;
+
+        @include respond-to(smdesktop) {
+            max-width: 35rem;
+        }
+
+        @include respond-to(large) {
+            margin-bottom: 2rem;
+        }
+    }
+}
+
+.hide-video-btn {
+  .vjs-big-play-button {
+    &.noAfter {
+        display: none !important;
+      }
+  }
+}
+
+
+@keyframes pulse-border {
+    0% {
+        transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.5);
+        opacity: 0;
+    }
+}
+
+.content__container {
+    overflow: hidden;
+    height: 3.625rem;
+
+    &__text {
+        display: inline;
+        float: left;
+        margin: 0;
+    }
+
+    &__list {
+        margin-top: 0;
+        padding-left: 10.5rem;
+        text-align: left;
+        list-style: none;
+
+        -webkit-animation-name: change;
+        -webkit-animation-duration: 10s;
+        -webkit-animation-iteration-count: infinite;
+        animation-name: change;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+
+        @include respond-to(smdesktop) {
+            padding-left: 9.0625rem;
+        }
+
+        @include respond-to(medium) {
+            padding-left: 0;
+        }
+
+        &__item {
+            line-height: 3.625rem;
+            margin: 0;
+            font-size: 3rem;
+            font-family: $font-openregular;
+
+            @include respond-to(smdesktop) {
+                font-size: 2.5rem;
+            }
+
+            @include respond-to(smdesktop) {
+                font-size: 2.5rem;
+            }
+        }
+    }
+}
+
+@keyframes change {
+
+    0%,
+    12.66%,
+    100% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    16.66%,
+    29.32% {
+        transform: translate3d(0, -25%, 0);
+    }
+
+    33.32%,
+    45.98% {
+        transform: translate3d(0, -50%, 0);
+    }
+
+    49.98%,
+    62.64% {
+        transform: translate3d(0, -75%, 0);
+    }
+
+    66.64%,
+    79.3% {
+        transform: translate3d(0, -50%, 0);
+    }
+
+    83.3%,
+    95.96% {
+        transform: translate3d(0, -25%, 0);
+    }
+}
+
+// @import "home-howToSlider-videopopup";
+
+@import "home-howToSlider-darkmode";
+
+.home {
+    .bp-cards .bp-btn-wrap .btn-primary {
+        height: auto;
+        // border: 1px solid $colorPrimary;
+
+        @include respond-to(medium){
+            height: 2.125rem;
+        }
+    }
+}
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) { 
+  @media screen and (device-width: 1366px) { 
+    .howTo-video-slider .how-to-swiper-title-container .how-to-text .section-title {
+        width: 63.8%;
+      }
+  }
+
+  @media screen and (device-width: 1280px) { 
+      .howTo-video-slider .how-to-swiper-title-container .how-to-text .section-title {
+        width: 65.8%;
+      }
+
+      .howTo-video-slider .how-to-swiper-title-container .how-to-swiper-title {
+        left: 39%; 
+      }
+  }
+
+  @media screen and (min-width: 1080px) and (max-width: 1094px) {
+    .howTo-video-slider .how-to-swiper-title-container .how-to-swiper-title {
+        left: 42.5%;
+      }
+
+    .howTo-video-slider .how-to-swiper-title-container .how-to-text .section-title {
+      width: 70.8%;
+    }
+  }
+}

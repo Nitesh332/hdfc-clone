@@ -1,0 +1,294 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.bank-house-img {
+    .box-container {
+        >.cmp-container {
+            @include respond-to(small) {
+                padding: unset;
+            }
+
+            @include respond-to(small) {
+                padding: 0 16px;
+            }
+
+            .panelcontainer {
+                .cmp-tabs {
+                    position: sticky;
+                    top: 7.5rem;
+                    z-index: 2;
+                    text-align: center;
+
+                    @include respond-to(medium) {
+                        top: 3.9rem;
+                    }
+
+                    .cmp-tabs__tablist {
+                        width: auto;
+                        margin-bottom: 2rem;
+                        padding: 10px 24px;
+                        max-width: 907px;
+                        display: inline-flex;
+                        justify-content: center;
+                        background: #fff;
+                        box-shadow: 4px 4px 21px 4px rgba(0, 0, 0, .06);
+                        border: 1px solid rgba(0, 0, 0, .1);
+                        border-radius: .5rem;
+
+                        @include respond-to(large) {
+                            max-width: 100%;
+                            overflow-x: scroll;
+
+                            &::-webkit-scrollbar {
+                                display: none;
+                            }
+                        }
+
+                        .cmp-tabs__tab {
+                            padding: 10px 14px;
+                            align-items: center;
+                            display: flex;
+                            color: rgba(41, 41, 41, .6);
+                            border-radius: 6px;
+                            cursor: pointer;
+                            margin-right: 13px;
+
+                            @include respond-to(small) {
+                                margin-right: 0;
+                            }
+
+                            &:last-child {
+                                margin-right: unset;
+                            }
+
+                            h3 {
+                                font-size: 14px;
+                                font-family: $font-openregular;
+                                font-weight: 600;
+
+                                @include respond-to(small) {
+                                    font-size: 12px;
+                                }
+                            }
+                        }
+
+                        .cmp-tabs__tab--active {
+                            background: #004c8f;
+
+                            h3 {
+                                color: #fff;
+                            }
+                        }
+                    }
+
+                    .cmp-tabs__tabpanel {
+                        >.container {
+                            >.cmp-container {
+                                display: flex;
+                                flex-wrap: wrap;
+                                flex-direction: row;
+                                justify-content: center;
+                                margin: 0 -.75rem;
+
+                                @include respond-to(medium) {
+                                    margin: -6px 0;
+                                }
+
+                                .teaserwithcards {
+                                    width: calc(33.33% - 1.5rem);
+                                    margin: 0 0.75rem;
+                                    position: relative;
+                                    border-radius: 0.75rem;
+
+                                    @include respond-to(medium) {
+                                        width: calc(50% - 28px);
+                                        margin-bottom: 1rem;
+                                        // min-height: 144.5px;
+                                    }
+
+                                    @include respond-to(small) {
+                                        width: calc(100% - 16px);
+                                    }
+
+                                    @include respond-to(xssmall) {
+                                        width: calc(100% - 0px);
+                                        margin: 10px 0;
+                                    }
+
+                                    .cmp-teaser {
+                                        // width: calc(33.33% - 1.5rem);
+                                        display: flex;
+                                        flex-direction: column-reverse;
+                                        border: 1px solid rgba(0, 0, 0, 0.1);
+                                        border-radius: 0.75rem;
+                                        padding: 1.625rem 0;
+
+                                        @include respond-to(large) {
+                                            padding: 1.625rem 0;
+                                        }
+
+                                        .cmp-teaser__content {
+                                            .cmp-teaser__action-link {
+                                                position: absolute;
+                                                right: 0;
+                                                top: 0;
+                                                width: 2.5625rem;
+                                                padding: .6rem;
+                                                background: #004c8f;
+                                                color: #fff;
+                                                border-radius: 0 .75rem 0 .75rem;
+                                                transition: ease-in-out .3s all;
+                                                font-size: 12px;
+
+                                                @include respond-to(medium) {
+                                                    padding: .5rem .75rem;
+                                                }
+                                            }
+
+                                            .loan--links {
+                                                display: none;
+                                            }
+
+                                            .cmp-teaser__description {
+                                                p {
+                                                    font-size: 1rem;
+                                                    font-family: $font-opensemibold;
+                                                    color: #111928;
+                                                    margin: 5px auto;
+
+                                                    @include respond-to(large) {
+                                                        font-size: .875rem;
+                                                    }
+
+                                                    @include respond-to(medium) {
+                                                        margin: 1.0625rem auto 0 auto;
+                                                    }
+
+                                                }
+                                            }
+                                        }
+
+                                        .cmp-teaser__image {
+                                            .cmp-image__picture {
+                                                max-width: 18.125rem;
+                                                margin: 0 auto 11px;
+                                                display: block;
+
+                                                @include respond-to(extralarge) {
+                                                    max-width: 13.125rem;
+                                                }
+
+                                                @include respond-to(large) {
+                                                    max-width: 9.0625rem;
+                                                    margin-bottom: 0;
+                                                }
+
+                                                @include respond-to(small) {
+                                                    max-width: 13.75rem;
+                                                }
+
+                                                .cmp-image__image {
+                                                    display: block;
+                                                    margin: 0 auto;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+//dark mode
+body.darkscreen {
+    .bank-house-img {
+        >.cmp-container {
+            .teaserwithcards {
+                .cmp-teaser {
+                    background-color: #0d0d0d !important;
+                }
+            }
+        }
+    }
+
+    .bank-house-img .box-container>.cmp-container .panelcontainer .cmp-tabs .cmp-tabs__tablist {
+        background: #292929;
+
+        .cmp-tabs__tab {
+            color: #fff;
+        }
+
+        .cmp-tabs__tab--active {
+            background: #a3baf9;
+
+            h3 {
+                color: #000;
+            }
+        }
+
+    }
+
+    .bank-house-img .box-container>.cmp-container .panelcontainer .cmp-tabs .cmp-tabs__tabpanel {
+        >.container {
+            >.cmp-container {
+                .teaserwithcards {
+                    border: 1px solid rgba(255, 255, 255, .2);
+
+                    .cmp-teaser {
+                        .cmp-teaser__content {
+                            .cmp-teaser__description {
+                                p {
+                                    color: #fff;
+                                }
+                            }
+
+                            .cmp-teaser__action-link {
+                                background: #a3baf9;
+                                color: #000;
+                            }
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+//zoom
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        .bank-house-img {
+            >.cmp-container {
+                zoom: unset;
+
+                .box-container {
+                    >.cmp-container {
+                        zoom: 80%;
+                        max-width: 1170px;
+
+                        .panelcontainer {
+                            .cmp-tabs {
+                                top: 5.5rem;
+
+                                .cmp-tabs__tablist {
+                                    zoom: 80%;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .bank-house-img .box-container>.cmp-container .panelcontainer .cmp-tabs .cmp-tabs__tablist {
+            zoom: 90%;
+        }
+    }
+}

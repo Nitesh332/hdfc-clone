@@ -1,0 +1,25 @@
+<section class="pt-0">
+	<div class="box-container bd-container">
+		<div class="cmp-container">
+			<div class="progress-bar-container">
+				<div class="progress-bar" style="width: 80.4525%;"></div>
+			</div>
+			<div id="invoice" class="blog-details-wrapper" data-sly-test="${properties.containerDropdown=='sixtyfourtywidth'}">
+				<div class="bd-left">
+					<sly data-sly-resource="${'layoutcontainerleft' @ resourceType='/libs/wcm/foundation/components/responsivegrid'}"> </sly>
+				</div>
+				<div class="bd-right">
+					<sly data-sly-resource="${'layoutcontainerright' @ resourceType='/libs/wcm/foundation/components/responsivegrid'}"> </sly>
+				</div>
+			</div>
+			<div id="invoice" class="blog-details-wrapper" data-sly-test="${properties.containerDropdown=='fourtysixtywidth'}">
+				<div class="bd-right">
+					<sly data-sly-resource="${'layoutcontainerright' @ resourceType='/libs/wcm/foundation/components/responsivegrid'}"> </sly>
+				</div>
+				<div class="bd-left">
+					<sly data-sly-resource="${'layoutcontainerleft' @ resourceType='/libs/wcm/foundation/components/responsivegrid'}"> </sly>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

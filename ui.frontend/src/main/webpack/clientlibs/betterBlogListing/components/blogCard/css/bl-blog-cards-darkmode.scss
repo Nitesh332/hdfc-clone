@@ -1,0 +1,99 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+    .bl-money-choices {
+        background: #0d0d0d;
+        .section-title {
+            color: $white;
+            .smalltext {
+                color: $white;
+                border-color: $white;
+            }
+        }
+        .sub-title {
+            color: $white;
+        }
+        .cmp-teaser__title,
+        .cmp-teaser__description p {
+            color: #fff;
+        }
+    }
+    // .bl-money-choices .mainbadge-area .mcbadge {
+    //     background: rgba(255, 255, 255, 0.2);
+    //     color: $white;
+    // }
+    .mcbadge {
+        color: $black;
+        background: #e1eefa;
+    }
+    .card-text,
+    .mc-card-title,
+    .mc-card-desc {
+        color: $white;
+    }
+    .mc-card-btn {
+        color: $white;
+        border-color: $white;
+    }
+    .mc-card,
+    .bl-money-choices.type2 .mc-card {
+        background: #1b1b1b;
+    }
+    .bl-money-choices.type2 {
+
+      .mc-card {
+        border: none;
+      }
+
+        .pagination-list {
+            li {
+                a {
+                    color: $white;
+                    &.active {
+                      color: $black700;
+                      background: $lightblueD;
+                    }
+                    &:hover {
+                      color: $black700;
+                      background: $lightblueD;
+                        .icon {
+                            color: $black;
+                          }
+                    }
+                    .icon {
+                        color: $white;
+                    }
+                }
+            }
+        }
+    }
+    .bl-money-choices .mainbadge-area .mcbadge {
+        background: #494949;
+        color: $white;
+    }
+    .card-wrap {
+        .icon-clock.manual {
+            color: $white;
+        }
+    }
+    .bl-money-choices {
+        .mc-card-title:hover {
+            color: $white;
+        }
+        .card-date,
+        .card-time,
+        .bottom-info .card-view .viewIcon,
+        .bottom-info .card-view span {
+            color: $white;
+        }
+        .cmp-teaser__title,
+        .bl-title {
+            color: $white;
+        }
+        .cmp-teaser__description {
+            p {
+                color: $white;
+            }
+        }
+    }
+}

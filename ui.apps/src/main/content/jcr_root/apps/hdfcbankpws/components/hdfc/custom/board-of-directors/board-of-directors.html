@@ -1,0 +1,186 @@
+<sly data-sly-use.boardOfDirector="com.hdfcbank.pws.core.models.ProfileDetailsModel">
+  <sly data-sly-test.directorObjCfData="${boardOfDirector.getProfileDetailsData}" />
+  <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+  <sly data-sly-list.bodProps="${caConfig.getCAProperties}">
+
+    <sly data-sly-list.detailEntry="${directorObjCfData.keySet}">
+      <sly data-sly-list.detailData="${directorObjCfData[detailEntry]}">
+        <div class="board-directors-item" data-sly-test="${detailDataList.first}">
+          <div class="bod-paraWrapp" data-sly-test="${detailDataList.first}">
+            <div class="cmp-text">
+              <span class="para bod-para">${bodProps.textContent @context = 'html'}</span>
+            </div>
+          </div>
+          <div class="bod-right bod-cardwarpp" style="background-color: ${bodProps.backgroundColor @ context='styleString'};">
+            <div class="teaser">
+              <div class="cmp-teaser">
+                <div class="cmp-teaser__content">
+                  <h2 class="cmp-teaser__title" data-labeltext="${detailData.name @context='attribute'}"> ${detailData.name} </h2>
+                  <div class="cmp-teaser__description">
+                    <p> ${detailData.designation}</p>
+                  </div>
+                  <div class="cmp-teaser__action-container">
+                    <a href="${detailData.link }"
+                      class="cmp-teaser__action-link ${detailData.classname ? detailData.classname : 'btn btn-primary-outline'}"
+                      style="background-color: ${detailData.backgroundColor @ context='styleString'}; color : ${detailData.textColor @ context='styleString'};">
+                      ${detailData.text}
+                      <span
+                        class="${detailData.iconClassname ? detailData.iconClassname : 'icon icon-arrow-right-bold icon-right'}"
+                        style="color: ${detailData.iconColor @ context='styleString'};"></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="image">
+              <div class="cmp-image">
+                <picture class="hdfc-logo-bg">
+
+                  <sly data-sly-use.profileBg="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePictureBackgroundImage, imageFormat=detailData.dmPresetForBg}" />
+                  <sly data-sly-use.profileBgMob="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.mobileProfilePictureBackgroundImage, imageFormat=detailData.dmPresetForBgMobile}" />
+
+                  <source type="image/webp" media="(max-width:576px)" data-srcset="${profileBgMob.getDMURL @context='attribute'}" width="200px" height="auto">
+                  <source type="image/webp" media="(max-width:991px)" data-srcset="${profileBgMob.getDMURL @context='attribute'}">
+                  <source type="image/webp" data-srcset="${profileBg.getDMURL @context='attribute'}">
+                  <img data-src="${profileBg.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="HDFC Logo bg"
+                    alt="${detailData.imageAlternativeText }" loading="lazy" itemprop="contentUrl"
+                    class="logo-bg-img cmp-image__image lozad">
+                </picture>
+                <div class="bod-images">
+                  <picture>
+                    <sly data-sly-use.profilePic="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePicture, imageFormat=detailData.dmPreset}" />
+                    <sly data-sly-use.profilePicMob="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.mobileProfilePicture, imageFormat=detailData.dmPresetMobile}" />
+
+                    <source type="image/webp" media="(max-width:576px)" data-srcset="${profilePicMob.getDMURL @context='attribute'}" width="200px" height="auto">
+                    <source type="image/webp" media="(max-width:991px)" data-srcset="${profilePicMob.getDMURL @context='attribute'}">
+                    <source type="image/webp" data-srcset="${profilePic.getDMURL @context='attribute'}">
+                    <img data-src="${profilePic.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="${detailData.name @ context='text'}"
+                      alt="${detailData.backgroundImageAlternativeText }" itemprop="contentUrl"
+                      class="bod-img cmp-image__image lozad">
+                  </picture>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <sly data-sly-test="${!detailDataList.first}">
+          <sly data-sly-test="${detailDataList.even}">
+            <div class="board-directors-item">
+          </sly>
+
+          <div class="bod-left bod-cardwarpp" style="background-color: ${bodProps.backgroundColor @ context='styleString'};" data-sly-test="${detailDataList.even}">
+            <div class="teaser">
+              <div class="cmp-teaser">
+                <div class="cmp-teaser__content">
+                  <h2 class="cmp-teaser__title" data-labeltext="${detailData.name @context='attribute'}"> ${detailData.name} </h2>
+                  <div class="cmp-teaser__description">
+                    <p> ${detailData.designation}</p>
+                  </div>
+                  <div class="cmp-teaser__action-container">
+                    <a href="${detailData.link }"
+                      class="cmp-teaser__action-link ${detailData.classname ? detailData.classname : 'btn btn-primary-outline'}"
+                      style="background-color: ${detailData.backgroundColor @ context='styleString'}; color : ${detailData.textColor @ context='styleString'};">
+                      ${detailData.text}
+                      <span
+                        class="${detailData.iconClassname ? detailData.iconClassname : 'icon icon-arrow-right-bold icon-right'}"
+                        style="color: ${detailData.iconColor @ context='styleString'};"></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="image">
+              <div class="cmp-image">
+                <picture class="hdfc-logo-bg">
+                  <sly data-sly-use.profilePicBg="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePictureBackgroundImage, imageFormat=detailData.dmPresetForBg}" />
+                  <sly data-sly-use.profilePicBgMob="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.mobileProfilePictureBackgroundImage, imageFormat=detailData.dmPresetForBgMobile}" />
+
+                  <source type="image/webp" media="(max-width:576px)" data-srcset="${profilePicBgMob.getDMURL @context='attribute'}" width="200px" height="auto">
+                  <source type="image/webp" media="(max-width:991px)" data-srcset="${profilePicBgMob.getDMURL @context='attribute'}">
+                  <source type="image/webp" data-srcset="${profilePicBg.getDMURL @context='attribute'}">
+                  <img data-src="${profilePicBg.getDMURL @context='uri'}"
+                  src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="HDFC Logo BG"
+                    alt="${detailData.imageAlternativeText }" itemprop="contentUrl"
+                    class="logo-bg-img cmp-image__image lozad">
+                </picture>
+                <div class="bod-images">
+                  <picture>
+
+                    <sly data-sly-use.profilePict="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePicture, imageFormat=detailData.dmPreset}" />
+                    <sly data-sly-use.profilePictMob="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.mobileProfilePicture, imageFormat=detailData.dmPresetMobile}" />
+  
+                    <source type="image/webp" media="(max-width:576px)" data-srcset="${profilePictMob.getDMURL @context='attribute'}" width="200px" height="auto">
+                    <source type="image/webp" media="(max-width:991px)" data-srcset="${profilePictMob.getDMURL @context='attribute'}">
+                    <source type="image/webp" data-srcset="${profilePict.getDMURL @context='attribute'}">
+                    <img data-src="${profilePict.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="${detailData.name @ context='text'}"
+                      alt="${detailData.backgroundImageAlternativeText }"  itemprop="contentUrl"
+                      class="bod-img cmp-image__image lozad">
+                  </picture>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bod-right bod-cardwarpp" style="background-color: ${bodProps.backgroundColor @ context='styleString'};" data-sly-test="${detailDataList.odd}">
+            <div class="teaser">
+              <div class="cmp-teaser">
+                <div class="cmp-teaser__content">
+                  <h2 class="cmp-teaser__title" data-labeltext=" ${detailData.name @context='attribute'}"> ${detailData.name} </h2>
+                  <div class="cmp-teaser__description">
+                    <p> ${detailData.designation}</p>
+                  </div>
+                  <div class="cmp-teaser__action-container">
+                    <a href="${detailData.link }"
+                      class="cmp-teaser__action-link ${detailData.classname ? detailData.classname : 'btn btn-primary-outline'}"
+                      style="background-color: ${detailData.backgroundColor @ context='styleString'}; color : ${detailData.textColor @ context='styleString'};">
+                      ${detailData.text}
+                      <span
+                        class="${detailData.iconClassname ? detailData.iconClassname : 'icon icon-arrow-right-bold icon-right'}"
+                        style="color: ${detailData.iconColor @ context='styleString'};"></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="image">
+              <div class="cmp-image">
+                <picture class="hdfc-logo-bg">
+                  <sly data-sly-use.profilePictBgImg="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePictureBackgroundImage, imageFormat=detailData.dmPresetForBg}" />
+                  <sly data-sly-use.profilePictBgImgMob="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.mobileProfilePictureBackgroundImage, imageFormat=detailData.dmPresetForBgMobile}" />
+
+                  <source type="image/webp" media="(max-width:576px)" data-srcset="${profilePictBgImgMob.getDMURL @context='attribute'}" width="200px" height="auto">
+                  <source type="image/webp" media="(max-width:991px)" data-srcset="${profilePictBgImgMob.getDMURL @context='attribute'}">
+                  <source type="image/webp" data-srcset="${profilePictBgImg.getDMURL @context='attribute'}">
+                  <img data-src="${profilePictBgImg.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="HDFC LOGO BG"
+                    alt="${detailData.imageAlternativeText }" itemprop="contentUrl"
+                    class="logo-bg-img cmp-image__image lozad">
+                </picture>
+                <div class="bod-images">
+                  <picture>
+                    <sly data-sly-use.profilePictures="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.profilePicture, imageFormat=detailData.dmPreset}" />
+                    <sly data-sly-use.profilePicturesMob="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=detailData.mobileProfilePicture, imageFormat=detailData.dmPresetMobile}" />
+
+                    <source type="image/webp" media="(max-width:576px)" data-srcset="${profilePicturesMob.getDMURL @context='attribute'}" width="200px" height="auto">
+                    <source type="image/webp" media="(max-width:991px)" data-srcset="${profilePicturesMob.getDMURL @context='attribute'}">
+                    <source type="image/webp" data-srcset="${profilePictures.getDMURL @context='attribute'}">
+                    <img data-src="${profilePictures.getDMURL @context='uri'}" src="/content/dam/hdfcbankpws/in/en/preview-img.png" title="${detailData.name @ context='text'}"
+                      alt="${detailData.backgroundImageAlternativeText }"  itemprop="contentUrl"
+                      class="bod-img cmp-image__image lozad">
+                  </picture>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <sly data-sly-test="${detailDataList.odd}">
+            </div>
+          </sly>
+        </sly>
+      </sly>
+
+    </sly>
+  </sly>
+
+</sly>
+</sly>
+</sly>

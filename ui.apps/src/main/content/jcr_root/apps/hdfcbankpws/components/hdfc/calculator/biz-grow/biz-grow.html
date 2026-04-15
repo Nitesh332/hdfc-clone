@@ -1,0 +1,601 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+  <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @context='text'}">
+    <div class="tabs panelcontainer">
+      <div class="cmp-tabs">
+        <div class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+          <div class="calc_wrap">
+            <form class="calc_form_wrap">
+              <h3 class="rangeMainTitle" data-sly-element="${calcValues.inputHeading}">${calcValues.mainTitle}</h3>
+              <div class="range_container">
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfGroceries} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceGrocery="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfGroceries, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingGroceries ? '' : 'lozad'}"
+                        data-src="${calcValues.disableLazyLoadingGroceries ? '' : dmServiceGrocery.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingGroceries ?  dmServiceGrocery.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="Dmart Icon" width="45" height="12" data-sly-test="${calcValues.fileReferenceOfGroceries}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="dmartGrocery-spends" >${calcValues.titleOfGroceries
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfGroceries}</span>
+                        <input id="dmartGrocery-spends" name="dmartGrocery-spends" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfGroceries}"
+                          value="${calcValues.defaultValueOfGroceries}" maxlength="${calcValues.maxLengthOfGroceries}"
+                          class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfGroceries}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="dmartGrocery-spendsRange" name="dmartGrocery-spends_slider" type="range" aria-label="${calcValues.titleOfGroceries
+                        @context='text'}" min="${calcValues.minAmtOfGroceries}" max="${calcValues.maxAmtOfGroceries}"
+                        step="${calcValues.stepsOfGroceries}" value="${calcValues.defaultValueOfGroceries}"
+                        class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfGroceries}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfGroceries}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="slider-icon ${calcValues.iconClassOfBillPayment}">
+                      <sly
+                        data-sly-use.dmServiceBillPayment="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfBillPayment, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingBillPayment ? '' : 'lozad'}"
+                        data-src="${calcValues.disableLazyLoadingBillPayment ? '' : dmServiceBillPayment.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingBillPayment ? dmServiceBillPayment.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="payz app smart pay icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfBillPayment}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="payzapp-smartpay-spends" >${calcValues.titleOfBillPayment
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfBillPayment}</span>
+                        <input id="payzapp-smartpay-spends" name="payzapp-smartpay-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfBillPayment}"
+                          value="${calcValues.defaultValueOfBillPayment}"
+                          maxlength="${calcValues.maxLengthOfBillPayment}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfBillPayment}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="payzapp-smartpay-spendsRange" name="payzapp-smartpay-spends_slider" type="range"
+                        aria-label="${calcValues.titleOfBillPayment
+                        @context='text'}" min="${calcValues.minAmtOfBillPayment}"
+                        max="${calcValues.maxAmtOfBillPayment}" step="${calcValues.stepsOfBillPayment}"
+                        value="${calcValues.defaultValueOfBillPayment}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfBillPayment}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfBillPayment}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfBillPaymentURL} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceBillPaymentUrl="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfBillPaymentURL, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingBillPaymentURL ? '' : 'lozad'}"
+                        data-src="${calcValues.disableLazyLoadingBillPaymentURL ? '' : dmServiceBillPaymentURL.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingBillPaymentURL ? dmServiceBillPaymentURL.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="payz app smart pay icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfBillPaymentURL}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="eportal-incometax-spends" >${calcValues.titleOfBillPaymentURL
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfBillPaymentURL}</span>
+                        <input id="eportal-incometax-spends" name="eportal-incometax-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfBillPaymentURL}"
+                          value="${calcValues.defaultValueOfBillPaymentURL}"
+                          maxlength="${calcValues.maxLengthOfBillPaymentURL}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfBillPaymentURL}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="eportal-incometax-spendsRange" name="eportal-incometax_slider" type="range" aria-label="${calcValues.titleOfBillPaymentURL
+                        @context='text'}" min="${calcValues.minAmtOfBillPaymentURL}"
+                        max="${calcValues.maxAmtOfBillPaymentURL}" step="${calcValues.stepsOfBillPaymentURL}"
+                        value="${calcValues.defaultValueOfBillPaymentURL}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfBillPaymentURL}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfBillPaymentURL}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfGSTBillPayment} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceGstBillPayment="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfGSTBillPayment, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingGSTBillPayment ? '' : 'lozad'}"
+                        data-src="${calcValues.disableLazyLoadingGSTBillPayment ? '' : dmServiceGSTBillPayment.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingGSTBillPayment ? dmServiceGSTBillPayment.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="payz app smart pay icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfGSTBillPayment}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="gst-spends" >${calcValues.titleOfGSTBillPayment @ context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfGSTBillPayment}</span>
+                        <input id="gst-spends" name="gst-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfGSTBillPayment}"
+                          value="${calcValues.defaultValueOfGSTBillPayment}"
+                          maxlength="${calcValues.maxLengthOfGSTBillPayment}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfGSTBillPayment}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="gst-spendsRange" name="gst-spends_slider" type="range"
+                        aria-label="${calcValues.titleOfGSTBillPayment @ context='text'}"
+                        min="${calcValues.minAmtOfGSTBillPayment}" max="${calcValues.maxAmtOfGSTBillPayment}"
+                        step="${calcValues.stepsOfGSTBillPayment}" value="${calcValues.defaultValueOfGSTBillPayment}"
+                        class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfGSTBillPayment}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfGSTBillPayment}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfFlightHotel} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceFlightHotel="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfFlightHotel, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingFlightHotel ? '' : 'lozad'}"
+                        data-src="${calcValues.disableLazyLoadingFlightHotel ? '' : dmServiceFlightHotel.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingFlightHotel ? dmServiceFlightHotel.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="payz app smart pay icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfFlightHotel}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="flight-hotel-spends" >${calcValues.titleOfFlightHotel
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfFlightHotel}</span>
+                        <input id="flight-hotel-spends" name="flight-hotel-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfFlightHotel}"
+                          value="${calcValues.defaultValueOfFlightHotel}"
+                          maxlength="${calcValues.maxLengthOfFlightHotel}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfFlightHotel}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="flight-hotel-spendsRange" name="flight-hotel-spends_slider" type="range" aria-label="${calcValues.titleOfFlightHotel
+                        @context='text'}" min="${calcValues.minAmtOfFlightHotel}"
+                        max="${calcValues.maxAmtOfFlightHotel}" step="${calcValues.stepsOfFlightHotel}"
+                        value="${calcValues.defaultValueOfFlightHotel}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfFlightHotel}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfFlightHotel}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfBusinessTools} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceBusinessTools="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfBusinessTools, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingBusinessTools ? '' : 'lozad'}"
+                        data-src="${calcValues.disableLazyLoadingBusinessTools ? '' : dmServiceBusinessTools.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingBusinessTools ? dmServiceBusinessTools.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="Dmart Icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfBusinessTools}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="businesstools-spends" >${calcValues.titleOfBusinessTools
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfBusinessTools}</span>
+                        <input id="businesstools-spends" name="businesstools-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfBusinessTools}"
+                          value="${calcValues.defaultValueOfBusinessTools}"
+                          maxlength="${calcValues.maxLengthOfBusinessTools}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfBusinessTools}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="businesstools-spendsRange" name="businesstools-spends_slider" type="range" aria-label="${calcValues.titleOfBusinessTools
+                        @context='text'}" min="${calcValues.minAmtOfBusinessTools}"
+                        max="${calcValues.maxAmtOfBusinessTools}" step="${calcValues.stepsOfBusinessTools}"
+                        value="${calcValues.defaultValueOfBusinessTools}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfBusinessTools}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfBusinessTools}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfBusinessTax} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceBusinessTax="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfBusinessTax, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingBusinessTax ? '' : 'lozad'} custom-img-size"
+                        data-src="${calcValues.disableLazyLoadingBusinessTax ? '' : dmServiceBusinessTax.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingBusinessTax ? dmServiceBusinessTax.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="clear tax icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfBusinessTax}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="businessTax-spends" >${calcValues.titleOfBusinessTax
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfBusinessTax}</span>
+                        <input id="businessTax-spends" name="businessTax-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfBusinessTax}"
+                          value="${calcValues.defaultValueOfBusinessTax}"
+                          maxlength="${calcValues.maxLengthOfBusinessTax}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfBusinessTax}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="businessTax-spendsRange" name="businessTax-spends_slider" type="range" aria-label="${calcValues.titleOfBusinessTax
+                        @context='text'}" min="${calcValues.minAmtOfBusinessTax}"
+                        max="${calcValues.maxAmtOfBusinessTax}" step="${calcValues.stepsOfBusinessTax}"
+                        value="${calcValues.defaultValueOfBusinessTax}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfBusinessTax}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfBusinessTax}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfSwiggyDineout} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceSwiggyDineout="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfSwiggyDineout, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingSwiggyDineout ? '' : 'lozad'} custom-img-size"
+                        data-src="${calcValues.disableLazyLoadingSwiggyDineout ? '' : dmServiceSwiggyDineout.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingSwiggyDineout ? dmServiceSwiggyDineout.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="clear tax icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfSwiggyDineout}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="swiggy-dineout-spends" >${calcValues.titleOfSwiggyDineout
+                        @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfSwiggyDineout}</span>
+                        <input id="swiggy-dineout-spends" name="swiggy-dineout-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfSwiggyDineout}"
+                          value="${calcValues.defaultValueOfSwiggyDineout}"
+                          maxlength="${calcValues.maxLengthOfSwiggyDineout}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfSwiggyDineout}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="swiggy-dineout-spendsRange" name="swiggy-dineout-spends_slider" type="range" aria-label="${calcValues.titleOfSwiggyDineout
+                        @context='text'}" min="${calcValues.minAmtOfSwiggyDineout}"
+                        max="${calcValues.maxAmtOfSwiggyDineout}" step="${calcValues.stepsOfSwiggyDineout}"
+                        value="${calcValues.defaultValueOfSwiggyDineout}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfSwiggyDineout}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfSwiggyDineout}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfFuel} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceFuel="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfFuel, imageFormat=calcValues.dmPreset}" />
+                      <img class="${calcValues.disableLazyLoadingFuel ? '' : 'lozad'} custom-img-size"
+                        data-src="${calcValues.disableLazyLoadingFuel ? '' : dmServiceFuel.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingFuel ? dmServiceFuel.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="clear tax icon" width="45" height="12" data-sly-test="${calcValues.fileReferenceOfFuel}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="fuel-surcharge-spends" >${calcValues.titleOfFuel @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span class="rupee">${calcValues.currencySymbolOfFuel}</span>
+                        <input id="fuel-surcharge-spends" name="fuel-surcharge-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfFuel}" value="${calcValues.defaultValueOfFuel}"
+                          maxlength="${calcValues.maxLengthOfFuel}" class="numericOnly"><span style="display:none;"
+                          class="tooltip">${calcValues.errMsgOfFuel}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="fuel-surcharge-spendsRange" name="fuel-surcharge-spends_slider" type="range"
+                        aria-label="${calcValues.titleOfFuel @context='text'}" min="${calcValues.minAmtOfFuel}"
+                        max="${calcValues.maxAmtOfFuel}" step="${calcValues.stepsOfFuel}"
+                        value="${calcValues.defaultValueOfFuel}" class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfFuel}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfFuel}</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cc_range_wrap inner_form_wrap">
+                  <div class="range_inner_left">
+                    <div class="${calcValues.iconClassOfOtherSpends} slider-icon">
+                      <sly
+                        data-sly-use.dmServiceOtherSpend="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceOfOtherSpends, imageFormat=calcValues.dmPreset}" />
+
+                      <img class="${calcValues.disableLazyLoadingOtherSpends ? '' : 'lozad'} custom-img-size"
+                        data-src="${calcValues.disableLazyLoadingOtherSpends ? '' : dmServiceOtherSpend.getDMURL @context='html'}"
+                        src="${calcValues.disableLazyLoadingOtherSpends ? dmServiceOtherSpend.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                        alt="clear tax icon" width="45" height="12"
+                        data-sly-test="${calcValues.fileReferenceOfOtherSpends}">
+                    </div>
+                  </div>
+                  <div class="range_inner_right">
+                    <div class="form_control">
+                      <label for="other-spends" >${calcValues.titleOfOtherSpends @context='html'}</label>
+                      <div class="input_wrap amount_wrap"><span
+                          class="rupee">${calcValues.currencySymbolOfOtherSpends}</span>
+                        <input id="other-spends" name="other-spendsRange" type="text"
+                          placeholder="${calcValues.PlaceholderValueOfOtherSpends}"
+                          value="${calcValues.defaultValueOfOtherSpends}"
+                          maxlength="${calcValues.maxLengthOfOtherSpends}" class="numericOnly"><span
+                          style="display:none;" class="tooltip">${calcValues.errMsgOfOtherSpends}</span>
+                      </div>
+                    </div>
+                    <div class="range_wrap">
+                      <div id="other-spendsRange" name="other-spends_slider" type="range"
+                        aria-label="${calcValues.titleOfOtherSpends @context='text'}"
+                        min="${calcValues.minAmtOfOtherSpends}" max="${calcValues.maxAmtOfOtherSpends}"
+                        step="${calcValues.stepsOfOtherSpends}" value="${calcValues.defaultValueOfOtherSpends}"
+                        class="slider"></div>
+                    </div>
+                    <div class="number_wrap"><span class="min_amt">${calcValues.minAmtLabelOfOtherSpends}</span><span
+                        class="max_amt">${calcValues.maxAmtLabelOfOtherSpends}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+            <div id="secndClm" class="graph_wrap">
+              <div id="total-mSpend-section" class="total-mSpend-section">
+                <sly
+                  data-sly-use.dmServiceLevelOne="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceLevelOne, imageFormat=calcValues.dmPreset}" />
+
+                <img class="${calcValues.disableLazyLoadingLevelOne ? 'creditCard-img' : 'lozad creditCard-img'}"
+                  data-src="${calcValues.disableLazyLoadingLevelOne ? '' : dmServiceLevelOne.getDMURL @context='html'}"
+                  src="${calcValues.disableLazyLoadingLevelOne ? dmServiceLevelOne.getDMURL : '/content/dam/hdfcbankpws/in/en/preview-img.png'}"
+                  alt="Biz Grow facia" width="" height="">
+                <div class="totalcalc-card">
+                  <div class="calc-title" aria-live="polite" role="status">
+                    <span aria-label="${calcValues.levelOneLabel}"
+                      class="emi_amt_text">${calcValues.levelOneLabel}</span>
+                    <p  aria-label="10,747" class="emi_amt"><span
+                        class="rupee">${calcValues.levelOneSymbol}</span><span id="totalSpends">36,150</span></p>
+                  </div>
+                  <div class="btn-wrap">
+                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                      <sly data-sly-test="${caData.name == 'levelOneactions'}">
+                        <sly data-sly-list.action="${caData.children}">
+                          <button class="cmp-teaser__action-link ${action.ctaClassName}" id="${action.idAction}"
+                            href="${action.link}" title="${action.linkAltText ? action.linkAltText : action.text}"
+                            target='${action.linkTarget @context="text"}'
+                            data-textcolor='${action.textColor @context="text"}'
+                            data-bgcolor='${action.bgColor @context="text"}'
+                            data-bordercolor='${action.borderColor @context="text"}'
+                            data-hoverbgcolor='${action.hoverBgColor @context="text"}' rel="${action.enableNofollow}"
+                            data-hovertextcolor='${action.hoverTextColor @context="text"}'
+                            data-iconcolor="${action.iconColor @context='text'}"
+                            data-iconcolorhover="${action.iconColorHover @context='text'}"
+                            data-labeltext="${action.text @context='text'}"
+                            data-sly-element="${action.link ? 'a' : 'button'}"
+                            data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                            <span class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                              data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                          </button>
+                        </sly>
+                      </sly>
+                    </sly>
+                  </div>
+                  <div id="errorMessageIfZero">${calcValues.levelOneErrorMessage ? calcValues.levelOneErrorMessage :
+                    "Please update your expenses"}</div>
+                </div>
+              </div>
+            </div>
+
+            <div id="anuallSaving" class="graph_wrap">
+              <div id="saving-calc-section" class="saving-calc-section compactContainerWidth">
+                <div class="main_emi_amt_wrap">
+                  <div class="emi_amt_wrap">
+                    <div class="amt_txt_wrap" aria-live="polite" role="status">
+                      <span aria-label="${calcValues.levelTwoLabel}"
+                        class="emi_amt_text">${calcValues.levelTwoLabel}</span>
+                      <p aria-label="10,747" class="emi_amt">
+                        <span class="rupee">${calcValues.levelTwoSymbol}</span>
+                        <span id="total-annualyearly-savings">3,20,000</span>
+                        <span aria-label="${calcValues.levelTwoUnit}"
+                          class="emi_amt_text">${calcValues.levelTwoUnit}</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="btn_wrap">
+                  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'levelTwoActionsField'}">
+                      <sly data-sly-list.action="${caData.children}">
+                        <button class="cmp-teaser__action-link ${action.ctaClassNameLevelTwo}"
+                          id="${action.idActionLevelTwo}" href="${action.linkLevelTwo}"
+                          title="${action.linkAltTextLevelTwo ? action.linkAltTextLevelTwo : action.levelTwoText}"
+                          target='${action.linkTargetLevelTwo @context="text"}'
+                          data-textcolor='${action.textColorLevelTwo @context="text"}'
+                          data-bgcolor='${action.bgColorLevelTwo @context="text"}'
+                          data-bordercolor='${action.borderColorLevelTwo @context="text"}'
+                          data-hoverbgcolor='${action.hoverBgColorLevelTwo @context="text"}'
+                          rel="${action.enableNofollowLevelTwo}"
+                          data-hovertextcolor='${action.hoverTextColorLevelTwo @context="text"}'
+                          data-iconcolor="${action.iconColorLevelTwo @context='text'}"
+                          data-iconcolorhover="${action.iconColorHoverLevelTwo @context='text'}"
+                          data-labeltext="${action.levelTwoText @context='text'}"
+                          data-sly-element="${action.linkLevelTwo ? 'a' : 'button'}"
+                          data-sly-attribute.download="${action.downloadAssetsLevelTwo?'true':''}">${action.levelTwoText}
+                          <span class="${action.iconClassNameLevelTwo @context='text'} cmp-teaser__action-link-icon"
+                            data-unicode="${action.checkForCodeLevelTwo ? action.unicodeLevelTwo : '' @context='html'}"></span>
+                        </button>
+                      </sly>
+                    </sly>
+                  </sly>
+                </div>
+
+                <div class="disclaimerText">
+                  <p>${calcValues.levelTwoDisclaimer}</p>
+                </div>
+                <div class="left-animate gif-animation">
+                  <sly
+                    data-sly-use.dmServiceLevelTwoImageOne="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceLevelTwoImageOne, imageFormat=calcValues.dmPreset}" />
+
+                  <img class="lozad" data-src="${dmServiceLevelTwoImageOne.getDMURL @context='html'}" temp-img=""
+                    alt="One-time GIF" class="one-time-gif">
+                </div>
+                <div class="right-animate gif-animation">
+                  <sly
+                    data-sly-use.dmServiceLevelTwoImageTwo="${'com.hdfcbank.pws.core.models.HDFCDmServiceModel' @imageURL=calcValues.fileReferenceLevelTwoImageTwo, imageFormat=calcValues.dmPreset}" />
+
+                  <img class="lozad" data-src="${dmServiceLevelTwoImageTwo.getDMURL @context='html'}" temp-img=""
+                    alt="One-time GIF" class="one-time-gif">
+                </div>
+              </div>
+            </div>
+
+            <div id="thirdClm" class="graph_wrap aos-init aos-animate">
+              <div id="saving-detailed-section" style="display: block; max-height: 421px;"
+                class="saving-detailed-section active">
+                <h3>${calcValues.levelThreeTitle}</h3>
+
+                <div class="amt_wrap" aria-live="polite" role="status">
+                  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'listField'}">
+                      <sly data-sly-list.listData="${caData.children}">
+                        <div class="int_prin ${listData.groupLevelThreeOutput}">
+                          <div class="listleft"><span class="icon ${calcValues.levelThreeIconClassname}"></span>
+                            <div class="text_wrp">${listData.textOfLevelThree @context='html'}</div>
+                          </div>
+                          <p class="amount"><span class="rupee">${calcValues.levelThreeCurrencysymbol}</span><span
+                              id="${listData.MatchIdLevelThreeOutput}" class="addCommaDefault">2,500</span>
+                          </p>
+                        </div>
+                      </sly>
+                    </sly>
+                  </sly>
+                </div>
+                <div class="btn_wrap">
+                  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${caData.name == 'actionsLevelThreeField'}">
+                      <sly data-sly-list.action="${caData.children}">
+                        <button class="cmp-teaser__action-link ${action.ctaClassNameLevelThree}"
+                          id="${action.idActionLevelThree}" href="${action.linkLevelThree}"
+                          target='${action.linkTargetLevelThree}'
+                          title="${action.linkAltTextLevelThree ? action.linkAltTextLevelThree : action.textLevelThree}"
+                          data-textcolor='${action.textColorLevelThree @context="text"}'
+                          data-bgcolor='${action.bgColorLevelThree @context="text"}'
+                          data-bordercolor='${action.borderColorLevelThree @context="text"}'
+                          data-hoverbgcolor='${action.hoverBgColorLevelThree @context="text"}'
+                          rel="${action.enableNofollowLevelThree}"
+                          data-hovertextcolor='${action.hoverTextColorLevelThree @context="text"}'
+                          data-iconcolor="${action.iconColorLevelThree @context='text'}"
+                          data-iconcolorhover="${action.iconColorHoverLevelThree @context='text'}"
+                          data-labeltext="${action.textLevelThree @context='text'}"
+                          data-sly-element="${action.linkLevelThree ? 'a' : 'button'}"
+                          data-sly-attribute.download="${action.downloadAssetsLevelThree?'true':''}">${action.textLevelThree}
+                          <span class="${action.iconClassNameLevelThree @context='html'} cmp-teaser__action-link-icon"
+                            data-unicode="${action.checkForCodeLevelThree ? action.unicodeLevelThree : '' @context='html'}"></span>
+                        </button>
+                      </sly>
+                    </sly>
+                  </sly>
+                </div>
+                <div id="formula-div" style="display: none;"
+                  data-smartbuy-payzapp-value="${calcValues.smartBuyPayzappValue @context='text'}"
+                  data-smartpay-value="${calcValues.smartPayValue @context='text'}"
+                  data-fee-waiver-value="${calcValues.feeWaiverValue @context='text'}"></div>
+                <div class="unwantedId">
+                  <p id="milestone-spends"
+                    data-milestone-spends-value="${calcValues.milestoneSpendsValue @context='html'}"></p>
+
+                  <p id="milestone-reward-points" data-milestone-value1="${calcValues.milestoneValue1 @context='html'}"
+                    data-milestone-value2="${calcValues.milestoneValue2 @context='text'}"
+                    data-milestone-value3="${calcValues.milestoneValue3 @context='text'}"
+                    data-milestone-value4="${calcValues.milestoneValue4 @context='text'}"
+                    data-milestone-value5="${calcValues.milestoneValue5 @context='text'}"
+                    data-milestone-value6="${calcValues.milestoneValue6 @context='text'}"
+                    data-milestone-value7="${calcValues.milestoneValue7 @context='text'}"
+                    data-milestone-value8="${calcValues.milestoneValue8 @context='text'}"></p>
+
+                  <p id="milestone-redemption"
+                    data-milestone-redimption-value1="${calcValues.milestoneRedemptionValue1 @context='text'}"></p>
+
+                  <p id="fee-waiver-spends"
+                    data-fee-waiver-spends-value="${calcValues.feeWaiverSpendsValue @context='text'}"></p>
+
+                  <p id="totalbusiness-reward-points" data-businessvalue1="${calcValues.businessValue1 @context='text'}"
+                    data-businessvalue2="${calcValues.businessValue2 @ context='text'}"
+                    data-businessvalue3="${calcValues.businessValue3 @ context='text'}"
+                    data-businessvalue4="${calcValues.businessValue4 @ context='text'}"
+                    data-businessvalue5="${calcValues.businessValue5 @ context='text'}"></p>
+
+                  <p id="swiggy-dineout-reward-points"
+                    data-swiggyreward-value1="${calcValues.swiggyRewardValue1 @ context='text'}"
+                    data-swiggyreward-value2="${calcValues.swiggyRewardValue2 @ context='text'}"></p>
+
+                  <p id="swiggy-dineout-monthly-Cashback-points"
+                    swiggycashbackvalue1="${calcValues.swiggyCashbackValue1 @ context='text'}"
+                    swiggycashbackvalue2="${calcValues.swiggyCashbackValue2 @ context='text'}"
+                    swiggycashbackvalue3="${calcValues.swiggyCashbackValue3 @ context='text'}"
+                    swiggycashbackvalue4="${calcValues.swiggyCashbackValue4 @ context='text'}"></p>
+
+                  <p id="fuel-surcharge-monthly-Cashback-points"
+                    data-fuel-cashbackvalue1="${calcValues.fuelCashbackValue1 @ context='text'}"
+                    data-fuel-cashbackvalue2="${calcValues.fuelCashbackValue2 @ context='text'}"></p>
+
+                  <p id="other-reward-points" data-otherreward-value1="${calcValues.otherRewardValue1 @ context='text'}"
+                    data-otherreward-value2="${calcValues.otherRewardValue2 @ context='text'}"></p>
+
+                  <p id="other-redemption"
+                    data-otherredimption-value1="${calcValues.otherRedemptionValue1 @ context='text'}"></p>
+
+                  <p id="total-redemption"
+                    data-totalredimption-value1="${calcValues.totalRedemptionValue1 @ context='text'}"></p>
+
+                  <p id="totalCashPointsSumValue1"
+                    data-TotalReward-Value1="${calcValues.totalRewardValue1 @ context='text'}"></p>
+
+                  <p id="resultvalue" data-result-Value1="${calcValues.resultValue1 @ context='text'}"></p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</sly>

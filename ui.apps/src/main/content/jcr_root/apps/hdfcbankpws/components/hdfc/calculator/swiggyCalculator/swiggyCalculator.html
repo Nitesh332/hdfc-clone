@@ -1,0 +1,324 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calcValues="${caConfig.getCAProperties}">
+
+    <div class="calcTabs" data-calclazy="${calcValues.disableLazyLoadingCalc ? 'true' : 'false' @ context='text'}">
+        <div class="tabs panelcontainer">
+            <div data-placeholder-text="false"  class="cmp-tabs">
+                <div data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-hidden="true"
+                    aria-labelledby="tabs-calculator-item-b1519842b7-tab"
+                    class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active">
+                    <div class="calc_wrap">
+                        <form autocomplete="off" class="calc_form_wrap">
+                            <h3  class="rangeMainTitle">${calcValues.mainTitle}</h3>
+                            <div class="range_container">
+                                <div class="cc_range_wrap inner_form_wrap">
+                                    <div class="range_inner_left">
+                                        <div class="${calcValues.iconClassOfSwiggyOrder} slider-icon">
+                                            <img src="${calcValues.fileReferenceOfSwiggyOrder}" alt="SmartBUY Icon"
+                                                width="45" height="12"
+                                                data-sly-test="${calcValues.fileReferenceOfSwiggyOrder}">
+                                        </div>
+                                    </div>
+                                    <div class="range_inner_right">
+                                        <div class="form_control">
+                                            <label for="foodSpends-Amt" >${calcValues.titleOfSwiggyOrder
+                                                @context="html"}</label>
+                                            <div class="input_wrap amount_wrap">
+                                                <span class="rupee">
+                                                    ${calcValues.currencySymbolOfSwiggyOrder}
+                                                </span>
+                                                <input id="foodSpends-Amt" name="foodSpends" type="text"
+                                                    placeholder="${calcValues.placeholderOfSwiggyOrder}"
+                                                    value="${calcValues.defaultValueOfSwiggyOrder}"
+                                                    maxlength="${calcValues.maxLengthOfSwiggyOrder}"
+                                                    data-discount-percent="${calcValues.swiggyOrderDiscountPercent @context='number'}"
+                                                    data-capping-benifit="${calcValues.swiggyOrderCappingBenifit @context='number'}"
+                                                    class="numericOnly"><span style="display:none;" class="tooltip">
+                                                    Please enter a value between ${calcValues.minAmtOfSwiggyOrder} and
+                                                    ${calcValues.maxAmtLabelOfSwiggyOrder}.
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div class="range_wrap">
+                                            <div id="foodSpendsRange" name="foodSpends_slider" type="range"
+                                                aria-label="${calcValues.titleOfSwiggyOrder @context='text'}"
+                                                min="${calcValues.minAmtOfSwiggyOrder}"
+                                                max="${calcValues.maxAmtOfSwiggyOrder}"
+                                                step="${calcValues.stepsOfSwiggyOrder}"
+                                                value="${calcValues.defaultValueOfSwiggyOrder}" class="slider"></div>
+                                        </div>
+                                        <div class="number_wrap">
+                                            <span class="min_amt">
+                                                ${calcValues.currencySymbolOfSwiggyOrder}
+                                                ${calcValues.minAmtLabelOfSwiggyOrder}
+                                            </span>
+                                            <span class="max_amt">
+                                                ${calcValues.currencySymbolOfSwiggyOrder}
+                                                ${calcValues.maxAmtLabelOfSwiggyOrder}
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cc_range_wrap inner_form_wrap">
+                                    <div class="range_inner_left">
+                                        <div class="${calcValues.iconClassOfOnlineSpends} slider-icon">
+                                            <img src="${calcValues.fileReferenceOfOnlineSpends}" alt="SmartBUY Icon"
+                                                width="45" height="12"
+                                                data-sly-test="${calcValues.fileReferenceOfOnlineSpends}">
+                                        </div>
+                                    </div>
+                                    <div class="range_inner_right">
+                                        <div class="form_control">
+                                            <label for="onlineSpendsRange" >${calcValues.titleOfOnlineSpends
+                                                @context="html"}</label>
+                                            <div class="input_wrap amount_wrap">
+                                                <span class="rupee">
+                                                    ${calcValues.currencySymbolOfOnlineSpends}
+                                                </span>
+                                                <input id="onlineSpends-Amt" name="onlineSpendsRange" type="text"
+                                                    placeholder="${calcValues.placeholderOfOnlineSpends}"
+                                                    value="${calcValues.defaultValueOfOnlineSpends}"
+                                                    maxlength="${calcValues.maxLengthOfOnlineSpends}"
+                                                    data-discount-percent="${calcValues.onlineSpendsDiscountPercent @context='number'}"
+                                                    data-capping-benifit="${calcValues.onlineSpendsCappingBenifit @context='number'}"
+                                                    class="numericOnly"><span style="display:none;" class="tooltip">
+                                                    Please enter a value between ${calcValues.minAmtOfOnlineSpends} and
+                                                    ${calcValues.maxAmtLabelOfOnlineSpends}.
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div class="range_wrap">
+                                            <div id="onlineSpendsRange" name="groceries_rewards_slider"
+                                                aria-label="${calcValues.titleOfOnlineSpends @context='text'}"
+                                                type="range" min="${calcValues.minAmtOfOnlineSpends}"
+                                                max="${calcValues.maxAmtOfOnlineSpends}"
+                                                step="${calcValues.stepsOfOnlineSpends}"
+                                                value="${calcValues.defaultValueOfOnlineSpends}" class="slider"></div>
+                                        </div>
+                                        <div class="number_wrap">
+                                            <span class="min_amt">
+                                                ${calcValues.currencySymbolOfOnlineSpends}
+                                                ${calcValues.minAmtLabelOfOnlineSpends}
+                                            </span>
+                                            <span class="max_amt">
+                                                ${calcValues.currencySymbolOfOnlineSpends}
+                                                ${calcValues.maxAmtLabelOfOnlineSpends}
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="cc_range_wrap inner_form_wrap">
+                                    <div class="range_inner_left">
+                                        <div class="${calcValues.iconClassOfOtherCategories} slider-icon">
+                                            <img src="${calcValues.fileReferenceOfOtherCategories}" alt="SmartBUY Icon"
+                                                width="45" height="12"
+                                                data-sly-test="${calcValues.fileReferenceOfOtherCategories @context='html'}">
+                                        </div>
+                                    </div>
+                                    <div class="range_inner_right">
+                                        <div class="form_control">
+                                            <label for="otherSpendsRange"
+                                                >${calcValues.titleOfOtherCategories
+                                                @context="html"}</label>
+                                            <div class="input_wrap amount_wrap">
+                                                <span class="rupee">
+                                                    ${calcValues.currencySymbolOfOtherCategories}
+                                                </span>
+                                                <input id="otherSpends-Amt" name="otherSpendsRange" type="text"
+                                                    placeholder="${calcValues.placeholderOfOtherCategories}"
+                                                    value="${calcValues.defaultValueOfOtherCategories}"
+                                                    maxlength="${calcValues.maxLengthOfOtherCategories}"
+                                                    data-discount-percent="${calcValues.otherCategoriesDiscountPercent @context='number'}"
+                                                    data-capping-benifit="${calcValues.otherCategoriesCappingBenifit @context='number'}"
+                                                    class="numericOnly"><span style="display:none;" class="tooltip">
+
+                                                    Please enter a value between
+                                                    ${calcValues.minAmtLabelOfOtherCategories} and
+                                                    ${calcValues.maxAmtLabelOfOtherCategories}.
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div class="range_wrap">
+                                            <div id="otherSpendsRange" name="dining_rewards_slider" type="range"
+                                                aria-label="${calcValues.titleOfOtherCategories
+                                                @context='text'}" min="${calcValues.minAmtOfOtherCategories}"
+                                                max="${calcValues.maxAmtOfOtherCategories}"
+                                                step="${calcValues.stepsOfOtherCategories}"
+                                                value="${calcValues.defaultValueOfOtherCategories}" class="slider">
+                                            </div>
+                                        </div>
+                                        <div class="number_wrap">
+                                            <span class="min_amt">
+
+                                                ${calcValues.currencySymbolOfOtherCategories}
+                                                ${calcValues.minAmtLabelOfOtherCategories}
+                                            </span>
+                                            <span class="max_amt">
+
+                                                ${calcValues.currencySymbolOfOtherCategories}
+                                                ${calcValues.maxAmtLabelOfOtherCategories}
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="secndClm" class="graph_wrap">
+                            <div id="total-mSpend-section" class="total-mSpend-section"><img
+                                    src="${calcValues.fileReferenceLevelOne}" alt="swiggy facia" loading="lazy"
+                                     class="creditCard-img">
+                                <div class="totalcalc-card">
+                                    <div class="calc-title" aria-live="polite" role="status"><span  aria-label="${calcValues.levelOneLabel}"
+                                            class="emi_amt_text">${calcValues.levelOneLabel}</span>
+                                        <p  aria-label="10,747" class="emi_amt"><span class="rupee">
+                                                ${calcValues.levelOneSymbol}
+                                            </span><span id="swiggyMonthlySpends">3,20,000</span></p>
+                                    </div>
+                                    <div class="btn-wrap">
+                                        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                            <sly data-sly-test="${caData.name == 'levelOneactions'}">
+                                                <sly data-sly-list.action="${caData.children}">
+                                                    <button tabindex="0" target='${action.linkTarget @context="html"}'
+                                                        data-textcolor='${action.textColor @context="html"}'
+                                                        data-bgcolor='${action.bgColor @context="html"}'
+                                                        data-bordercolor='${action.borderColor @context="html"}'
+                                                        data-hoverbgcolor='${action.hoverBgColor @context="html"}'
+                                                        rel="${action.enableNofollow}"
+                                                        data-hovertextcolor='${action.hoverTextColor @context="html"}'
+                                                        data-iconcolor="${action.iconColor @context='html'}"
+                                                        data-iconcolorhover="${action.iconColorHover @context='html'}"
+                                                        title="${action.linkAltText ? action.linkAltText : action.text}"
+                                                        data-labeltext="${action.text @context='html'}"
+                                                        class="cmp-teaser__action-link ${action.ctaClassName}"
+                                                        id="${action.idAction}" href="${action.link}"
+                                                        data-sly-element="${action.link ? 'a' : 'button'}"
+                                                        data-sly-attribute.download="${action.downloadAssets?'true':''}">${action.text}
+                                                        <span
+                                                            class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon"
+                                                            data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+                                                    </button>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                    </div>
+                                    <div id="errorMessageIfZero">
+                                        ${calcValues.levelOneErrorMessage}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="anuallSaving" class="graph_wrap">
+                            <h3 >${calcValues.levelTwoTitle}</h3>
+                            <div id="saving-calc-section" class="saving-calc-section compactContainerWidth">
+                                <div class="main_emi_amt_wrap">
+                                    <div class="emi_amt_wrap">
+                                        <div class="amt_txt_wrap" aria-live="polite" role="status"><span 
+                                                aria-label="${calcValues.levelTwoLabel}"
+                                                class="emi_amt_text">${calcValues.levelTwoLabel}</span>
+                                            <p  aria-label="10,747" class="emi_amt"><span class="rupee">
+                                                    ${calcValues.levelTwoSymbol}
+                                                </span><span id="swiggyAnnualBenifit">3,20,000</span><span 
+                                                    aria-label="${calcValues.levelTwoUnit}"
+                                                    class="emi_amt_text">${calcValues.levelTwoUnit}</span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="btn_wrap">
+                                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                        <sly data-sly-test="${caData.name == 'levelTwoActionsField'}">
+                                            <sly data-sly-list.action="${caData.children}">
+                                                <button target='${action.linkTargetLevelTwo @context="html"}'
+                                                    data-textcolor='${action.textColorLevelTwo @context="html"}'
+                                                    data-bgcolor='${action.bgColorLevelTwo @context="html"}'
+                                                    data-bordercolor='${action.borderColorLevelTwo @context="html"}'
+                                                    data-hoverbgcolor='${action.hoverBgColorLevelTwo @context="html"}'
+                                                    rel="${action.enableNofollowLevelTwo}"
+                                                    data-hovertextcolor='${action.hoverTextColorLevelTwo @context="html"}'
+                                                    data-iconcolor="${action.iconColorLevelTwo @context='html'}"
+                                                    data-iconcolorhover="${action.iconColorHoverLevelTwo @context='html'}"
+                                                    title="${action.linkAltTextLevelTwo ? action.linkAltTextLevelTwo : action.levelTwoText}"
+                                                    class="cmp-teaser__action-link ${action.ctaClassNameLevelTwo}"
+                                                    id="${action.idActionLevelTwo}" href="${action.linkLevelTwo}"
+                                                    data-labeltext="${action.levelTwoText @context='html'}"
+                                                    data-sly-element="${action.linkLevelTwo ? 'a' : 'button'}"
+                                                    data-sly-attribute.download="${action.downloadAssetsLevelTwo?'true':''}">${action.levelTwoText}
+                                                    <span
+                                                        class="${action.iconClassNameLevelTwo @context='html'} cmp-teaser__action-link-icon"
+                                                        data-unicode="${action.checkForCodeLevelTwo ? action.unicodeLevelTwo : '' @context='html'}"></span>
+                                                </button>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+
+                                <div class="disclaimerText">
+                                    <p>${calcValues.levelTwoDisclaimer}</p>
+                                </div>
+                                <div class="left-animate gif-animation"><img
+                                        src="${calcValues.fileReferenceLevelTwoImageOne}" temp-img="" alt="One-time GIF"
+                                        loading="lazy" class="one-time-gif"></div>
+                                <div class="right-animate gif-animation"><img
+                                        src="${calcValues.fileReferenceLevelTwoImageTwo}" temp-img="" alt="One-time GIF"
+                                        loading="lazy" class="one-time-gif"></div>
+                            </div>
+                        </div>
+                        <div id="thirdClm" class="graph_wrap aos-init aos-animate">
+                            <div id="saving-detailed-section" style="display: block; max-height: 421px;"
+                                class="saving-detailed-section active">
+                                <h3 >${calcValues.levelThreeTitle}</h3>
+                                <div class="amt_wrap" aria-live="polite" role="status">
+                                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                        <sly data-sly-test="${caData.name == 'listField'}">
+                                            <sly data-sly-list.listData="${caData.children}">
+                                                <div class="int_prin ${listData.groupLevelThreeOutput}">
+                                                    <div class="listleft"><span
+                                                            class="icon ${calcValues.levelThreeIconClassname}"></span>
+                                                        <p class="text_cont">${listData.textOfLevelThreeOutput}</p>
+                                                    </div>
+                                                    <p class="amount"><span
+                                                            class="rupee">${calcValues.levelThreeCurrencysymbol}</span><span
+                                                            id="${listData.MatchIdLevelThreeOutput}"
+                                                            class="addCommaDefault">2,500</span></p>
+                                                </div>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+                                <div class="btn_wrap">
+                                    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+                                        <sly data-sly-test="${caData.name == 'actionsLevelThreeField'}">
+                                            <sly data-sly-list.action="${caData.children}">
+                                                <button href="${action.linkLevelThree}"
+                                                    target='${action.linkTargetLevelThree}'
+                                                    data-textcolor='${action.textColorLevelThree @context="html"}'
+                                                    data-bgcolor='${action.bgColorLevelThree @context="html"}'
+                                                    data-bordercolor='${action.borderColorLevelThree @context="html"}'
+                                                    data-hoverbgcolor='${action.hoverBgColorLevelThree @context="html"}'
+                                                    rel="${action.enableNofollowLevelThree}"
+                                                    data-hovertextcolor='${action.hoverTextColorLevelThree @context="html"}'
+                                                    data-iconcolor="${action.iconColorLevelThree @context='html'}"
+                                                    data-iconcolorhover="${action.iconColorHoverLevelThree @context='html'}"
+                                                    title="${action.linkAltTextLevelThree ? action.linkAltTextLevelThree : action.textLevelThree}"
+                                                    data-labeltext="${action.textLevelThree @context='html'}"
+                                                    class="cmp-teaser__action-link ${action.ctaClassNameLevelThree}"
+                                                    id="${action.idActionLevelThree}"
+                                                    data-sly-element="${action.linkLevelThree ? 'a' : 'button'}"
+                                                    data-sly-attribute.download="${action.downloadAssetsLevelThree?'true':''}">${action.textLevelThree}
+                                                    <span
+                                                        class="${action.iconClassNameLevelThree @context='html'} cmp-teaser__action-link-icon"
+                                                        data-unicode="${action.checkForCodeLevelThree ? action.unicodeLevelThree : '' @context='html'}"></span>
+                                                </button>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</sly>

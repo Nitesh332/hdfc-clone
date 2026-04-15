@@ -1,0 +1,148 @@
+<!DOCTYPE HTML>
+<html data-sly-use.page="com.adobe.cq.wcm.core.components.models.Page" lang="${page.language}"
+    data-sly-use.pwa="com.adobe.cq.wcm.core.components.models.PWA" data-sly-use.head="head.html"
+    data-sly-use.footer="footer.html" data-sly-use.redirect="redirect.html">
+
+<head data-sly-call="${head.head @ page = page, pwa = pwa}"></head>
+<style type="text/css">
+    body:not(.normalscreen) * {
+        /*visibility: visible;*/
+        opacity: 1;
+    }
+
+    body:not(.normalscreen) [data-aos^=fade] {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+
+    body:not(.normalscreen) #overlay-body {
+        display: none;
+    }
+
+    body:not(.normalscreen) #overlay-body.show {
+        display: block;
+    }
+</style>
+
+<style>
+    .skip-button {
+        position: absolute;
+        top: -55px;
+        left: 26%;
+        transform: translateX(-50%);
+        background: #fff;
+        color: #004c8f;
+        padding: 0.5rem 0.8rem;
+        font-size: 14px;
+        font-family: OpenSans_Semibold, sans-serif;
+        cursor: pointer;
+        border-radius: .5rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease-in-out;
+        opacity: 0;
+        z-index: 1000;
+        border: 1px solid hsla(0, 0%, 100%, .8);
+    }
+
+    .skip-button:focus {
+        top: 10px;
+        opacity: 1;
+    }
+
+    .skip-button:hover {
+        background: #0056b3;
+        color: #fff;
+    }
+</style>
+
+<body class="${page.cssClassNames}" id="${page.id}" data-cmp-link-accessibility-enabled
+    data-cmp-link-accessibility-text="${'opens in a new tab' @ i18n}"
+    data-cmp-data-layer-enabled="${page.data ? true : false @context='text'}">
+
+    <button data-sly-test="${inheritedPageProperties.skipMainContentText}" type="button"
+        data-skipmainText="${inheritedPageProperties.skipMainContentId @context='text'}" class="skip-button" aria-hidden="false"
+        tabindex="1">
+        ${inheritedPageProperties.skipMainContentText}
+    </button>
+
+    <sly data-sly-test="${!properties.disableeva}">
+        ${inheritedPageProperties.evascript @ context='scriptComment'}
+    </sly>
+
+    <!--/* Start loader */-->
+    <div id="overlay-body" class="hidden"
+        style="position: fixed;top: 0;left: 0;width: 100%;height: 100%;background-color: rgba(0, 0, 0, 0.6);z-index: 9999;transition: opacity 0.3s ease;backdrop-filter: blur(8px);">
+    </div>
+    <!--/* End loader */-->
+
+    <!--/* exclude datalayer for below path */-->
+    <div class="datalayer-exclude-url" data-datalayerExcludeUrl="${inheritedPageProperties.excludeDatalayerUrl}"></div>
+
+    <sly data-sly-test.isRedirectPage="${page.redirectTarget && (wcmmode.edit || wcmmode.preview)}"
+        data-sly-call="${redirect.redirect @ redirectTarget = page.redirectTarget}"></sly>
+    <sly data-sly-test="${!isRedirectPage}">
+        <sly data-sly-include="body.skiptomaincontent.html"></sly>
+        <sly data-sly-include="body.html"></sly>
+        <!--/* Back To Top */-->
+        <button type="button" aria-label="scroll to top window" class="scroll-top" style="display: flex;"><span
+                class="icon-arrow-down"></span></button>
+        <!--/* Back To Top */-->
+        <sly data-sly-call="${footer.footer @ page = page, pwa = pwa}"></sly>
+    </sly>
+
+    <script>
+        var authoringMode = "${wcmmode.edit @ context = 'text'}";
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const skipButton = document.querySelector(".skip-button");
+
+            try {
+                const pageProId = skipButton.getAttribute("data-skipmainText");
+
+                skipButton.addEventListener("click", function (event) {
+                    event.preventDefault();
+
+                    try {
+                        const targetElement = document.getElementById(pageProId);
+
+                        if (targetElement) {
+                            const offset = 140;
+                            const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - offset;
+
+                            window.scrollTo({
+                                top: targetPosition,
+                                behavior: "smooth"
+                            });
+
+                            setTimeout(() => {
+                                targetElement.setAttribute("tabindex", "-1");
+                                targetElement.focus();
+                            }, 500);
+                        } else {
+                            console.warn(`Target element with id  not found.`);
+                        }
+                    } catch (innerError) {
+                        console.error("Error in scroll logic:", innerError);
+                    }
+                });
+            } catch (error) {
+                console.error("Error in initializing skip button:", error);
+            }
+        });
+    </script>
+
+    
+	<sly data-sly-test="${!properties.disablesearchconsole && instanceType.isPublisher}">
+        ${inheritedPageProperties.searchconsole @ context='scriptComment'}
+    </sly>
+
+
+    <sly data-sly-test="${!properties.disablepwa}">
+        ${inheritedPageProperties.pwascript @ context='scriptComment'}
+    </sly>
+
+</body>
+
+</html>
