@@ -1,0 +1,101 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.raise-dispute-wrapp {
+    >.cmp-container {
+        display: flex;
+        justify-content: space-between;
+        margin: 0 -1rem;
+
+        @include respond-to(large) {
+            flex-direction: column;
+        }
+        .dispute-card {
+            flex: 0 0 50%;
+            text-align: left;
+            padding: 0 1rem;
+    
+            @include respond-to(large) {
+                flex: 0 0 100%;
+                margin-bottom: 1.5rem;
+    
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+            >.cmp-teaser {
+                padding: 2.25rem 3.5rem;
+                border-radius: 8px;
+    
+                @include respond-to(medium) {
+                    padding: 1.5rem
+                }
+            }
+    
+            &.type1 {
+               >.cmp-teaser{
+                background: $yellow;
+               }
+            }
+    
+            &.type2 {
+              >.cmp-teaser{
+                background: #DAE0FF;
+              }
+            }
+    
+            // .cmp-teaser__title {
+
+    
+            .cmp-teaser__description {
+                .teaser-title {
+                    font-family: $font-openbold;
+                    color: $colorgray;
+                    font-size: 1.75rem;
+                    line-height: 2.3831rem;
+                    padding-bottom: 0.375rem;
+                    display: block;
+                    @include respond-to(large) {
+                        font-size: 1.4375rem;
+                        line-height: normal;
+                        padding-bottom: 1rem;
+                        // line-height: 1.5319rem;
+                    }
+                }
+                .teaser-desc {
+                    color: $colorgray;
+                    font-size: 1.125rem;
+                    line-height: normal;
+                    padding-bottom: 1.25rem;
+                    font-family: $font-openregular;
+                    display: block;
+                    @include respond-to(large) {
+                        font-size: 0.875rem;
+                        padding-bottom: 1.5rem;
+                    }
+                }
+            }
+    
+            .cmp-teaser__interest {
+                font-size: 2rem;
+                background: $white;
+                // padding: 0.7813rem 3.5625rem;
+                padding: 0.7813rem 0;
+                font-family: $font-openbold;
+                // margin-bottom: 1.25rem;
+                // display: inline-block;
+                margin: 0 auto;
+                border-radius: 0.5rem;
+                color: $colorgray;
+                max-width: 328px;
+                margin-bottom: 1.25rem;
+    
+                @include respond-to(large) {
+                    max-width: 296px;
+                    margin-bottom: 0.75rem;
+                }
+            }
+        }
+    }
+
+
+}

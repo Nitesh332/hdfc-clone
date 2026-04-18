@@ -1,0 +1,72 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen { 
+.rel-wrap-title{
+    color: $white;  
+}
+
+.related-teaser .cmp-teaser{
+    @include rounded(1rem);
+    border: 1px solid rgba($color: $white, $alpha: 0.2);
+    background: $black700; 
+
+    .bottom-info {
+         
+        .card-view {
+           
+            .viewIcon {
+                color: $white; 
+            }
+            span {
+                color: $white;  
+            }
+        }
+        .card-wrap {
+            .icon-clock{
+                color: $white; 
+            }
+        }
+    
+        .card-time { 
+            color: $white;
+        }
+    
+        .card-date {
+            position: relative;
+            color: $white;
+             
+            &::after {
+                content: ""; 
+                background-color: $white; 
+            }
+        }
+    }
+ 
+}
+
+.related-teaser .cmp-teaser__image{
+    .playManual {
+        background: $lightblueD; 
+        color: $black700;
+    }
+}
+
+.related-teaser .cmp-teaser__content{
+    .cmp-teaser__pretitle { 
+        color: $white; 
+        background: $black700;
+        border: 0.5px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cmp-teaser__title{
+        color: $white; 
+        &:hover{
+            color: $white;
+        }
+    }
+    p{
+        color: $white;  
+    }
+}
+
+}

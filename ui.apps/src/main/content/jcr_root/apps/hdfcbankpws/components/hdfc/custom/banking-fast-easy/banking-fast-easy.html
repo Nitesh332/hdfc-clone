@@ -1,0 +1,86 @@
+
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.fastEasyTab="${caConfig.getCAProperties}">
+ 
+<section id="fastEasy" class="fast-easy">
+	<div class="fast-easy-wrap box-cnt">
+		<div class="left-block">
+			<sly data-sly-list.caData="${caConfig.getCAResource.children}">
+				<sly data-sly-test="${caData.name == 'bankingOptions'}">
+					<sly data-sly-list.bankingtab="${caData.children}">
+						<div id="${bankingtab.bankingId}" data-aos="${fastEasyTab.aosEffect}"  data-aos-anchor="${fastEasyTab.aosAnchor}"  data-aos-anchor-placement="${fastEasyTab.aosAnchorPlacement}" data-aos-duration="${fastEasyTab.aosDuration}" data-aos-offset="${fastEasyTab.aosOffset}" data-aos-delay=${fastEasyTab.aosDelay} class="mob-img-wrap ${bankingtab.hideClass ? 'hide' : ''}">
+
+							<img data-src="${bankingtab.mobileGif}" src alt="${bankingtab.gifAlt}" width="547" height="849" loading="lazy" class="lazy" data-sly-test="${bankingtab.mobileAnimation == 'checkForGif'}">
+
+							<div class="lottie-wrapper" data-sly-test="${bankingtab.mobileAnimation == 'checkForLottie'}">
+								<lottie-player-lazy src="${bankingtab.lottiePlayerSrc}" id="lottie"
+									background="${bankingtab.background ? bankingtab.background : 'transparent'}" 
+									speed="${bankingtab.speed ? bankingtab.speed : '1'}" 
+									direction="${bankingtab.direction}" 
+									mode="${bankingtab.mode ? 'bounce' : 'normal'}" 
+									loop="${bankingtab.loop ? 'true' : 'false'}"
+									autoplay="${bankingtab.autoplay ? 'true' : 'false'}"></lottie-player-lazy>
+							</div>
+
+						</div>
+					</sly>
+				</sly>
+			</sly>
+		</div>
+		<div class="right-block">
+			${fastEasyTab.titleDesc @context='html'}
+			<div class="badge-wrap">
+				<sly data-sly-list.caData="${caConfig.getCAResource.children}">
+					<sly data-sly-test="${caData.name == 'bankingOptions'}">
+						<sly data-sly-list.bankingbtn="${caData.children}">
+							<button data-aos="${fastEasyTab.aosEffect}" data-aos-anchor="${fastEasyTab.aosAnchor}" data-aos-anchor-placement="${fastEasyTab.aosAnchorPlacement}" data-aos-duration="${fastEasyTab.aosDuration}" data-aos-offset="${fastEasyTab.aosOffset}" data-aos-delay=${fastEasyTab.aosDelay} data-imgsrc="#${bankingbtn.bankingId}" data-target="#${bankingbtn.targetToContent}" type="button" title="${bankingbtn.bankingTab}" 
+							class="bfebadge ${bankingbtn.colorBadge} ${bankingbtn.activebadge ? 'activebadge' : ''}">${bankingbtn.bankingTab}</button>
+						 </sly>
+					</sly>
+				</sly>
+				<a data-aos="${fastEasyTab.aosEffect}"
+				data-aos-anchor="${fastEasyTab.aosAnchor}" data-aos-anchor-placement="${fastEasyTab.aosAnchorPlacement}" data-aos-delay=${fastEasyTab.aosDelay} data-aos-duration="${fastEasyTab.aosDuration}" data-aos-offset="${fastEasyTab.aosOffset}" href="${fastEasyTab.otherBtnLink}" 
+				target="${fastEasyTab.otherTarget ? '_blank' : '_self'}"
+				title="${fastEasyTab.otherBtnText}" class="badgeBtn">${fastEasyTab.otherBtnText}</a>
+			</div>
+
+			<sly data-sly-list.bankAction="${caConfig.getCAResource.children}">
+				<sly data-sly-test="${bankAction.name == 'bankingActions'}">
+					<sly data-sly-list.bankingDesc="${bankAction.children}">
+						<div id="${bankingDesc.contentId}" class="fe-block-content ${bankingDesc.hideContent ? 'hide' : ''}">
+							${bankingDesc.description @context='html'}
+							<div class="app-block" data-sly-test="${bankingDesc.toggleBlocks == 'toggleAppBlock'}">
+								<sly data-sly-list.subCaData="${bankingDesc.children}">
+									<sly data-sly-test="${subCaData.name == 'appsblock'}">
+										<sly data-sly-list.appBlock="${subCaData.children}">
+
+											<a data-aos="${fastEasyTab.aosEffect}" data-aos-anchor="${fastEasyTab.aosAnchor}" data-aos-anchor-placement="${fastEasyTab.aosAnchorPlacement}" ata-aos-duration="${fastEasyTab.aosDuration}" data-aos-offset="${fastEasyTab.aosOffset}" data-aos-delay=${fastEasyTab.aosDelay} href="${appBlock.appStoreRedirection}"  target="${appBlock.appsTarget ? '_blank' : '_self'}" class="app-wrap">
+												<img data-src="${appBlock.gifFileReference}" src alt="${appBlock.appsAlt}" width="148" height="45" loading="lazy" class="lazy">
+											</a>
+										</sly>
+									</sly>
+								</sly>
+							</div>
+							<div class="baning-card-wrap" data-sly-test="${bankingDesc.toggleBlocks == 'toggleBaankingCard'}">
+								<sly data-sly-list.subCaData="${bankingDesc.children}">
+									<sly data-sly-test="${subCaData.name == 'bankingcards'}">
+										<sly data-sly-list.bankCards="${subCaData.children}">
+											<div class="bfecard">
+												<span class="bfe-icon ${bankCards.iconClassname}"></span>
+												<div class="content">
+													<h3 class="card-title">${bankCards.cardTitle}</h3>
+													<p class="card-content">${bankCards.cardContent}</p>
+												</div>
+											</div>
+										</sly>
+									</sly>
+								</sly>
+							</div>
+						</div>
+					</sly>
+				</sly>
+			</sly>
+		</div>
+	</div>
+</section>
+</sly>

@@ -1,0 +1,196 @@
+<div class="left-wrap">
+	<div class="rate-wrap">
+		<sly data-sly-list.item="${resource.children}">
+			<sly data-sly-test="${item.name=='dropdownoptions'}">
+				<sly data-sly-list.tabItem="${item.children}">
+					<div data-aos="fade-up" data-aos-delay="600" data-aos-duration="600" class="rate-wrap-select">
+						<a href="javascript:void(0)" data-tab=".fd-cont"
+							class="rate-heading ${tabItem.isActiveTabHead ? 'active' : '' } ">
+							<h3>${tabItem.dropdownTabHead}</h3>
+						</a>
+						<ul class="rate-list">
+							<sly data-sly-list.innerItem="${tabItem.children}">
+								<sly data-sly-test="${innerItem.name=='ratelistitem'}">
+									<sly data-sly-list.tabinnerItem="${innerItem.children}">
+										<li class="rate-list-item">
+											<a href="javascript:void(0)" class="rate-list-heading ${tabinnerItem.isActive ? 'active' : ''}">
+												<h4>${tabinnerItem.ratelistitemhead}</h4>
+											</a>
+											<ul class="rate-list-opt">
+												<sly data-sly-list.innerItemOption="${tabinnerItem.children}">
+													<sly data-sly-test="${innerItemOption.name=='ratelistitemoption'}">
+														<sly data-sly-list.tabitemOption="${innerItemOption.children}">
+															<li class="rate-opt-item">
+																<a href="${tabitemOption.rateitemoptionheadurl}"
+																	class="${tabitemOption.isInnerActive ? 'active' : ''}">${tabitemOption.rateitemoptionhead}</a>
+															</li>
+														</sly>
+													</sly>
+												</sly>
+											</ul>
+										</li>
+									</sly>
+								</sly>
+							</sly>
+						</ul>
+					</div>
+				</sly>
+			</sly>
+		</sly>
+	</div>
+</div>
+
+<!-- <section id="irmobiletabs" class="ir-mobiletabs-wrapp tabs">
+	<div class="irXs-tabsWrap">
+		<ul data-aos="fade-up" data-aos-duration="1400" data-aos-offset="0" role="tablist" aria-multiselectable="false"
+			class="cmp-tabs__tablist uniq-tabs">
+			<sly data-sly-list.item="${resource.children}">
+				<sly data-sly-test="${item.name=='dropdownoptions'}">
+					<sly data-sly-list.tabItem="${item.children}">
+
+						<li id="1tabs-9fea6f9326-item-tab" data-cmp-hook-tabs="tab" data-tabs=".xsInterestrate"
+							data-toggle=".fd-cont" role="tab" rel="tab1" tabindex="0"
+							class="cmp-tabs__tab tab-btn cmp-tabs__tab--active">${tabItem.dropdownTabHead}</li>
+					</sly>
+				</sly>
+			</sly>
+		</ul>
+	</div>
+	<div class="ir-mboletab-container">
+
+		<div id="tabs-42a414eecf-item-interestrate"
+			data-cmp-data-layer="{&quot;tabs-42a414eecf-item-b1519842b7&quot;:{&quot;@type&quot;:&quot;core-components-examples/components/tabs/item&quot;,&quot;dc:title&quot;:&quot;Tab 1&quot;}}"
+			data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-labelledby="tabs-42a414eecf-item-b1519842b7-tab" tabindex="0"
+			class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active xsInterestrate">
+			<div class="cards-filter selection-filter">
+				<div tabindex="0" class="select-block selector-wraplist">
+
+					<sly data-sly-list.item="${resource.children}">
+						<sly data-sly-test="${item.name=='dropdownoptions'}">
+							<sly data-sly-list.tabItem="${item.children}">
+								<div data-sly-test="${tabItemList.index == 0}" class="select-btn form-select">
+									<sly data-sly-list.innerItem="${tabItem.children}">
+										<sly data-sly-test="${innerItem.name=='ratelistitem'}">
+											<sly data-sly-list.tabinnerItem="${innerItem.children}">
+												<div data-sly-test="${tabinnerItemList.index == 0}" class="sBtn-text">
+													${tabinnerItem.ratelistitemhead}<span class="icon-arrow"></span>
+												</div>
+
+											</sly>
+										</sly>
+									</sly>
+								</div>
+								<ul class="options">
+									<sly data-sly-list.innerItem="${tabItem.children}">
+										<sly data-sly-test="${innerItem.name=='ratelistitem'}">
+											<sly data-sly-list.tabinnerItem="${innerItem.children}">
+												<li class="select-option"><a data-toggle="" href="javascript:void(0);" title="Deposits"
+														class="option-text">${tabinnerItem.ratelistitemhead}</a></li>
+											</sly>
+										</sly>
+									</sly>
+								</ul>
+							</sly>
+						</sly>
+					</sly>
+
+				</div>
+				<sly data-sly-list.item="${resource.children}">
+					<sly data-sly-test="${item.name=='dropdownoptions'}">
+						<sly data-sly-list.tabItem="${item.children}">
+
+							<sly data-sly-list.innerItem="${tabItem.children}">
+								<sly data-sly-test="${innerItem.name=='ratelistitem'}">
+									<sly data-sly-list.tabinnerItem="${innerItem.children}">
+
+										<div class="tabs panelcontainer depositstab ${tabinnerItem.isActive ? 'show' : ''}">
+											<div id="tabs-deposit"
+												data-cmp-data-layer="{&quot;tabs-deposit&quot;:{&quot;shownItems&quot;:[&quot;tabs-deposit-item-b1519842b7cmp&quot;],&quot;@type&quot;:&quot;core-components-examples/components/tabs&quot;}}"
+												data-placeholder-text="false" tabindex="0" class="cmp-tabs ir-deposite-tabs">
+												<ol data-aos="fade-up" data-aos-anchor="#irmobiletabs" data-aos-duration="1400"
+													data-aos-offset="0" role="tablist" aria-multiselectable="false"
+													class="cmp-tabs__tablist ir-deposite-tablist no-scrollbar">
+
+													<sly data-sly-list.innerItemOption="${tabinnerItem.children}">
+														<sly data-sly-test="${innerItemOption.name=='ratelistitemoption'}">
+															<sly data-sly-list.tabitemOption="${innerItemOption.children}">
+
+																<li id="tabs-deposit-item-b1519842b7-tab" data-cmp-hook-tabs="tab"
+																	data-tab="#fixedDepositsRates" role="tab" aria-selected="false" tabindex="-1"
+																	class="cmp-tabs__tab irmobile-tab-item ${tabitemOption.isInnerActive ? 'cmp-tabs__tab--active' : ''}">
+																	<h3 class="tab-text">${tabitemOption.rateitemoptionhead}</h3>
+																</li>
+															</sly>
+														</sly>
+													</sly>
+												</ol>
+											</div>
+										</div>
+
+									</sly>
+								</sly>
+							</sly>
+
+						</sly>
+					</sly>
+				</sly>
+			</div>
+		</div>
+		<div id="tabs-42a414eecf-item-interestrate"
+			data-cmp-data-layer="{&quot;tabs-42a414eecf-item-b1519842b7&quot;:{&quot;@type&quot;:&quot;core-components-examples/components/tabs/item&quot;,&quot;dc:title&quot;:&quot;Tab 2&quot;}}"
+			data-cmp-hook-tabs="tabpanel" role="tabpanel" aria-labelledby="tabs-42a414eecf-item-b151984257-tab" tabindex="0"
+			class="cmp-tabs__tabpanel xsServicecharges">
+			<div class="cards-filter selection-filter">
+				<div tabindex="0" class="select-block selector-wraplist">
+					<div class="select-btn form-select">
+						<div class="sBtn-text">Accounts<span class="icon-arrow"></span></div>
+					</div>
+					<ul class="options">
+						<li class="select-option"><a data-toggle="scAccountstab" href="javascript:void(0);" title="Accounts"
+								class="option-text">Accounts</a></li>
+						<li class="select-option"><a data-toggle="scDepositstab" href="javascript:void(0);" title="Deposits"
+								class="option-text">Deposits </a></li>
+					</ul>
+				</div>
+				<div class="tabs panelcontainer scAccountstab show">
+					<div id="tabs-deposit"
+						data-cmp-data-layer="{&quot;tabs-deposit&quot;:{&quot;shownItems&quot;:[&quot;tabs-deposit-item-b1519842b7cmp&quot;],&quot;@type&quot;:&quot;core-components-examples/components/tabs&quot;}}"
+						data-placeholder-text="false" tabindex="0" class="cmp-tabs ir-deposite-tabs">
+						<ol data-aos="fade-up" data-aos-anchor="#irmobiletabs" data-aos-duration="1400" data-aos-offset="0"
+							role="tablist" aria-multiselectable="false" class="cmp-tabs__tablist ir-deposite-tablist no-scrollbar">
+							<li id="tabs-deposit-item-b1519842b7-tab" data-cmp-hook-tabs="tab" data-tab=".serviceCharges" role="tab"
+								aria-selected="false" tabindex="-1" class="cmp-tabs__tab irmobile-tab-item cmp-tabs__tab--active">
+								<h3 class="tab-text">Accouts 1</h3>
+							</li>
+							<li id="tabs-deposit-item-7c9cc40d54-tab" data-cmp-hook-tabs="tab" data-tab=".serviceCharges" role="tab"
+								aria-selected="false" tabindex="-1" class="cmp-tabs__tab irmobile-tab-item">
+								<h3 class="tab-text">Non withdrawal Deposits</h3>
+							</li>
+						</ol>
+					</div>
+				</div>
+				<div class="tabs panelcontainer scDepositstab">
+					<div id="tabs-deposit"
+						data-cmp-data-layer="{&quot;tabs-deposit&quot;:{&quot;shownItems&quot;:[&quot;tabs-deposit-item-b1519842b7cmp&quot;],&quot;@type&quot;:&quot;core-components-examples/components/tabs&quot;}}"
+						data-placeholder-text="false" tabindex="0" class="cmp-tabs ir-deposite-tabs">
+						<ol data-aos="fade-up" data-aos-anchor="#irmobiletabs" data-aos-duration="1400" data-aos-offset="0"
+							role="tablist" aria-multiselectable="false" class="cmp-tabs__tablist ir-deposite-tablist no-scrollbar">
+							<li id="tabs-deposit-item-b1519842b7-tab" data-cmp-hook-tabs="tab" data-tab=".serviceCharges" role="tab"
+								aria-selected="false" tabindex="-1" class="cmp-tabs__tab irmobile-tab-item cmp-tabs__tab--active">
+								<h3 class="tab-text">Deposits 1</h3>
+							</li>
+							<li id="tabs-deposit-item-7c9cc40d54-tab" data-cmp-hook-tabs="tab" data-tab=".serviceCharges" role="tab"
+								aria-selected="false" tabindex="-1" class="cmp-tabs__tab irmobile-tab-item">
+								<h3 class="tab-text">Deposits 2</h3>
+							</li>
+							<li id="tabs-deposit-item-7c9cc40d54-tab" data-cmp-hook-tabs="tab" data-tab=".serviceCharges" role="tab"
+								aria-selected="false" tabindex="-1" class="cmp-tabs__tab irmobile-tab-item">
+								<h3 class="tab-text">Deposits 3</h3>
+							</li>
+						</ol>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section> -->

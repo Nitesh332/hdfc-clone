@@ -1,0 +1,70 @@
+@import "../../global/css/variables", "../../global/css/mixins";
+
+.sticky_quickylinks {
+    display: none;
+}
+@include respond-to(large) {
+    .sticky_quickylinks {
+        display: block;
+        position: fixed;
+        bottom: -4.375rem;
+        background: $white;
+        width: 100%;
+        // z-index: 10;
+        z-index: 8;
+        box-shadow: 0px -4px 21px 0px rgba(0, 0, 0, 0.07);
+        @include rounded(16px 16px 0 0);
+        transition: all 0.2s ease-in-out;
+        &.show {
+            bottom: 0;
+        }
+    }
+    .quicklist-list {
+        display: flex;
+        justify-content: space-around;
+        li {
+            padding: 10.5px 12px;
+            text-align: center;
+            > a,
+            .listing-anchor {
+                color: #6b7280;
+                &:hover {
+                    color: $colorPrimary;
+                }
+                &.active {
+                    color: $colorPrimary;
+                }
+            }
+        }
+    }
+    .listing-icon {
+        font-size: 1.25rem;
+    }
+    .listing-tabs {
+        display: block;
+        font-size: 0.875rem;
+        line-height: 150%;
+        font-family: $font-openregular;
+        margin-top: 2px;
+    }
+}
+.sticky_mobileOverlay {
+    display: none;
+    @include respond-to(large) {
+        position: fixed;
+        background: rgba(0, 0, 0, 0.6);
+        top: 0px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        visibility: hidden;
+        backdrop-filter: blur(8px);
+        display: block;
+    }
+}
+
+@import "sticky-navigation-darkmode";

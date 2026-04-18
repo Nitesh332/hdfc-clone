@@ -1,0 +1,27 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<div class="js_categoryLoan category-loan">
+	<div class="container">
+		<ul class="loan-category-list">
+			<sly data-sly-list.caData="${caConfig.getCAResource.children}">
+				<sly data-sly-test="${caData.name == 'addLoan'}">
+					<sly data-sly-list.loans="${caData.children}">
+						<li>
+							<a href="#${loans.loanLinkId}" aria-label="vehicle loan"
+								class="js_clicktoScroll ${loans.loanType} ${loans.loanActive == 'true' ? 'active' : ''}">
+								<div class="cirlce-category">
+									<span class="icon vehicle ${loans.loanActive}">
+										<img data-src="${loans.loanImg}" src="${loans.loanImg}" title="${loans.alt}"
+											alt="${loans.alt}" srcset="" loading="lazy" itemprop="contentUrl"
+											width="${loans.width}" height="${loans.height}" class="cmp-image__image">
+									</span>
+								</div>
+
+								${loans.desc @context='html'}
+							</a>
+						</li>
+					</sly>
+				</sly>
+			</sly>
+		</ul>
+	</div>
+</div>

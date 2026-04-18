@@ -1,3 +1,0 @@
-#base=js
-
-categoryCommon.js

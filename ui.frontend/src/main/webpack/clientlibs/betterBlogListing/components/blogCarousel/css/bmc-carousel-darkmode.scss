@@ -1,0 +1,51 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .bmc-carousel-section {
+        .badge{
+            background: $black700;
+            color: $white;
+        }
+        .swiper-wrapper {
+            .btn-wrap {
+                .btn {
+                    &.btn-secondary {
+                        color: $colorgray;
+                        background-color: $lightblueD;
+                        .icon-right {
+                            color: $colorgray;
+                        }
+                    }
+                }
+            }
+        }
+        #bmcCarouselThumbs {
+            .thumb-slide {
+                &.swiper-slide-thumb-active {
+                    background: $black700;
+                    border: 1px solid rgba(255, 255, 255, 0.20);
+                }
+                .slide-title {
+                    color: $white;
+                }
+                .btn-link {
+                    color: $lightblueD;
+                    position: relative;
+
+                    &::after{
+                        content: "";
+                        background-color: $lightblueD;
+                        height: 1px;
+                        left: 0;
+                        margin-top: -1px;
+                        position: absolute;
+                        top: 100%;
+                        transition: .3s ease-in-out;
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+}

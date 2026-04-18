@@ -1,0 +1,60 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.calculatorChart="${caConfig.getCAProperties}">
+  <div class="inner_wrap">
+
+    <div class="graph_panel">
+      <div id="${calculatorChart.calcChartId}" class="calc_chart"></div>
+      <div class="pay_amt_wrap">
+        <p class="amt_text">Amount Payable</p>
+        <p class="pay_amt">
+          <span class="rupee">₹</span>
+          <span id="${calculatorChart.amountPayable}" class="addCommaDefault"></span>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="main_emi_amt_wrap">
+    <div class="amt_wrap">
+      <div class="int_prin principal_wrap"><span class="principle_legent"></span>
+        <p class="text_cont">Principal</p>
+        <p class="amount"><span class="rupee">₹</span>
+          <span id="${calculatorChart.principalId}" class="addCommaDefault"></span>
+        </p>
+      </div>
+      <div class="int_prin interest_wrap"><span class="interest_legent"></span>
+        <p class="text_cont">Interest</p>
+        <p class="amount">
+          <span class="rupee">₹</span>
+          <span id="${calculatorChart.intersetId}" class="addCommaDefault"></span>
+        </p>
+      </div>
+    </div>
+    <div class="emi_amt_wrap">
+      <div class="amt_txt_wrap">
+        <span arai-labe="Your EMI*" class="emi_amt_text">Your EMI*</span>
+        <span arai-labe="*Equated monthly installment" class="emi_note">*Equated monthly installment</span>
+      </div>
+      <p class="emi_amt">
+        <span class="rupee">₹</span>
+        <span id="${calculatorChart.emiId}"></span>
+      </p>
+    </div>
+  </div>
+</sly>
+<div class="btn_wrap">
+  <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+    <sly data-sly-test="${caData.name == 'redirectionEmi'}">
+      <sly data-sly-list.emiLink="${caData.children}">
+        <a href="${emiLink.redirectionLink}" aria-label="Personal Loan Apply Now" rel="${emiLink.enableNofollow}"
+          target="${emiLink.linkTarget}"
+          class="${emiLink.applyNow ? 'btn btn-primary btn_blue' : 'btn btn-primary-outline btn_outline'}">
+          ${emiLink.btnText}
+          <span class="icon icon-arrow-right-bold icon-right"></span>
+        </a>
+      </sly>
+    </sly>
+  </sly>
+  <!-- <a href="javascript:void(0);" aria-label="Personal Loan Know More" class="btn btn-primary-outline btn_outline">Know More
+            <span class="icon icon-arrow-right-bold icon-right"></span>
+        </a> -->
+</div>

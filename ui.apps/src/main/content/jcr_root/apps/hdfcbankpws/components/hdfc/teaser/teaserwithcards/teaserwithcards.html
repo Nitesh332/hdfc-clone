@@ -1,0 +1,234 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.teaserObj="${caConfig.getCAProperties}">
+  <div data-sly-use.teaser="com.adobe.cq.wcm.core.components.models.Teaser"
+    data-sly-use.templates="core/wcm/components/commons/v1/templates.html" data-sly-use.imageTemplate="image.html"
+    data-sly-use.pretitleTemplate="pretitle.html" data-sly-use.titleTemplate="title.html"
+    data-sly-use.descriptionTemplate="description.html" data-sly-use.actionsTemplate="actions.html"
+    data-sly-use.contentImageTemplate="contentImage.html"
+    data-sly-test.hasContent="${teaser.imageResource || teaser.pretitle || teaser.title || teaser.description || customTeaser.isCardVariantOption ||  teaser.actions.size > 0}"
+    id="${teaser.id}" data-aos="${teaserObj.aosEffect}" data-aos-duration="${teaserObj.aosDuration}"
+    data-aos-delay="${teaserObj.aosDelay}" data-aos-offset="${teaserObj.aosOffset}"
+    data-teaserBgColor="${teaserObj.teaserBgColor}" jsname="aosInit" data-delaystep="${teaserObj.aosDelayStep}"
+    data-durationstep="${teaserObj.aosDurationStep}" data-aos-anchor="${teaserObj.aosAnchor}"
+    data-aos-anchor-placement="${teaserObj.aosAnchorPlacement}"
+    class="cmp-teaser${!wcmmode.disabled && teaser.imageResource ? ' cq-dd-image' : ''}"
+    data-onparent="${teaserObj.listApplyParent}" data-cmp-data-layer="${teaser.data.json}">
+
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+            data-multiple="${childAosItems.applyOnMultiple}" />
+        </sly>
+      </sly>
+    </sly>
+
+    <a class="cmp-teaser__link" data-sly-attribute="${teaser.link.htmlAttributes}" rel=${teaserObj.enableNofollow}
+      data-sly-unwrap="${!teaser.link.valid || !teaser.actions.empty}"
+      data-cmp-clickable="${teaser.data ? true : false}">
+      <div class="cmp-teaser__content ">
+        <sly data-sly-call="${contentImageTemplate.contentImage @ teaser = teaserObj}"></sly>
+        <sly data-sly-call="${pretitleTemplate.pretitle @ teaser=teaser}"></sly>
+        <sly data-sly-call="${titleTemplate.title @ teaser=teaser}"></sly>
+        <sly data-sly-call="${descriptionTemplate.description @ teaser=teaser}"></sly>
+        <!-- evencard -->
+        <sly data-sly-test="${teaserObj.cardVariantOption =='evencard'}">
+          <div class="parivahan-well-being-card">
+            <sly data-sly-list.evenCardItem="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${evenCardItem.name == 'evenCardField'}">
+                <sly data-sly-list.evenCard="${evenCardItem.children}">
+                  <div class="card">
+                    <div class="card-num">
+                      <div data-num="${evenCard.cardNumber}" class="num">${evenCard.cardNumber}
+                      </div><span>${evenCard.valueFormat}</span>
+                    </div>
+                    <div class="card-desc">${evenCard.cardDescription}</div>
+                  </div>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+        </sly>
+        <!-- cardwithicon -->
+        <sly data-sly-test="${teaserObj.cardVariantOption =='cardwithicon'}">
+          <div class="whatsnew-card">
+            <sly data-sly-list.cardWithIconItem="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${cardWithIconItem.name == 'cardWithIconField'}">
+                <sly data-sly-list="${cardWithIconItem.children}">
+                  <div aria-label="${item.cardWithIconTitle}" tabindex="0" class="whatsnew-card--block block-loan"
+                    data-sly-element="${item.link ? 'a' : 'div'}"
+                    data-sly-attribute.target="${item.link ? item.linkTarget : ''}"
+                    data-sly-attribute.rel="${item.link ? item.enableNofollow : ''}"
+                    data-sly-attribute.href="${item.link ? item.link : ''}">
+                    <h3 class="whatsnew-h4title_loan">
+                      <div class="square-icons">
+                        <span class="${item.cardWithIconClass}"></span>
+                      </div>
+                      <div class="loan--links">${item.cardWithIconTitle}</div>
+                    </h3>
+                  </div>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+
+        </sly>
+        <!-- cardwithimage -->
+        <sly data-sly-test="${teaserObj.cardVariantOption =='cardwithimage'}">
+          <div class="whatsnew-card">
+            <sly data-sly-list.cardWithImageItem="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${cardWithImageItem.name == 'cardWithImageField'}">
+                <sly data-sly-list="${cardWithImageItem.children}">
+                  <div aria-label="${item.title}" tabindex="0" class="whatsnew-card--block block-height"
+                    data-sly-element="${item.link ? 'a' : 'div'}"
+                    data-sly-attribute.target="${item.link ? item.linkTarget : ''}"
+                    data-sly-attribute.rel="${item.link ? item.enableNofollow : ''}"
+                    data-sly-attribute.href="${item.link ? item.link : ''}">
+                    <div class="whats-img">
+                      ${item.link}
+                      <img data-src="${item.lightThemeImage}" src alt="${item.altForLight}"
+                        loading="${item.disableLazyLoading ? '' : 'lazy' }" width="${item.width}"
+                        height="${item.height}" class="normal ${item.disableLazyLoading ? '' : 'lazy' }" data-sly-test="${item.lightThemeImage}">
+                      <img data-src="${item.darkThemeImage}" src alt="${item.altForDark}"
+                        loading="${item.disableLazyLoading ? '' : 'lazy'}" width="${item.width}" height="${item.height}"
+                        class="dark ${item.disableLazyLoading ? '' : 'lazy' }" data-sly-test="${item.darkThemeImage}">
+                    </div>
+                    <h3 class="whatsnew-h4title">${item.title}</h3>
+                    <div data-sly-test="${!item.link}" class="what-link-wrap">
+
+                      <a href="${item.primaryLink}" title="Apply Now for Efficient digital Cattle loan process"
+                        class="btn btn-primary"
+                        data-sly-attribute.target="${item.primaryLink ? item.primarytarget : ''}"
+                        data-sly-attribute.rel="${item.primaryLink ? item.primaryNoFollow : ''}"
+                        data-sly-attribute.href="${item.primaryLink ? item.primaryLink : ''}"
+                        data-sly-test="${item.primaryLink}">${item.primaryCtaText}</a>
+
+                      <a href="${item.secLink}" title="Know More about Efficient digital Cattle loan process"
+                        class="btn-link" data-sly-attribute.target="${item.secLink ? item.secTarget : ''}"
+                        data-sly-attribute.rel="${item.secLink ? item.secNoFollow : ''}"
+                        data-sly-attribute.href="${item.secLink ? item.secLink : ''}"
+                        data-sly-test="${item.secLink}">${item.secCtaText} </a>
+
+                    </div>
+                  </div>
+          </div>
+        </sly>
+        <!-- transperantCardWithIcon -->
+        <sly data-sly-test="${teaserObj.cardVariantOption =='transperantCardWithIcon'}">
+          <div class="service-box ${teaserObj.cardWrapperClass}">
+            <sly data-sly-list.transperantCardWithIcon="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${transperantCardWithIcon.name == 'transperantCardField'}">
+                <sly data-sly-list="${transperantCardWithIcon.children}">
+
+                  <div class="service-card ${item.cardBodyClass}">
+                    <div class="service-head"> <span class="${item.transperantCardWithIconClass}"></span>
+                      <h4 tabindex="0" class="service-title">${item.transperantCardTitle}</h4>
+                    </div>
+                    <p tabindex="0" class="service-description">${item.transperantCardSubTitle}</p>
+                  </div>
+
+                </sly>
+              </sly>
+            </sly>
+          </div>
+
+        </sly>
+        <!-- intrestRateCard -->
+        <sly data-sly-test="${teaserObj.cardVariantOption =='intrestRateCard'}">
+          <div tabindex="0" class="cmp-teaser__interest">
+            <span class="perValue">${teaserObj.perValueOne}</span>
+            <span class="percent">${teaserObj.percentOne}</span>
+            <span class="divider">${teaserObj.divider}</span>
+            <span class="perValue">${teaserObj.perValueTwo}</span>
+            <span class="percent">${teaserObj.percentTwo}</span>
+            <p class="cmp-teaser__interest_desc">${teaserObj.desc}</p>
+          </div>
+        </sly>
+
+        <sly data-sly-call="${actionsTemplate.actions @ teaser=teaserObj}"></sly>
+      </div>
+      <!-- unevencard -->
+      <sly data-sly-test="${teaserObj.cardVariantOption =='unevencard'}">
+        <div class="trust-cards-wrap">
+          <div class="left">
+            <sly data-sly-list.unevenCardItem="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${unevenCardItem.name == 'unevenCardField'}">
+                <sly data-sly-list="${unevenCardItem.children}">
+                  <sly data-sly-test="${itemList.odd}">
+                    <div class="card one">
+                      <div class="card-num">
+                        <div data-num="${item.cardNumber}" class="trust-value num ">${item.cardNumber}</div><span
+                          class="numvalue ${item.valueFormat == '/' ? 'slashVal' : ''}">${item.valueFormat}</span><span
+                          class="symbol">${item.cardSymbol}</span>
+                      </div>
+                      <h3 class="trust-title">${item.cardTitle}</h3>
+                    </div>
+                  </sly>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+          <div class="right">
+            <sly data-sly-list.unevenCardItem="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${unevenCardItem.name == 'unevenCardField'}">
+                <sly data-sly-list="${unevenCardItem.children}">
+                  <sly data-sly-test="${itemList.even}">
+                    <div class="card one">
+                      <div class="card-num">
+                        <div data-num="${item.cardNumber}" class="trust-value num">${item.cardNumber}</div><span
+                          class="numvalue">${item.valueFormat}</span><span class="symbol">${item.cardSymbol}</span>
+                      </div>
+                      <h3 class="trust-title">${item.cardTitle}</h3>
+                    </div>
+                  </sly>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+        </div>
+      </sly>
+      <!-- Even Cards with Symbol -->
+      <sly data-sly-test="${teaserObj.cardVariantOption =='evenCardWithSymbol'}">
+        <div class="progress-row">
+          <sly data-sly-list.evenCardSymbolItem="${caConfig.getCAResource.children}">
+            <sly data-sly-test="${evenCardSymbolItem.name == 'evenCardWithSymbolField'}">
+              <sly data-sly-list="${evenCardSymbolItem.children}">
+                <div tabindex="0" class="progress-box">
+                  <div class="progress-num">
+                    <div data-num="${item.cardNumber @context='text'}" class="num">${item.cardNumber @context='text'}</div><span>${item.valueFormat}<span class="plus-sign">${item.cardSymbol}</span></span>
+                  </div>
+                  <div class="progress-desc">${item.cardHeading @ context='html'}</div>
+                </div>
+              </sly>
+            </sly>
+          </sly>
+     
+        </div>
+      </sly>
+      <sly data-sly-call="${imageTemplate.image @ teaser=teaser}"></sly>
+
+      <sly data-sly-test="${teaserObj.cardVariantOption =='newsLetter'}">
+      
+        <div class="cmp-form-group subscribe">
+          <div data-element="fields" data-stacked="false" class="form-group subscribe">
+            <div id="email-wrap" class="field-wrap icon-envelope">
+              <label for="subscribemember_email" class="sr-only">Subscribe email</label>
+              <input id="subscribemember_email" name="email_address" type="email" aria-label="Email Address"
+                placeholder="${teaserObj.placeHolder}" required="" class="defaultInput emailsubcribe required">
+              <button type="button" class="subscribe-btn">${teaserObj.btnText}</button>
+              <div class="error_message email_errorcolor">${teaserObj.errorMsg}</div>
+              <div class="success_message">${teaserObj.successMsg}</div>
+            </div>
+          </div>
+          <div class="cmp-teaser__description form-desc">
+            ${teaserObj.description @ context='html'}
+          </div>
+        </div>
+      
+      </sly>
+
+    </a>
+  </div>
+</sly>
+
+<sly data-sly-call="${templates.placeholder @ isEmpty=!hasContent, classAppend='cmp-teaser'}"></sly>

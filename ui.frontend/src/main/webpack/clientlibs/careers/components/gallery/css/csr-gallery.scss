@@ -1,0 +1,189 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+
+.csr-gallery {
+    // padding: 60px 43px;
+    background: #F5F5F5;
+
+    // @include respond-to(small) {
+    //     .csr-img-text {
+    //         font-size: 14px;
+    //     }
+    // }
+
+
+    .section-title {
+        // csr-gallery-title
+        color: $colorgray;
+        text-align: center;
+        font-family: $font-openregular;
+        font-size: 38px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 120%;
+        margin-bottom: 24px;
+        /* 45.6px */
+    }
+
+    .wrapper-masonry {
+        >.cmp-container {
+            // --columns: 1;
+            --gap: 20px;
+            box-sizing: border-box;
+            display: grid;
+            grid-template-columns: repeat(var(--columns), 1fr);
+            grid-gap: var(--gap);
+            padding: 20px;
+            --columns: 3;
+
+            @include respond-to(medium){
+                --columns: 1; 
+            }
+
+            .csr-img-container {
+                position: relative;
+                width: 100%;
+                margin-bottom: 20px;
+                border-radius: 0.5rem;
+                overflow: hidden;
+
+                &.hide{
+                    display: none;
+                }
+
+                .card-subtitle {
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    width: 100%;
+                    color: white;
+                    padding: 16px;
+                    box-sizing: border-box;
+                    font-family: $font-openregular;
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 150%;
+                }
+
+                .gallery-view-all {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+
+                }
+
+                img {
+                    width: 100%;
+                    height: auto;
+                    display: block;
+                }
+            }
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    // .csr-img-container {
+    //     position: relative;
+    // }
+
+    // .csr-img-container img {
+    //     width: 100%;
+    //     height: auto;
+    //     display: block;
+    // }
+
+    // .csr-img-text {
+    //     position: absolute;
+    //     bottom: 0;
+    //     left: 0;
+    //     width: 100%;
+    //     color: white;
+    //     padding: 16px;
+    //     box-sizing: border-box;
+    //     font-family: $font-openregular;
+    //     font-size: 18px;
+    //     font-style: normal;
+    //     font-weight: 400;
+    //     line-height: 150%;
+    // }
+
+    // #viewmore {
+    //     /* 24px */
+    //     position: absolute;
+    //     top: 50%;
+    //     left: 50%;
+    //     transform: translate(-50%, -50%);
+    // }
+
+    // .masonry-layout {
+    //     --columns: 1;
+    //     --gap: 20px;
+    //     box-sizing: border-box;
+    //     display: grid;
+    //     grid-template-columns: repeat(var(--columns), 1fr);
+    //     grid-gap: var(--gap);
+    //     padding: 20px;
+    // }
+
+    // .masonry-layout .csr-img-container {
+    //     width: 100%;
+    //     margin-bottom: 20px;
+    //     border-radius: 0.5rem;
+    //     overflow: hidden;
+    // }
+
+    .masonry-layout.columns-1 {
+        --columns: 1;
+    }
+
+    .masonry-layout.columns-2 {
+        --columns: 2;
+    }
+
+    .masonry-layout.columns-3 {
+        --columns: 3;
+    }
+
+    .masonry-layout.columns-4 {
+        --columns: 4;
+    }
+}
+
+body.darkscreen {
+    .csr-gallery {
+        background: $black700;
+
+        .section-title {
+            color: $white;
+        }
+
+        .btn-secondary {
+            background: $lightblueD;
+            color: $colorgray;
+            border: 1px solid $lightblueD;
+
+            .icon-right {
+                color: $colorgray;
+            }
+        }
+    }
+}
+
+// @include respond-to(small) {
+//     .csr-gallery {
+//         padding: 60px 0px;
+//     }
+// }

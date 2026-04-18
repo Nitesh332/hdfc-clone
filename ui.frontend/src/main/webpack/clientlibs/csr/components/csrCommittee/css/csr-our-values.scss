@@ -1,0 +1,491 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+body.darkscreen {
+    .overlay-cards-panel {
+        background: #15161a;
+    }
+}
+
+.overlay-cards-panel {
+
+    &.grid-wrap {
+        position: unset;
+        >.cmp-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex: none;
+            overflow: visible;
+
+            @include respond-to(large) {
+                flex-direction: column;
+            }
+
+        }
+
+        .grid-left {
+            flex: 0 0 362px;
+            // max-width: 362px;
+
+            @include respond-to(large) {
+                flex: 0 0 100%;
+                max-width: 100%;
+                text-align: center;
+            }
+            @include respond-to(small) {
+                padding: 0 16px;
+            }
+
+            .section-title {
+                padding-bottom: 0.25rem;
+                font-size: 2.375rem;
+                margin-bottom: 0;
+
+                @include respond-to(large) {
+                    padding-bottom: 0.75rem;
+                    font-size: 1.5rem;
+                }
+            }
+
+            .sub-title {
+                // padding-bottom: 1.5rem;
+                margin-bottom: 1.5rem;
+                @include respond-to(laptop) {
+                    margin: 0;
+                    max-width: 100%;
+                }
+            }
+
+            .swiper-btn-wrap {
+                justify-content: flex-start;
+                margin-top: 1.5rem;
+                top: 80%;
+                @include respond-to (mdlaptop){
+                    top: 100%;
+                }
+                @include respond-to(large) {
+                    display: none;
+                }
+            }
+        }
+
+        .column-right {
+            flex: 0 0 calc(100% - 410px);
+            max-width: calc(100% - 410px);
+
+            @include respond-to(large) {
+                flex: 0 0 100%;
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .swiper-container {
+                padding-right: 0;
+            }
+        }
+    }
+
+    .what-are-you-looking-1.grid-right.column-right {
+        @include respond-to(defaulttab) {
+            padding: 0;
+        }
+    }
+
+    .what-are-you-looking-1 .msme-whatslooking-wrap .teaser.card-img-container {
+        > .cmp-teaser {
+            .cmp-teaser__description {
+                position: absolute;
+                bottom: 0;
+                z-index: 1;
+                padding: 100px 16px 16px 16px;
+                border-radius: 8px;
+                width: 100%;
+                text-align: left;
+
+                @include respond-to(large) {
+                    padding: 0 12px 16px 12px;
+                }
+
+
+                .section-title {
+                    position: relative;
+                    margin: 0;
+                    font-size: 1rem;
+                    line-height: 1.5rem;
+                    padding-bottom: .125rem;
+                    transition: none;
+                    bottom: 0;
+
+                    @include respond-to(large) {
+                        font-size: .875rem;
+                        line-height: normal;
+                        left: 0;
+                        padding: 0;
+                    }
+
+                    .viewarrow-icon {
+                        transition: all .3s ease-in;
+                        color: #f33737;
+                        font-size: .8125rem;
+                        padding-left: .3125rem;
+                        opacity: 0;
+                        visibility: visible;
+                        transform: none;
+                    }
+                }
+                p {
+                    margin: 0;
+                }
+                .description {
+                    color: #fff;
+                    font-size: .875rem;
+                    line-height: 1.3125rem;
+                    font-family: $font-openregular;
+
+                    @include respond-to(large) {
+                        font-size: .75rem;
+                        line-height: normal;
+                    }
+                }
+
+            }
+
+            &:hover {
+                .viewarrow-icon {
+                    padding-left: .3125rem;
+                    opacity: 1 !important;
+                    // transform: translateX(6px);
+                }
+            }
+        }
+    }
+
+    >.cmp-container {
+
+        position: relative;
+        padding: 5rem 0;
+
+        @include respond-to(large) {
+            overflow: hidden;
+
+            .overlaycardsSlider {
+                overflow: visible;
+            }
+
+            .sub-title {
+                padding-bottom: 1.5rem;
+            }
+        }
+
+        @include respond-to(large) {
+            padding: 2.5rem 0;
+        }
+
+        // .container {
+        //     // position: absolute;
+        //     // left: 0;
+        //     // margin: auto;
+        //     // right: 0;
+        //     // bottom: 0;
+        //     // top: 0;
+        //     display: flex;
+        //     align-items: center;
+
+        //     @include respond-to(large) {
+        //         position: static;
+        //         justify-content: center;
+        //         flex-direction: column;
+        //     }
+        // }
+
+
+
+
+        .grid-right {
+            max-width: 69%;
+            margin-left: auto;
+
+            // @include respond-to(laptop) {
+            //     max-width: 62%;
+            // }
+            @include respond-to(large) {
+                max-width: 100%;
+                margin: auto;
+                padding: 0;
+            }
+
+            &.what-are-you-looking-1 {
+                >.cmp-container {
+                    padding: 0;
+                }
+            }
+
+            .swiper {
+                .swiper-slide {
+                    margin: 0;
+                    margin-right: 24px;
+                    max-width: 57.91%;
+                    width: 100%;
+
+                    @include respond-to(defaulttab) {
+                        margin: 0;
+                        max-width: 100%
+                    }
+                }
+            }
+
+            .cmp-teaser {
+                @include rounded(0.5rem);
+                // border: 1px solid rgba(41, 41, 41, 0.10);
+                background: #FFF;
+                transition: all 0.3s ease;
+
+                .cmp-image__image {
+                    transition: all 0.3s ease;
+                }
+
+                .section-title {
+
+                    @include respond-to(defaulttab) {
+                        margin-left: 5px;
+                        font-size: 14px;
+                    }
+
+                }
+            }
+        }
+
+        .overlay-cards {
+            // max-width: 274px;
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: inherit;
+
+            &:hover {
+                .icon {
+                    opacity: 1 !important;
+                    transform: translateX(6px);
+                }
+
+                .cmp-image__image {
+                    transform: scale(1.05);
+                }
+            }
+
+            .overlay-cards-content {
+                position: absolute;
+                bottom: 0;
+                z-index: 1;
+                padding: 100px 16px 16px 16px;
+                border-radius: 8px;
+                width: 100%;
+                text-align: left;
+
+                @include respond-to(large) {
+                    padding: 0px 12px 16px 12px;
+                }
+
+                .cmp-teaser__title {
+                    color: $white;
+                    font-size: 1rem;
+                    line-height: 1.5rem;
+                    font-family: $font-opensemibold;
+                    padding-bottom: 0.125rem;
+
+                    @include respond-to(large) {
+                        font-size: 0.875rem;
+                        line-height: normal;
+                    }
+
+                    .icon {
+                        transition: all .3s ease-in;
+                        color: #f33737;
+                        font-size: .8125rem;
+                        padding-left: .3125rem;
+                        opacity: 0;
+                    }
+                }
+
+                .overlay-description {
+                    color: $white;
+                    font-size: 0.875rem;
+                    line-height: 1.3125rem;
+                    font-family: $font-openregular;
+
+                    @include respond-to(large) {
+                        font-size: 0.75rem;
+                        line-height: normal;
+                    }
+                }
+            }
+        }
+
+        .cmp-teaser__image {
+            .cmp-image {
+                border-radius: 0.5rem;
+                overflow: hidden;
+            }
+
+            .cmp-image__image {
+                object-fit: cover;
+                width: 100%;
+                border-radius: 0.5rem;
+                display: block
+            }
+
+        }
+
+        .cmp-teaser {
+            @include rounded(0.5rem);
+            // border: 1px solid rgba(41, 41, 41, 0.10);
+            background: #FFF;
+            transition: all 0.3s ease;
+
+            &::after {
+                display: none;
+            }
+
+            .cmp-image__image {
+                transition: all 0.3s ease;
+            }
+        }
+
+        .msmeCardSlider {
+            .swiper-pagination {
+                display: none;
+    
+                @include respond-to(large) {
+                    display: block;
+                    position: static;
+                    margin-top: 1rem;
+                }
+            }
+        }
+
+
+        &.csrcommitee {
+
+            .section-title,
+            .sub-title {
+                margin: 0;
+            }
+        }
+    }
+}
+
+.csrcommittee.social-impact.corporate-bank-service {
+    > .cmp-container {
+        padding: 0; 
+        background-color: $yellow100;
+    }
+}
+
+body.darkscreen {
+    .csr .overlay-cards-panel .cmp-teaser {
+        background: $black;
+    }
+}
+
+//zoom
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (width: 1366px) and (min-resolution: 120dpi) {}
+
+    @media screen and (device-width: 1280px) {
+        .overlay-cards-panel > .cmp-container .grid-right {
+            padding: 0;
+        }
+        .overlay-cards-panel > .cmp-container .grid-right .swiper .swiper-slide {
+            max-width: 55%;
+        }
+        .overlay-cards-panel.grid-wrap > .cmp-container {
+            zoom: 80%;
+            padding: 6rem 0;
+
+            .grid-left .sub-title {
+                margin-bottom: 1.5rem;
+            }
+        }
+
+        .csrcommittee.social-impact.corporate-bank-service > .cmp-container {
+            zoom: 100%;
+        }
+        .csrcommittee .what-are-you-looking-1 .msme-whatslooking-wrap .msmeCardSlider .swiper-container .swiper-wrapper {
+            zoom: 100%;
+        }
+        .corporate-bank-service.split-slide-panel.social-impact.csrcommittee {
+            padding: 0;
+        }
+        .csrcommittee.social-impact.corporate-bank-service .grid-left .swiper-btn-wrap {
+            top: 75%;
+        }
+        // .overlay-cards-panel .msme-whatslooking-wrap .teaser.card-img-container > .cmp-teaser .section-title {
+        //     font-size: 1rem;
+        // }
+    }
+
+    //1366 * 768 - 100%
+    @media screen and (device-width: 1366px) {
+        .overlay-cards-panel.grid-wrap > .cmp-container {
+            zoom: 92%;
+        }
+        .overlay-cards-panel > .cmp-container .grid-right .swiper .swiper-slide {
+            max-width: 55.55%;
+        }
+        .overlay-cards-panel.grid-wrap .grid-left .sub-title {
+            margin-bottom: 1.5rem;
+        }
+        .overlay-cards-panel > .cmp-container .grid-right {
+            max-width: 68%;
+        }
+        .csrcommittee.social-impact .grid-wrap.overlay-cards-panel > .cmp-container {
+            max-width: 1280px;
+        }
+        .csrcommittee.social-impact.corporate-bank-service > .cmp-container {
+            zoom: 100%;
+        }
+        .csrcommittee.social-impact.corporate-bank-service .grid-left .swiper-btn-wrap {
+            top: 75%;
+        }
+    }
+
+    //1366 * 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .overlay-cards-panel.grid-wrap > .cmp-container {
+            zoom: 70%;
+            .grid-left {
+                .sub-title {
+                    margin-bottom: 3rem;
+                }
+                .swiper-btn-wrap {
+                    margin: 0;
+                }
+            }
+        }
+        .csrcommittee.corporate-bank-service.split-slide-panel.social-impact {
+            padding: 0;
+        }
+        .csrcommittee.social-impact.corporate-bank-service > .cmp-container {
+            zoom: 100%;
+        }
+        .csrcommittee .what-are-you-looking-1 .msme-whatslooking-wrap .msmeCardSlider .swiper-container .swiper-wrapper {
+            zoom: 100%;
+        }
+        .overlay-cards-panel > .cmp-container .grid-right {
+            max-width: calc(100% - 410px);
+            flex: 0 0 calc(100% - 410px);
+            zoom: 100%;
+        }
+        .overlay-cards-panel > .cmp-container .grid-right .swiper .swiper-slide {
+            max-width: 85.4%;
+        }
+        .overlay-cards-panel.grid-wrap > .cmp-container {
+            padding: 7rem 0;
+        }
+        .csrcommittee.social-impact.corporate-bank-service .grid-left .swiper-btn-wrap {
+            top: 90%;
+        }
+    }
+}

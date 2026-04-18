@@ -1,0 +1,111 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+body.darkscreen {
+    .compare-popup {
+        background: #161616;
+        .comparison-container {
+             ::-webkit-scrollbar-thumb {
+                background: $white;
+            }
+        }
+        
+        .head-wrapper {
+            h2 {
+                color: $white;
+            }
+            .filter-container {
+                .btn-primary {
+                    background: $black700;
+                    color: $white;
+                    border: 1px solid $white;
+                    &:hover {
+                        background: $white;
+                        color: $black700;
+                        border: 1px solid $white;
+                    }
+                }
+            }
+        }
+        .compare-row {
+            .card {
+                background-color: $black700;
+                border-color: rgba(255, 255, 255, 0.16);
+
+                .cc-title{
+                    border-bottom-color: rgba(255, 255, 255, 0.10);
+                }
+                .custom-check-comparepopup {
+                    input {
+                        &[type="checkbox"]:checked::before {
+                            background-color: transparent; /* Change this to the desired color */
+                        }
+                        &[type="checkbox"]::before {
+                            background-color: $black700;
+                            border-color: $white;
+                        }
+                    }
+                    label {
+                        color: #fff;
+                    }
+                }
+            }
+        }
+        .custom-check {
+            input:checked+label:before {
+                background-color: $black700;
+            }
+            label {
+                color: $white;
+                &::before {
+                    border-color: $white;
+                }
+            }
+        }
+        .custom-check-list {
+
+            input {
+                &[type="checkbox"]:checked::before {
+                    background-color: transparent; /* Change this to the desired color */
+                }
+                &[type="checkbox"]::before {
+                    background-color: $black700;
+                    border-color: $white;
+                }
+            }
+            label {
+                color: $white;
+                &::before {
+                    border-color: $white;
+                }
+            }
+        }
+        .comparison-container {
+            .title {
+                background-color: rgba(255, 255, 255, 0.10);
+                color: $white;
+            }
+        }
+        .popup-close {
+            background-color: $black700;
+            .icon-close {
+                color: $white;
+            }
+        }
+        .selection-filter{
+            background: $black700;
+            border: 1px solid rgba($color: $white, $alpha: 0.2); 
+        }
+
+        .btn-wrapper{
+            background-color: #272727;
+        }
+        .head-wrapper .filter-trigger {
+            border: 1px solid #fff;
+            color: #fff;
+        }
+
+        .head-wrapper .filter-trigger:hover {
+            color: #292929;
+            border: 1px solid #a3baf9;
+        }
+    }
+}

@@ -1,0 +1,499 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+
+.what-are-you-looking-1 {
+  overflow: hidden;
+  .msme-whatslooking-wrap {
+    >.cmp-container {
+      @include respond-to(extralarge) {
+        max-width: 991px;
+      }
+      @media screen and (max-width:1024px) {
+        max-width: 991px;
+      }
+
+      @include respond-to(large) {
+        max-width: 920px;
+      }
+
+      @include respond-to(medium) {
+        max-width: 720px;
+      }
+
+      @include respond-to(small) {
+        max-width: 540px;
+        padding: unset;
+      }
+
+      @include respond-to(xssmall) {
+        padding: 0 1rem;
+      }
+
+      .whatslookingfor-heading {
+        position: relative;
+
+        .section-title {
+          margin-bottom: 0.75rem;
+        }
+
+        .sub-title {
+          margin-bottom: 1.5rem;
+        }
+      }
+    }
+
+    .teaser {
+      &.card-img-container {
+
+        //   width: 280px;
+        //   height: 380px;
+        >.cmp-teaser {
+          position: relative;
+          transition: all 0.5s ease-in;
+          overflow: hidden;
+          border-radius: 0.75rem;
+
+          .cmp-teaser__content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+          }
+
+          &:after {
+            content: "";
+            background: linear-gradient(180deg,
+                rgba(41, 41, 41, 0) 38.65%,
+                #000 100%);
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 0;
+          }
+
+          .section-title {
+            font-size: 1.125rem;
+            line-height: 1.5rem;
+            font-family: $font-opensemibold;
+            display: block;
+            margin-left: 1.25rem;
+            margin-bottom: 1.5rem;
+            color: $white;
+            position: absolute;
+            bottom: 0;
+            transition: all 0.5s ease-in-out;
+            width: 100%;
+            cursor: pointer;
+
+            @include respond-to(xssmall){
+              width: 90%;
+            }
+
+            .viewarrow-icon {
+              visibility: hidden;
+              color: $colorRed;
+              font-size: 0.75rem;
+              line-height: 1rem;
+              transform: translateX(0px);
+
+              @include respond-to(large) {
+                visibility: visible;
+                margin-left: 0.75rem;
+              }
+            }
+          }
+        }
+
+        .cmp-teaser {
+          &:hover {
+            .cmp-image__image {
+              transform: scale(1.1);
+
+              @include respond-to(large) {
+                transform: scale(1);
+              }
+            }
+
+            .section-title {
+              bottom: 10px;
+              transition: all 0.5s ease-in;
+
+              @include respond-to(large) {
+                bottom: 0;
+              }
+
+              .viewarrow-icon {
+                display: inline-block;
+                visibility: visible;
+                transform: translateX(0.75rem);
+                transition: all 0.5s ease-in;
+                
+                @include respond-to(large) {
+                  display: block;
+                  margin-top: 0.3rem;
+                  margin-left: 0;
+                  transform: translateX(0);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .msmeCardSlider {
+      // max-width: 95.2%;
+      // max-width: 80.5%;
+      // padding-right: 15px;
+      // margin-right: 0;
+      // margin-right: 50px;
+      position: relative;
+      overflow: inherit;
+      padding: unset;
+      margin: unset;
+
+      @include respond-to(medium) {
+        padding-right: 15px;
+      }
+
+      .swiper-container {
+        // overflow: hidden;
+        overflow: visible;
+        padding-right: 0.9375rem;
+        width: 100%;
+
+        @include respond-to(laptop) {
+          padding-right: unset;
+          // overflow: visible;
+        }
+
+        .swiper-wrapper {
+
+          // max-width: 1280px;
+          @include respond-to(laptop) {
+            max-width: 1280px;
+          }
+        }
+      }
+
+      .swiper-btn-wrap {
+        position: absolute;
+        // top: -5.6rem;
+        // right: 11.9rem;
+        // top: -32%;/
+        top: -20%;
+        right: 16.5rem;
+        right: 0;
+        transform: translateY(-16px);
+
+        @include respond-to(smdesktop) {
+          top: -14%;
+        }
+
+        @include respond-to(large) {
+          top: -21%;
+        }
+
+        @include respond-to(medium) {
+          display: none;
+        }
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+      }
+
+      .swiper-pagination {
+        display: none;
+
+        @include respond-to(medium) {
+          display: block;
+        }
+      }
+    }
+
+    .cmp-image__image {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform 0.5s ease, opacity 0.5s ease;
+      border-radius: 0.75rem;
+      position: relative;
+    }
+
+    /* Hover effects */
+
+    .swiper-slide {
+      height: auto;
+      overflow: hidden;
+      position: relative;
+      border-radius: 0.75rem;
+      margin-bottom: 2.4rem;
+      min-width: 237px;
+
+      @include respond-to(large) {
+        min-width: 205px;
+      }
+
+      @include respond-to(medium) {
+        min-width: 156px;
+      }
+
+      @include respond-to(small) {
+        margin-right: 0.5rem;
+      }
+
+      @include respond-to(xssmall) {
+        margin-right: 0.5rem;
+      }
+
+    }
+
+    .btn-wrapper {
+      @include respond-to(medium) {
+        margin-top: 0.5rem;
+      }
+    }
+  }
+}
+
+.what-are-you-looking-1.nri-high-nethworth{
+  >.cmp-container{
+    .msme-whatslooking-wrap.box-container{
+      .cmp-container{
+        .whatslookingfor-heading {
+          display: flex;
+          justify-content: center;
+        }
+        @include respond-to(mdlaptop){
+          max-width: 1170px;
+        }
+        @include respond-to(extralarge){
+          max-width: 991px;
+          overflow: hidden;
+        }
+        @media (max-width:992px){
+          max-width: 920px;
+        }
+        @include respond-to(medium){
+          max-width: 720px;
+        }
+        @include respond-to(small){
+          max-width: 540px;
+        }
+        @include respond-to(small){
+          max-width: 100%;
+          padding: 0 16px;
+        }
+
+        .section-title {
+          margin-bottom: 1rem;
+        }
+        .sub-title {
+            margin-bottom: 2rem;
+        }
+        .msmeCardSlider{   
+          .swiper-container{
+            padding-right: 0;
+
+          }
+
+          @include respond-to(medium){
+            padding-bottom: 2.875rem;
+            padding-right: 0;
+          }    
+              .swiper-slide{
+                min-width: unset;
+                border-radius:8px;
+                margin-bottom: 2rem;
+                @include respond-to(mdlaptop){
+                  min-width: unset;
+                }
+                @include respond-to(medium){
+                  margin-bottom: unset;
+                }
+                .card-img-container{
+                  .cmp-teaser{
+                    border-radius:8px;
+                    &::after {
+                      background: unset;
+                    }
+                    .cmp-teaser__description{
+                      overflow: hidden;
+                      width: 100%;
+                      position: absolute;
+                      bottom: 0;
+                      z-index: 1;
+                      padding: 100px 20px 20px 20px;
+                      background: -webkit-linear-gradient(270deg, rgba(41, 41, 41, 0) 25%, #000 100%);
+
+                      @media screen and (-webkit-min-device-pixel-ratio: 0) {
+                        /* Your Safari-specific CSS rules here */
+                        overflow: unset;
+                      }
+
+                      a{
+                        display: block;
+                        color: #fff;
+                        font-size: 18px;
+                        position: relative;
+                        // margin-bottom: 8px;
+                        transition: transform .35s;
+                        transform: translate3d(0, 40px, 0);
+                        font-family: $font-opensemibold;
+                        @include respond-to(medium){
+                          transform: translate3d(0,0,0);
+                          margin-bottom: 8px;
+                        }
+                        .section-title{
+                          margin-left: unset;
+                        }
+                      }
+                      p{
+                        color: #fff;
+                        display: block;
+                        font-size: 14px;
+                        line-height: 20px;
+                        opacity: 0;
+                        transition: opacity .2s, transform .35s;
+                        transform: translate3d(0, 40px, 0);
+                        font-family: $font-openregular;
+                        @include respond-to(medium){
+                          transform: translate3d(0,0,0);
+                          opacity: 1;
+                        }
+                      }
+                      // h1,h2,h3,h4,h5,h6{
+                      //   padding: 100px 20px 20px 20px;
+                      //   a{
+                      //     transform: translate3d(0, -18px, 0);
+                      //     display: block;
+                      //     transition: all .3s ease;
+                      //     .section-title{
+                      //       margin: unset;
+                      //       position: unset;
+                      //     }
+                      //   }
+                      //     p{
+                      //       color: #fff;
+                      //       display: block;
+                      //       font-size: 14px;
+                      //       line-height: 20px;
+                      //       opacity: 0;
+                      //       font-family: $font-openregular;
+                      //       word-wrap: break-word;
+                      //       margin-top: 8px;
+                      //       transform: translate3d(0, 40px, 0);
+                      //       transition: opacity .2s, transform .35s;
+                      //     }
+                      // }
+                    }
+                    .viewarrow-icon {
+                      display: inline-block;
+                      visibility: visible;
+                      font-size: .875rem;
+                      transform: translateX(0.75rem);
+                      transition: all 0.5s ease-in;
+                      color:#e02424;
+                      @include respond-to(large) {
+                        transform: translateX(0);
+                      }
+                      @include respond-to(medium) {
+                        margin-left: .5rem;
+                      }
+                    }
+                   &:hover{
+                    img{
+                      transform: scale(1.15)
+                    }
+                    a{
+                      transform: translate3d(0,0,0);
+                      @include respond-to(medium){
+                        transform: unset;
+                      }
+                    }
+                    .section-title {
+                      bottom: unset;
+                      transition: unset;
+        
+                      @include respond-to(large) {
+                        bottom: unset;
+                      }
+        
+
+                    }
+                    .cmp-teaser__description{
+                      p{
+                        margin-top: 8px;
+                        transform: translate3d(0,0,0);
+                        opacity: 1;
+                        transition-duration: .35s;
+                        transition-delay: 50ms;
+                        @include respond-to(medium){
+                          transform: unset;
+                          opacity: 1;
+                          transition-duration: unset;
+                          transition-delay: unset;
+
+                        }
+
+                      }
+                    }
+                   }
+                  }
+                }
+              }
+              .cmp-image__image {
+                border-radius: 8px;
+              }
+            .swiper-pagination {
+              @include respond-to(defaulttab){
+                bottom: -28px;
+                display: block;
+              }
+            }
+            }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+
+  .msme-whatslooking-wrap,
+  .msme-pannel-Outer {
+
+    .section-title,
+    .sub-title {
+      color: $white;
+    }
+
+    .panel-wrapper {
+      background: #1b1b1b;
+
+      .section-title {
+        color: $white;
+      }
+
+      .lc-link {
+        background: #1b1b1b;
+
+        .lc-img-wrap {
+          background-color: #1b1b1b;
+
+          .viewarrow-icon {
+            color: #fff;
+          }
+        }
+
+        .lc-title .arrow {
+          color: $white;
+        }
+      }
+    }
+  }
+}

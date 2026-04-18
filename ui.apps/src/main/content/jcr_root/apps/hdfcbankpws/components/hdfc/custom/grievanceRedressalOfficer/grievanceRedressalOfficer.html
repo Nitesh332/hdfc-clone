@@ -1,0 +1,52 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.grOfficer="${caConfig.getCAProperties}">
+
+    <h3 data-sly-element="${grOfficer.type}" class="card-head">${grOfficer.cardHead}</h3>
+    <div class="hr"></div>
+    <div class="office-name">${grOfficer.officerName}</div>
+    <div class="contact-wrapper">
+   
+        <div class="phone-wrap"> 
+          <span class="${grOfficer.iconClass}"></span>
+          <a href="${grOfficer.linkUrl}"  rel="${grOfficer.enableNofollowForm}" target="${grOfficer.newTabForm}" class="phone-no">${grOfficer.linkText}</a>
+          <div class="phone-day">${grOfficer.phoneText}</div>
+        </div>
+        
+        <div class="form-wrap">
+          <span class="${grOfficer.iconClassForm}"></span>
+          <div class="link-wrap">
+            <div class="online-form">${grOfficer.upperText}<span class="breakline">${grOfficer.lowerText}</span></div>
+            <a href="${grOfficer.linkUrlForm}" rel="${grOfficer.enableNofollowFormWrap}" target="${grOfficer.newTabFormWrap}" class="form-link">
+              <div class="online-link">${grOfficer.linkTextFormWrap}</div>
+              <span class="${properties.linkIconClass}"></span>
+            </a>
+          </div>
+        </div>
+
+    </div>
+
+    <div class="grievance-cell-wrap">
+      <div class="${grOfficer.iconClassAddress}"></div>
+      <div class="cell-wrapper">
+        <div class="cell-wrap">
+          <div  class="cell-head">${grOfficer.cellHead}</div>
+          <a class="form-link" href="${properties.linkUrlAdd}" rel="${grOfficer.enableNofollowAdd}" target="${grOfficer.newTabAdd}">
+            <div class="write-to-us">${grOfficer.linkTextAddress}</div>
+            <span class="${properties.linkIconClass}"></span>
+          </a>
+        </div>
+        <div class="cell-address">${grOfficer.addressText}</div>
+      </div>
+    </div>
+
+    <ul class="notes">
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'notesField'}">
+          <sly data-sly-list.child="${caData.children}">
+              <li >${child.notes}</li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+
+</sly>

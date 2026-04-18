@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Housing Loan Product"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.teaser.v2.editor,core.wcm.components.image.v3.editor,hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/teaser/teaserwithcards"
+    trackingFeature="core-components:teaser:v2">
+    <content
+        granite:class="cmp-teaser__editor cmp-image__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                <items jcr:primaryType="nt:unstructured">
+                    <housingLoanProductCard
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Housing Loan Product Cards"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <cardTitle
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Heading of the block"
+                                                fieldLabel="Card Title"
+                                                name="./cardTitle"/>
+                                            <housingCardTab
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldDescription="housing loan product cards multifield"
+                                                fieldLabel="Cards ">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./cardsMulti">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <cardHeading
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldDescription="Text for the heading of card"
+                                                            fieldLabel="Card heading text"
+                                                            name="./cardHeading"/>
+                                                        <altText
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldDescription="The required alt attribute specifies an alternate text "
+                                                            fieldLabel="Alt Text"
+                                                            name="./alt"/>
+                                                        <cardLink
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                                            fieldDescription="Link to a content page, external URL or page anchor when clicked on view more button"
+                                                            fieldLabel="Cards Redirection Link"
+                                                            name="./cardLink"/>
+                                                        <target
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            fieldDescription="If checked, Link will open in new tab"
+                                                            name="./target"
+                                                            text="Open in New Tab"
+                                                            value="{Boolean}true"/>
+                                                        <nofollow
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            fieldDescription="Indicates that the link within the anchor tag must not be followed by the search engines."
+                                                            name="./enableNofollow"
+                                                            text="Enable nofollow for Link"
+                                                            value="{Boolean}true"/>
+                                                        <iconClass
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                            fieldDescription="Icon classes"
+                                                            fieldLabel="Icon classes"
+                                                            name="./iconClass">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <default
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="(Default)"
+                                                                    value=""/>
+                                                                <home-default
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="home-default"
+                                                                    value="icon-home-default"/>
+                                                                <mortgage-loan
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="mortgage-loan"
+                                                                    value="icon-mortgage-loan"/>
+                                                                <icon-rural
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-rural"
+                                                                    value="icon-rural"/>
+                                                                <icon-two-wheeler
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-two-wheeler"
+                                                                    value="icon-two-wheeler"/>
+                                                                <icon-car
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-car"
+                                                                    value="icon-car"/>
+                                                                <icon-merchant-solution
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-merchant-solution"
+                                                                    value="icon-merchant-solution"/>
+                                                                <icon-profile
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-profile"
+                                                                    value="icon-profile"/>
+                                                                <icon-fund-contrarian
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-fund-contrarian"
+                                                                    value="icon-fund-contrarian"/>
+                                                                <icon-global-trade
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-global-trade"
+                                                                    value="icon-global-trade"/>
+                                                                <icon-government
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="icon-government"
+                                                                    value="icon-government"/>                               
+                                                            </items>
+                                                        </iconClass>
+                                                        <btn
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/well"
+                                                            margin="{Boolean}true">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <btnText
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="Text to display on button"
+                                                                    fieldLabel="Button Text"
+                                                                    name="./btnText"/>
+                                                                <btnLink
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                                                    fieldDescription="Link to a content page, external URL or page anchor when clicked on view more button. Note : if URL is not authored, the button will not be visible"
+                                                                    fieldLabel="Button Redirection Link"
+                                                                    name="./btnLink"/>
+                                                                <btnTarget
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="If checked, Button Link will open in new tab"
+                                                                    name="./btnTarget"
+                                                                    text="Open in New Tab"
+                                                                    value="{Boolean}true"/>
+                                                                <btnNofollow
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="Indicates that the link within the anchor tag must not be followed by the search engines."
+                                                                    name="./btnEnableNofollow"
+                                                                    text="Enable nofollow for Link"
+                                                                    value="{Boolean}true"/>
+                                                            </items>
+                                                        </btn>
+                                                        <link
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/well"
+                                                            margin="{Boolean}true">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <linkText
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="Text to display on button"
+                                                                    fieldLabel="Other Link Text"
+                                                                    name="./linkText"/>
+                                                                <othreLink
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                                                    fieldDescription="Link to a content page, external URL or page anchor when clicked on view more button.  Note : if URL is not authored, the link will not be visible"
+                                                                    fieldLabel="Other Redirection Link"
+                                                                    name="./othreLink"/>
+                                                                <otherTarget
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="If checked, Other Link will open in new tab"
+                                                                    name="./otherTarget"
+                                                                    text="Open in New Tab"
+                                                                    value="{Boolean}true"/>
+                                                                <otherNofollow
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="Indicates that the link within the anchor tag must not be followed by the search engines."
+                                                                    name="./othreEnableNofollow"
+                                                                    text="Enable nofollow for Link"
+                                                                    value="{Boolean}true"/>
+                                                            </items>
+                                                        </link>
+                                                    </items>
+                                                </field>
+                                            </housingCardTab>
+                                            <whatsLookingText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Whats Looking Text"
+                                                fieldLabel="Button Title"
+                                                name="./buttonTitle"/>
+                                            <whatsLookingButtonId
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="Whats Looking Button Id"
+                                                fieldLabel="Button Id"
+                                                name="./buttonId"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </housingLoanProductCard>
+                    <styletab
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/mnt/overlay/cq/gui/components/authoring/dialog/style/tab_edit/styletab"/>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

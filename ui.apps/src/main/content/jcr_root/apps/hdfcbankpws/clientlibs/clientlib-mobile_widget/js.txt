@@ -1,0 +1,3 @@
+#base=js
+
+mobile_widget.js

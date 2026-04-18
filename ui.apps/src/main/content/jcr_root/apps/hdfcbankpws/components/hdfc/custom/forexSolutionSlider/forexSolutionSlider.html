@@ -1,0 +1,75 @@
+<!-- <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" /> -->
+<!-- <div class="forex-remit-wrap swiper-wrapper">
+  <sly data-sly-list.sliderList="${resource.children}">
+    <sly data-sly-test="${sliderList.name=='swiperSlider'}">
+      <sly data-sly-list.cardItem="${sliderList.children}">
+        <div class="remit-card-column swiper-slide">
+          <sly data-sly-list.forexCard="${cardItem.children}">
+            <sly data-sly-test="${forexCard.name=='forexCardMultifield'}">
+              <sly data-sly-list.forexCardItem="${forexCard.children}">
+                <a href="javascript:void(0);" class="remit-card">
+                  <p tabindex="0">${forexCardItem.cardTitle}</p>
+                  <h3 tabindex="0" class="remit-info">
+                    <img
+                      src="${forexCardItem.forexIcon}"
+                      alt="${forexCardItem.cardForexText}"
+                      width="34"
+                      height="34"
+                    />${forexCardItem.cardForexText}
+                  </h3>
+                  <div tabindex="0" class="viewmorebtn">
+                    ${forexCardItem.cardForexButton}<span
+                      class="viewarrow-icon icon-arrow-right-bold"
+                    >
+                    </span>
+                  </div>
+                </a>
+              </sly>
+            </sly>
+          </sly>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>
+<div class="forex-pagination"></div> -->
+
+<!-- <div class="forex-remit-wrap swiper-wrapper">
+    <sly data-sly-list.sliderList="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${sliderList.name=='swiperSlider'}">
+        <sly data-sly-list.cardItem="${sliderList.children}">
+          <div class="remit-card-column swiper-slide">
+                  <a href="javascript:void(0);" class="remit-card">
+                    <p tabindex="0">${forexCardItem.cardTitle}</p>
+                    <h3 tabindex="0" class="remit-info">
+                      <img
+                        src="${forexCardItem.forexIcon}"
+                        alt="${forexCardItem.cardForexText}"
+                        width="34"
+                        height="34"
+                      />${forexCardItem.cardForexText}
+                    </h3>
+                    <div tabindex="0" class="viewmorebtn">
+                      ${forexCardItem.cardForexButton}<span
+                        class="viewarrow-icon icon-arrow-right-bold"
+                      >
+                      </span>
+                    </div>
+                  </a>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+  </div>
+  <div class="forex-pagination"></div> -->
+
+
+
+  <!-- NEW HTML  -->
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.forexCardItem="${caConfig.getCAProperties}">
+  <a href="${forexCardItem.forexLink}" class="remit-card" rel="${forexCardItem.enableNofollow}" target="${forexCardItem.linkTarget}">
+    <p>${forexCardItem.cardTitle}</p>
+    <h3 class="remit-info"><img src="${forexCardItem.forexIcon}" alt="${forexCardItem.cardForexText}" width="34" height="34">${forexCardItem.cardForexText}</h3>
+    <div tabindex="0" class="viewmorebtn"> ${forexCardItem.cardForexButton}<span class="viewarrow-icon icon-arrow-right-bold"> </span></div></a>
+</sly>

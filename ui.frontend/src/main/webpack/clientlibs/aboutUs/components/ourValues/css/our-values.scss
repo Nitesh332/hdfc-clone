@@ -1,0 +1,464 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+//- About Us Page (Our values)
+.about-our-value {
+  // background: #00284B;
+
+  .section-title {
+    color: $white;
+    margin-bottom: 1.125rem;
+    text-align: center;
+
+    @include respond-to(medium) {
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  .our-values-tabs {
+    .cmp-tabs {
+      display: flex;
+      align-items: center;
+      margin: 0 2rem;
+
+      @include respond-to(large) {
+        margin: 0;
+      }
+    }
+
+    .cmp-tabs__tablist {
+      width: 21.875rem;
+      padding-right: 2.75rem;
+
+      // display: flex;
+      &::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+      }
+
+      @include respond-to(large) {
+        display: none;
+      }
+
+      .cmp-tabs__tab {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        transition: ease-in-out .3s all;
+        margin-top: 0.75rem;
+        border-radius: 9px;
+        border: 1px solid rgba(255, 255, 255, 0.10);
+        background: rgba(255, 255, 255, 0.20);
+        padding: 12px 18px;
+
+        &:focus-visible {
+          outline: 1px solid $white;
+        }
+
+        &:first-child {
+          margin-top: 0;
+        }
+
+        &::after {
+          content: "\e926";
+          font-family: "icomoon";
+          font-size: 12px;
+          color: #fff;
+        }
+
+        &.cmp-tabs__tab--active {
+          background: $white;
+
+          .header-icon,
+          &::before {
+            color: $colorPrimary;
+            font-size: 1.5rem;
+            margin-right: .9375rem;   
+          }
+
+          .tab-text {
+            color: $black;
+          }
+
+          &::after {
+            color: $secondary600;
+          }
+        }
+
+        .d-flex {
+          display: flex;
+          align-items: center;
+        }
+
+      }
+
+      .header-icon {
+        color: $white;
+        font-size: 1.5rem;
+        margin-right: 0.9375rem;
+      }
+
+      .tab-text {
+        font-family: $font-opensemibold;
+        font-size: 16px;
+        line-height: 20px;
+        text-align: center;
+        color: $white;
+        display: flex;
+        align-items: center;
+
+        @include respond-to(medium) {
+          font-size: 14px;
+          margin: 12px 0 4px 0;
+        }
+      }
+
+      .dot-circle {
+        position: relative;
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border-radius: 100%;
+        border: 1px solid $white;
+
+        &::after {
+          content: '';
+          position: absolute;
+          left: 50%;
+          top: 50%;
+          width: 4px;
+          height: 4px;
+          transform: translate(-50%, -50%);
+          background: $white;
+          border-radius: 100%;
+        }
+      }
+
+      .swiper-pagination-bullet {
+        background: $colorPrimary;
+      }
+
+      .swiper-pagination-bullet-active {
+        background: $primary100;
+      }
+    }
+
+    .cmp-tabs__wrapper {
+      width: calc(100% - 21.875rem);
+      background: $white;
+      padding: 3.5rem 3.125rem;
+      border-radius: 0.75rem;
+      min-height: 352px;
+
+      @include respond-to(large) {
+        width: 100%;
+        background: transparent;
+        padding: 0;
+      }
+
+      .cmp-tabs__tabpanel {
+        height: 0;
+        opacity: 0;
+        visibility: hidden;
+
+        &.cmp-tabs__tabpanel--active {
+          height: auto;
+          opacity: 1;
+          visibility: visible;
+          animation: bounceBox 0.5s ease-in-out;
+        }
+
+        @include respond-to(medium) {
+          width: 100%;
+        }
+
+        @include respond-to(large) {
+          visibility: visible !important;
+          opacity: 1 !important;
+          display: block;
+          height: auto;
+        }
+
+        &:first-of-type {
+          .teaser {
+            .cmp-teaser {
+              .cmp-teaser__content {
+                .cmp-teaser__action-container {
+                    .cmp-teaser__action-link {
+                      margin-top: 0;
+                    }
+
+                    &::after {
+                      top: 15px;
+                    }
+
+                }
+              }
+            }
+          }
+        }
+
+        .cmp-teaser__content {
+          @include respond-to(large) {
+            display: flex;
+            flex-direction: column-reverse;
+          }
+
+          .cmp-teaser__description {
+            @include respond-to(large) {
+              background: $white;
+              border-radius: 8px;
+              background: $white;
+              backdrop-filter: blur(4px);
+              height: 0;
+              opacity: 0;
+            }
+
+            &.show-acc {
+              @include respond-to(large) {
+                height: auto;
+                opacity: 1;
+                visibility: visible;
+                animation: bounceBox .5s ease-in-out;
+                padding: 1rem 12px 38px 1rem;
+                margin-top: 8px;
+                border: 1px solid $white;
+              }
+            }
+          }
+
+          .cmp-teaser__action-container {
+            display: none;
+
+            &::after {
+                content: "\e926";
+                font-family: "icomoon";
+                color: #fff;
+                transform: rotate(90deg);
+                position: absolute;
+                right: 19px;
+                top: 27px;
+              }
+
+            &.active {
+              .cmp-teaser__action-link {
+                background: $white;
+                color: $colorPrimary;
+
+                .header-icon,
+                &::before {
+                  color: $colorPrimary;
+                }
+
+                // .icon-arrow-right-bold,
+                // &::after {
+                //   color: $secondary600;
+                //   transform: rotate(270deg);
+                // }
+                
+              }
+              &::after {
+                color: $secondary600;
+                transform: rotate(270deg);
+              }
+            }
+
+            .cmp-teaser__action-link {
+              @include respond-to(large) {
+                display: block;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                cursor: pointer;
+                transition: ease-in-out .3s all;
+                margin-top: 0.75rem;
+                border-radius: 9px;
+                border: 1px solid rgba(255, 255, 255, 0.10);
+                background: rgba(255, 255, 255, 0.20);
+                padding: 12px 18px;
+                font-family: 'OpenSans_Bold';
+                font-size: .875rem;
+                line-height: 150%;
+                color: $white;
+                justify-content: flex-end;
+                flex-direction: row-reverse;
+
+                .header-icon {
+                  color: #fff;
+                  font-size: 1.25rem;
+                  margin-right: 8px;
+                }
+
+                
+
+
+                // .icon-arrow-right-bold {
+                //   transform: rotate(90deg);
+                //   color: $white;
+                // }
+              }
+            }
+
+
+            @include respond-to(large) {
+              display: block;
+              position: relative;
+            }
+          }
+        }
+      }
+
+      .container-icon {
+        font-size: 5.1875rem;
+        color: $colorPrimary;
+      }
+
+      .cp-content_title {
+        font-family: $font-opensemibold;
+        font-size: 28px;
+        line-height: 30px;
+        margin-top: 33px;
+        display: block;
+
+        @include respond-to(medium) {
+          margin-top: 11px;
+          font-size: 16px;
+          line-height: 20px;
+        }
+      }
+
+      .cp_description {
+        font-size: 1rem;
+        line-height: 1.5rem;
+        margin-top: 1rem;
+        color: $colorgray;
+        display: block;
+
+        @include respond-to(medium) {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+
+  }
+
+
+
+  .ov-swiper-pagination {
+    @include respond-to(large) {
+      position: static;
+      margin-top: 25px;
+    }
+  }
+
+  @keyframes bounceBox {
+    0% {
+      transform: translateY(100px);
+      opacity: .2;
+    }
+
+    40% {
+      transform: translateY(-15px);
+      opacity: .5;
+    }
+
+    80% {
+      transform: translateY(10px);
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateY(0);
+    }
+  }
+}
+
+.mobileAdap {
+  .header-icon {
+    font-size: 1.25rem;
+    color: $white;
+    margin-right: 8px;
+  }
+
+  .header-heading {
+    color: $white;
+    font-family: $font-openbold;
+    font-size: 0.875rem;
+    line-height: 150%;
+  }
+
+  .header-box {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: ease-in-out .3s all;
+    margin-top: 0.75rem;
+    border-radius: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    background: rgba(255, 255, 255, 0.20);
+    padding: 12px 18px;
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    &.active {
+      background: $white;
+
+      .header-icon {
+        color: $colorPrimary;
+      }
+
+      .header-heading {
+        color: $colorPrimary;
+      }
+
+      .icon-arrow-right-bold {
+        color: $secondary600;
+        transform: rotate(270deg);
+      }
+    }
+
+    .d-flex {
+      display: flex;
+      align-items: center;
+    }
+
+    .icon-arrow-right-bold {
+      color: $white;
+      transform: rotate(90deg);
+    }
+  }
+
+  .header-box {
+    display: none;
+
+    @include respond-to(large) {
+      display: flex;
+    }
+  }
+
+  .tab-box.active {
+    @include respond-to(large) {
+      padding: 1rem 12px 38px 1rem;
+      background: $white;
+      border-radius: 8px;
+      border: 1px solid $white;
+      background: $white;
+      backdrop-filter: blur(4px);
+      margin-top: 8px;
+    }
+  }
+}
+
+body.darkscreen {
+  .about-us {
+    .aboutus-colorbox .colorbox {
+      background: #0d0d0d;
+    }
+  }
+}

@@ -1,0 +1,125 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+
+  .docsNeededContainer {
+    >.cmp-container {
+      background: #161616 !important;
+
+      .docsNeeded-sec {
+        &.type-3 {
+          >.cmp-container {
+            background: #161616 !important;
+            .section-title,
+            .section-desc,
+            .tab-content_wrap .card-title,
+            ul li .item-text {
+              color: $white;
+            }
+
+
+            .tab-content_wrap .teaser {
+              background: #1B1B1B;
+              border: 1px solid rgba(255, 255, 255, 0.40);
+            }
+
+            .tab-content_wrap .cmp-teaser__description .card-icon {
+              background: #1B1B1B;
+              color: #fff;
+            }
+
+            .tab-content_wrap p {
+              border-bottom: 1.115px solid rgba(255, 255, 255, 0.40);
+            }
+
+            .btn_wrap {
+              .btn_blue {
+                background: #a3baf9;
+                color: #292929;
+
+                &:hover {
+                  border-color: #a3baf9;
+                }
+              }
+
+              .btn_outline {
+                color: white;
+                background-color: transparent;
+                border: 1px solid #fff;
+
+                .icon {
+                  color: $white;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .docsNeeded-tab {
+    @include respond-to(medium) {
+      padding-top: 0;
+    }
+    &.type-3 {
+      background: #161616;
+
+      .cmp-container {
+        .section-desc {
+          color: $white;
+          text-align: center;
+          .cmp-extended-text {
+            @include respond-to(medium) {
+              padding: 0;
+            }
+          }
+        }
+
+        .cmp-tabs .cmp-tabs__tablist {
+          background: $colorgray;
+          border: 1px solid rgba(255, 255, 255, .2);
+          box-shadow: none;
+        }
+
+        .tab-content_wrap {
+          .cmp-container {
+            p {
+              border-bottom: 1.115px solid rgba(255, 255, 255, .4);
+            }
+
+            .teaser {
+              background: #1b1b1b;
+              border: 1px solid rgba(255, 255, 255, .4);
+
+              .cmp-teaser {
+                .cmp-teaser__content {
+                  .cmp-teaser__description {
+                    .card-icon {
+                      color: $white;
+                    }
+
+                    .card-title {
+                      color: $white;
+                    }
+
+                    // ul li .icon {
+                    //   color: $white;
+                    // }
+
+                    ul li .item-text {
+                      color: $white;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+
+      }
+
+    }
+  }
+}

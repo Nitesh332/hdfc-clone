@@ -1,0 +1,225 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+
+
+    .section-Title {
+        color: $white;
+    }
+
+    .homeloan-budgets {
+        .section-header {
+            .cmp-title__text {
+                font-family: $font-openbold;
+                font-size: var(--section-title);
+                margin-bottom: 1.375rem;
+                line-height: normal;
+                color: $white;
+            }
+        }
+
+        .budgets-wrap {
+            background: $black700;
+            border-color: rgba($color: $white, $alpha: 1);
+            transition: all 0.3s ease-in-out !important;
+
+            &:hover {
+                background: $white;
+
+                .rupee,
+                .budget,
+                .budgets-description {
+                    color: $black700;
+                }
+            }
+        }
+
+        .bdgSlider-slide-wrap {
+            .teaser {
+                .cmp-teaser .cmp-teaser__link {
+                    &:hover {
+                        background: #a3baf9;
+                        border:1px solid #fff;
+                        .cmp-teaser__content {
+                            .cmp-teaser__description {
+                                .budget {
+                                    color: $black700;
+                                }
+                                .rupee {
+                                    color: $black700;
+                                }
+                                .budgets-description {
+                                    color: $black700;
+                                }
+                            }
+                        }
+                    }
+                    .cmp-teaser__content {
+                        .cmp-teaser__description {
+                            .budget {
+                                color: $white;
+                            }
+                            .rupee {
+                                color: $white;
+                            }
+                            .budgets-description {
+                                color: $white;
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+
+        .cmp-container {
+            .bg-sticker {
+                .cmp-image {
+                    .cmp-image__image {
+                        display: block !important;
+                    }
+
+                }
+            }
+
+            .bg-sticker2 {
+                .cmp-image {
+                    .cmp-image__image {
+                        display: block !important;
+                    }
+                }
+            }
+        }
+    }
+
+    .btn_wrap {
+        .btn_blue {
+            background: #a3baf9;
+            color: #292929;
+        }
+
+        .btn_outline {
+            color: white;
+            background-color: transparent;
+            border: 1px solid #fff;
+
+            .icon {
+                color: $white;
+            }
+
+            &:hover {
+                .icon-right {
+                    color: $white;
+                }
+            }
+        }
+    }
+
+    .bdgSlider-slide-wrap {
+        .teaser {
+            .cmp-teaser .cmp-teaser__link {
+                background: #1b1b1b;
+                border: 1px solid $white;
+                max-width: 14.8125rem;
+                flex: 0 0 14.8125rem;
+                border-radius: 1rem;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 1.875rem;
+                padding-bottom: 1.875rem;
+
+                @include transition(all, 0.3s, ease-in);
+
+                @include respond-to(medium) {
+                    max-width: 100%;
+                    flex: 0 0 100%;
+                    border-radius: 0.75rem;
+                    padding: 1.5rem ;
+                }
+                .cmp-teaser .cmp-teaser__content .cmp-teaser__description{
+                    
+                
+                .rupee {
+                    font-weight: 700;
+                    font-size: 2.375rem;
+                    color: $white;
+                }
+
+                .budget-amount {
+                    display: flex;
+                    align-items: center;
+                    color: $white;
+                }
+
+                .budget {
+                    font-family: $font-opensemibold;
+                    font-size: 2.375rem;
+                    line-height: 3.25rem;
+                    text-align: center;
+                    color: $white;
+                    margin-bottom: 0.5rem;
+
+                }
+            
+
+                .budgets-description {
+                    font-family: $font-opensemibold;
+                    font-size: 1.2rem;
+                    line-height: 1.5625rem;
+                    color: $white;
+
+                    @include respond-to(medium) {
+                        font-size: 1rem;
+                    }
+
+                }
+
+                &:hover {
+                    background: #a3baf9;
+
+                    .budget {
+                        font-family: $font-opensemibold;
+                        font-size: 2.375rem;
+                        line-height: 3.25rem;
+                        text-align: center;
+                        color: black;
+                        margin-bottom: 0.5rem;
+
+                    }
+
+                    .budget-amount {
+                        display: flex;
+                        align-items: center;
+                        color: black;
+                    }
+
+                    .rupee {
+                        font-weight: 700;
+                        font-size: 2.375rem;
+                        color: black;
+                    }
+
+                    .budgets-description {
+                        font-family: $font-opensemibold;
+                        font-size: 1.2rem;
+                        line-height: 1.5625rem;
+                        color: black;
+
+                        @include respond-to(medium) {
+                            font-size: 1rem;
+                        }
+
+                    }
+
+                }
+            }
+
+            }
+
+        }
+
+    }
+
+}

@@ -1,0 +1,41 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+
+  .section-title{
+    color: $white;
+  }
+
+  .visiontoreality-outer .cards-wrap .card .cmp-teaser .cmp-teaser__content,
+  .visiontoreality-outer .cards-wrap .card .cmp-teaser .cmp-teaser__content,
+  .visiontoreality-outer .cards-wrap .card .cmp-teaser .cmp-teaser__content,
+  .visiontoreality-outer .cards-wrap .card .cmp-teaser .cmp-teaser__content {
+    // @include rounded(0.5rem);
+    // border-radius: 0.5rem;
+    border: none;
+    margin: 0.02rem;
+    // background: linear-gradient(109deg, rgba(255, 255, 255, 0.40) 0%, rgba(255, 255, 255, 0.00) 172.88%);
+  }
+
+  .visiontoreality-outer .cards-wrap .card .cmp-teaser{
+    // @include rounded(0.5rem);
+    border-radius: 1rem;
+    border: 1px solid #FFF;
+    // background: linear-gradient(109deg, rgba(255, 255, 255, 0.40) 0%, rgba(255, 255, 255, 0.00) 172.88%);
+  }
+
+  .visiontoreality-outer .cards-wrap .card .card-body .clr1,
+  .visiontoreality-outer .cards-wrap .card .card-body .clr2,
+  .visiontoreality-outer .cards-wrap .card .card-body .clr3,
+  .visiontoreality-outer .cards-wrap .card .card-body .clr4 {
+    // color: #292929;
+  }
+
+  .visiontoreality-outer .cards-wrap .card .cmp-teaser .cmp-teaser__content .cmp-teaser__description .card-icon {
+    // color: #292929;
+  }
+
+  .personal-loan-category .support-service-wrap .section-title {
+    color: #292929;
+  }
+}

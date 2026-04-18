@@ -1,4 +1,0 @@
-#base=js
-
-intlTelInput.min.js
-utils.js

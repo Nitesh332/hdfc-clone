@@ -1,0 +1,21 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<div id="ir-accounts-details-container">
+  <ul class="ir-accounts-details">
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'ratelist'}">
+            <sly data-sly-list.iconData="${caData.children}">
+              <li class="ir-account-item">
+                <a href="${iconData.redirecturl}">
+                  <h3 class="ir-account-heading">${iconData.itemtitle}</h3>
+                  <p class="ir-acc-viewrate">
+                    ${iconData.itembutton}
+                    <span class="${iconData.iconclass}"></span>
+                  </p>
+                </a>
+              </li>
+            </sly>
+        </sly>
+    </sly>
+  </ul>
+</div>
+

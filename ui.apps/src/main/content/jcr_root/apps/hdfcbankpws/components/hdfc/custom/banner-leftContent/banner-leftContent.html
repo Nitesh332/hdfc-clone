@@ -1,0 +1,14 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<div class="loan-wrap">
+	<sly data-sly-list.caData="${caConfig.getCAResource.children}">
+		<sly data-sly-test="${caData.name == 'iconMulti'}">
+			<sly data-sly-list.iconData="${caData.children}">
+				<a  href="#" class="loan-list ${iconData.className}">
+					<div class="loan-box"><span class="icon-loan ${iconData.iconClass}"></span>
+						<h4 class="loan-description">${iconData.loandescription @context='html'}</h4>
+					</div>
+				</a>
+			</sly>
+		</sly>
+	</sly>
+</div>

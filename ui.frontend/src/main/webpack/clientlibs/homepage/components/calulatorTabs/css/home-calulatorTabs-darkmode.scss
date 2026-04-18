@@ -1,0 +1,246 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .calculate_interest {
+        background: #161616;
+
+        .sub-title,
+        .section-title,
+        .section-title,
+        .cmp-extended-text p {
+            color: $white;
+        }
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab .tab-text .icon,
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab {
+        color: $white;
+
+        &.cmp-tabs__tab--active {
+            color: #a3baf9;
+
+            .icon {
+                color: #a3baf9;
+            }
+        }
+
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab {
+
+        &:hover {
+            color: #a3baf9;
+
+            &::after {
+                background-color: #a3baf9;
+            }
+
+            .icon {
+                color: #a3baf9;
+            }
+        }
+    }
+
+    .calculator-tablist .cmp-tabs__tablist .cmp-tabs__tab {
+        &::after {
+            background-color: $white;
+        }
+
+        &.cmp-tabs__tab--active {
+            &::after {
+                background-color: #a3baf9;
+            }
+        }
+    }
+
+    .calc_form_wrap {
+        background: #1b1b1b;
+        border: 1px solid rgba($color: $white, $alpha: 20%);
+
+        label {
+            color: #d7dfee;
+        }
+
+        .min_amt,
+        .max_amt {
+            color: $white;
+        }
+
+        .input_wrap::after {
+            border-bottom: 2px solid $white;
+        }
+
+        .input_wrap {
+            color: $white;
+
+            &::after {
+                border-color: #fff;
+            }
+        }
+    }
+
+    .graph_wrap {
+        background: #1b1b1b;
+        border: 1px solid rgba($color: $white, $alpha: 20%);
+
+        .graph_panel {
+            background: rgba($color: $white, $alpha: 10%);
+
+            .amt_text {
+                color: rgba($color: $white, $alpha: 80%);
+            }
+
+            .pay_amt {
+                color: $white;
+
+                .rupee {
+                    color: $white;
+                }
+            }
+        }
+
+        .emi_amt_wrap {
+            background: #a3baf9;
+
+            .emi_amt_text,
+            .emi_note {
+                color: $colorgray;
+            }
+        }
+
+        .int_prin {
+
+            .text_cont,
+            .amount {
+                color: $neutral100;
+            }
+        }
+
+        .btn_wrap {
+            .btn_blue {
+                background: #a3baf9;
+                color: #292929;
+
+                &:hover {
+                    border: 1px solid transparent;
+                }
+            }
+
+            .btn_outline {
+                color: white;
+                border: 1px solid $white;
+
+                &:hover {
+                    background-color: $lightblueD;
+                    color: $colorgray;
+                    border: 1px solid transparent;
+
+                    .icon {
+                        color: $colorgray;
+                    }
+                }
+
+                .icon {
+                    color: $white;
+
+                    &:hover {
+                        color: #292929;
+                    }
+                }
+            }
+        }
+    }
+
+    .noUi-connects {
+        background: #363636;
+    }
+
+    .noUi-target {
+        color: rgba($color: $white, $alpha: 20%);
+
+        .noUi-connect {
+            background: $lightblueD;
+        }
+    }
+
+    //change
+    .noUi-horizontal .noUi-handle {
+        border-color: #a3baf9;
+        background: #292929;
+    }
+
+    .calculate_interest.type2 {
+        .select-block .form-select {
+            background: #1b1b1b;
+            border: 1px solid rgba($color: $white, $alpha: 20%);
+            color: #fff;
+
+            &#loanbookingdate,
+            &#statementdate {
+                background-color: #1b1b1b;
+                background-image: url(../images/date-icon-white.svg);
+            }
+        }
+
+        .selection-filter .selector-wraplist .select-btn:before {
+            color: $neutral100;
+        }
+
+        .calc_form_wrap .input_wrap::after {
+            border-bottom-color: $white;
+        }
+
+        .selection-filter {
+            @include respond-to(large) {
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                background: #1b1b1b;
+            }
+        }
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: contrast(0);
+    }
+
+    .selector-wraplist .options {
+        background: #1b1b1b;
+        color: #fff;
+    }
+
+    .selector-wraplist .options .select-option:hover {
+        color: $neutral100;
+    }
+
+    //changes//
+    .calculate_interest.type2 .select-block .sr-only {
+        color: $white;
+        background: #1b1b1b;
+    }
+
+    // #agriCalculator{
+    //     background-color: #15161a;
+    // }
+    // .graph_wrap.type2 .inner_wrap{
+    //     background-color: transparent;
+    // }
+
+    // .graph_wrap.type2 .emi_amt_wrap .emi_amt_text, .graph_wrap.type2 .emi_amt_wrap .emi_note, .graph_wrap.type2 .emi_amt_wrap .emi_amt{
+    //     color: #292929;
+    // }
+    // .agri {
+    //     .graph_wrap .graph_panel {
+    //         background: transparent;
+    //     }
+    //     .graph_wrap.type2 .inner_wrap {
+    //         background: #363636;
+    //     }
+    // }
+}
+
+body.darkscreen {
+    .calculate_interest.type2 .select-block .sr-only {
+        color: $white;
+        background: #1b1b1b;
+    }
+}

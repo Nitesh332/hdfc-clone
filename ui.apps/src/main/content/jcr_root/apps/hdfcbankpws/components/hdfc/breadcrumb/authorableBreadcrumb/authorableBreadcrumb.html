@@ -1,0 +1,42 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-use.breadcrumb="com.hdfcbank.pws.core.models.BreadcrumbModel"/>
+<sly data-sly-list.breadCrumbObj="${caConfig.getCAProperties}">
+
+  <nav class="cmp-breadcrumb">
+    <ol class="cmp-breadcrumb__list" itemscope itemtype="http://schema.org/BreadcrumbList">
+
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'breadcrumbV2ExternalLinksField'}">
+          <sly data-sly-list.externalLinkItems="${caData.children}">
+
+            <li class="cmp-breadcrumb__item ${breadCrumbObj.listIcon ? '' : 'breadcrumbItemNoIcon'} ${externalLinkItemsList.last ? ' cmp-breadcrumb__item--active' : ''}"
+              aria-current="${externalLinkItemsList.last ? 'page' : false}" itemprop="itemListElement" itemscope 
+              itemtype="http://schema.org/ListItem">
+            
+              <a class="cmp-breadcrumb__item-link" href="${externalLinkItems.breadcrumbV2Link}" itemprop="item"
+                data-sly-unwrap="${externalLinkItemsList.last}">
+
+                <sly data-sly-test="${externalLinkItemsList.index == 0}">
+                  <span class="${breadCrumbObj.rootIcon}" itemprop="name">${breadCrumbObj.rootIcon ? '' :
+                    externalLinkItems.breadcrumbV2Text}</span>
+                </sly>
+
+                <span data-sly-test="${externalLinkItemsList.index > 0}" itemprop="name">${externalLinkItems.breadcrumbV2Text}</span>
+             
+                <span data-sly-test="${breadCrumbObj.listIcon}"
+                  class="icon-breadcrumb ${breadCrumbObj.listIcon}"></span>
+        
+                </a>
+              <meta itemprop="position" content="${externalLinkItemsList.count}" />
+            </li> 
+
+          </sly>
+        </sly>
+      </sly>
+
+    </ol>
+  </nav>
+  <sly data-sly-test="${!pageProperties.breadcrumbsschema}">
+    ${breadcrumb.getSchema @context='scriptComment'}
+  </sly>
+</sly>

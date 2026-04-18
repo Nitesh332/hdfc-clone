@@ -21,7 +21,7 @@
             <clientlibs
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="granite/ui/components/foundation/includeclientlibs"
-                categories="[granite.ui.coral.foundation,hdfc-ltd-admin-libs,coralui2,granite.ui.foundation,granite.ui.foundation.admin]"/>
+                categories="[granite.ui.coral.foundation,hdfcbank-admin-libs,coralui2,granite.ui.foundation,granite.ui.foundation.admin]"/>
         </head>
         <title
             jcr:primaryType="nt:unstructured"
@@ -48,7 +48,7 @@
                         <items jcr:primaryType="nt:unstructured">
                             <content
                                 jcr:primaryType="nt:unstructured"
-                                sling:resourceType="/apps/housingdevelopmentfinancecorp/admin/ext/content/csvupload"/>
+                                sling:resourceType="/apps/hdfcbankpws/admin/ext/content/csvupload"/>
                         </items>
                     </step>
                 </items>

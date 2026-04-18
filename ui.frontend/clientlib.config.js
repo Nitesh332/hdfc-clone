@@ -14,191 +14,484 @@
  ~ limitations under the License.
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
 
-const path = require('path');
-
-const BUILD_DIR = path.join(__dirname, 'dist');
-const CLIENTLIB_DIR = path.join(
-  __dirname,
-  '..',
-  'ui.apps',
-  'src',
-  'main',
-  'content',
-  'jcr_root',
-  'apps',
-  'housingdevelopmentfinancecorp',
-  'clientlibs'
-);
-
-const COMP_DIR = path.join(
-  __dirname,
-  '..',
-  'ui.apps',
-  'src',
-  'main',
-  'content',
-  'jcr_root',
-  'apps',
-  'housingdevelopmentfinancecorp',
-  'components',
-)
+const path = require("path");
+const {
+  projectName,
+  generateClibs,
+  CLIENTLIB_DIR,
+} = require("./clib-generator.js");
+const BUILD_DIR = path.join(__dirname, "dist");
 
 const libsBaseConfig = {
+  // Disables default AEM Minification of clientlibs
   allowProxy: true,
-  serializationFormat: 'xml',
-  cssProcessor: ['default:none', 'min:none'],
-  jsProcessor: ['default:none', 'min:none']
+  serializationFormat: "xml",
+  cssProcessor: ["default:none", "min:none"],
+  jsProcessor: ["default:none", "min:none"],
 };
 
-const libsBaseMin = {
+const libsBaseConfigMinify = {
+  // Does not disable AEM Minification
   allowProxy: true,
-  serializationFormat: 'xml',
+  serializationFormat: "xml",
 };
-
-const defaulResources = {
-  cwd: 'clientlib-<clib-name>', 
-  files: ['**/*.*'], 
-  flatten: false, 
-  ignore: ['**/*.js', '**/*.css']
-}
-
-const generateClibs = (libsArr, libsBaseConfig, ...clObj) => {
- 
-  clObj.forEach((cl) => {
-  let resources;
-
-  let cssObj = {
-    css: {
-      cwd: `clientlib-${cl.name}`,
-      files: ['**/*.css'],
-      flatten: false
-    }
-  }
-
-  let jsObj = {
-    js: {
-      cwd: `clientlib-${cl.name}`,
-      files: ['**/*.js'],
-      flatten: false
-    }
-  }
-
-  let libsBase = libsBaseConfig
-
-  if (cl.noCss) cssObj = {}
-  if (cl.noJs) jsObj = {}
-  if (cl.libsBaseConfig) libsBase = cl.libsBaseConfig
-  else libsBase = libsBaseConfig
-
-   if (cl.resources) {
-     cl.resources.cwd = `clientlib-${cl.name}`
-     resources = { resources: cl.resources }
-   } else {
-     resources = {}
-   }
-   
-   let embed = cl.embed || []
-
-   cl.components && cl.components.forEach((comp) => {
-     const libsObj = {
-       ...libsBase,
-       name: `clientlib-${comp}`,
-       categories: [`hdfchomeloan.${comp}`],
-       outputPath: path.join(COMP_DIR, cl.name, `clientlib-${comp}`),
-       assets: {
-         js: {
-           cwd: `clientlib-${comp}`,
-           files: ['**/*.js'],
-           flatten: false
-         },
-         css: {
-           cwd: `clientlib-${comp}`,
-           files: ['**/*.css'],
-           flatten: false
-         },
-       }
-     }
-
-     libsArr.push(libsObj)
-     embed.push(libsObj.categories[0])
-   })
-
-   libsArr.push({
-     ...libsBase,
-     name: `clientlib-${cl.name}`,
-     categories: [`hdfchomeloan.${cl.name}`],
-     embed: embed,
-     dependencies: cl.dependencies ? cl.dependencies : [],
-     assets: {
-       // Copy entrypoint scripts and stylesheets into the respective ClientLib
-       // directories
-       ...jsObj,
-       ...cssObj,
-       ...resources
-     }
-   })
-  })
-}
 
 const cliArray = [
-  { name: 'dependencies' },
-  { name: 'site', dependencies: ['hdfchomeloan.dependencies'], resources: defaulResources },
-  { name: 'base', embed: ['core.wcm.components.accordion.v1', 'core.wcm.components.tabs.v1', 'core.wcm.components.carousel.v1', 'core.wcm.components.image.v2', 'core.wcm.components.breadcrumb.v2', 'core.wcm.components.search.v1', 'core.wcm.components.form.text.v2', 'core.wcm.components.pdfviewer.v1', 'core.wcm.components.commons.datalayer.v1', 'hdfchomeloan.grid'], resources: defaulResources, libsBaseConfig: libsBaseMin },
-  { name: 'mmenu' },
-  { name: 'chartJs', noCss: true },
-  { name: 'common', embed: ['hdfchomeloan.stalwart', 'hdfchomeloan.sha256', 'hdfchomeloan.lozad', 'hdfchomeloan.api', 'hdfchomeloan.popups'] },
-  { name: 'footer' },
-  { name: 'header' },
-  { name: 'base-common', embed: ['hdfchomeloan.mmenu', 'hdfchomeloan.header', 'hdfchomeloan.footer', 'hdfchomeloan.adobeDatalayer'] },
-  { name: 'blog' },
-  { name: 'validation' },
-  { name: 'homepage', embed: ['hdfchomeloan.homepageCommon', 'hdfchomeloan.mergerCalculatorTabs', 'hdfchomeloan.emiCalc', 'hdfchomeloan.eligiCalc', 'hdfchomeloan.affordCalc', 'hdfchomeloan.refCalc'] },
-  { name: 'category', embed: ['hdfchomeloan.categoryCommon'] },
-  { name: 'product', embed: ['hdfchomeloan.productCommon'] },
-  { name: 'checklist' },
-  { name: 'contact', embed: ['hdfchomeloan.contactCommon'] },
-  { name: 'aboutUs' },
-  { name: 'termsandconditions' },
-  { name: 'emiCalc' },
-  { name: 'refCalc' },
-  { name: 'eligiCalc' },
-  { name: 'affordCalc' },
-  { name: 'investors', embed: ['hdfchomeloan.investorsCommon'] },
-  { name: 'search' },
-  { name: 'careers' },
-  { name: 'pressrelease' },
-  { name: 'blogcategory' },
-  { name: 'popups' },
-  { name: 'lsp' },
-  { name: 'campaign', embed: ['hdfchomeloan.adobeDatalayer'] },
-  { name: 'sarfaesiSales' },
-  { name: 'developerPortal',embed: ['hdfchomeloan.productRevamp']  },
-  { name: 'referral' },
-  { name: 'locator' },
-  { name: 'productRevamp', embed: ['hdfchomeloan.calculators', 'hdfchomeloan.emiCalc', 'hdfchomeloan.eligiCalc', 'hdfchomeloan.affordCalc', 'hdfchomeloan.refCalc'] },
-  { name: 'generic' },
-  { name: 'categoryCommon' },
-  { name: 'contactCommon' },
-  { name: 'homepageCommon' },
-  { name: 'investorsCommon' },
-  { name: 'productCommon' },
-  { name: 'mergerCalculatorTabs', embed: ['hdfchomeloan.emiCalc', 'hdfchomeloan.eligiCalc', 'hdfchomeloan.affordCalc', 'hdfchomeloan.refCalc'] },
-  { name: 'adminTable' },
-  { name: 'api', noCss: true },
-  { name: 'stalwart', noCss: true },
-  { name: 'calculators' },
-  { name: 'adobeDatalayer', noCss: true },
-  { name: "loanDifferentCities"},
-  { name: 'taxBenefitCalci'},
-  { name: 'googleAPI'},
-]
+  { name: "dependencies" },
 
-const libsArr = []
-generateClibs(libsArr, libsBaseConfig, ...cliArray)
+  {
+    name: "site",
+    dependencies: [`${projectName}.dependencies`],
+    resources: true,
+  },
+
+  {
+    name: "base",
+    embed: [
+      "core.wcm.components.accordion.v1,core.wcm.components.tabs.v1,core.wcm.components.carousel.v1,core.wcm.components.image.v3,core.wcm.components.breadcrumb.v2,core.wcm.components.search.v2,core.wcm.components.form.text.v2,core.wcm.components.pdfviewer.v1,core.wcm.components.form.container.v2,core.wcm.components.text.v2,core.wcm.components.embed.v1,core.wcm.components.commons.site.link",
+      `${projectName}.grid`,
+    ],
+    resources: true,
+    libsBaseConfig: libsBaseConfigMinify,
+  },
+
+  {
+    name: "common",
+    embed: [`${projectName}.swiperBundle`, `${projectName}.adobeDatalayer`],
+    components: [
+      "breadcrumbV2",
+      "offersTab",
+      "header",
+      "footer",
+      "swiper",
+      "aos",
+      "aria",
+      "buttonWithColors",
+      "teaserWithPicture",
+      "extendedText",
+      "mobileWidget",
+      "bannerSearch",
+      "sideChamber",
+    ],
+  },
+
+  { name: "global" },
+
+  { name: "adobeDatalayer" },
+
+  {
+    name: "homepage",
+    components: [
+      "heroBanner",
+      "bankingFastEasy",
+      "bankingProducts",
+      "calulatorTabs",
+      "neverMissDeals",
+      "growingWithTrust",
+      "superFastAccess",
+      "parivartanComponent",
+      "teaserWithImage",
+      "needHelp",
+      "whatsNew",
+      "betterMoneyChoice",
+    ],
+  },
+
+  {
+    name: "homepageReverse",
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.teaserWithImage`,
+      `${projectName}.bankingProducts`,
+      `${projectName}.parivartanComponent`,
+    ],
+    components: [
+      "bankingFastEasyReverse",
+      "growingWithTrustReverse",
+      "superFastAccessReverse",
+      "whatsNewReverse",
+      "fraudPatrolReverse",
+    ],
+  },
+
+  {
+    name: "categoryLisiting",
+    embed: [
+      `${projectName}.videoModal`,
+      `${projectName}.heroBanner`,
+      `${projectName}.teaserWithImage`,
+      `${projectName}.needHelp`,
+      `${projectName}.storybox`,
+      `${projectName}.calulatorTabs`,
+      `${projectName}.testimonial`,
+      `${projectName}.housingLoanProducts`,
+      `${projectName}.faqAccordion`,
+    ],
+    components: [
+      "categoryCards",
+      "allCardSection",
+      "detailedAccordion",
+      "stickyNavwrap",
+    ],
+  },
+
+  {
+    name: "category",
+    embed: [
+      `${projectName}.calulatorTabs`,
+      `${projectName}.allCardSection`,
+      `${projectName}.categoryCards`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.needHelp`,
+      `${projectName}.neverMissDeals`,
+      `${projectName}.heroBanner`,
+    ],
+    components: [
+      "whatsNewSwiper",
+      "whatsNewCards",
+      "theBestThing",
+      "faqAccordion",
+      "cardSection",
+      "categorySelector",
+      "uniqueCardsSection",
+      "comparePopUp",
+      "testimonial",
+    ],
+  },
+
+  {
+    name: "betterBlogListing",
+    embed: [`${projectName}.bannerSearch`, `${projectName}.theBestThing`],
+    components: [
+      "categorySlider",
+      "blogBanner",
+      "blogCarousel",
+      "cardSlider",
+      "blogCard",
+      "blogTypeWithSlider",
+      "blogTypeWithGrid",
+      "newsLetter",
+    ],
+  },
+
+  {
+    name: "blogDetails",
+    embed: [
+      `${projectName}.theBestThing`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.faqAccordion`,
+      `${projectName}.cardSlider`,
+    ],
+    components: [
+      "linksWrap",
+      "customcontainer",
+      "blogDetail",
+      "blogHead",
+      "summary",
+      "relatedData",
+      "blogDetailsPrint",
+      "contactusRaiseDispute",
+    ],
+  },
+  {
+    name: "blogDetailsPrint",
+
+    components: ["blogDetailsPrint"],
+  },
+
+  {
+    name: "compareCardPrint",
+
+    components: ["compareCardPrint"],
+  },
+
+  {
+    name: "productDetails",
+    components: [
+      "imageWithInfo",
+      "benifitsCard",
+      "keyFeatures",
+      "videoModal",
+      "docsNeeded",
+      "getInstantLoan",
+      "storybox",
+      "benefitOffer",
+      "productOffer",
+      "adsBlock",
+    ],
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.categoryCards`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.theBestThing`,
+      `${projectName}.faqAccordion`,
+      `${projectName}.testimonial`,
+      `${projectName}.growingWithTrust`,
+    ],
+  },
+
+  { name: "compare", components: ["compare-product-common", "comparecard"] },
+
+  {
+    name: "productCategory",
+    components: [
+      "housingLoanProducts",
+      "HousingLoanInterestRates",
+      "formVisionReality",
+      "videoFaq",
+      "housingLoanCities",
+      "bannerContent",
+      "homeLoanBudget",
+      "infographic",
+    ],
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.categoryCards`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.theBestThing`,
+      `${projectName}.faqAccordion`,
+      `${projectName}.testimonial`,
+      `${projectName}.growingWithTrust`,
+      `${projectName}.calulatorTabs`,
+      `${projectName}.needHelp`,
+      `${projectName}.imageWithInfo`,
+      `${projectName}.benifitsCard`,
+      `${projectName}.keyFeatures`,
+      `${projectName}.videoModal`,
+      `${projectName}.docsNeeded`,
+      `${projectName}.getInstantLoan`,
+      `${projectName}.storybox`,
+      `${projectName}.benefitOffer`,
+      `${projectName}.productOffer`,
+      `${projectName}.adsBlock`,
+      `${projectName}.cardSlider`,
+    ],
+  },
+
+  {
+    name: "productDetailsInnerPage",
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.faqAccordion`,
+      `${projectName}.imageWithInfo`,
+      `${projectName}.benifitsCard`,
+      `${projectName}.videoModal`,
+      `${projectName}.keyFeatures`,
+      `${projectName}.benefitOffer`,
+      `${projectName}.productOffer`,
+    ],
+    components: ["innerPdp"],
+  },
+
+  {
+    name: "interestRate",
+    components: [
+      "interestRateService",
+      "interestRateLeftDropDown",
+      "ineterestRateWhatsNew",
+      "floatingCta",
+      "interestrateDropDownTabs",
+      "sideChamber",
+      "viewRates",
+      "sharedropdown",
+      "interestrateFaq",
+      "interestratManAos",
+    ],
+    embed: [
+      `${projectName}.faqAccordion`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.heroBanner`,
+      `${projectName}.breadcrumbV2`,
+      `${projectName}.theBestThing`,
+    ],
+  },
+  {
+    name: "hni",
+    components: ["hniNavigation", "hniContactUs", "relationshipManager"],
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.benifitsCard`,
+      `${projectName}.imageWithInfo`,
+      `${projectName}.bankingFastEasy`,
+      `${projectName}.bannerSearch`,
+      `${projectName}.agriBranchLocator`,
+    ],
+  },
+  {
+    name: "accessibility",
+  },
+  {
+    name: "homepageSingleClib",
+    embed: [
+      `${projectName}.stalwart`,
+      `${projectName}.api`,
+      `${projectName}.global`,
+      `${projectName}.swiperBundle`,
+      `${projectName}.adobeDatalayer`,
+      `${projectName}.breadcrumbV2`,
+      `${projectName}.offersTab`,
+      `${projectName}.header`,
+      `${projectName}.footer`,
+      `${projectName}.swiper`,
+      `${projectName}.aos`,
+      `${projectName}.aria`,
+      `${projectName}.buttonWithColors`,
+      `${projectName}.teaserWithPicture`,
+      `${projectName}.extendedText`,
+      `${projectName}.mobileWidget`,
+      `${projectName}.bannerSearch`,
+      `${projectName}.sideChamber`,
+      `${projectName}.common`,
+      `${projectName}.heroBanner`,
+      `${projectName}.bankingFastEasy`,
+      `${projectName}.bankingProducts`,
+      `${projectName}.calulatorTabs`,
+      `${projectName}.neverMissDeals`,
+      `${projectName}.growingWithTrust`,
+      `${projectName}.superFastAccess`,
+      `${projectName}.parivartanComponent`,
+      `${projectName}.teaserWithImage`,
+      `${projectName}.needHelp`,
+      `${projectName}.whatsNew`,
+      `${projectName}.betterMoneyChoice`,
+    ],
+  },
+  {
+    name: "userSegment",
+    components: [
+      "msmeBanner",
+      "msmeWhatslooking",
+      "msmeBenefeat",
+      "msmeKamyabikikahaniyan",
+      "businessSolutions",
+      "whyHdfcBank",
+      "msmeWhatsNew",
+      "globalTrade",
+      "kissanAccount",
+      "msmeSuperfastAccess",
+      "msmeDukandar",
+      "lookingForCard",
+      "tradeCard",
+      "agriWhatsNew",
+      "agritheBestThing",
+      "agriBranchLocator",
+      "agriPaymentMethod",
+      "kisanDhan",
+      "forexSolution",
+      "nriCurrencyConverter",
+      "barRating",
+    ],
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.benifitsCard`,
+      `${projectName}.superFastAccess`,
+      `${projectName}.whatsNew`,
+      `${projectName}.needHelp`,
+      `${projectName}.theBestThing`,
+      `${projectName}.calulatorTabs`,
+      `${projectName}.testimonial`,
+      `${projectName}.housingLoanProducts`,
+      `${projectName}.bannerSearch`,
+      `${projectName}.mobileWidget`,
+      `${projectName}.growingWithTrust`,
+      `${projectName}.benefitOffer`,
+      `${projectName}.bankingFastEasy`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.faqAccordion`,
+    ],
+  },
+  {
+    name: "userSegmentDetails",
+    components: [],
+    embed: [
+      `${projectName}.heroBanner`,
+      `${projectName}.benifitsCard`,
+      `${projectName}.superFastAccess`,
+      `${projectName}.whatsNew`,
+      `${projectName}.needHelp`,
+      `${projectName}.theBestThing`,
+      `${projectName}.calulatorTabs`,
+      `${projectName}.testimonial`,
+      `${projectName}.housingLoanProducts`,
+      `${projectName}.bannerSearch`,
+      `${projectName}.mobileWidget`,
+      `${projectName}.growingWithTrust`,
+      `${projectName}.benefitOffer`,
+      `${projectName}.bankingFastEasy`,
+      `${projectName}.categoryCards`,
+      `${projectName}.detailedAccordion`,
+      `${projectName}.faqAccordion`,
+      `${projectName}.imageWithInfo`,
+      `${projectName}.keyFeatures`,
+      `${projectName}.videoModal`,
+      `${projectName}.docsNeeded`,
+      `${projectName}.getInstantLoan`,
+      `${projectName}.storybox`,
+      `${projectName}.productOffer `,
+      `${projectName}.adsBlock`,
+      `${projectName}.msmeBanner`,
+      `${projectName}.msmeWhatslooking`,
+      `${projectName}.msmeBenefeat`,
+      `${projectName}.msmeKamyabikikahaniyan`,
+      `${projectName}.businessSolutions`,
+      `${projectName}.whyHdfcBank`,
+      `${projectName}.msmeWhatsNew`,
+      `${projectName}.globalTrade`,
+      `${projectName}.kissanAccount`,
+      `${projectName}.msmeSuperfastAccess`,
+      `${projectName}.msmeDukandar`,
+      `${projectName}.lookingForCard`,
+      `${projectName}.tradeCard`,
+      `${projectName}.agriWhatsNew`,
+      `${projectName}.agritheBestThing`,
+      `${projectName}.agriBranchLocator`,
+      `${projectName}.agriPaymentMethod`,
+      `${projectName}.kisanDhan`,
+      `${projectName}.forexSolution`,
+      `${projectName}.nriCurrencyConverter`,
+      `${projectName}.barRating`,
+      `${projectName}.allCardSection`,
+      `${projectName}.whatsNewSwiper`,
+      `${projectName}.categorySelector`,
+      `${projectName}.uniqueCardsSection`,
+      `${projectName}.comparePopUp`,
+      `${projectName}.betterMoneyChoice`,
+      `${projectName}.innerPdp`,
+    ],
+  },
+  {
+    name: "careersContactUs",
+    components: ["diversityAndInclusion", "gallery", 'awards', "howWeHire", "careersOpportunities", "ourPartners", "socialImpact", "careForEmployees", "careerStickyWrap", "contactUsBanner", "serviceOnline", "contactusContact", "additionalInfo"],
+    embed: [`${projectName}.heroBanner`, `${projectName}.superFastAccess`, `${projectName}.tradeCard`, `${projectName}.whyHdfcBank`, `${projectName}.formVisionReality`, `${projectName}.msmeBenefeat`, `${projectName}.benefitOffer`, `${projectName}.parivartanComponent`, `${projectName}.teaserWithImage`, `${projectName}.imageWithInfo`, `${projectName}.faqAccordion`, `${projectName}.benifitsCard`, `${projectName}.detailedAccordion`, `${projectName}.careForEmployees`, `${projectName}.msmeWhatslooking`, `${projectName}.cardSlider`],
+  },
+  {
+    name: "csrInvestors",
+    components: ["otherInitiative", "ruralDevelopment", "ourCommitment", "csrCommittee", "csrParivartan", "viewCompleteReport", "ourPartners"],
+    embed: [`${projectName}.msmeWhatslooking`, `${projectName}.benifitsCard`, `${projectName}.tradeCard`, `${projectName}.socialImpact`, `${projectName}.heroBanner`, `${projectName}.careerStickyWrap`, `${projectName}.kisanDhan`, `${projectName}.cardSlider`, `${projectName}.getInstantLoan`, `${projectName}.bankingProducts`, `${projectName}.careForEmployees`, `${projectName}.gallery`,`${projectName}.faqAccordion`, `${projectName}.keyFeatures`, `${projectName}.csrInnerDistrictCards`]
+  },
+  {
+    name: "aboutUs",
+    components: ["leadersHelm", "whoWeAre", "winningTeam", "ourValues"],
+    embed: [`${projectName}.theBestThing`]
+  },
+  {
+    name:"otherSupports",
+    components:["supportLinks","grievanceRedressalDigitalBanner","bankingOmbudsman","grievanceProductDetails","emergencyServices","careForEmployeesWithoutSwiper","reportUnauthorized","grievanceRedressalOfficer"],
+    embed:[`${projectName}.heroBanner`, `${projectName}.contactUsBanner`, `${projectName}.benifitsCard`,`${projectName}.careForEmployees`,`${projectName}.contactusContact`]
+  },
+  {
+    name: "csrInner",
+    components: ["csrParivartan", "viewCompleteReport", "csrInnerDistrictCards"]
+  }
+];
+
+const libsArr = [];
+generateClibs(libsArr, libsBaseConfig, ...cliArray);
 
 // Config for `aem-clientlib-generator`
 module.exports = {
   context: BUILD_DIR,
   clientLibRoot: CLIENTLIB_DIR,
-  libs: libsArr
+  libs: libsArr,
 };

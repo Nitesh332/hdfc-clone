@@ -1,0 +1,116 @@
+<template data-sly-template.head="${ @ page, pwa }" data-sly-use.headlibRenderer="headlibs.html"
+  data-sly-use.headResources="head.resources.html">
+  <meta charset="UTF-8">
+  <title>${page.title}${page.brandSlug ? ' | ' : ''}${page.brandSlug}</title>
+  <meta data-sly-test.keywords="${page.keywords || pageProperties.keyword}" name="keywords" content="${pageProperties.keyword || keywords}" />
+  <meta data-sly-test.description="${page.description || properties['jcr:description']}" name="description"
+    content="${description}" />
+  <meta data-sly-test.templateName="${page.templateName}" name="template" content="${templateName}" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta data-sly-test="${page.robotsTags}" name="robots" content="${page.robotsTags @ join=', '}">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <!--/* Open Graph Tag Code: */-->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${request.requestURL.toString}">
+  <meta property="og:title" content="${page.title @context='unsafe'}">
+  <meta property="og:description" content="${page.description @context='unsafe'}">
+  <!--/* Twitter Card Tag Code: */-->
+  <meta name="twitter:card" content="website">
+  <meta name="twitter:url" content="${request.requestURL.toString}">
+  <meta name="twitter:title" content="${page.title @context='unsafe'}">
+  <meta name="twitter:description" content="${page.description @context='unsafe'}">
+
+  <!--/*============Meta Tags Start=============*/-->
+  <sly data-sly-list.ogTags="${resource.children}">
+    <sly data-sly-test="${ogTags.name=='ogTags'}">
+      <sly data-sly-list.listItem="${ogTags.children}">
+        <meta property="${listItem.propertyName}" content="${listItem.ogContent}" />
+      </sly>
+    </sly>
+  </sly>
+  <!--/*============Meta Tags End=============*/-->
+  <!--/*============Robort Tag Start=============*/-->
+  <meta name="robots" content="${properties.noindexnofollow}" data-sly-test="${properties.noindexnofollow}">
+  <!--/*============Robort Tag End=============*/-->
+  <sly data-sly-use.langData="${'com.hdfcbank.pws.core.models.LanguageSlingModel'}">
+    <sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+      <sly data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+        <link rel="alternate" href="${languageData.href}" hreflang="${languageData.hrefLang}">
+      </sly>
+    </sly>
+  </sly>
+  <!--/* Fonts */-->
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/icomoon.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-ExtraBold.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-Bold.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-Regular.woff2" rel="preload"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-SemiBold.woff2" rel="preload"
+    type="font/woff2" />
+  <style>
+    @font-face {
+      font-family: "OpenSans_Regular";
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-Regular.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "OpenSans_Semibold";
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      src: url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-SemiBold.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: 'OpenSans_Bold';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('/content/hdfcbankpws/resources/bank-fonts/OpenSans-Bold.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: "OpenSans_Extrabold";
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+      src: url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-ExtraBold.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "icomoon";
+      src: url("/content/hdfcbankpws/resources/bank-fonts/icomoon.woff2");
+      font-weight: normal;
+      font-display: swap;
+      font-style: normal;
+    }
+  </style>
+
+  <!--/* Fonts */-->
+  <sly data-sly-test="${pwa.enabled}">
+    <link rel="manifest" href="${pwa.manifestPath}" crossorigin="use-credentials" />
+    <meta name="theme-color" content="${pwa.themeColor}" />
+    <link rel="apple-touch-icon" href="${pwa.iconPath}" />
+    <sly data-sly-use.clientlib="core/wcm/components/commons/v1/templates/clientlib.html"
+      data-sly-call="${clientlib.css @ categories='core.wcm.components.page.v2.pwa'}"></sly>
+    <meta name="cq:sw_path" content="${pwa.serviceWorkerPath @ context ='text'}" />
+  </sly>
+  <sly data-sly-include="head.links.html"></sly>
+  <link data-sly-test="${properties.canonical || request.requestURL.toString}" rel="canonical" href="${properties.canonical || request.requestURL.toString}">
+  <sly data-sly-include="customheaderlibs.html"></sly>
+  <sly data-sly-call="${headlibRenderer.headlibs @
+                        page                      = page,
+                        designPath                = page.designPath,
+                        staticDesignPath          = page.staticDesignPath,
+                        clientLibCategories       = page.clientLibCategories,
+                        clientLibCategoriesJsHead = page.clientLibCategoriesJsHead,
+                        hasCloudconfigSupport     = page.hasCloudconfigSupport}"></sly>
+  <sly data-sly-call="${headResources.favicons @ path = '/content/dam/hdfcbankpws/in/en/favicons'}"></sly>
+  <sly data-sly-list="${page.htmlPageItems}">
+    <script data-sly-test="${item.location.name == 'header'}" data-sly-element="${item.element.name @ context='unsafe'}"
+      data-sly-attribute="${item.attributes}"></script>
+  </sly>
+
+</template>

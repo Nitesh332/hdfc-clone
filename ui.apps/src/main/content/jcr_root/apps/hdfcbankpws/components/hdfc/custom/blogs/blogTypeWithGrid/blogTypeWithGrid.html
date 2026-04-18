@@ -1,0 +1,292 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+
+  <sly data-sly-use.relatedBlog="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+    <sly data-sly-test.relatedBlogData="${relatedBlog.getBlogsResponse}" />
+    <sly data-sly-test.manualData="${relatedBlog.getReletedData}" />
+
+    <div class="bmc-blog-wrapper" jsname="aosInit"
+      data-aos="${dialogData.aosEffect}"
+      data-aos-duration="${dialogData.aosDuration}" data-aos-delay="${dialogData.aosDelay}"
+      data-aos-offset="${dialogData.aosOffset}" data-aos-anchor="${dialogData.aosAnchor}"
+      data-aos-anchor-placement="${dialogData.aosAnchorPlacement}" data-delaystep="${dialogData.aosDelayStep}"
+      data-onparent="${dialogData.listApplyParent}" data-durationstep="${dialogData.aosDurationStep}">
+
+            <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${caData.name == 'childAosField'}">
+                <sly data-sly-list.childAosItems="${caData.children}">
+                  <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                    data-multiple="${childAosItems.applyOnMultiple}" />
+                </sly>
+              </sly>
+            </sly>
+
+      <sly data-sly-list="${dialogData.alignment && dialogData.alignment == 'start' ? manualData : relatedBlogData}">
+
+        <div data-sly-set.blogSize="${itemList.count}" data-sly-test="${itemList.index == 0}"
+          class="bmc-blog-left-block">
+
+          <div
+            class="teaser blog-left-teaser ${dialogData.alignment && dialogData.alignment == 'start' ? 'manual' : 'dynamic'}">
+            <div class="cmp-teaser">
+              <div class="cmp-teaser__image">
+                <div class="cmp-image">
+
+                  <sly data-sly-list.image="${item.cardImage}">
+                    <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                  </sly>
+
+                  <a href="${item.redirection}" title="">
+                    <picture data-sly-unwrap="${indexOfImage == 0}">
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-list.data="${image[0]}">
+                          <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                        </sly>
+                      </sly>
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-list.data="${image[0]}">
+                          <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                            alt="img">
+                        </sly>
+                      </sly>
+
+                    </picture>
+
+                  </a>
+                </div>
+              </div>
+
+              <div class="cmp-teaser__content">
+                <div class="cmp-teaser__description">
+                  <sly data-sly-list.tag="${item.tags}">
+                    <span aria-label="${tag}" class="cmp-teaser__pretitle">${tag}</span>
+                  </sly>
+                  <a href="${item.redirection}" aria-label="${item.title}" class="cmp-teaser__title">
+                    ${item.title}</a>
+                  <p aria-label="${item.description}">${item.description}</p>
+                </div>
+                <div class="cmp-teaser__action-container">
+                  <a href="${item.redirection}" class="cmp-teaser__action-link">${item.mainCtaText ? item.mainCtaText :
+                    'Know More'}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </sly>
+
+
+      <div class="bmc-blog-right-block">
+
+        <sly data-sly-list="${manualData}" data-sly-test="${dialogData.alignment == 'start'}">
+
+          <div data-sly-test="${itemList.index != 0}" class="teaser blog-teaser start">
+            <div class="cmp-teaser">
+              <div class="cmp-teaser__image">
+                <div class="cmp-image">
+
+                  <sly data-sly-list.image="${item.cardImage}">
+                    <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                  </sly>
+
+                  <a href="${item.redirection}" title="">
+                    <picture data-sly-unwrap="${indexOfImage == 0}">
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-list.data="${image[0]}">
+                          <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                        </sly>
+                      </sly>
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-list.data="${image[0]}">
+                          <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                            alt="img">
+                        </sly>
+                      </sly>
+
+                    </picture>
+                  </a>
+                </div>
+              </div>
+
+              <div class="cmp-teaser__content">
+                <div class="cmp-teaser__description">
+                  <sly data-sly-list.tag="${item.tags}">
+
+                    <span aria-label="${tag}" class="cmp-teaser__pretitle">${tag}</span>
+                  </sly>
+                  <a href="${item.redirection}" aria-label="${item.title}" class="cmp-teaser__title">
+                    ${item.title}</a>
+                  <p aria-label="${item.description}">${item.description}</p>
+                </div>
+                <div class="cmp-teaser__action-container">
+                  <a href="${item.redirection}" class="cmp-teaser__action-link">${item.buttonText ? item.buttonText :
+                    'Know More'}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </sly>
+
+        <sly data-sly-list="${relatedBlogData}">
+
+          <sly data-sly-use.numbers="${'ensureNumber.js' @ dialog = dialogData.level , level = itemList.count}">
+
+            <sly data-sly-test="${numbers.listItemCount <= numbers.dialogDataLevel }">
+
+              <div data-sly-test="${itemList.index !=  0 && dialogData.alignment == 'end'}"
+                class="teaser blog-teaser dynamic">
+                <div class="cmp-teaser">
+                  <div class="cmp-teaser__image">
+                    <div class="cmp-image">
+
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                      </sly>
+
+                      <a href="${item.redirection}" title="">
+                        <picture data-sly-unwrap="${indexOfImage == 0}">
+                          <sly data-sly-list.image="${item.cardImage}">
+                            <sly data-sly-list.data="${image[0]}">
+                              <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                            </sly>
+                          </sly>
+                          <sly data-sly-list.image="${item.cardImage}">
+                            <sly data-sly-list.data="${image[0]}">
+                              <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                                alt="img">
+                            </sly>
+                          </sly>
+
+                        </picture>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="cmp-teaser__content">
+                    <div class="cmp-teaser__description">
+                      <sly data-sly-list.tag="${item.tags}">
+
+                        <span aria-label="${tag}" class="cmp-teaser__pretitle">${tag}</span>
+                      </sly>
+                      <a href="${item.redirection}" aria-label="${item.title}" class="cmp-teaser__title">
+                        ${item.title}</a>
+                      <p aria-label="${item.description}">${item.description}</p>
+                    </div>
+                    <div class="cmp-teaser__action-container">
+                      <a href="${item.redirection}" class="cmp-teaser__action-link">${item.buttonText ? item.buttonText
+                        : 'Know More'}</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div data-sly-test="${dialogData.alignment == 'start'}" class="teaser blog-teaser dynamic">
+                <div class="cmp-teaser">
+                  <div class="cmp-teaser__image">
+                    <div class="cmp-image">
+
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                      </sly>
+
+                      <a href="${item.redirection}" title="">
+                        <picture data-sly-unwrap="${indexOfImage == 0}">
+                          <sly data-sly-list.image="${item.cardImage}">
+                            <sly data-sly-list.data="${image[0]}">
+                              <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                            </sly>
+                          </sly>
+                          <sly data-sly-list.image="${item.cardImage}">
+                            <sly data-sly-list.data="${image[0]}">
+                              <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                                alt="img">
+                            </sly>
+                          </sly>
+
+                        </picture>
+
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="cmp-teaser__content">
+                    <div class="cmp-teaser__description">
+                      <sly data-sly-list.tag="${item.tags}">
+
+                        <span aria-label="${tag}" class="cmp-teaser__pretitle">${tag}</span>
+                      </sly>
+                      <a href="${item.redirection}" aria-label="${item.title}" class="cmp-teaser__title">
+                        ${item.title}</a>
+                      <p aria-label="${item.description}">${item.description}</p>
+                    </div>
+                    <div class="cmp-teaser__action-container">
+                      <a href="${item.redirection}" class="cmp-teaser__action-link">${item.buttonText ? item.buttonText
+                        : 'Know More'}</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </sly>
+
+          </sly>
+
+        </sly>
+
+
+        <sly data-sly-list="${manualData}" data-sly-test="${dialogData.alignment == 'end'}">
+          <div class="teaser blog-teaser end">
+            <div class="cmp-teaser">
+              <div class="cmp-teaser__image">
+                <div class="cmp-image">
+
+                  <sly data-sly-list.image="${item.cardImage}">
+                    <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                  </sly>
+
+                  <a href="${item.redirection}" title="">
+                    <picture data-sly-unwrap="${indexOfImage == 0}">
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-list.data="${image[0]}">
+                          <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                        </sly>
+                      </sly>
+                      <sly data-sly-list.image="${item.cardImage}">
+                        <sly data-sly-list.data="${image[0]}">
+                          <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                            alt="img">
+                        </sly>
+                      </sly>
+                    </picture>
+
+                  </a>
+                </div>
+              </div>
+
+              <div class="cmp-teaser__content">
+                <div class="cmp-teaser__description">
+                  <sly data-sly-list.tag="${item.tags}">
+                    <span aria-label="${tag}" class="cmp-teaser__pretitle">${tag}</span>
+                  </sly>
+                  <a href="${item.redirection}" aria-label="${item.title}" class="cmp-teaser__title">
+                    ${item.title}</a>
+                  <p aria-label="${item.description}">${item.description}</p>
+                </div>
+                <div class="cmp-teaser__action-container">
+                  <a href="${item.redirection}" class="cmp-teaser__action-link">${item.buttonText ? item.buttonText :
+                    'Know More'}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </sly>
+
+      </div>
+
+
+    </div>
+
+  </sly>
+
+</sly>

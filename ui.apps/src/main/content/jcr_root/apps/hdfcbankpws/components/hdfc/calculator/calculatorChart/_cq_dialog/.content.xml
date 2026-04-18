@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Calculator"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <chartid
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldDescription="Enter unique ID for Pie Chart "
+                        fieldLabel="Chart ID"
+                        name="./calcChartId">
+                        <items jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                text="(Default)"
+                                value=""/>
+                            <personalloanchart
+                                jcr:primaryType="nt:unstructured"
+                                text="Personal Loan Chart"
+                                value="personal_loan_chart"/>
+                        </items>
+                    </chartid>
+                    <amountpayable
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldDescription="Set Unique ID for Amount Payable"
+                        fieldLabel="Amount Payable ID"
+                        name="./amountPayable">
+                        <items jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                text="(Default)"
+                                value=""/>
+                            <pfixedtotalamount
+                                jcr:primaryType="nt:unstructured"
+                                text="Total Amount"
+                                value="pfixedTotalAmount"/>
+                        </items>
+                    </amountpayable>
+                    <principal
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldDescription="Enter ID for Principal Amount"
+                        fieldLabel="Principal Amount ID"
+                        name="./principalId">
+                        <items jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                text="(Default)"
+                                value=""/>
+                            <personalprincipalamt
+                                jcr:primaryType="nt:unstructured"
+                                text="Personal Principal Amount"
+                                value="personalPrincipalAmt"/>
+                        </items>
+                    </principal>
+                    <interest
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldDescription="Enter ID for Interest Amount"
+                        fieldLabel="Interest Amount ID"
+                        name="./intersetId">
+                        <items jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                text="(Default)"
+                                value=""/>
+                            <personaltotalinterest
+                                jcr:primaryType="nt:unstructured"
+                                text="Personal Total Interest"
+                                value="personalTotalInterest"/>
+                        </items>
+                    </interest>
+                    <emivalueid
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldDescription="Enter ID for EMI Value"
+                        fieldLabel="EMI Calcullator ID"
+                        name="./emiId">
+                        <items jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                text="(Default)"
+                                value=""/>
+                            <personalloanemiresult
+                                jcr:primaryType="nt:unstructured"
+                                text="Personal Loan Emi Result"
+                                value="personalLoanEmiResult"/>
+                        </items>
+                    </emivalueid>
+                    <redirection
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/well">
+                        <items jcr:primaryType="nt:unstructured">
+                            <heading
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/text"
+                                text="Action Buttons"/>
+                            <actions
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                composite="{Boolean}true">
+                                <field
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                    name="./redirectionEmi">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <text
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            emptyText="Text"
+                                            fieldDescription="Text to be displayed on button"
+                                            fieldLabel="Button Text"
+                                            name="./btnText"/>
+                                        <link
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                            emptyText="Link"
+                                            fieldDescription="Redirection Link for More buttton option"
+                                            fieldLabel="Redirection Link"
+                                            name="./redirectionLink"
+                                            rootPath="/content"/>
+                                        <nofollow
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            fieldDescription="indicates that the link within the anchor tag must not be followed by the search engines."
+                                            name="./enableNofollow"
+                                            text="Enable No Follow"
+                                            uncheckedValue=""
+                                            value="nofollow"/>
+                                        <target
+                                            granite:class="cmp-teaser__editor-actionField-linkTarget"
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            fieldDescription="If checked the link will be opened in a new browser tab."
+                                            fieldLabel="Target"
+                                            name="./linkTarget"
+                                            text="Open in New Tab"
+                                            uncheckedValue="_self"
+                                            value="_blank"/>
+                                        <applybtn
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            fieldDescription="indicates that the button is redirecting to Apply Now"
+                                            name="./applyNow"
+                                            text="Apply Now"
+                                            value="{Boolean}true"/>
+                                    </items>
+                                </field>
+                            </actions>
+                        </items>
+                    </redirection>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

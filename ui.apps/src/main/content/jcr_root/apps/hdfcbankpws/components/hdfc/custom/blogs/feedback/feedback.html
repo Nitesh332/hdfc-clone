@@ -1,0 +1,53 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.feedback="${caConfig.getCAProperties}">
+
+  <div class="helpus-wrapper bd-wrapper" jsname="aosInit"
+     data-aos="${feedback.aosEffect}"
+      data-aos-duration="${feedback.aosDuration}" data-aos-delay="${feedback.aosDelay}"
+      data-aos-offset="${feedback.aosOffset}" data-aos-anchor="${feedback.aosAnchor}"
+      data-aos-anchor-placement="${feedback.aosAnchorPlacement}" data-delaystep="${feedback.aosDelayStep}"
+      data-onparent="${feedback.listApplyParent}" data-durationstep="${feedback.aosDurationStep}">
+
+          <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+            <sly data-sly-test="${caData.name == 'childAosField'}">
+              <sly data-sly-list.childAosItems="${caData.children}">
+                <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                  data-multiple="${childAosItems.applyOnMultiple}" />
+              </sly>
+            </sly>
+          </sly>
+
+    <h2 aria-label="${feedback.mainText}" class="bd-title">${feedback.mainText}</h2>
+
+    <div class="help-rc-wrapper aos-init aos-animate">
+      <div class="title help-rc-title">
+        <div class="cmp-title">
+          <h3 class="cmp-title__text">${feedback.listTitle}</h3>
+        </div>
+      </div>
+
+      <div class="helpUs-checkbox-list">
+        
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'listField'}">
+            <sly data-sly-list.field="${caData.children}">
+   
+              <div role="${feedback.listType == 'radio' ? '' : 'checkbox'}" aria-checked="false" class="${feedback.listType == 'radio' ? 'custom-radio' : 'custom-check'}">
+
+                <input data-sly-attribute.checked="${fieldList.index == 0}" id="${field.FeedBackId}" name="${feedback.listType == 'radio' ? 'helpUsRadioBtn' : 'helpUsCheckbox'}" type="${feedback.listType == 'radio' ? 'radio' : 'checkbox'}" tabindex="0" class="${feedback.listType == 'radio' ? 'helpUsRadioBtn' : 'helpUsCheckbox'}">
+                <label for="${field.FeedBackId}">${field.text}</label>
+              </div>
+            </div>
+             
+
+      
+      <div class="button btn-wrapper">
+        <button type="button" data-iconcolor="${feedback.iconColor}" data-hoverBorderColor="${feedback.borderHoverColor}" data-bgcolor="${feedback.backgroundColor}" data-hoverbgcolor="${feedback.bgHoverColor}" data-hovertextcolor="${feedback.textColorOnHover}" data-textcolor="${feedback.textColor}" data-bordercolor="${feedback.borderColor}" class="cmp-button btn btn-primary cmp-button-cta"><span
+            class="cmp-button__text">${feedback.btnText}</span><span
+            class="${feedback.icon}"></span></button>
+      </div>
+    </div>
+
+  </div>
+</sly>
+</sly>

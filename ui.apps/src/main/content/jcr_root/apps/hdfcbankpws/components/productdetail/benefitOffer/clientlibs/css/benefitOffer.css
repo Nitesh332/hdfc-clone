@@ -1,0 +1,450 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!./node_modules/postcss-loader/src/index.js??ruleSet[1].rules[1].use[2]!./node_modules/sass-loader/dist/cjs.js!./node_modules/glob-import-loader/index.js??ruleSet[1].rules[1].use[4]!./src/main/webpack/clientlibs/productdetail/components/benefitOffer/css/pd-benefit-feature-darkmode.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* colors variables start*/
+/*Primary Color*/
+/*Secondary Color */
+/* Neutral Color*/
+/* Common */
+/*Category Listing - Looking for options */
+/*Category */
+/*Category page card color */
+/*font-1*/
+/*media query variables*/
+body.darkscreen .pd-benefit-feature {
+  background-color: #161616;
+}
+body.darkscreen .pd-benefit-feature .section-title {
+  color: #fff;
+}
+body.darkscreen .pd-benefit-feature .sub-sec-heading {
+  color: #fff;
+}
+body.darkscreen .beneFeat-cards {
+  -webkit-box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: -webkit-gradient(linear, left bottom, left top, from(#1B1B1B), to(#1B1B1B)), -webkit-gradient(linear, left bottom, left top, from(rgba(255, 255, 255, 0.2)), to(rgba(255, 255, 255, 0.2)));
+  background: linear-gradient(0deg, #1B1B1B, #1B1B1B), linear-gradient(0deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2));
+}
+body.darkscreen .beneFeat-content-wrap .bf-card-title, body.darkscreen .beneFeat-content-wrap .bf-card-list_item, body.darkscreen .beneFeat-content-wrap .bf-card-btn {
+  color: #fff;
+}
+body.darkscreen .beneFeat-content-wrap .bf-card-btn::after {
+  background-color: #fff;
+}
+body.darkscreen .pd-benfeat-slider .swiper-pagination .swiper-pagination-bullet {
+  background: #fff;
+}
+body.darkscreen .pd-benfeat-slider .swiper-pagination .swiper-pagination-bullet-active {
+  background: #A3BAF9;
+}
+body.darkscreen .beneFeat-inner-card .showList::-webkit-scrollbar {
+  width: 6px;
+}
+body.darkscreen .beneFeat-inner-card .showList::-webkit-scrollbar-thumb {
+  background-color: #A3BAF9;
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!./node_modules/postcss-loader/src/index.js??ruleSet[1].rules[1].use[2]!./node_modules/sass-loader/dist/cjs.js!./node_modules/glob-import-loader/index.js??ruleSet[1].rules[1].use[4]!./src/main/webpack/clientlibs/productdetail/components/benefitOffer/css/pd-benefit-feature.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* colors variables start*/
+/*Primary Color*/
+/*Secondary Color */
+/* Neutral Color*/
+/* Common */
+/*Category Listing - Looking for options */
+/*Category */
+/*Category page card color */
+/*font-1*/
+/*media query variables*/
+.pd-benefit-feature {
+  background-color: #f6f7fb;
+  overflow: hidden;
+}
+.pd-benefit-feature .section-title {
+  text-align: center;
+  color: #292929;
+  margin-bottom: 0.75rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .pd-benefit-feature .section-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 0.625rem;
+  }
+}
+@media (max-width: 375px) {
+  .pd-benefit-feature .section-title {
+    max-width: 235px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+.pd-benefit-feature .sub-sec-heading {
+  text-align: center;
+  color: #292929;
+  font-size: 1.25rem;
+  line-height: 1.6875rem;
+  margin-bottom: 1.5rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .pd-benefit-feature .sub-sec-heading {
+    font-size: 1rem;
+    line-height: 1.375rem;
+    margin-bottom: 1.375rem;
+  }
+}
+@media (max-width: 375px) {
+  .pd-benefit-feature .sub-sec-heading {
+    max-width: 275px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.pd-beneFeat-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+
+.beneFeat-cards {
+  -webkit-box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.0784313725);
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.0784313725);
+  border: 1px solid rgba(219, 220, 221, 0.2);
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(219, 220, 221, 0.2)), to(rgba(219, 220, 221, 0.2))), -webkit-gradient(linear, left bottom, left top, from(#ffffff), to(#ffffff));
+  background: linear-gradient(0deg, rgba(219, 220, 221, 0.2), rgba(219, 220, 221, 0.2)), linear-gradient(0deg, #ffffff, #ffffff);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  max-width: 25rem;
+  min-width: 25rem;
+  width: 100%;
+  max-width: 25rem;
+  height: 29.875rem;
+  margin-right: 28px;
+  /*1366px*/
+  /*1280px*/
+  /*1199px*/
+  /*991px*/
+  /*767px*/
+}
+@media only screen and (max-width: 1366px) {
+  .beneFeat-cards {
+    min-width: auto;
+  }
+}
+@media only screen and (max-width: 1280px) {
+  .beneFeat-cards {
+    min-width: 10rem;
+    max-width: 100%;
+    height: 28.475rem;
+  }
+}
+@media only screen and (max-width: 1199px) {
+  .beneFeat-cards {
+    height: 30.575rem;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .beneFeat-cards {
+    height: 28.475rem;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-cards {
+    padding: 0.75rem;
+    min-width: auto;
+    max-width: 100%;
+    height: 26.5625rem;
+    margin-right: 12px;
+  }
+}
+.beneFeat-cards .beneFeat-img-wrap {
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  height: auto;
+  visibility: visible;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-cards .beneFeat-img-wrap {
+    margin-bottom: 1rem;
+  }
+}
+.beneFeat-cards .beneFeat-img-wrap .cmp-image {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.beneFeat-cards .beneFeat-img-wrap .bf-card-img {
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.beneFeat-cards:hover .beneFeat-img-wrap .bf-card-img {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+.beneFeat-cards .bf-card-btn-wrap {
+  position: absolute;
+  bottom: 1.625rem;
+  /*575px*/
+  /*767px*/
+}
+@media only screen and (max-width: 580px) {
+  .beneFeat-cards .bf-card-btn-wrap {
+    bottom: 0.75rem;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-cards .bf-card-btn-wrap {
+    bottom: 1rem;
+  }
+}
+.beneFeat-cards .bf-card-btn {
+  color: #004C8F;
+  font-family: "OpenSans_Semibold";
+  font-size: 1rem;
+  line-height: normal;
+  background: none;
+  cursor: pointer;
+  position: relative;
+  margin-right: 1.5rem;
+  /*767px*/
+}
+.beneFeat-cards .bf-card-btn:last-child {
+  margin-right: 0;
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-cards .bf-card-btn {
+    font-size: 0.75rem;
+    margin-right: 0.875rem;
+  }
+}
+.beneFeat-cards .bf-card-btn::after {
+  content: "";
+  background-color: #004C8F;
+  height: 1px;
+  left: 0;
+  margin-top: -1px;
+  position: absolute;
+  top: 100%;
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+  width: 0;
+}
+.beneFeat-cards .bf-card-btn:hover {
+  color: #004C8F;
+}
+.beneFeat-cards .bf-card-btn:hover::after {
+  width: 100%;
+}
+
+.beneFeat-content-wrap .bf-card-title {
+  font-size: 1.375rem;
+  line-height: 1.875rem;
+  font-family: "OpenSans_Bold";
+  color: #292929;
+  margin-bottom: 1rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-content-wrap .bf-card-title {
+    font-size: 1.125rem;
+    line-height: 1.5625rem;
+  }
+}
+.beneFeat-content-wrap .bf-card-list {
+  height: 5.925rem;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  margin-right: 13px;
+  /*1199px*/
+  /*991px*/
+  /*767px*/
+}
+@media only screen and (max-width: 1199px) {
+  .beneFeat-content-wrap .bf-card-list {
+    margin-right: 0;
+    height: 5.725rem;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .beneFeat-content-wrap .bf-card-list {
+    height: 6.325rem;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-content-wrap .bf-card-list {
+    height: 7rem;
+  }
+}
+.beneFeat-content-wrap .bf-card-list_item {
+  font-size: 0.875rem;
+  line-height: 1.0625rem;
+  font-family: "OpenSans_Regular";
+  color: #292929;
+  margin-bottom: 1rem;
+  padding-left: 1.375rem;
+  position: relative;
+  /*767px*/
+}
+.beneFeat-content-wrap .bf-card-list_item:last-child {
+  margin-bottom: 0;
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-content-wrap .bf-card-list_item {
+    font-size: 0.875rem;
+    line-height: 1.3125rem;
+    margin-bottom: 0.75rem;
+  }
+}
+.beneFeat-content-wrap .bf-card-list_item .bf-checkmark {
+  color: #31c48d;
+  font-size: 16px;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-content-wrap .bf-card-list_item .bf-checkmark {
+    font-size: 0.75rem;
+    top: 5px;
+  }
+}
+
+.beneFeat-inner-card {
+  overflow: hidden;
+}
+.beneFeat-inner-card .hideImg {
+  margin-top: -68%;
+}
+.beneFeat-inner-card .showList {
+  height: 21.875rem;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+  margin-right: 0;
+  /*1280px*/
+  /*1199px*/
+  /*991px*/
+  /*767px*/
+  /*575px*/
+}
+.beneFeat-inner-card .showList::-webkit-scrollbar {
+  width: 6px;
+}
+@media only screen and (max-width: 1280px) {
+  .beneFeat-inner-card .showList {
+    height: 20.25rem;
+  }
+}
+@media only screen and (max-width: 1199px) {
+  .beneFeat-inner-card .showList {
+    height: 21.875rem;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .beneFeat-inner-card .showList {
+    height: 20rem;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .beneFeat-inner-card .showList {
+    height: 19.375rem;
+  }
+}
+@media only screen and (max-width: 580px) {
+  .beneFeat-inner-card .showList {
+    height: 20.3125rem;
+  }
+}
+
+.pd-benfeat-slider {
+  overflow: visible;
+}
+.pd-benfeat-slider .swiper-btn-wrap {
+  margin-top: 1.5rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .pd-benfeat-slider .swiper-btn-wrap {
+    display: none;
+  }
+}
+.pd-benfeat-slider .swiper-pagination {
+  position: static;
+  margin-top: 1.375rem;
+  display: none;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .pd-benfeat-slider .swiper-pagination {
+    display: block;
+  }
+}
+.pd-benfeat-slider .swiper-pagination .swiper-pagination-bullet {
+  background: #B1D5F4;
+  opacity: 1;
+}
+.pd-benfeat-slider .swiper-pagination .swiper-pagination-bullet-active {
+  background: #004C8F;
+}
+
+/* colors variables start*/
+/*Primary Color*/
+/*Secondary Color */
+/* Neutral Color*/
+/* Common */
+/*Category Listing - Looking for options */
+/*Category */
+/*Category page card color */
+/*font-1*/
+/*media query variables*/
+body.darkscreen .pd-benefit-feature {
+  background-color: #161616;
+}
+body.darkscreen .pd-benefit-feature .section-title {
+  color: #fff;
+}
+body.darkscreen .pd-benefit-feature .sub-sec-heading {
+  color: #fff;
+}
+body.darkscreen .beneFeat-cards {
+  -webkit-box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: -webkit-gradient(linear, left bottom, left top, from(#1B1B1B), to(#1B1B1B)), -webkit-gradient(linear, left bottom, left top, from(rgba(255, 255, 255, 0.2)), to(rgba(255, 255, 255, 0.2)));
+  background: linear-gradient(0deg, #1B1B1B, #1B1B1B), linear-gradient(0deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2));
+}
+body.darkscreen .beneFeat-content-wrap .bf-card-title, body.darkscreen .beneFeat-content-wrap .bf-card-list_item, body.darkscreen .beneFeat-content-wrap .bf-card-btn {
+  color: #fff;
+}
+body.darkscreen .beneFeat-content-wrap .bf-card-btn::after {
+  background-color: #fff;
+}
+body.darkscreen .pd-benfeat-slider .swiper-pagination .swiper-pagination-bullet {
+  background: #fff;
+}
+body.darkscreen .pd-benfeat-slider .swiper-pagination .swiper-pagination-bullet-active {
+  background: #A3BAF9;
+}
+body.darkscreen .beneFeat-inner-card .showList::-webkit-scrollbar {
+  width: 6px;
+}
+body.darkscreen .beneFeat-inner-card .showList::-webkit-scrollbar-thumb {
+  background-color: #A3BAF9;
+}

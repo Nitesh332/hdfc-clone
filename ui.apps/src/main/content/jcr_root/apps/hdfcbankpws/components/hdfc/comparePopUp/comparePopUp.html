@@ -1,0 +1,26 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+    <!-- <div class=""> -->
+        <div class="box-container">
+            <section class="comparison-card cmp-container">
+                <div class="comparison-wrap">
+                    <div class="compare-cards popup-cards">
+                        
+                    </div>
+                    <div class="compare-btns">
+                        <a href="javascript:void(0);" tabindex="0" title="${dialogData.clearAllCta}" class="btn btn-primary-outline compare-clear"> <span
+                                class="cmp-button__text">${dialogData.clearAllCta}</span></a>
+                        <a href="${dialogData.compareCtaLink @extension='html'}" tabindex="0" title="${dialogData.compareCta}" class="btn btn-primary compare-redirection"> <span
+                                class="cmp-button__text">${dialogData.compareCta}</span></a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    <!-- </div> -->
+    
+    <script>
+        var popUpObj={
+            "rootPathParam" : "${dialogData.dataRefrence @context = 'scriptString'}"
+        }
+    </script>
+</sly>

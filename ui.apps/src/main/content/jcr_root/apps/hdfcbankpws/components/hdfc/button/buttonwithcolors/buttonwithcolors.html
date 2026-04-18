@@ -1,0 +1,46 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.customCTA="${caConfig.getCAProperties}">
+  <button data-sly-use.button="com.adobe.cq.wcm.core.components.models.Button"
+          data-sly-use.iconTemplate="icon.html"
+          data-sly-element="${customCTA.linkURL ? 'a' : 'button'}"
+          type="${customCTA.linkURL ? '' : 'button'}"
+          id="${customCTA.id}"
+          data-sly-attribute.download="${customCTA.enableDownload && button.buttonLink.valid}"
+          class="cmp-button-cta ${customCTA.classname}"
+          data-sly-attribute="${button.buttonLink.htmlAttributes}"
+          aria-label="${customCTA.accessibilityLabel}"
+          data-cmp-clickable="${button.data ? true : false}"
+          rel="${customCTA.enableNofollow && customCTA.linkURL ? 'nofollow' : ''}"
+          data-bgcolor=${customCTA.backgroundColor}
+          data-textcolor=${customCTA.textColor}
+          data-bordercolor=${customCTA.borderColor}
+          data-unicode="${customCTA.checkForIconCode ? customCTA.unicode : '' @ context = 'html'}"
+          data-hoverbgcolor="${customCTA.hoverBackgroundColor}"
+          data-hovertextcolor="${customCTA.hoverTextColor}"
+          data-aos="${customCTA.aosEffect}"
+          data-iconcolor="${customCTA.iconColor}"
+          data-iconcolorhover="${customCTA.iconColorHover}"
+          data-aos-duration="${customCTA.aosDuration}"
+          data-aos-offset="${customCTA.aosOffset}"
+          data-aos-delay="${customCTA.aosDelay}"
+          data-aos-anchor="${customCTA.aosAnchor}"
+          title="${customCTA.linkAltText ? customCTA.linkAltText : customCTA['jcr:title']}"
+          jsname="aosInit"
+          data-onparent="${customCTA.listApplyParent}"
+          data-delaystep="${customCTA.aosDelayStep}" data-durationstep="${customCTA.aosDurationStep}"
+          data-aos-anchor-placement="${customCTA.aosAnchorPlacement}">
+
+            <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+              <sly data-sly-test="${caData.name == 'childAosField'}">
+                <sly data-sly-list.childAosItems="${caData.children}">
+                  <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                    data-multiple="${childAosItems.applyOnMultiple}" />
+                </sly>
+              </sly>
+            </sly>
+          <span data-sly-test="${customCTA['jcr:title']}" class="cmp-button-cta__text">${customCTA['jcr:title']}
+            <img src="${customCTA.iconImg @ context='uri'}" class="cmp-button-cta__icon" alt="${customCTA.alt}" data-sly-test="${customCTA.iconImg}">
+          </span>
+          <sly data-sly-call="${iconTemplate.icon @ icon=button.icon}"></sly>
+  </button>
+</sly>

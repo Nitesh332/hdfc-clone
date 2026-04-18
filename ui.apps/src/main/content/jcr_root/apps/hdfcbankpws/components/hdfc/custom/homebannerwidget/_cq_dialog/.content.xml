@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Banner Widget"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/custom/cardvarient"
+    trackingFeature="core-components:teaser:v2">
+    <content
+        granite:class="cmp-teaser__editor cmp-image__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                <items jcr:primaryType="nt:unstructured">
+                    <dataReference
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <dataReference
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldDescription="Enter the Path of Content Fragment"
+                                                fieldLabel="Data Reference For Product"
+                                                name="./productListingRootPath"/>
+                                            <dataReferenceService
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldDescription="Enter the Path of Content Fragment"
+                                                fieldLabel="Data Reference For Service"
+                                                name="./serviceListingRootPath"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </dataReference>
+                    <upperBox
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="UpperBox"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <heading
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/heading"
+                                                level="{Long}4"
+                                                text="Checkbox Text"/>
+                                            <responsiveGroup
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <ProductText
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Text to Be Displayed on First Checkbox"
+                                                        fieldLabel="First"
+                                                        name="./productText"/>
+                                                    <serviceText
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Text to Be Displayed on Second Checkbox"
+                                                        fieldLabel="Second"
+                                                        name="./serviceText"/>
+                                                </items>
+                                            </responsiveGroup>
+                                            <defaultText
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                emptyText="Default"
+                                                fieldDescription="Default Text To be displayed on First Dropdown"
+                                                fieldLabel="Default Text "
+                                                name="./defaultText"/>
+                                            <defaultTextSecond
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                emptyText="Default"
+                                                fieldDescription="Default Text to be displayed on Second Dropdown"
+                                                fieldLabel="Default Text For Second"
+                                                name="./defaultTextForSecond"/>
+                                            <actions
+                                                granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <heading
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/heading"
+                                                        level="{Decimal}4"
+                                                        text="Call To Actions"/>
+                                                    <actions
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                        composite="{Boolean}true"
+                                                        fieldDescription="Allows to link the teaser to multiple destinations. The page linked in the first call to action is used when inheriting the teaser title, description or image.">
+                                                        <field
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                            name="./actions">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <text
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    emptyText="Text"
+                                                                    fieldDescription="Text to be displayed on CTA"
+                                                                    fieldLabel="Text"
+                                                                    name="./text"
+                                                                    required="{Boolean}true"/>
+                                                                <AlternativeText
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="The Class Name For the CTA"
+                                                                    fieldLabel="Alternative Text"
+                                                                    name="./linkAltText"/>
+                                                                <link
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                                                    emptyText="Link"
+                                                                    fieldDescription="Redirection Link"
+                                                                    fieldLabel="Link"
+                                                                    name="./link"
+                                                                    rootPath="/content"/>
+                                                                <target
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="If checked the link will be opened in a new browser tab."
+                                                                    fieldLabel="Target"
+                                                                    name="./linkTarget"
+                                                                    text="Open in New Tab"
+                                                                    uncheckedValue="_self"
+                                                                    value="_blank"/>
+                                                                <nofollow
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="indicates that the link within the anchor tag must not be followed by the search engines."
+                                                                    name="./enableNofollow"
+                                                                    text="Enable No Follow"
+                                                                    uncheckedValue=""
+                                                                    value="nofollow"/>
+                                                                <textcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The text color to apply on the button."
+                                                                    fieldLabel="Text Color"
+                                                                    name="./textColor"/>
+                                                                <bgcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The button background color to apply on the button."
+                                                                    fieldLabel="Background Color"
+                                                                    name="./bgColor"/>
+                                                                <hoverbgcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The Background Color of anchor tag on hover"
+                                                                    fieldLabel="Background Color on Hover"
+                                                                    name="./hoverBgColor"/>
+                                                                <hovertextcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The text color to apply on the button on Hover"
+                                                                    fieldLabel="Hover Text Color"
+                                                                    name="./hoverTextColor"/>
+                                                                <classname
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="The Class Name For the CTA"
+                                                                    fieldLabel="Classname"
+                                                                    name="./ctaClassName"/>
+                                                                <bordercolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The button background color to apply on the button."
+                                                                    fieldLabel="Border Color"
+                                                                    name="./borderColor"/>
+                                                            </items>
+                                                        </field>
+                                                    </actions>
+                                                </items>
+                                            </actions>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </upperBox>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

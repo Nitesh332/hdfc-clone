@@ -1,0 +1,94 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+  .msme-global-trade-service {
+    background-color: #161616;
+    color: $white;
+
+    .cmp-list__item:before {
+      background: $white;
+    }
+
+    .cmp-title__text {
+      color: $white;
+    }
+
+    .msme-gloablservice-head {
+      .sub-title {
+        color: $white;
+      }
+    }
+
+    .beneFeat-cards {
+      box-shadow: none;
+    }
+
+    .msme-gloabltrade-slider .swiper-pagination .swiper-pagination-bullet {
+      background: #fff;
+    }
+
+    .msme-gloabltrade-slider
+      .swiper-pagination
+      .swiper-pagination-bullet-active {
+      background: #a3baf9;
+    }
+  }
+  .msme-gloabltrade-slider {
+    .swiper-btn-wrap {
+      .swiper-button-prev,
+      .swiper-button-next {
+        background-color: #a3baf9;
+      }
+      .swiper-button-disabled {
+        background-color: rgba(163, 186, 249, 0.6);
+      }
+    }
+  }
+  .msme .msme-global-trade-service .gloabservce-btn_outline {
+    border: 1px solid #a3baf9;
+    color: #fff;
+  }
+
+  .msme-global-tradeService {
+    background-color: #161616;
+    color: #fff;
+  }
+
+  .msme .xpressway-panel.xpressway-panel-type2 .xpressway_link .icon_wrap,
+  .msme-dukandarOverdarft
+    .dukandar-right-cont
+    .dukandar-card
+    .dukandar-card-block
+    .card-icons
+    span,
+  .msme-globaltrade
+    .globaltrade-right-cont
+    .globaltrade-card
+    .globaltrade-card-block
+    .card-icons
+    span {
+    color: #004a8c;
+    background: #fff;
+  }
+
+  .msme
+    .msme-dukandarOverdarft
+    .dukandar-right-cont
+    .dukandar-card
+    .dukandar-card-block
+    .card-icons
+    span {
+    height: 2.5rem;
+    line-height: 2.5rem;
+    width: 2.5rem;
+  }
+  .msme
+    .msme-global-tradeService
+    > .cmp-container
+    .msme-global-trade-service
+    .cmp-teaser__action-link
+    .gloabservce-btn_outline {
+    color: #fff;
+    border: 1px solid #a3baf9;
+  }
+}

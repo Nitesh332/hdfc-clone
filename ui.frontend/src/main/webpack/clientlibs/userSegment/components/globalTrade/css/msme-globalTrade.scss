@@ -1,0 +1,305 @@
+@import "../../../../global/css/_mixins";
+@import "../../../../global/css/_variables";
+
+
+body.darkscreen {
+    .msme-globaltrade {
+        background-color: #000;
+        >.cmp-container {
+            background-color: #000;
+
+            .globaltrade-wrap {
+                >.cmp-container {
+                    @include respond-to(large) {
+                        text-align: center;
+                    }
+
+                    .teaser {
+                        // globaltrade-right-cont
+
+                        .cmp-teaser__content {
+                            .cmp-teaser__description {
+                                .section-title {
+                                    color: $white;
+                                }
+
+                                .sub-title {
+                                    color: $white;
+                                }
+                            }
+
+                            .whatsnew-card {
+
+                                // globaltrade-card
+                                .whatsnew-card--block {
+                                    // globaltrade-card-block 
+                                    background: #1b1b1b;
+                                    border: 1px solid rgba($color: $white, $alpha: 0.2);
+
+                                    .whatsnew-h4title_loan {
+
+                                        .loan--links {
+                                            color: $white;
+                                        }
+
+                                        .square-icons {
+                                            span {
+                                                // color: $black700;
+                                                color: #004a8c;
+                                                background: #fff;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            .cmp-teaser__action-container{
+                                .btn{
+                                    .icon-right{
+                                        color: #292929;
+                                    }
+                                }
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+
+        .image {
+            display: block;
+
+            @include respond-to(large) {
+                display: none;
+            }
+        }
+    }
+}
+    .msme.msme-globaltrade {
+        padding: 2.5rem 0 0;
+        background: #74f5fc;
+        padding-bottom: 0;
+        @include respond-to(medium){
+            padding-top: 1.875rem;
+        }
+        >.cmp-container {
+            // @include respond-to(medium){
+            //     padding: 1.875rem 0 0;
+            // }
+    
+            .globaltrade-wrap {
+                >.cmp-container {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-end;
+    
+                    @include respond-to(large) {
+                        text-align: center;
+                    }
+    
+                    // @media screen and (min-width:580px) and (max-width:581px){
+                    //     padding: 0 1rem;
+                    // } 
+    
+                    @include respond-to(small) {
+                        padding: 0;
+                    }
+    
+                    @include respond-to(xssmall) {
+                        padding: 0 1rem;
+                    }
+    
+                    .teaser {
+                        // globaltrade-right-cont
+                        width: 47%;
+                        padding-bottom: 5rem;
+    
+                        @include respond-to(laptop) {
+                            padding-bottom: 3.75rem;
+                        }
+    
+                        // @include respond-to(large) {
+                        //     width: 53%;
+                        //     padding: 2.75rem;
+                        // }
+                        @include respond-to(large) {
+                            width: 100%;
+                            padding: 0;
+                            padding-bottom: 2.5rem;
+                        }
+    
+                        .cmp-teaser__content {
+                            .cmp-teaser__description {
+                                .section-title {
+                                    display: block;
+                                    margin-bottom: 1.25rem;
+    
+                                    .breakLine {
+                                        display: block;
+                                    }
+    
+                                    @include respond-to(large) {
+                                        width: 100%;
+                                        // font-size: 1.75rem;
+                                        font-size: 2.375rem;
+                                        line-height: normal;
+                                    }
+    
+                                    @include respond-to(medium) {
+                                        margin: 0 auto;
+                                        margin-bottom: 0.75rem;
+                                        font-size: 1.75rem;
+                                    }
+    
+                                    @include respond-to(xssmall) {
+                                        font-size: 1.5rem;
+                                    }
+                                }
+    
+                                .sub-title {
+                                    display: block;
+                                    color: $colorgray;
+                                    font-size: 20px;
+                                    font-family: $font-openregular;
+                                    margin-bottom: 2rem;
+    
+                                    @include respond-to(medium) {
+                                        font-size: 1rem;
+                                    }
+    
+    
+                                }
+                            }
+    
+                            .whatsnew-card {
+                                // globaltrade-card
+                                display: flex;
+                                flex-wrap: wrap;
+                                justify-content: space-between;
+                                align-items: flex-start;
+                                margin: 0 auto;
+                                padding-bottom: 0.75rem;
+    
+                                .whatsnew-card--block {
+                                    // globaltrade-card-block
+                                    border-radius: 0.5rem;
+                                    // border: 1px solid rgba(0, 0, 0, 0.20);
+                                    background: rgba(255, 255, 255, 0.8);
+                                    padding: 1rem 0.75rem;
+                                    width: calc(50% - 8px);
+                                    margin-bottom: 12px;
+                                    min-height: auto;
+                                    display: flex;
+                                    overflow: hidden;
+                                    align-items: center;
+                                    border: unset;
+    
+                                    @include respond-to(medium) {
+                                        width: 100%;
+                                        padding: 0.75rem;
+                                    }
+    
+                                    .whatsnew-h4title_loan {
+                                        //  globaltrade-title
+                                        font-size: 1rem;
+                                        font-style: normal;
+                                        font-weight: 600;
+                                        line-height: 126.649%;
+                                        /* 20.264px */
+                                        display: flex;
+                                        justify-content: space-between;
+                                        align-items: center;
+    
+                                        .square-icons {
+                                            //card-icons
+                                            // margin-right: 1rem;
+                                            margin-right: 8px;
+                                            height: 36px;
+                                            width: 36px;
+                                            display: inline-flex;
+                                            justify-content: center;
+                                            align-items: center;
+                                            border-radius: 0.5rem;
+                                            background-color: $white;
+    
+                                            @include respond-to(medium) {
+                                                margin-right: 0.5rem;
+                                            }
+    
+                                            span {
+                                                color: #ed232a;
+                                                font-size: 1.5rem;
+                                                // border-radius: 0.5rem;
+                                                background-color: $white;
+                                                padding: 0.1875rem;
+                                                border-radius: 0.25rem;
+                                            }
+                                        }
+    
+                                        .loan--links {
+                                            color: #000;
+                                            font-family: OpenSans_Semibold;
+                                            font-size: 1rem;
+                                            line-height: 1.25rem;
+                                        }
+                                    }
+    
+                                    .card-title {
+                                        margin-bottom: 0;
+                                    }
+                                }
+                            }
+    
+                            .cmp-teaser__action-container {
+                                .btn {
+                                    padding: .5625rem 1rem;
+                                    line-height: normal;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    
+        &.type2 {
+            >.cmp-container {
+                background: #F3F4F6;
+                padding-bottom: 0;
+                padding-top: 5.125rem;
+    
+                @include respond-to(large) {
+                    padding-top: 2.5rem;
+                }
+    
+    
+                .globaltrade-wrap {
+                    >.cmp-container {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: flex-end;
+                        flex-direction: row-reverse;
+    
+                        @include respond-to(large) {
+                            text-align: center;
+                        }
+                    }
+                }
+            }
+        }
+    
+    
+        .image {
+            // img-wrap
+            position: relative;
+            width: 44%;
+            display: flex;
+            align-items: baseline;
+            align-self: end;
+    
+            @include respond-to(large) {
+                display: none;
+            }
+        }
+    }

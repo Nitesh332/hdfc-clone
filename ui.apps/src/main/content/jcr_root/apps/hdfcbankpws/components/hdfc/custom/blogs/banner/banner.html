@@ -1,0 +1,602 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+  <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+
+    <sly data-sly-use.banner="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+      <sly data-sly-test.bannerData="${banner.getBlogsResponse}" />
+
+      <div class="caraousel" jsname="aosInit" data-aos="${dialogData.aosEffect}"
+        data-aos-duration="${dialogData.aosDuration}" data-aos-delay="${dialogData.aosDelay}"
+        data-aos-offset="${dialogData.aosOffset}" data-aos-anchor="${dialogData.aosAnchor}"
+        data-aos-anchor-placement="${dialogData.aosAnchorPlacement}" data-delaystep="${dialogData.aosDelayStep}"
+        data-onparent="${dialogData.listApplyParent}" data-durationstep="${dialogData.aosDurationStep}">
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'childAosField'}">
+            <sly data-sly-list.childAosItems="${caData.children}">
+              <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                data-multiple="${childAosItems.applyOnMultiple}" />
+            </sly>
+          </sly>
+        </sly>
+
+        <div id="bmcCarousel" class="swiper">
+
+          <div class="swiper-wrapper">
+
+            <sly data-sly-test="${dialogData.alignment == 'start'}">
+
+              <sly data-sly-test.manualData="${banner.getReletedData}" />
+
+              <sly data-sly-list.data="${manualData}">
+
+                <div aria-label="${'Slide {0} of {1}' @ format=[dataList.count, swiperModel.items.size], i18n}"
+                  class="carousel-slide swiper-slide">
+                  <div class="teaser">
+                    <div class="cmp-teaser">
+
+                      <div class="box-container container">
+                        <div class="cmp-container">
+                          <div class="cmp-teaser__content content-wrap">
+                            <span class="cmp-teaser__pretitle badge">${data.category}</span>
+                            <h2 class="cmp-teaser__title slide-title">${data.title}</h2>
+                            <p class="slide-desc">${data.description}</p>
+                            <ul class="list-inline">
+                              <li>
+                                <span class="date">${data.dateAndTime}</span>
+                                <span class="time">${data.duration}</span>
+                              </li>
+                              <li>
+                                <span class="icon-view"></span><span>${data.views}</span>
+                              </li>
+                            </ul>
+
+                            <div class="cmp-teaser__action-container btn-wrap">
+                              <a href="${data.redirection}" class="cmp-teaser__action-link btn btn-secondary">
+
+                                <sly data-sly-test="${data.type != 'Video' && data.type != 'Podcast'}">
+                                  <span class="cmp-button__text">Read More</span>
+                                  <span class="icon-right icon-arrow-right-bold"></span>
+                                </sly>
+
+                                <sly data-sly-test="${data.type == 'Video'}">
+                                  <span class="cmp-button__text">Watch Now</span>
+                                  <span class="icon-right icon-arrow-right-bold"></span>
+                                </sly>
+
+                                <sly data-sly-test="${data.type == 'Podcast'}">
+                                  <span class="cmp-button__text">Listen</span>
+                                  <span class="icon-right icon-arrow-right-bold"></span>
+                                </sly>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cmp-teaser__image catecard-img-wrap">
+                        <div class="cmp-image">
+
+                          <sly data-sly-list.image="${data.bannerImage}">
+                            <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                          </sly>
+
+                          <picture data-sly-unwrap="${indexOfImage == 0}">
+
+                            <sly data-sly-list.image="${data.bannerImage}">
+
+                              <sly data-sly-list.data="${image[0]}">
+
+                                <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+
+                              </sly>
+
+                            </sly>
+
+                            <sly data-sly-list.image="${data.bannerImage}">
+
+                              <sly data-sly-list.data="${image[0]}">
+
+                                <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                                  alt="img">
+
+                              </sly>
+
+                            </sly>
+
+                          </picture>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+
+              </sly>
+
+
+            </sly>
+
+            <sly data-sly-list.data="${bannerData}">
+
+              <div aria-label="${'Slide {0} of {1}' @ format=[dataList.count, swiperModel.items.size], i18n}"
+                class="carousel-slide swiper-slide">
+                <div class="teaser">
+                  <div class="cmp-teaser">
+
+                    <div class="box-container container">
+                      <div class="cmp-container">
+                        <div class="cmp-teaser__content content-wrap">
+                          <span class="cmp-teaser__pretitle badge">${data.category}</span>
+                          <h2 class="cmp-teaser__title slide-title">${data.title}</h2>
+                          <p class="slide-desc">${data.description}</p>
+                          <ul class="list-inline">
+                            <li>
+                              <span class="date">${data.dateAndTime}</span>
+                              <span class="time">${data.duration}</span>
+                            </li>
+                            <li>
+                              <span class="icon-view"></span><span>${data.views}</span>
+                            </li>
+                          </ul>
+
+                          <div class="cmp-teaser__action-container btn-wrap">
+                            <a href="${data.redirection}" class="cmp-teaser__action-link btn btn-secondary">
+                              <sly data-sly-test="${data.type != 'Video' || data.type != 'Podcast'}">
+                                <span class="cmp-button__text">Read More</span>
+                                <span class="icon-right icon-arrow-right-bold"></span>
+                              </sly>
+
+                              <sly data-sly-test="${data.type == 'Video'}">
+                                <span class="cmp-button__text">Watch Now</span>
+                                <span class="icon-right icon-arrow-right-bold"></span>
+                              </sly>
+
+                              <sly data-sly-test="${data.type == 'Podcast'}">
+                                <span class="cmp-button__text">Listen</span>
+                                <span class="icon-right icon-arrow-right-bold"></span>
+                              </sly>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="cmp-teaser__image catecard-img-wrap">
+                      <div class="cmp-image">
+
+                        <sly data-sly-list.image="${data.bannerImage}">
+                          <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                        </sly>
+
+                        <picture data-sly-unwrap="${indexOfImage == 0}">
+
+                          <sly data-sly-list.image="${data.bannerImage}">
+
+                            <sly data-sly-list.data="${image[0]}">
+
+                              <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+
+                            </sly>
+
+                          </sly>
+
+                          <sly data-sly-list.image="${data.bannerImage}">
+
+                            <sly data-sly-list.data="${image[0]}">
+
+                              <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                                alt="img">
+
+                            </sly>
+
+                          </sly>
+
+                        </picture>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </sly>
+
+            <sly data-sly-test="${dialogData.alignment == 'end'}">
+
+              <sly data-sly-test.manualData="${banner.getReletedData}" />
+
+              <sly data-sly-list.data="${manualData}">
+
+                <div aria-label="${'Slide {0} of {1}' @ format=[dataList.count, swiperModel.items.size], i18n}"
+                  class="carousel-slide swiper-slide">
+                  <div class="teaser">
+                    <div class="cmp-teaser">
+
+                      <div class="box-container container">
+                        <div class="cmp-container">
+                          <div class="cmp-teaser__content content-wrap">
+                            <span class="cmp-teaser__pretitle badge">${data.category}</span>
+                            <h2 class="cmp-teaser__title slide-title">${data.title}</h2>
+                            <p class="slide-desc">${data.description}</p>
+                            <ul class="list-inline">
+                              <li>
+                                <span class="date">${data.dateAndTime}</span>
+                                <span class="time">${data.duration}</span>
+                              </li>
+                              <li>
+                                <span class="icon-view"></span><span>${data.views}</span>
+                              </li>
+                            </ul>
+
+                            <div class="cmp-teaser__action-container btn-wrap">
+                              <a href="${data.redirection}" class="cmp-teaser__action-link btn btn-secondary">
+                                <sly data-sly-test="${data.type != 'Video' || data.type != 'Podcast'}">
+                                  <span class="cmp-button__text">Read More</span>
+                                  <span class="icon-right icon-arrow-right-bold"></span>
+                                </sly>
+
+                                <sly data-sly-test="${data.type == 'Video'}">
+                                  <span class="cmp-button__text">Watch Now</span>
+                                  <span class="icon-right icon-arrow-right-bold"></span>
+                                </sly>
+
+                                <sly data-sly-test="${data.type == 'Podcast'}">
+                                  <span class="cmp-button__text">Listen</span>
+                                  <span class="icon-right icon-arrow-right-bold"></span>
+                                </sly>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cmp-teaser__image catecard-img-wrap">
+                        <div class="cmp-image">
+
+                          <sly data-sly-list.image="${data.bannerImage}">
+                            <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                          </sly>
+
+                          <picture data-sly-unwrap="${indexOfImage == 0}">
+
+                            <sly data-sly-list.image="${data.bannerImage}">
+
+                              <sly data-sly-list.data="${image[0]}">
+
+                                <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+
+                              </sly>
+
+                            </sly>
+
+                            <sly data-sly-list.image="${data.bannerImage}">
+
+                              <sly data-sly-list.data="${image[0]}">
+
+                                <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                                  alt="img">
+
+                              </sly>
+
+                            </sly>
+
+                          </picture>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+
+              </sly>
+
+
+            </sly>
+
+
+          </div>
+        </div>
+
+        <div id="bmcCarouselThumbs" class="swiper">
+
+          <div class="input_get_div" data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+            data-autoheight="${properties.isAutoHeight @context='html'}"
+            data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+            data-infinite="${swiperModel.getInfinite @context='html'}"
+            data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+            data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+            data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+            data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+            data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+            data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+            data-delay="${swiperModel.getIsdelay @context='html'}"
+            data-speed="${swiperModel.getIsSpeed @context='html'}"
+            data-direction="${swiperModel.getDirection @context='html'}"
+            data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+            data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+            data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+            data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+            data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+            data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+            data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+            data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+            data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+            data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+            data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+            data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+            data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+            data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+            data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+            data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+            data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+            data-watchState="${swiperModel.getWatchState @context='html'}"
+            data-enabled="${swiperModel.getEnabled @context='html'}"
+            data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+            data-key="${swiperModel.getKey @context='html'}" data-control="${swiperModel.getControl}"
+            data-inverse="${swiperModel.inverse}" data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+            data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+            data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+            data-effectmobile="${properties.indicatoreffectsMobile}"
+            data-shadow="${swiperModel.getShadow @context='html'}"
+            data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+            data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+            data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+            data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+            data-next="${swiperModel.getNext @context='html'}" data-prev="${swiperModel.getPrev @context='html'}"
+            data-perspective="${swiperModel.getPerspective  @context='html'}"
+            data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+            data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+            data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+            data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+            data-crossFade="${swiperModel.getCrossFade @context='html'}"
+            data-depth="${swiperModel.getDepth  @context='html'}"
+            data-modifier="${swiperModel.getModifier  @context='html'}"
+            data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+            data-stretch="${swiperModel.getStretch @context='html'}"
+            data-scale="${swiperModel.getScale @context='html'}" data-accessibility="${swiperModel.accessibility}"
+            data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+            data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+            data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+            data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+            data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+            data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+            data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+            data-root="${swiperModel.getRoot  @context='html'}"
+            data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+            data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+            data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+            data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+            data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+            data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+            data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+            data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+            data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+            data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+            data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+            data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+            data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+            data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+            data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+            data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+            data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+            data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+            data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+            data-scaleMobile="${swiperModel.getScaleMobile @context='html'}" data-ismobilecheck="${properties.isMobile}"
+            data-isdesktop="${properties.isDesktop}" data-breakpointmobile="${properties.breakpointMobile}"
+            data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile}"
+            data-infiniteDifferentEffect="${properties.infiniteSecondEffect}"
+            data-jsonObject="${swiperModel.jsonObject}">
+          </div>
+
+          <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+            <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints}"
+              data-sliderperview="${responsiveList.sliderperview}" data-spaceBetween="${responsiveList.spaceBetween}"
+              data-isArrowMulti="${responsiveList.isArrowMulti}" data-IsdotsMulti="${responsiveList.isDotMulti}"
+              data-direction="${responsiveList.directionResponsive}">
+            </div>
+          </sly>
+
+          <div class="swiper-wrapper">
+
+            <sly data-sly-test="${dialogData.alignment == 'start'}">
+
+              <sly data-sly-test.manualData="${banner.getReletedData}" />
+
+              <sly data-sly-list.data="${manualData}">
+
+                <div class="thumb-slide swiper-slide">
+                  <div class="thumb-pic">
+
+                    <sly data-sly-list.image="${data.cardImage}">
+                      <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                    </sly>
+
+                    <picture data-sly-unwrap="${indexOfImage == 0}">
+
+                      <sly data-sly-list.image="${data.cardImage}">
+
+                        <sly data-sly-list.data="${image[0]}">
+
+                          <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+
+                        </sly>
+
+                      </sly>
+
+                      <sly data-sly-list.image="${data.cardImage}">
+
+                        <sly data-sly-list.data="${image[0]}">
+
+                          <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                            alt="img">
+
+                        </sly>
+
+                      </sly>
+
+                    </picture>
+                    <span data-sly-test="${data.type == 'Video'}" title="play icon" class="icon icon-play playManual"></span>
+                    <span data-sly-test="${data.type == 'Podcast'}" title="Icon podcast"
+                      class="icon-podcast playManual"></span>
+
+                  </div>
+
+                  <div class="content-wrap">
+                    <span class="cmp-teaser__pretitle badge">${data.category}</span>
+                    <h2 class="cmp-teaser__title slide-title">${data.title}</h2>
+                    <a href="${data.redirection}" data-hoverBorderColor="${dialogData.borderHoverColor}"
+                      data-bgcolor="${dialogData.backgroundColor}" data-hoverbgcolor="${dialogData.bgHoverColor}"
+                      data-hovertextcolor="${dialogData.textColorOnHover}" data-textcolor="${dialogData.textColor}"
+                      data-bordercolor="${dialogData.borderColor}"
+                      class="btn-link cmp-button-cta">${dialogData.linkAltText ? dialogData.linkAltText :
+                      'Know More'}</a>
+                  </div>
+                </div>
+
+
+              </sly>
+
+
+            </sly>
+
+
+            <sly data-sly-list.data="${bannerData}">
+
+              <div class="thumb-slide swiper-slide">
+                <div class="thumb-pic">
+
+                  <sly data-sly-list.image="${data.cardImage}">
+                    <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                  </sly>
+
+                  <picture data-sly-unwrap="${indexOfImage == 0}">
+
+                    <sly data-sly-list.image="${data.cardImage}">
+
+                      <sly data-sly-list.data="${image[0]}">
+
+                        <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+
+                      </sly>
+
+                    </sly>
+
+                    <sly data-sly-list.image="${data.cardImage}">
+
+                      <sly data-sly-list.data="${image[0]}">
+
+                        <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                          alt="img">
+
+                      </sly>
+
+                    </sly>
+
+                  </picture>
+                  <span data-sly-test="${data.type == 'Video'}" title="play icon" class="icon icon-play playManual"></span>
+                  <span data-sly-test="${data.type == 'Podcast'}" title="Icon podcast"
+                    class="icon icon-podcast playManual"></span>
+
+                  <span class="icon icon-playstore"></span>
+                </div>
+
+                <div class="content-wrap">
+                  <span class="cmp-teaser__pretitle badge">${data.category}</span>
+                  <h2 class="cmp-teaser__title slide-title">${data.title}</h2>
+                  <a href="${data.redirection}" data-hoverBorderColor="${dialogData.borderHoverColor}"
+                    data-bgcolor="${dialogData.backgroundColor}" data-hoverbgcolor="${dialogData.bgHoverColor}"
+                    data-hovertextcolor="${dialogData.textColorOnHover}" data-textcolor="${dialogData.textColor}"
+                    data-bordercolor="${dialogData.borderColor}"
+                    class="btn-link cmp-button-cta">${dialogData.linkAltText ? dialogData.linkAltText : 'Know
+                    More'}</a>
+                </div>
+              </div>
+
+            </sly>
+
+            <sly data-sly-test="${dialogData.alignment == 'end'}">
+
+              <sly data-sly-test.manualData="${banner.getReletedData}" />
+
+              <sly data-sly-list.data="${manualData}">
+
+                <div class="thumb-slide swiper-slide">
+                  <div class="thumb-pic">
+
+                    <sly data-sly-list.image="${data.cardImage}">
+                      <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                    </sly>
+
+                    <picture data-sly-unwrap="${indexOfImage == 0}">
+
+                      <sly data-sly-list.image="${data.cardImage}">
+
+                        <sly data-sly-list.data="${image[0]}">
+
+                          <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+
+                        </sly>
+
+                      </sly>
+
+                      <sly data-sly-list.image="${data.cardImage}">
+
+                        <sly data-sly-list.data="${image[0]}">
+
+                          <img data-sly-test="${imageList.index == 0}" src="${data[0]}" class="cmp-image__image"
+                            alt="img">
+
+                        </sly>
+
+                      </sly>
+
+                    </picture>
+                    <span data-sly-test="${data.type == 'Video'}" title="play icon" class="icon icon-play playManual"></span>
+                    <span data-sly-test="${data.type == 'Podcast'}" title="Icon podcast"
+                      class="icon-podcast playManual"></span>
+
+                  </div>
+
+                  <div class="content-wrap">
+                    <span class="cmp-teaser__pretitle badge">${data.category}</span>
+                    <h2 class="cmp-teaser__title slide-title">${data.title}</h2>
+                    <a href="${data.redirection}" data-hoverBorderColor="${dialogData.borderHoverColor}"
+                      data-bgcolor="${dialogData.backgroundColor}" data-hoverbgcolor="${dialogData.bgHoverColor}"
+                      data-hovertextcolor="${dialogData.textColorOnHover}" data-textcolor="${dialogData.textColor}"
+                      data-bordercolor="${dialogData.borderColor}"
+                      class="btn-link cmp-button-cta">${dialogData.linkAltText ? dialogData.linkAltText :
+                      'Know More'}</a>
+                  </div>
+                </div>
+
+
+              </sly>
+
+
+            </sly>
+
+
+          </div>
+        </div>
+
+        <div class="swiper-btn-wrap" data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+          <div data-target="bmcCarouselThumbs"
+            class="swiper-button-prev  bmcThumbs-prev ${properties.swiperContainerClass}-prev"
+            data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+          <div data-target="bmcCarouselThumbs"
+            class="swiper-button-next bmcThumbs-next ${properties.swiperContainerClass}-next"
+            data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+        </div>
+
+        <div class="swiper-pagination ${properties.swiperContainerClass}-pagination"
+          data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+
+      </div>
+
+    </sly>
+
+  </sly>
+</sly>

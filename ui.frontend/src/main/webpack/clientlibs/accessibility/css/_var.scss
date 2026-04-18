@@ -1,0 +1,53 @@
+
+
+// Define primary colors with high contrast potential
+$primary-maroom: #82000C;
+$white: #FFF;
+$black: #000; 
+
+$primary-blue: #004AB8; // Dark blue
+$primary-green: #5AB34D; // Forest green
+$primary-orange: #ff7f0e; // Bright orange
+
+// Generate muted and lighter secondary shades
+$secondary-blue: lighten($primary-blue, 20%); // Light blue
+$secondary-green: lighten($primary-green, 20%); // Light green
+$secondary-orange: lighten($primary-orange, 20%); // Light orange
+
+// Include neutral shades for background and text
+$neutral-gray: #333; // Dark gray
+$neutral-light-gray: #f5f5f5; // Light gray
+
+// Define accent color for call to actions and highlights
+$accent-yellow: #ffc107; // Bright yellow
+
+// Use secondary colors for less important elements
+.secondary {
+  color: $secondary-blue;
+}
+
+.secondary-background {
+  background-color: $secondary-orange;
+}
+
+// Use neutral shades for background and text
+.neutral-background {
+  background-color: $neutral-gray;
+}
+
+.neutral-text {
+  color: $neutral-light-gray;
+}
+
+// Use accent color sparingly for highlights and calls to action
+.accent {
+  color: $accent-yellow;
+  font-weight: bold;
+}
+
+.accent-button {
+  background-color: $accent-yellow;
+  border: 1px solid darken($accent-yellow, 10%);
+  padding: 10px 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="FAQs Accordion"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.teaser.v2.editor,core.wcm.components.image.v3.editor,hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/teaser/teaserwithcards"
+    trackingFeature="core-components:teaser:v2">
+    <content
+        granite:class="cmp-teaser__editor cmp-image__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        granite:class="cq-RichText-FixedColumn-column"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <enableSchema
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Enable Dynamic Schema."
+                                                name="./enableFaqSchema"
+                                                text="Disable Dynamic Schema"
+                                                uncheckedValue="{Boolean}true"
+                                                checked="false"
+                                                value="{Boolean}false"/>
+                                            <accordionType
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The accordion type to render on page"
+                                                fieldLabel="Select Accordion Type"
+                                                name="./accordionType">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <faqAccordion
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="FAQ Accordion"
+                                                        value="faqAccordion"/>
+                                                    <detailAccordion
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Detail Accordion"
+                                                        value="detailAccordion"/>
+                                                </items>
+                                            </accordionType>
+                                            <dataReference
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldDescription="Give CF path of Accordion Content "
+                                                fieldLabel="Root Path"
+                                                name="./dataReferenceForAccordion"/>
+                                            <titleType
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The accordion item heading HTML element."
+                                                fieldLabel="Heading Element"
+                                                name="./headingElement">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <h1
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H1"
+                                                        value="h1"/>
+                                                    <h2
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H2"
+                                                        value="h2"/>
+                                                    <h3
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H3"
+                                                        value="h3"/>
+                                                    <h4
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H4"
+                                                        value="h4"/>
+                                                    <h5
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H5"
+                                                        value="h5"/>
+                                                    <h6
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H6"
+                                                        value="h6"/>
+                                                </items>
+                                            </titleType>
+                                            <titleBgColor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The background color to apply on the title of accordion.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Title Background Color"
+                                                name="./titleBgColor"/>
+                                            <expandedItems
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                fieldDescription="The item that is expanded by default."
+                                                fieldLabel="Expanded Item"
+                                                name="./expandedItems"/>
+                                            <bgcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The background color to apply on the expended accordion.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Background Color"
+                                                name="./backgroundColor"/>
+                                            <iconBeforeTitle
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="Icon before the accordion title"
+                                                fieldLabel="Title Icon (before)"
+                                                name="./iconBeforeTitle">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <faqAccordion
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Icon Question Mark"
+                                                        value="icon-question-mark"/>
+                                                </items>
+                                            </iconBeforeTitle>
+                                            <iconAfterTitle
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="Icon for after the title on accordion"
+                                                fieldLabel="Title Icon (after)"
+                                                name="./iconAfterTitle">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <icon-arrow-down
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Icon Arrow Down"
+                                                        value="icon-arrow-down"/>
+                                                    <icon-plus
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Icon Plus"
+                                                        value="icon-plus"/>
+                                                </items>
+                                            </iconAfterTitle>
+                                            <iconAfterTitleExpended
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="The accordion icon when the accordion is expended"
+                                                fieldLabel="Title Icon (For Accordion Expended)"
+                                                name="./iconAfterTitleExpended">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <icon-minus
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Icon Minus"
+                                                        value="icon-minus"/>
+                                                </items>
+                                            </iconAfterTitleExpended>
+                                            <iconArrowColor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The color to apply on the icon of the accordion"
+                                                fieldLabel="Icon Color"
+                                                name="./iconArrowColor"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <cardproperties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Card Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        granite:class="cq-RichText-FixedColumn-column"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <titleType
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="Description Heading Of card"
+                                                fieldLabel="Heading Element"
+                                                name="./descHeadingElement">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <def
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(default)"
+                                                        value=""/>
+                                                    <h1
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H1"
+                                                        value="h1"/>
+                                                    <h2
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H2"
+                                                        value="h2"/>
+                                                    <h3
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H3"
+                                                        value="h3"/>
+                                                    <h4
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H4"
+                                                        value="h4"/>
+                                                    <h5
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H5"
+                                                        value="h5"/>
+                                                    <h6
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="H6"
+                                                        value="h6"/>
+                                                </items>
+                                            </titleType>
+                                            <bgcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The Card background color to apply.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Background Color"
+                                                name="./cardBackgroundColor"/>
+                                            <iconColor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldLabel="Icon Color"
+                                                name="./iconColor"/>
+                                            <iconBgColor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="The Icon background color to applyed.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                fieldLabel="Icon Background Color"
+                                                name="./iconBackgroundColor"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </cardproperties>
+                    <aos
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Animation On Scroll"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        margin="{Boolean}true"
+                        path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/aos"/>
+                    <childAos
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/childaos"/>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

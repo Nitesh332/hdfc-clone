@@ -1,0 +1,173 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.blogData="${caConfig.getCAProperties}">
+
+  <div class="related-blog-main-wrapper" jsname="aosInit" data-aos="${dialogData.aosEffect}"
+    data-aos-duration="${dialogData.aosDuration}" data-aos-delay="${dialogData.aosDelay}"
+    data-aos-offset="${dialogData.aosOffset}" data-aos-anchor="${dialogData.aosAnchor}"
+    data-aos-anchor-placement="${dialogData.aosAnchorPlacement}" data-delaystep="${dialogData.aosDelayStep}"
+    data-onparent="${dialogData.listApplyParent}" data-durationstep="${dialogData.aosDurationStep}">
+
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+            data-multiple="${childAosItems.applyOnMultiple}" />
+        </sly>
+      </sly>
+    </sly>
+
+
+    <div class="title">
+      <div class="cmp-title">
+        <h2 class="cmp-title__text rel-wrap-title">${blogData.mainText}</h2>
+      </div>
+    </div>
+
+    <sly data-sly-test="${blogData.dynamicRendering == 'disabled'}">
+
+      <sly data-sly-use.relatedBlog="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+        <sly data-sly-test.relatedBlogData="${relatedBlog.getReletedData}" />
+
+        <sly data-sly-list.data="${relatedBlogData}">
+
+          <div class="teaser related-teaser">
+            <div class="cmp-teaser">
+              <div class="cmp-teaser__image">
+                <div class="cmp-image">
+
+                  <sly data-sly-list.image="${data.cardImage}">
+                    <sly data-sly-list.data="${image[0]}">
+                      <img data-sly-test="${imageList.index == 0}" src data-src="${data[0]}" loading="lazy"
+                        alt="related-video" title="related-video" class="cmp-image__image lazy">
+                    </sly>
+                  </sly>
+
+
+                </div>
+
+                <a data-sly-test="${data.type == 'Video' }" href="javascript:void(0);" title="Icon play"
+                  class="icon-play playManual"></a>
+                <a data-sly-test="${data.type == 'Podcasts' }" href="javascript:void(0);" title="Icon podcast"
+                  class="icon-podcast playManual"></a>
+              </div>
+
+              <div class="cmp-teaser__content">
+
+                <div class="cmp-teaser__description">
+                  <sly data-sly-list.tag="${data.tags}">
+                    <span data-sly-test="${tagList.index < 2}" aria-label=" ${tag}"
+                      class="cmp-teaser__pretitle">${tag}</span>
+                  </sly>
+
+                  <a href="${data.redirection}" aria-label="${data.title}" tabindex="0"
+                    class="cmp-teaser__title">${data.title}</a>
+
+                  <p aria-label="${data.description}">${data.description}</p>
+
+                </div>
+
+                <div class="bottom-info">
+
+                  <div class="card-wrap"><span class="icon-clock manual"> </span>
+
+                    <p aria-label="${data.duration}" class="card-time">${data.duration}</p>
+
+                  </div>
+
+                  <div aria-label="${data.views}" class="card-view">
+                    <span class="icon-view viewIcon"></span>
+                    <span>${data.views}</span>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="mob-bottom-info bottom-info">
+                <div class="card-wrap"><span class="icon-clock manual"> </span>
+                  <p aria-label="${data.duration}" class="card-time">${data.duration}</p>
+                </div>
+                <div aria-label="${data.views}" class="card-view"><span
+                    class="icon-view viewIcon"></span><span>${data.views}</span></div>
+              </div>
+            </div>
+          </div>
+
+        </sly>
+      </sly>
+    </sly>
+
+    <sly data-sly-test="${blogData.dynamicRendering == 'enabled'}">
+
+      <sly data-sly-use.relatedBlog="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+        <sly data-sly-test.relatedBlogData="${relatedBlog.getBlogsResponse}" />
+
+
+        <sly data-sly-list.data="${relatedBlogData}">
+
+          <div class="teaser related-teaser">
+            <div class="cmp-teaser">
+              <div class="cmp-teaser__image">
+                <div class="cmp-image">
+                  <sly data-sly-list.image="${data.cardImage}">
+                    <sly data-sly-list.data="${image[0]}">
+                      <img data-sly-test="${imageList.index == 0}" src data-src="${data[0]}" loading="lazy"
+                        alt="related-video" title="related-video" class="cmp-image__image lazy">
+                    </sly>
+                  </sly>
+                </div>
+                <a data-sly-test="${data.type == 'Video' }" href="javascript:void(0);" title="Icon play"
+                  class="icon-play playManual"></a>
+                <a data-sly-test="${data.type == 'Podcasts' }" href="javascript:void(0);" title="Icon podcast"
+                  class="icon-podcast playManual"></a>
+              </div>
+
+              <div class="cmp-teaser__content">
+
+                <div class="cmp-teaser__description">
+                  <sly data-sly-list.tag="${data.tags}">
+                    <span data-sly-test="${tagList.index < 2}" aria-label=" ${tag}"
+                      class="cmp-teaser__pretitle">${tag}</span>
+                  </sly>
+
+
+                  <a href="${data.redirection}" aria-label="${data.title}" tabindex="0"
+                    class="cmp-teaser__title">${data.title}</a>
+
+                  <p aria-label="${data.description}">${data.description}</p>
+
+                </div>
+
+                <div class="bottom-info">
+
+                  <div class="card-wrap"><span class="icon-clock manual"> </span>
+
+                    <p aria-label="${data.duration}" class="card-time">${data.duration}</p>
+
+                  </div>
+
+                  <div aria-label="${data.views}" class="card-view">
+                    <span class="icon-view viewIcon"></span>
+                    <span>${data.views}</span>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="mob-bottom-info bottom-info">
+                <div class="card-wrap"><span class="icon-clock manual"> </span>
+                  <p aria-label="${data.duration}" class="card-time">${data.duration}</p>
+                </div>
+                <div aria-label="${data.views}" class="card-view"><span
+                    class="icon-view viewIcon"></span><span>${data.views}</span></div>
+              </div>
+            </div>
+          </div>
+
+        </sly>
+
+      </sly>
+    </sly>
+  </div>
+
+
+</sly>

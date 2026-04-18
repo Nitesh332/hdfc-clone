@@ -1,0 +1,54 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+    .contactUs-hni {
+        background: linear-gradient(210deg, #292929 49.69%, #fff 88.38%);
+        padding-top: 40px;
+
+        .cmp-teaser__callus {
+            .callUs-wrap {
+                background: $black700;
+                border: 1px solid rgba(255, 255, 255, .2);
+
+                .callUs-link {
+                    color: $white;
+                }
+
+                .icon {
+                    color: $white
+                }
+
+                .callLink {
+                    color: #a3baf9;
+                }
+
+                .phone-fill {
+                    color: #ffffff;
+                }
+            }
+        }
+
+        .section-title,
+        .subtitle {
+            color: $white;
+        }
+
+        .cmp-teaser__action-link {
+            background: #a3baf9;
+            color: #292929;
+            border: 1px solid #a3baf9;
+        }
+    }
+
+    .cmp-teaser__callus .callUs-wrap .phone-fill {
+        color: #fff;
+    }
+
+    .contactUs-hni-area {
+
+        .btn-secondary .icon-right,
+        .btn-secondary .icon-left {
+            color: #292929;
+        }
+    }
+}

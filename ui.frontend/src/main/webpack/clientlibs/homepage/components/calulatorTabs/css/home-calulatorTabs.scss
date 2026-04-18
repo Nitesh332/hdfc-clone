@@ -1,0 +1,1191 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.calculate_interest {
+
+  // background: $white;
+  &.agriCalculator {
+    background-color: #f8f8f8;
+  }
+
+  position: relative;
+  overflow: hidden;
+
+  // padding-bottom: 40px;
+  @include respond-to(medium) {
+    background: $neutral100;
+  }
+
+  // @include respond-to(small) {
+  //     .calc_container {
+  //         padding-left: 0;
+  //         padding-right: 0;
+  //     }
+  // }
+
+  .image {
+    @include respond-to(laptop) {
+      display: none;
+    }
+
+    .cmp-image__image {
+      position: absolute;
+      right: 0;
+      top: 3.75rem;
+    }
+  }
+
+  .section-title {
+    text-align: center;
+
+    @include respond-to(medium) {
+      margin-bottom: 0.75rem;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      text-align: center;
+      color: $colorgray;
+
+      @include respond-to(laptop) {
+        font-size: 2.375rem;
+        line-height: 2.875rem;
+      }
+
+      @include respond-to(large) {
+        font-size: 1.75rem;
+        line-height: normal;
+      }
+
+      @include respond-to(xssmall) {
+        font-size: 1.5rem;
+      }
+    }
+
+    .breakline {
+      display: inline;
+
+      @include respond-to(medium) {
+        display: block;
+      }
+    }
+  }
+
+  .subtitle p {
+    font-size: 1.25rem;
+    font-family: $font-openregular;
+    line-height: normal;
+    color: $colorgray;
+    text-align: center;
+    display: block;
+
+    .breakline {
+      display: inline;
+
+      @include respond-to(medium) {
+        display: block;
+      }
+    }
+  }
+
+  .sub-title,
+  .subtitle {
+    text-align: center;
+  }
+}
+
+.calc_container {
+  position: relative;
+}
+
+.calc_wrap {
+  >.cmp-container {
+    display: flex;
+    position: relative;
+
+    @media (max-width: 1024px) {
+      flex-wrap: wrap;
+    }
+  }
+}
+
+.calcTabs--content {
+  .tab-content {
+    /* display: none; */
+    opacity: 0;
+    visibility: hidden;
+    height: 0;
+    transition: none;
+
+    &.active {
+      /* display: block; */
+      opacity: 1;
+      visibility: visible;
+      height: auto;
+      transition: none;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+  }
+}
+
+.calc_form_wrap {
+  display: inline-flex;
+  padding: 63.5px 2.45rem 1.625rem 2.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 58%;
+  position: relative;
+  margin-right: 2.5rem;
+  color: $colorgray;
+  border: 0.0625rem solid transparent;
+  @include rounded(16px);
+  background: #ebf5ff;
+
+  @media (max-width: 1024px) {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  @include respond-to(medium) {
+    padding: 2.7225rem 1rem 1.75rem 1rem;
+  }
+
+  >.cmp-container {
+    width: 100%;
+
+    & div:last-child .inner_form_wrap {
+      margin-bottom: 0;
+    }
+  }
+
+  .pattrn_wrap {
+    position: absolute;
+    top: auto;
+    bottom: 1.1875rem;
+    right: 2.4375rem;
+
+    @include respond-to(medium) {
+      display: none;
+    }
+  }
+
+  .inner_form_wrap {
+    width: 100%;
+    margin-bottom: 64px;
+
+    @include respond-to(medium) {
+      margin-bottom: 2rem;
+    }
+  }
+
+  .form_control {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.0313rem;
+
+    @include respond-to(medium) {
+      margin-bottom: 1rem;
+    }
+  }
+
+  label {
+    color: $colorgray;
+    font-family: $font-opensemibold;
+    font-size: 1rem;
+    line-height: normal;
+
+    @include respond-to(medium) {
+      font-size: 0.875rem;
+    }
+  }
+
+  .input_wrap {
+    display: flex;
+    // width: 7.1875rem;
+    width: auto;
+    flex-direction: wrap;
+    justify-content: center;
+    border: 0;
+    // border-bottom: 2px solid#E5E7EB;
+    color: $colorPrimary;
+    text-align: right;
+    // padding-bottom: 0.5rem;
+    padding-left: 0.9375rem;
+    position: relative;
+    margin-top: -0.9375rem;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 6.75rem;
+      bottom: -0.5rem;
+      // border-bottom: 2px solid $primary200;
+      border-bottom: 2px solid #004c8f;
+      right: 0;
+    }
+
+    input {
+      border: 0;
+      font-family: $font-opensemibold;
+      font-size: 1rem;
+      line-height: 1.375rem;
+      background-color: transparent;
+      padding: 0 0 0 0.45rem;
+      text-align: right;
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        line-height: 1.125rem;
+      }
+    }
+
+    .rupee {
+      position: absolute;
+      left: 0.6rem;
+    }
+  }
+
+  input[type="range"] {
+    width: 100%;
+    padding: 0;
+  }
+
+  input,
+  .input_wrap .rupee,
+  .input_wrap span {
+    font-family: $font-opensemibold;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.25rem;
+  }
+
+  .range_wrap {
+    line-height: 0;
+  }
+
+  .number_wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 0.6875rem;
+
+    @include respond-to(medium) {
+      margin-top: 0.75rem;
+    }
+  }
+
+  .min_amt,
+  .max_amt {
+    color: #6b7280;
+    font-size: 1rem;
+    font-family: $font-opensemibold;
+    font-weight: 600;
+    line-height: normal;
+    color: $neutral600;
+
+    @include respond-to(medium) {
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+    }
+  }
+
+  .year,
+  .rateOfInterest {
+    // padding-left: 1.2rem;
+
+    input {
+      text-align: right;
+      padding-left: 0;
+    }
+
+    // span {
+    // position: absolute;
+    // top: 0;
+    // right: 0;
+    // @include respond-to(medium) {
+    //     top: -1px;
+    // }
+    // }
+  }
+
+  .year {
+
+    // padding-left: 1.7rem;
+    input {
+      width: 1.5625rem;
+      padding-right: 0.3125rem;
+    }
+  }
+
+  .amount {
+    input {
+      width: 6.25rem;
+
+      @include respond-to(large) {
+        font-family: $font-opensemibold;
+      }
+
+      @include respond-to(medium) {
+        width: 5.25rem;
+      }
+    }
+  }
+
+  .rateOfInterest {
+    input {
+      width: 4.5rem;
+      padding-right: 0;
+
+      @include respond-to(medium) {
+        width: 2.5rem;
+      }
+    }
+  }
+}
+
+.graph_wrap {
+  display: flex;
+  padding: 2.06rem 0 1.75rem 0;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  @include rounded(24px);
+  background: #ebf5ff;
+  width: 40%;
+  -webkit-box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.1),
+    0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+  box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.1),
+    0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+
+  @media (max-width: 1024px) {
+    width: 100%;
+  }
+
+  @include respond-to(medium) {
+    padding: 2.1156rem 0 2.5625rem 0;
+  }
+
+  .inner_wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+
+    @include respond-to(large) {
+      order: 2;
+    }
+  }
+
+  .amt_wrap {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin-bottom: 1rem;
+
+    @include respond-to(smdesktop) {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: column;
+    }
+
+    @include respond-to(large) {
+      display: flex;
+      flex-wrap: nowrap;
+      flex-direction: row;
+    }
+
+    @include respond-to(small) {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: column;
+    }
+
+    @include respond-to(xssmall) {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+  }
+
+  .principal_wrap {
+    @include respond-to(xssmall) {
+      margin-bottom: 11px;
+    }
+  }
+
+  .graph_panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 14rem;
+    height: 14rem;
+    margin: 0 auto 1rem;
+    background-color: $white;
+    border-radius: 50%;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+
+    @include respond-to(medium) {
+      margin: auto;
+      // max-width: 100%;
+      // height: 100%;
+      width: 260px;
+      height: 260px;
+      max-width: initial;
+    }
+
+    .pay_amt_wrap {
+      position: absolute;
+      left: 50%;
+      @include transform(translateX(-50%));
+      text-align: center;
+      z-index: 1;
+      width: 100%;
+      max-width: 13.4375rem;
+    }
+
+    .amt_text {
+      color: $neutral600;
+      text-align: center;
+      font-family: $font-opensemibold;
+      font-size: 0.875rem;
+      line-height: normal;
+
+      @include respond-to(medium) {
+        font-size: 1rem;
+      }
+    }
+
+    .pay_amt {
+      color: $colorgray;
+      font-family: "OpenSans_Bold";
+      font-size: 1.375rem;
+      line-height: 2.125rem;
+
+      .rupee {
+        // padding-right: 0.3125rem;
+        color: $colorgray;
+      }
+
+      @include respond-to(medium) {
+        font-size: 1.75rem;
+        line-height: 2.625rem;
+      }
+
+      @include respond-to(small) {
+        font-size: 1.65rem;
+        line-height: 2.325rem;
+      }
+    }
+
+    .calc_chart {
+      width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+
+      .highcharts-background {
+        fill: transparent;
+      }
+
+      @include respond-to(medium) {
+        height: 17.5rem;
+      }
+    }
+  }
+
+  .rupee {
+    font-family: "OpenSans_Bold";
+    font-weight: bold;
+  }
+
+  .emi_amt_wrap .rupee {
+    padding-right: 3px;
+
+    @include respond-to(medium) {
+      padding-right: 0;
+    }
+  }
+
+  .int_prin {
+    display: inline-flex;
+    align-items: center;
+
+    .text_cont {
+      color: #667085;
+      text-align: center;
+      font-family: $font-opensemibold;
+      font-size: 0.875rem;
+      line-height: 1.125rem;
+      margin-right: 0.75rem;
+
+      @include respond-to(medium) {
+        font-size: 0.75rem;
+        line-height: 1.125rem;
+      }
+
+      @include respond-to(xssmall) {
+        margin-right: 0.3rem;
+      }
+    }
+
+    .amount {
+      color: $colorDarkGrey900;
+      font-family: $font-openbold;
+      font-size: 1rem;
+      line-height: 1.5rem;
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        line-height: 1.3125rem;
+      }
+    }
+
+    .principle_legent,
+    .interest_legent {
+      display: inline-block;
+      height: 1.125rem;
+      width: 1.125rem;
+      background-color: $white;
+      border-radius: 50%;
+      margin-right: 0.5rem;
+      position: relative;
+
+      @include respond-to(xssmall) {
+        margin-right: 0.2rem;
+      }
+
+      &::before {
+        content: "";
+        width: 0.75rem;
+        height: 0.75rem;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        border-radius: 50%;
+        @include transform(translate(-50%, -50%));
+      }
+    }
+
+    .principle_legent {
+      &::before {
+        background-color: #ffb11a;
+      }
+    }
+
+    .interest_legent {
+      &::before {
+        background-color: $colorPrimary;
+      }
+    }
+  }
+
+  .main_emi_amt_wrap {
+    padding: 0 1rem;
+    width: 100%;
+
+    // margin-top: 0.625rem;
+    @include respond-to(extralarge) {
+      padding: 0 1.25rem;
+    }
+
+    @include respond-to(large) {
+      order: 1;
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    @include respond-to(medium) {
+      padding: 0 0.8125rem;
+      margin-top: 0;
+    }
+  }
+
+  .emi_amt_wrap {
+    display: flex;
+    width: 100%;
+    padding: 0.6875rem 1rem;
+    justify-content: space-between;
+    align-items: center;
+    @include rounded(8px);
+    background: #c3ddfd;
+
+    @include respond-to(medium) {
+      padding: 0.8438rem 1rem;
+    }
+
+    .amt_txt_wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .emi_amt_text {
+      color: #111928;
+      font-family: "OpenSans_Semibold";
+      font-size: 1.125rem;
+      line-height: 1.5rem;
+      display: inline-block;
+      text-align: left;
+
+      @include respond-to(medium) {
+        font-size: 1rem;
+      }
+    }
+
+    .emi_note {
+      color: $colorgray;
+      font-family: "OpenSans_Regular";
+      font-size: 0.875rem;
+      line-height: normal;
+      opacity: 0.8;
+      text-align: left;
+
+      @include respond-to(medium) {
+        font-size: 0.75rem;
+      }
+    }
+
+    .emi_amt {
+      color: #111928;
+      font-family: "OpenSans_Bold";
+      font-size: 1.625rem;
+      line-height: 1.9375rem;
+
+      @include respond-to(extralarge) {
+        font-size: 1.25rem;
+        line-height: 1.875rem;
+      }
+
+      @include respond-to(medium) {
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  .btn_wrap {
+    display: flex;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0 1.7313rem;
+    justify-content: center;
+
+    @include respond-to(extralarge) {
+      padding: 0 1.25rem;
+    }
+
+    @include respond-to(large) {
+      order: 3;
+    }
+
+    @include respond-to(medium) {
+      padding: 0 0.8125rem;
+      margin-top: 1rem;
+    }
+
+    @include respond-to(xssmall) {
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      width: 13.125rem;
+      height: 3.5rem;
+      padding: 1rem 1.25rem;
+      text-align: center;
+      text-decoration: none;
+      border: 1px solid;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1.25rem;
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        height: 2.5rem;
+        max-width: 9.81rem;
+        padding: 0;
+        margin-right: 1rem;
+      }
+
+      @include respond-to(small) {
+        max-width: 8.4375rem;
+        padding: 0;
+        margin-right: 0.875rem;
+      }
+
+      .icon {
+        font-size: 0.75rem;
+      }
+    }
+
+    .btn_outline {
+      background-color: transparent;
+      border: 1px solid $colorPrimary;
+      color: $colorDarkGrey;
+
+      .icon {
+        color: #ed2024;
+        transition: all 0.3s ease;
+      }
+
+      &:hover {
+        background-color: $colorPrimary;
+        color: $white;
+
+        .icon {
+          color: $white;
+        }
+      }
+    }
+
+    .btn_blue {
+      background-color: $colorPrimary;
+      border-color: $colorPrimary;
+
+      &:hover {
+        background-color: $white;
+        color: $colorgray;
+        border: 1px solid $colorPrimary;
+      }
+    }
+  }
+}
+
+.legendwrap {
+  width: 7.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5625rem;
+
+  .amtlabel {
+    color: #667085;
+    font-family: $font-opensemibold;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.625rem;
+  }
+
+  .amt {
+    color: #111928;
+    font-family: $font-openbold;
+    font-size: 1.0625rem;
+    line-height: 1.625rem;
+  }
+
+  .rightcont {
+    width: 1.625rem;
+    height: 1.625rem;
+    background-color: $white;
+    @include rounded(50%);
+    padding: 0.3rem;
+    // -webkit-box-shadow: 2px 5px 10px rgba(0,0,0,0.1);
+    // box-shadow: 2px 5px 10px rgba(0,0,0,0.1);
+    -webkit-box-shadow: 0.125rem 0.625rem 0.9375rem 0.125rem rgba(0, 0, 0, 0.1);
+    box-shadow: 0.125rem 0.625rem 0.9375rem 0.125rem rgba(0, 0, 0, 0.1);
+    position: relative;
+
+    .innercircle {
+      width: 1rem;
+      height: 1rem;
+      @include rounded(50%);
+      background-color: #ffb11a;
+      position: absolute;
+      top: 0.3125rem;
+      left: 0.3125rem;
+    }
+  }
+}
+
+input::placeholder,
+input::-ms-input-placeholder {
+  color: $grey500;
+}
+
+.calc_container {
+  .panelcontainer {
+    text-align: center;
+  }
+
+  .cmp-tabs__tabpanel {
+    display: none;
+  }
+
+  .cmp-tabs__tabpanel--active {
+    display: block;
+  }
+}
+
+.calculator-tablist {
+  .cmp-tabs__tablist {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    // border-bottom: 1px solid #a5a6a7;
+    width: auto;
+    // margin-bottom: 1.625rem;
+    margin-bottom: 1.375rem; //changes
+
+    @include respond-to(large) {
+      white-space: nowrap;
+      overflow-x: scroll;
+      width: 100%;
+      display: flex;
+      justify-content: start;
+      flex-wrap: nowrap;
+
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    @include respond-to(medium) {
+      display: flex;
+      overflow-x: auto;
+      margin-bottom: 1.25rem;
+      justify-content: flex-start;
+    }
+
+    // .calculator-tab-item {
+    .cmp-tabs__tab {
+      list-style-type: none;
+      color: $neutral600;
+      text-align: center;
+      width: auto;
+      // border-bottom: 1px solid transparent;
+      border-bottom: 1px solid #a5a6a7;
+      position: relative;
+      cursor: pointer;
+      padding: 0 1.25rem 0.3125rem;
+      // margin-right: 0.75rem;
+      margin-right: 0;
+      bottom: 1px;
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      @include respond-to(smdesktop) {
+        padding: 0 1rem 0.25px;
+      }
+
+      @include respond-to(large) {
+        padding: 0 0.75rem 0.25px;
+      }
+
+      @include respond-to(medium) {
+        flex-shrink: 0;
+        margin-right: 0;
+        padding-bottom: 0.25rem;
+      }
+
+      // .cmp-tabs__tab-tile {
+      .tab-text {
+        font-family: $font-opensemibold;
+        font-size: 1rem;
+        line-height: normal;
+        display: flex;
+        align-items: center;
+
+        @include respond-to(large) {
+          // flex-flow: column;
+          flex-flow: nowrap;
+        }
+
+        @include respond-to(medium) {
+          flex-flow: nowrap;
+          line-height: 1.375rem;
+        }
+
+        @include respond-to(medium) {
+          font-size: 0.875rem;
+        }
+
+        .icon {
+          margin-right: 0.75rem;
+        }
+      }
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      &::after {
+        position: absolute;
+        content: "";
+        display: table;
+        clear: both;
+        bottom: -1px;
+        left: 50%;
+        width: 0;
+        // height: 0.0625rem;
+        height: 0.059rem;
+        background: #004c8f;
+        transition: width 0.5s ease, opacity 0.5s ease;
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+
+        @include respond-to(medium) {
+          height: 0.0625rem;
+          bottom: -1px;
+        }
+      }
+
+      &:hover,
+      &.cmp-tabs__tab--active {
+        color: $colorPrimary;
+        position: relative;
+        z-index: 1;
+        font-weight: 600;
+
+        .icon {
+          color: $colorSecondary;
+        }
+
+        &::after {
+          opacity: 1;
+          width: 100%;
+          background-color: $colorPrimary;
+        }
+      }
+    }
+  }
+}
+
+/* noUi slider css*/
+.calc_form_wrap {
+  .noUi-connects {
+    border-radius: 0.375rem;
+  }
+
+  .noUi-target {
+    width: 100%;
+    height: 0.5rem;
+    border-radius: 0.25rem;
+    border: none;
+    background: $white;
+    box-shadow: none;
+
+    .noUi-connect {
+      background: $colorPrimary;
+    }
+  }
+
+  .noUi-horizontal .noUi-handle {
+    height: 1.375rem;
+    width: 1.375rem;
+    border-radius: 50%;
+    border: 0.3125rem solid $colorPrimary;
+    top: -0.4375rem;
+    cursor: pointer;
+    box-shadow: none;
+    box-shadow: 0px 0px 0px 1px #e5e7eb;
+    right: -11px;
+  }
+
+  .noUi-handle:before,
+  .noUi-handle:after {
+    display: none;
+  }
+}
+
+.calculate_interest {
+  &.type2 {
+    @include respond-to(medium) {
+      background: $white;
+      padding-top: 1.8125rem;
+    }
+
+    .sub-title,
+    .subtitle {
+      margin-bottom: 2rem;
+
+      .breakline {
+        display: block;
+
+        @include respond-to(medium) {
+          display: inline;
+        }
+      }
+    }
+
+    .selection-filter {
+      display: flex;
+      flex-wrap: wrap;
+      width: 80%;
+      align-items: center;
+      justify-content: space-between;
+      margin: 0 auto 3.125rem;
+
+      @include respond-to(laptop) {
+        width: 90%;
+      }
+
+      @include respond-to(mdlaptop) {
+        width: 100%;
+      }
+
+      @include respond-to(large) {
+        box-shadow: 0.5rem 0.5rem 1.625rem 0.25rem rgba(137, 143, 150, 0.1);
+        background: $white;
+        border: 1px solid rgba(0, 76, 143, 0.1);
+        padding: 1.25rem 1rem 0.625rem;
+        @include rounded(0.5rem);
+        width: 90%;
+      }
+
+      .selector-wraplist {
+        margin-bottom: 0;
+
+        @include respond-to(large) {
+          margin-bottom: 0.625rem;
+        }
+
+        .select-btn:before {
+          color: $colorPrimary;
+          font-size: 0.875rem;
+          right: 1.25rem;
+          // top: 36%;
+        }
+      }
+    }
+
+    .select-block {
+      width: calc(25% - 1.0625rem);
+      position: relative;
+
+      @include respond-to(large) {
+        width: calc(50% - 0.625rem);
+        margin-bottom: 0.625rem;
+      }
+
+      @include respond-to(small) {
+        width: 100%;
+      }
+
+      .sr-only {
+        position: absolute;
+        margin: 0;
+        font-size: 0.875rem;
+        background: #f9fafb;
+        font-family: $font-openregular;
+        top: 2px;
+        left: 2px;
+        z-index: 2;
+        padding: 0.75rem 1.25rem;
+        overflow: auto;
+        width: 78%;
+        height: auto;
+        clip: auto;
+        @include rounded(0.5rem);
+
+        @include respond-to(large) {
+          padding: 0.5625rem 1.25rem;
+          // height: 2.3rem;
+        }
+
+        &.hidden {
+          display: none;
+        }
+      }
+
+      .form-select {
+        padding: 0.75rem 1.25rem;
+        border: 1px solid $grey200;
+        background: $neutral100;
+        @include rounded(0.5rem);
+        width: 100%;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        color: #111928;
+
+        @include respond-to(extralarge) {
+          height: 2.5rem;
+        }
+
+        &#loanbookingdate,
+        &#statementdate {
+          background: $neutral100 url(../images/date-icon.svg) no-repeat right 20px top 15px;
+          -webkit-appearance: none;
+          appearance: none;
+        }
+
+        @include respond-to(large) {
+          padding: 0.5625rem 1.25rem;
+          height: 2.5rem;
+
+          &#loanbookingdate,
+          &#statementdate {
+            background-position: right 1.25rem top 0.625rem;
+          }
+        }
+      }
+    }
+
+    .calc_form_wrap .input_wrap::after {
+      border-bottom: 2px solid $colorPrimary;
+    }
+  }
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  // background-image: url("../images/date-icon.svg");
+  cursor: pointer;
+  -webkit-appearance: none;
+  opacity: 0;
+}
+
+.home-loans {
+  .calculate_interest {
+    @include respond-to(large) {
+      background: rgba(219, 220, 221, 0.2);
+    }
+
+    .sub-title,
+    .subtitle .pattrn_wrap {
+      display: none;
+    }
+  }
+}
+
+.msme {
+  .calculate_interest {
+    padding: 2.5rem 0;
+
+    @include respond-to(defaulttab) {
+      padding: 30px 0;
+    }
+  }
+}
+
+.personal-loan-category {
+  .calc_wrap {
+    .calc_form_wrap {
+      @include respond-to(medium) {
+        padding: 2.7225rem 1rem 1.75rem 1rem;
+      }
+    }
+  }
+}
+
+@import "./home-calulatorTabs-darkmode.scss";

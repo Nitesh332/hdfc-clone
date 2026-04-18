@@ -1,0 +1,52 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.extendedImage="${caConfig.getCAProperties}">
+  <div data-sly-use.image="com.adobe.cq.wcm.core.components.models.Image"
+    data-sly-use.templates="core/wcm/components/commons/v1/templates.html" data-sly-test="${image.src}"
+    data-cmp-dmimage="${image.dmImage}" data-cmp-src="${image.srcUriTemplate ? image.srcUriTemplate : image.src}"
+    data-asset-id="${image.uuid}" id="${image.id}" data-cmp-data-layer="${image.data.json}"
+    data-aos="${extendedImage.aosEffect}" data-aos-duration="${extendedImage.aosDuration}"
+    data-aos-delay="${extendedImage.aosDelay}" data-aos-offset="${extendedImage.aosOffset}"
+    data-aos-anchor="${extendedImage.aosAnchor}" data-aos-anchor-placement="${extendedImage.aosAnchorPlacement}"
+    jsname="aosInit" data-delaystep="${extendedImage.aosDelayStep}" data-durationstep="${extendedImage.aosDurationStep}"
+    data-onparent="${extendedImage.listApplyParent}"
+    data-cmp-hook-image="imageV3" class="cmp-image ${!wcmmode.disabled ? ' cq-dd-image' : ''}" itemscope
+    itemtype="http://schema.org/ImageObject">
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+            data-multiple="${childAosItems.applyOnMultiple}" />
+        </sly>
+      </sly>
+    </sly>
+    <picture class="cmp-image__picture" data-aos="${extendedImage.aosEffect}" data-aos-delay="${extendedImage.aosDelay}"
+      data-aos-duration="${extendedImage.aosDuration}" data-aos-offset="${extendedImage.aosOffset}"
+      data-anchor="${extendedImage.aosAnchor}" data-anchor-placement="${extendedImage.aosAnchorPlacement}">
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'sourceImageField'}">
+          <sly data-sly-list.sourceImage="${caData.children}">
+            <sly data-sly-set.mediaAttr="" />
+            <sly data-sly-test="${sourceImage.responsive && sourceImage.breakpoint}">
+              <sly data-sly-set.mediaAttr="(${sourceImage.responsive}:${sourceImage.breakpoint})" />
+            </sly>
+            <source type="image/webp" media="${mediaAttr ? mediaAttr : ''}" srcset="${sourceImage.imageURL}">
+          </sly>
+        </sly>
+      </sly>
+      <img data-href="${!extendedImage.icon && extendedImage.link @ context='html'}" data-sly-attribute.data-src="${image.lazyEnabled ? image.src : ''}"
+        data-sly-attribute.src="${image.lazyEnabled ? '' : image.src}" srcset="${image.srcset}"
+        loading="${image.lazyEnabled ? 'lazy' : ''}"
+        class="${!extendedImage.icon && extendedImage.link ? 'videoSlider__playIcon' : ''} ${extendedImage.disableLazyLoading ? '' : 'lazy'} cmp-image__image" itemprop="contentUrl"
+        width="${extendedImage.customWidth ? extendedImage.customWidth : image.width}"
+        height="${extendedImage.customHeight ? extendedImage.customHeight : image.height}" sizes="${image.sizes}"
+        alt="${image.alt || true}" title="${image.title}" />
+    </picture>
+    <button data-href="${extendedImage.icon && extendedImage.link @ context='html'}" title="${extendedImage.buttonTitle}"
+      data-sly-unwrap="${!extendedImage.link @ context='html'}" class="${extendedImage.icon ? 'videoSlider__playIcon' : ''} ${extendedImage.icon}">
+    </button>
+    <span class="cmp-image__title" itemprop="caption"
+      data-sly-test="${!image.displayPopupTitle && image.title}">${image.title}</span>
+    <meta itemprop="caption" content="${image.title}" data-sly-test="${image.displayPopupTitle && image.title}">
+  </div>
+  <sly data-sly-call="${templates.placeholder @ isEmpty = !image.src, classAppend = 'cmp-image cq-dd-image'}"></sly>
+</sly>

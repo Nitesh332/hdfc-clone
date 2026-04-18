@@ -1,0 +1,21 @@
+<sly data-sly-use.clientlib="core/wcm/components/commons/v1/templates/clientlib.html">
+    <sly data-sly-call="${clientlib.js @ categories='hdfcbankpws.base', defer=true}"/>
+</sly>
+<sly data-sly-include="categories-js.html"></sly>
+
+<!--/* Loader overlay script */-->
+<script type="text/javascript">
+  window.addEventListener("load", function () {
+    var loader = document.getElementById("loading-bar-spinner");
+    var overlay = document.getElementById("overlay-body");
+  
+    if (loader && overlay) {
+      loader.style.opacity = 0;
+      setTimeout(function () {
+        loader.style.display = "none";
+        overlay.classList.add("hidden"); // Add 'hidden' class to trigger transition
+      }, 10);
+    }
+  });
+</script>
+<!--/* Loader overlay script */-->

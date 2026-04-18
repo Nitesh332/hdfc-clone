@@ -1,0 +1,79 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+.videoPopup {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 9;
+  display: none;
+
+  &.show {
+    display: flex;
+  }
+
+  .videoPlayerWrap {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    width: 80%;
+    height: 70%;
+    background-color: $white;
+    border: 0.125rem solid $white;
+    border-radius: 1.25rem;
+
+    @include respond-to(small) {
+      width: 94%;
+      height: 21.875rem;
+      border: 0.0625rem solid $white;
+      border-radius: 0.625rem;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border-radius: 1.25rem;
+      overflow: hidden;
+
+      @include respond-to(small) {
+        border-radius: 0.625rem;
+      }
+    }
+  }
+
+  .popupContent__closeBtn {
+    position: absolute;
+    top: -2.1875rem;
+    right: 0;
+    z-index: 1;
+    background: transparent;
+
+    @include respond-to(small) {
+      height: 1.875rem;
+      width: 1.875rem;
+    }
+
+    &:hover {
+      box-shadow: none;
+      outline: none;
+    }
+
+    .icon-close {
+      cursor: pointer;
+      font-size: 0.75rem;
+      color: $colorPrimary;
+      padding: 0.5rem;
+      border-radius: 50%;
+      background: #fff;
+      transition: all 0.4s ease;
+
+      @include respond-to(small) {
+        font-size: 0.625rem;
+      }
+    }
+  }
+}

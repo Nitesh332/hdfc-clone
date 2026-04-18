@@ -1,0 +1,23 @@
+{
+  "test": {
+    "textcolor":true,
+    "bgcolor": false,
+    "aosEffect": "test",
+    "aosDuration": "test1",
+    "aosOffset": "red",
+    "aosDelay": "black",
+    "aosAnchor": "green",
+    "aosAnchorPlacement":"white",
+    "displayProp": "blue",
+    "aosDelayStep": "data1",
+    "aosDurationStep": "iphone",
+    "childAosField": {
+      "item0": {
+        "aosChildElementName":"Question"
+      },
+      "item1": {
+
+      }
+    }
+  }
+}

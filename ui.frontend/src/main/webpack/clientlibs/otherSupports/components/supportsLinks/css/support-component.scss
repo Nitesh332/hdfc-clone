@@ -1,0 +1,213 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.support-cards {
+    >.cmp-container {
+        padding-bottom: 1.25rem;
+        padding-left:10px;
+        padding-right: 10px;
+        @include respond-to(large) {
+            padding-bottom: 0.625rem;
+        }
+        @include respond-to(medium) {
+            padding-left: 0;
+            padding-right: 0;
+        }
+        @media screen and (max-width:579px) {
+            padding-left:16px;
+            padding-right:16px;
+        } 
+        &#forexcards {
+                padding-bottom: 3.75rem;
+    
+                @include respond-to(medium) {
+                    padding-bottom: 2.5rem;
+                }
+        }
+    }
+
+    >.cmp-container {
+        .card-tab {
+            &.credit-cards {
+                >.cmp-container {
+                    background: #F7F7F9;
+                }
+            }
+
+            &.debit-cards {
+                >.cmp-container {
+                    background: rgba(225, 238, 250, 0.60);
+                }
+            }
+
+            &.millenia-cards {
+                >.cmp-container {
+                    background: rgba(222, 246, 236, 0.60);
+                }
+            }
+
+            &.prepaid-cards {
+                >.cmp-container {
+                    background: rgba(252, 217, 189, 0.40);
+                }
+            }
+
+            &.forex-cards {
+                >.cmp-container {
+                    background: rgba(251, 213, 213, 0.60);
+                }
+
+            }
+
+            >.cmp-container {
+                border-radius: 1.5rem;
+                padding: 2.5rem 2.5rem 2.5rem 3.75rem;
+
+                @include respond-to(medium) {
+                    padding: 2.5rem 1rem;
+                }
+
+                @include respond-to(small) {
+                    border-radius: 0;
+                }
+
+                .support-title {
+                    margin-bottom: 1.625rem;
+
+                    .section-title {
+                        font-size: 2.375rem;
+                        font-family: $font-openbold;
+                        margin-left: 10px;
+                        margin-bottom: 1rem;
+                        @include respond-to(medium) {
+                            font-size: 1.5rem;
+                        }
+
+                        @include respond-to(xssmall) {
+                            margin-left: 0;
+                        }
+                    }
+
+                    @include respond-to(small) {
+                        margin-bottom: 0;
+                    }
+                }
+
+                .card-row {
+                    >.cmp-container {
+                        display: flex;
+                        flex-direction: row;
+
+                        @include respond-to(large) {
+                            flex-direction: row;
+                            flex-wrap: wrap;
+                        }
+
+                        @include respond-to(small) {
+                            flex-direction: column;
+                        }
+                    }
+
+                    .support-cards-text {
+                        width: calc(25% - 20px);
+                        margin: 0 10px;
+                        
+                        @include respond-to(large) {
+                            width: calc(50% - 20px);
+                            margin: 10px;
+                        }
+                        @include respond-to(small) {
+                            width: 100%;
+                            margin: 0;
+
+                            &:not(:last-child) {
+                                margin-bottom: 1rem;
+                            }
+                        }
+                        .sub-sec-heading {
+                            font-family: $font-openbold;
+                            font-size: 1.375rem;
+                            line-height: 1.7188rem;
+                            margin-bottom: 1.25rem;
+                            display: block;
+
+                            @include respond-to(medium) {
+                                font-size: 1rem;
+                            }
+
+                            @include respond-to(small) {
+                                margin-bottom: 0.75rem;
+                            }
+                        }
+
+                        ul {
+                            li {
+                                margin-bottom: 0.625rem;
+
+                                .item-title {
+                                    display: flex;
+                                    align-items: center;
+                                    font-weight: 600;
+                                }
+
+                                a {
+                                    position: relative;
+                                    color: #004C8F;
+                                    line-height: 1.3125rem;
+                                    font-size: .875rem;
+                                    text-decoration: none;
+                                    font-family: $font-openregular;
+
+                                    &:hover {
+                                        text-decoration: underline;
+                                    }
+
+                                    @include respond-to(medium) {
+                                        font-size: 0.875rem;
+                                    }
+
+                                }
+                                .viewarrow-icon {
+                                    display: inline-block;
+                                    color: #ed232a;
+                                    margin-left: 6px;
+                                    font-size: 12px;
+                                }
+
+                            }
+                        }
+
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+// zoom
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    //
+    @media screen and (device-width: 1366px) {
+    }
+    @media (max-width: 1366px) {
+    }
+    @media screen and (device-width: 1280px) {
+        .support-cards{
+            padding-bottom: 1.25rem;
+            >.cmp-container{
+                padding-bottom: 0;
+            }
+        }
+    }
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .support-cards{
+            padding-bottom: 1.25rem;
+            >.cmp-container{
+                padding-bottom: 0;
+            }
+        }
+    }
+
+}
+@import 'support-component-darkmode'

@@ -1,0 +1,462 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+// Dropdown desktop view scss
+.left-wrap {
+  flex: 0 0 28%;
+  position: sticky;
+  top: 8.25rem;
+  @include respond-to(mdlaptop) {
+    flex: 0 0 275px;
+    max-width: 275px;
+  }
+  @include respond-to(large) {
+    display: none;
+  }
+}
+.text-hidden {
+  display: none;
+  &.show {
+    display: block;
+  }
+}
+.rate-wrap {
+  .rate-wrap-select {
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: #fff;
+    margin-bottom: 0.75rem;
+    .rate-heading.active + .rate-list {
+      height: 100%;
+      opacity: 1;
+      visibility: visible;
+    }
+    .rate-heading {
+      position: relative;
+      display: block;
+      &:after {
+        position: absolute;
+        font-size: 12px;
+        font-family: "icomoon";
+        content: "\e928";
+        color: $colorPrimary;
+        @include transition(all, 0.3s, ease-in);
+        right: 16px;
+        transform: rotate(90deg);
+        top: 0;
+        bottom: 0;
+        width: 8px;
+        height: 12px;
+        margin: auto;
+      }
+      &.active {
+        &:after {
+          transform: rotate(-90deg);
+        }
+      }
+      h3 {
+        color: $colorgray;
+        font-family: $font-openregular;
+        font-size: 1.125rem;
+        line-height: 1.6875rem;
+        padding: 0.75rem 1rem;
+        text-transform: capitalize;
+      }
+    }
+    .rate-list {
+      padding: 0 1rem;
+      height: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      .rate-list-item {
+        &:first-child {
+          border-top: 1px solid rgba(207, 208, 209, 0.6);
+          padding-top: 0.625rem;
+        }
+        .rate-list-heading {
+          h4 {
+            font-family: $font-openbold;
+            position: relative;
+          }
+        }
+        .rate-list-heading {
+          &.active {
+            h4 {
+              text-decoration-line: underline;
+              padding-left: 1rem;
+              color: $colorPrimary;
+              font-family: $font-openbold;
+              &::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                height: 100%;
+                width: 0.125rem;
+                background: $colorPrimary;
+              }
+            }
+          }
+        }
+        .rate-list-heading.active + .rate-list-opt {
+          display: block;
+        }
+        .rate-list-heading {
+          h4 {
+            color: $colorgray;
+            font-family: $font-openregular;
+            font-weight: normal;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            margin-bottom: 0.625rem;
+            transition: all 0.4s ease;
+          }
+        }
+        .rate-list-opt {
+          margin-bottom: 1.25rem;
+          padding-left: 1.5rem;
+          display: none;
+          // &:last-child{
+          //     margin-bottom: 0;
+          // }
+          .rate-opt-item {
+            color: $colorgray;
+            font-family: $font-openregular;
+            font-size: 0.875rem;
+            line-height: normal;
+            margin-bottom: 0.5rem;
+            & > a {
+              color: #292929;
+            }
+            & > a.active {
+              color: $colorgray;
+              font-family: $font-opensemibold;
+            }
+            &:last-child {
+              margin-bottom: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+body.darkscreen {
+  .fixedDepo-wrap .right-wrap {
+    .sec-title,
+    .sec-desTitle,
+    .sec-description,
+    .share-wrap .share-text,
+    .customersLink-wrap .linkTitle,
+    .customersLink-wrap .customersLink .customersLink-list,
+    .sub-head,
+    .info-text,
+    .accord-desc,
+    .cmp-list__item-title,
+    .wef-text {
+      color: $white;
+    }
+    .customersLink-wrap .customersLink .customersLink-list .redirectLink {
+      color: $lightblueD;
+    }
+    .loan-interest-wrapp .interest-rate .cmp-teaser__title {
+      color: $colorgray;
+    }
+    .social-share-wrapper .social-share {
+      background: $lightblueD;
+      color: $colorgray;
+    }
+    .readMore,
+    .ir-account-tab-wrapper .ir-tab-link .ir-acc-viewrate {
+      color: $lightblueD;
+    }
+  }
+  .sub-title {
+    color: $white;
+  }
+  .ir-account-tab-wrapper .ir-tab-link .ir-account-heading,
+  .left-wrap .rate-wrap .rate-wrap-select .rate-heading h3,
+  .left-wrap.rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-opt
+    .rate-opt-item
+    > a.active,
+  .left-wrap.rate-wrap .rate-wrap-select .rate-heading:after,
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-opt
+    .rate-opt-item
+    > a,
+  .left-wrap
+    .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-heading
+    h4 {
+    color: $white;
+  }
+  // .ir-account-tab-wrapper .ir-tab-link .ir-acc-viewrate .icon {
+  //     color: $colorgray;
+  // }
+  .int-tab-lists {
+    .int-tab-item {
+      border: 1px solid rgba(41, 41, 41, 0.1);
+      background: $white;
+      color: $colorgray;
+    }
+    .cmp-tabs__tab--active {
+      border: 1px solid rgba(0, 76, 143, 0.2);
+      background: $lightblueD;
+    }
+  }
+  .rate-wrap .rate-wrap-select {
+    background: #1b1b1b;
+  }
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-heading.active
+    h4 {
+    color: $lightblueD;
+  }
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-heading.active
+    h4::after {
+    background: $lightblueD;
+  }
+}
+// dropdown mobile view scss
+.ir-mobiletabs-wrapp {
+  padding-bottom: 0;
+  display: none;
+  z-index: 4;
+  position: relative;
+
+  @include respond-to(large) {
+    display: block;
+  }
+
+  .irXs-tabsWrap {
+    background: #f4f4f4;
+    box-shadow: 0px 3px 6px 0px rgba(137, 143, 150, 0.2);
+    text-align: center;
+
+    .uniq-tabs {
+      border-radius: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      margin: 0.75rem auto;
+      display: inline-flex;
+
+      .tab-btn {
+        color: #292929;
+        background-color: transparent;
+        cursor: pointer;
+        padding: 0.25rem 0.875rem;
+        line-height: 1.125rem;
+        font-size: 0.75rem;
+        text-align: center;
+        transition: all 0.3s ease-in;
+        display: inline-block;
+        border-radius: 6px;
+        border: 1px solid rgba(41, 41, 41, 0.1);
+        margin-right: 0.625rem;
+
+        &:last-child {
+          margin-right: 0;
+        }
+
+        &.cmp-tabs__tab--active {
+          color: $white;
+          background-color: #004c8f;
+        }
+      }
+    }
+  }
+
+  .ir-mboletab-container {
+    background: $white;
+    padding: 0.875rem 1rem 0;
+    box-shadow: 0px 10px 15px 0px rgba(137, 143, 150, 0.2);
+  }
+
+  .cmp-tabs__tabpanel {
+    .selector-wraplist {
+      width: 100%;
+      margin-bottom: 0;
+      position: relative;
+      .options {
+        height: auto;
+      }
+
+      .select-option {
+        padding: 0;
+
+        a {
+          display: block;
+          padding: 0.5rem 1rem;
+        }
+      }
+    }
+  }
+
+  .panelcontainer {
+    display: none;
+
+    &.show {
+      display: block;
+    }
+  }
+
+  .ir-deposite-tabs {
+    text-align: center;
+  }
+
+  .ir-deposite-tablist {
+    flex-wrap: unset;
+    align-items: center;
+    white-space: nowrap;
+    display: inline-flex;
+    padding: 1.5rem 0;
+    max-width: 100%;
+    overflow-x: auto;
+
+    ::-webkit-scrollbar {
+      width: 0;
+    }
+
+    .irmobile-tab-item {
+      list-style-type: none;
+      color: $neutral600;
+      text-align: center;
+      width: auto;
+      border-bottom: 1px solid #a5a6a7;
+      position: relative;
+      cursor: pointer;
+      padding: 0 0.75rem 0.25rem;
+      margin-right: 0;
+      bottom: 1px;
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      .tab-text {
+        font-family: $font-openregular;
+        font-weight: normal;
+        font-size: 1rem;
+        line-height: normal;
+        display: flex;
+        align-items: center;
+
+        // .icon {
+        //     margin-right: 0.75rem;
+        // }
+      }
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      &::after {
+        position: absolute;
+        content: "";
+        display: table;
+        clear: both;
+        bottom: -1px;
+        left: 50%;
+        width: 0;
+        height: 0.0625rem;
+        background: #004c8f;
+        transition: width 0.5s ease, opacity 0.5s ease;
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+
+        @include respond-to(medium) {
+          height: 0.0625rem;
+          bottom: -1px;
+        }
+      }
+
+      &.cmp-tabs__tab--active {
+        color: $colorPrimary;
+        position: relative;
+        z-index: 1;
+        font-weight: 600;
+
+        .icon {
+          color: $colorSecondary;
+        }
+
+        &::after {
+          opacity: 1;
+          width: 100%;
+          background-color: $colorPrimary;
+        }
+
+        .tab-text {
+          font-family: $font-opensemibold;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+body.darkscreen {
+  .ir-mobiletabs-wrapp .irXs-tabsWrap,
+  .ir-mobiletabs-wrapp .ir-mboletab-container {
+    background-color: #1b1b1b;
+  }
+
+  .ir-mobiletabs-wrapp .irXs-tabsWrap .uniq-tabs .tab-btn {
+    border-color: $white;
+    color: $white;
+  }
+
+  .ir-mobiletabs-wrapp
+    .irXs-tabsWrap
+    .uniq-tabs
+    .tab-btn.cmp-tabs__tab--active {
+    background: #a3baf9;
+    color: #292929;
+    border: 1px solid #a3baf9;
+  }
+
+  .selector-wraplist .select-btn {
+    background: #121212;
+    border: 0.888px solid rgba(249, 250, 251, 0.6);
+    color: #fff;
+  }
+
+  .selector-wraplist .select-btn:before {
+    color: #f9fafb;
+  }
+
+  .selector-wraplist .options {
+    background: #121212;
+    color: #fff;
+  }
+
+  .selector-wraplist .options .select-option:hover {
+    color: #a3baf9;
+  }
+
+  .ir-mobiletabs-wrapp .ir-deposite-tablist .irmobile-tab-item .tab-text {
+    color: $white;
+  }
+
+  .ir-mobiletabs-wrapp
+    .ir-deposite-tablist
+    .irmobile-tab-item.cmp-tabs__tab--active::after {
+    background: #a3baf9;
+  }
+}

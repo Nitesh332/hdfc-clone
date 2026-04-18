@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Extended Teaser"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.teaser.v2.editor,core.wcm.components.image.v3.editor,hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/teaser/teaser"
+    trackingFeature="core-components:teaser:v2">
+    <content
+        granite:class="cmp-teaser__editor cmp-image__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                <items jcr:primaryType="nt:unstructured">
+                    <actions
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Links"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <linksNote
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:hideResource="{Boolean}true"
+                                                sling:resourceType="granite/ui/components/coral/foundation/text"
+                                                text="The teaser title, description and image can be inherited from the linked page, or from the page linked in the first call to action. If neither a link nor a call to action is specified, then the title, description and image will be inherited from the current page."/>
+                                            <link
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/include"
+                                                path="/mnt/overlay/core/wcm/components/commons/editor/dialog/link/v1/link/edit/link"/>
+                                            <nofollow
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="indicates that the link within the anchor tag must not be followed by the search engines."
+                                                name="./enableNofollow"
+                                                text="Enable No Follow"
+                                                uncheckedValue=""
+                                                value="nofollow"/>
+                                            <bgcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="Apply background color to teaser"
+                                                fieldLabel="Background Color"
+                                                name="./teaserBgColor"/>
+                                            <borderTeasercolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="Apply Border color to teaser"
+                                                fieldLabel="Border Color"
+                                                name="./teaserBorderColor"/>
+                                            <onhoverTeaserBgcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="Apply Background color to teaser On Hover will apply only to specific component"
+                                                fieldLabel="On Hover  Background Color"
+                                                name="./onHoverBgColor"/>
+                                            <bgcolorforicon
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="Apply background color to Icon will apply only to specific component"
+                                                fieldLabel="Background Color For Icon"
+                                                name="./iconBgColor"/>
+                                            <iconcolor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                fieldDescription="Apply color to Icon will apply only to specific component"
+                                                fieldLabel="Color For Icon"
+                                                name="./iconColor"/>
+                                            <actions
+                                                granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <heading
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/heading"
+                                                        level="{Decimal}4"
+                                                        text="Call To Actions"/>
+                                                    <actions
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                        composite="{Boolean}true"
+                                                        fieldDescription="Allows to link the teaser to multiple destinations. The page linked in the first call to action is used when inheriting the teaser title, description or image.">
+                                                        <field
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                            name="./actions">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <text
+                                                                    granite:class="cmp-teaser__editor-actionField-linkText"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    emptyText="Text"
+                                                                    fieldDescription="Text to be displayed on CTA"
+                                                                    fieldLabel="Text"
+                                                                    name="./text"
+                                                                   >
+                                                                    <granite:data
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cmp-teaser-v2-dialog-edit-hook="actionTitle"/>
+                                                                </text>
+                                                                <AlternativeText
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="The Class Name For the CTA"
+                                                                    fieldLabel="Alternative Text"
+                                                                    name="./linkAltText"/>
+                                                                <link
+                                                                    granite:class="cmp-teaser__editor-actionField-linkUrl"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="cq/gui/components/coral/common/form/pagefield"
+                                                                    emptyText="Link"
+                                                                    fieldDescription="Redirection Link"
+                                                                    fieldLabel="Link"
+                                                                    name="./link"
+                                                                    rootPath="/content">
+                                                                    <granite:data
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cmp-teaser-v2-dialog-edit-hook="actionLink"/>
+                                                                </link>
+                                                                <target
+                                                                    granite:class="cmp-teaser__editor-actionField-linkTarget"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="If checked the link will be opened in a new browser tab."
+                                                                    fieldLabel="Target"
+                                                                    name="./linkTarget"
+                                                                    text="Open in New Tab"
+                                                                    uncheckedValue="_self"
+                                                                    value="_blank">
+                                                                    <granite:data
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cmp-teaser-v2-dialog-edit-hook="actionTarget"/>
+                                                                </target>
+                                                                <nofollow
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    fieldDescription="indicates that the link within the anchor tag must not be followed by the search engines."
+                                                                    name="./enableNofollow"
+                                                                    text="Enable No Follow"
+                                                                    uncheckedValue=""
+                                                                    value="nofollow"/>
+                                                                <textcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The text color to apply on the button."
+                                                                    fieldLabel="Text Color"
+                                                                    name="./textColor"/>
+                                                                <bgcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The button background color to apply on the button."
+                                                                    fieldLabel="Background Color"
+                                                                    name="./bgColor"/>
+                                                                <checkforcode
+                                                                    granite:class="cq-dialog-checkbox-showhide"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    name="./checkForCode"
+                                                                    text="Check to add icon unicode"
+                                                                    value="{Boolean}true">
+                                                                    <granite:data
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cq-dialog-checkbox-showhide-target=".toggleArrow"/>
+                                                                </checkforcode>
+                                                                <unicode-cnt
+                                                                    granite:class="toggleArrow"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <arrowcode
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            fieldDescription="Uni-code to add icon with the text. Note : prefix &amp;#x - code. Eg: &amp;#xe928"
+                                                                            fieldLabel="Enter icon Unicode"
+                                                                            name="./unicode"/>
+                                                                    </items>
+                                                                </unicode-cnt>
+                                                                <hoverbgcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The Background Color of anchor tag on hover"
+                                                                    fieldLabel="Background Color on Hover"
+                                                                    name="./hoverBgColor"/>
+                                                                <hovertextcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The text color to apply on the button on Hover"
+                                                                    fieldLabel="Hover Text Color"
+                                                                    name="./hoverTextColor"/>
+                                                                <classname
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="The Class Name For the CTA"
+                                                                    fieldLabel="Classname"
+                                                                    name="./ctaClassName"/>
+                                                                <bordercolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The button background color to apply on the button."
+                                                                    fieldLabel="Border Color"
+                                                                    name="./borderColor"/>
+                                                                <iconClassname
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldDescription="Provide Classname to Display Icon"
+                                                                    fieldLabel="Icon Classname"
+                                                                    name="./iconClassName"/>
+                                                                <iconcolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The Icon color to apply on the button's Icon.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                                    fieldLabel="Icon Color"
+                                                                    name="./iconColor"/>
+                                                                <iconhovercolor
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                                    fieldDescription="The Icon Hover color to apply on the button's Icon.&#xa;Note : for transparent color add RGB Value or hex code&#xa;Eg. rgba(255, 0, 0, 0) or #00FFFFFF"
+                                                                    fieldLabel="Icon Hover Color"
+                                                                    name="./iconColorHover"/>
+                                                            </items>
+                                                        </field>
+                                                    </actions>
+                                                    <classes
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="Navigation"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                                                        margin="{Boolean}true">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <classnameitems
+                                                                jcr:primaryType="nt:unstructured"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                                fieldLabel="Select Classname"
+                                                                name="./actionContainerClassName">
+                                                                <items jcr:primaryType="nt:unstructured">
+                                                                    <defaultOption
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        selected="{Boolean}true"
+                                                                        text="Please Select"
+                                                                        value="defaultOption"/>
+                                                                    <btnwrap
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="btn-wrap"
+                                                                        value="btn-wrap"/>
+                                                                    <btnwrapflexwrap
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="btn-wrap-flex"
+                                                                        value="btn-wrap-flex"/>
+                                                                    <bannerbtn
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="banner-btn"
+                                                                        value="banner-btn"/>
+                                                                    <flexwrapbtnwrap
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="btn-wrap flex-wrap"
+                                                                        value="btn-wrap flex-wrap"/>
+                                                                    <flexwrapbannerbtn
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        text="banner-btn flex-wrap"
+                                                                        value="banner-btn flex-wrap"/>
+                                                                </items>
+                                                            </classnameitems>
+                                                        </items>
+                                                    </classes>
+                                                </items>
+                                            </actions>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </actions>
+                    <text
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Text"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <pretitle
+                                                granite:hide="${cqDesign.pretitleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="A pretitle that will be displayed above the Teaser's title."
+                                                fieldLabel="Pretitle"
+                                                name="./pretitle"/>
+                                            <titleGroup
+                                                granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <title
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="A title to display as the headline for the teaser."
+                                                        fieldLabel="Title"
+                                                        name="./jcr:title"
+                                                        value="${cqDesign._jcr_description}"/>
+                                                    <defaulttypes
+                                                        granite:class="core-title-sizes-default"
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldDescription="The default heading HTML element used for the teaser's title type"
+                                                        fieldLabel="Heading"
+                                                        name="./type">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <h1
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H1"
+                                                                value="h1"/>
+                                                            <h2
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H2"
+                                                                value="h2"/>
+                                                            <h3
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H3"
+                                                                value="h3"/>
+                                                            <h4
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H4"
+                                                                value="h4"/>
+                                                            <h5
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H5"
+                                                                value="h5"/>
+                                                            <h6
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H6"
+                                                                value="h6"/>
+                                                        </items>
+                                                    </defaulttypes>
+                                                    <titleFromLinkedPage
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        checked="{Boolean}true"
+                                                        fieldDescription="When checked, populate the title with the linked page's title."
+                                                        name="./titleFromPage"
+                                                        text="Get title from linked page"
+                                                        uncheckedValue="{Boolean}false"
+                                                        value="{Boolean}true"/>
+                                                    <titleType
+                                                        granite:class="foundation-toggleable"
+                                                        granite:hide="${!cqDesign.showTitleType}"
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldLabel="Title Type"
+                                                        name="./titleType">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <def
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="(default)"
+                                                                value=""/>
+                                                            <h1
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H1"
+                                                                value="h1"/>
+                                                            <h2
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H2"
+                                                                value="h2"/>
+                                                            <h3
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H3"
+                                                                value="h3"/>
+                                                            <h4
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H4"
+                                                                value="h4"/>
+                                                            <h5
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H5"
+                                                                value="h5"/>
+                                                            <h6
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="H6"
+                                                                value="h6"/>
+                                                        </items>
+                                                    </titleType>
+                                                </items>
+                                            </titleGroup>
+                                            <imageGroup
+                                                granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <textimage
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                        fieldLabel="Image"
+                                                        fileNameParameter="./fileName"
+                                                        fileReferenceParameter="./fileImage"
+                                                        mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml]"
+                                                        name="./file"/>
+                                                    <alt
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Alternative Text for  Visually impaired individuals"
+                                                        fieldLabel="Alt Text"
+                                                        name="./altText"/>
+                                                    <title
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="gives the title to image"
+                                                        fieldLabel="Title"
+                                                        name="./imageTitle"/>
+                                                    <disablelazyloading
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        name="./disableLazyLoadingForTextImg"
+                                                        text="Disable the Lazy Loading"
+                                                        uncheckedValue="{Boolean}false"
+                                                        value="{Boolean}true"/>
+                                                    <size
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="cq/gui/components/authoring/dialog/sizefield"
+                                                        fieldLabel="Size (px)">
+                                                        <width
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/foundation/form/numberfield"
+                                                            defaultValue=""
+                                                            emptyText="Width of Image"
+                                                            name="./widthForImage"/>
+                                                        <height
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/foundation/form/numberfield"
+                                                            defaultValue=""
+                                                            emptyText="Height of Image"
+                                                            name="./heightForImage"/>
+                                                    </size>
+                                                </items>
+                                            </imageGroup>
+                                            <descriptionGroup
+                                                granite:hide="${cqDesign.descriptionHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <description
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                                        fieldDescription="A description to display as the subheadline for the teaser."
+                                                        fieldLabel="Description"
+                                                        name="./jcr:description"
+                                                        useFixedInlineToolbar="{Boolean}true">
+                                                        <rtePlugins jcr:primaryType="nt:unstructured">
+                                                            <format
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <justify
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <lists
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <paraformat
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*">
+                                                                <formats jcr:primaryType="cq:WidgetCollection">
+                                                                    <para-default
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="Paragraph"
+                                                                        tag="p"/>
+                                                                    <h1
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="H1"
+                                                                        tag="h1"/>
+                                                                    <h2
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="H2"
+                                                                        tag="h2"/>
+                                                                    <h3
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="H3"
+                                                                        tag="h3"/>
+                                                                    <h4
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="H4"
+                                                                        tag="h4"/>
+                                                                    <h5
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="H5"
+                                                                        tag="h5"/>
+                                                                    <h6
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="H6"
+                                                                        tag="h6"/>
+                                                                    <span
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        description="span"
+                                                                        tag="span"/>
+                                                                </formats>
+                                                            </paraformat>
+                                                            <links
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*">
+                                                                <link jcr:primaryType="nt:unstructured">
+                                                                    <linkProtocols jcr:primaryType="nt:unstructured">
+                                                                        <tel
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            value="tel:"/>
+                                                                    </linkProtocols>
+                                                                </link>
+                                                            </links>
+                                                            <image
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <findreplace
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <subsuperscript
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <spellcheck
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <misctools
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*">
+                                                                <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                                                    <chars jcr:primaryType="nt:unstructured">
+                                                                        <copyright
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#169;"/>
+                                                                        <trademark
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#8482;"/>
+                                                                        <registered
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#174;"/>
+                                                                        <emDash
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#8212;"/>
+                                                                        <pound
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#163;"/>
+                                                                        <nbsp
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#160;"/>
+                                                                    </chars>
+                                                                </specialCharsConfig>
+                                                            </misctools>
+                                                            <styles
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*">
+                                                                <styles jcr:primaryType="nt:unstructured">
+                                                                    <BreakLine
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="breakline"
+                                                                        tag="span"
+                                                                        text="Breakline"/>
+                                                                    <WhatsNewDesc
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="whatsNew-desc"
+                                                                        tag="span"
+                                                                        text="WhatsNew Description"/>
+                                                                    <ArrowIcon
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="viewarrow-icon icon-arrow-right-bold"
+                                                                        tag="span"
+                                                                        text="Arrow Icon"/>
+                                                                    <SlideCardTitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="slide-card-title"
+                                                                        tag="span"
+                                                                        text="SlideCardTitle"/>
+                                                                    <msmelititle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="msme-li-title"
+                                                                        tag="span"
+                                                                        text="MSME Title For li Tag"/>
+                                                                    <CardSubtitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="card-subtitle"
+                                                                        tag="span"
+                                                                        text="CardSubtitle"/>
+                                                                    <vigil-subtitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="vigil-subtitle"
+                                                                        tag="span"
+                                                                        text="vigil-subtitle"/>
+                                                                    <icon-right-tick
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon-right-tick icon"
+                                                                        tag="span"
+                                                                        text="icon-right-tick "/>
+                                                                    <bf-checkmark
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="bf-checkmark"
+                                                                        tag="span"
+                                                                        text="bf-checkmark"/>
+                                                                    <SmallText
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="smalltext"
+                                                                        tag="span"
+                                                                        text="Smalltext"/>
+                                                                    <LoveOfferTitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="pd-loveoffer-title"
+                                                                        tag="p"
+                                                                        text="LoveOfferTitle"/>
+                                                                    <percent
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="percent"
+                                                                        tag="span"
+                                                                        text="percent"/>
+                                                                    <Hashtag
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="hashtag"
+                                                                        tag="span"
+                                                                        text="Hashtag"/>
+                                                                    <banner-title
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="banner-title"
+                                                                        tag="span"
+                                                                        text="Banner Title"/>
+                                                                    <banner-text
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="banner-text"
+                                                                        tag="span"
+                                                                        text="Banner Text"/>
+                                                                    <content-title
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="cp-content_title"
+                                                                        tag="h2"
+                                                                        text="Content Title"/>
+                                                                    <content-description
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="cp_description"
+                                                                        tag="p"
+                                                                        text="Content Description"/>
+                                                                    <catergory-badge
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="badge"
+                                                                        tag="span"
+                                                                        text="Badge"/>
+                                                                    <whatsnew-title
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="whatsnew-title"
+                                                                        tag="span"
+                                                                        text="WhatsNew Title"/>
+                                                                    <whatsnew-subtitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="whatsnew-subtitle"
+                                                                        tag="span"
+                                                                        text="WhatsNew SubTitle"/>
+                                                                    <SectionTitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="section-title"
+                                                                        tag="h2"
+                                                                        text="Section Title"/>
+                                                                    <IconPercent
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon_wrap icon-percent"
+                                                                        tag="span"
+                                                                        text="Iconpercent"/>
+                                                                    <IconBank
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon_wrap icon-bank"
+                                                                        tag="span"
+                                                                        text="Iconbank"/>
+                                                                    <IconServices
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon_wrap icon-services"
+                                                                        tag="span"
+                                                                        text="Iconservices"/>
+                                                                    <bgCardsDesc
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="bp-card-desc"
+                                                                        tag="span"
+                                                                        text="Banking Card Description"/>
+                                                                    <ExpresswayItem
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="xpressway_listitem"
+                                                                        tag="span"
+                                                                        text="ExpressWay Item"/>
+                                                                    <iconTimer
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon-wrap icon-timer"
+                                                                        tag="span"
+                                                                        text="Icon Timer"/>
+                                                                    <iconMoneyBag
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon-wrap icon-money-bag"
+                                                                        tag="span"
+                                                                        text="Icon Money Bag"/>
+                                                                    <iconReviewSheet
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon-wrap icon-review-sheet"
+                                                                        tag="span"
+                                                                        text="Icon Review Sheet"/>
+                                                                    <teaserTitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="teaser-title"
+                                                                        tag="span"
+                                                                        text="Teaser Title"/>
+                                                                    <teaserDesc
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="teaser-desc"
+                                                                        tag="span"
+                                                                        text="Instant Loan Desc"/>
+                                                                    <teaserDescription
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="teaser-desc"
+                                                                        tag="span"
+                                                                        text="Teaser Description"/>
+                                                                    <SubTitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="sub-title"
+                                                                        tag="span"
+                                                                        text="Sub Title"/>
+                                                                    <Description
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="description"
+                                                                        tag="span"
+                                                                        text="Description"/>
+                                                                    <PdImageWithInfoList
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="item-heading"
+                                                                        tag="span"
+                                                                        text="PD List Paragraph"/>
+                                                                    <PdIcon1
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon icon-cashback2"
+                                                                        tag="span"
+                                                                        text="PD Icon Cashback2"/>
+                                                                    <PdIcon2
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon icon-wallet2"
+                                                                        tag="span"
+                                                                        text="PD Icon Wallet2"/>
+                                                                    <PdIcon3
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon icon-lounge"
+                                                                        tag="span"
+                                                                        text="PD Icon Lounge"/>
+                                                                    <PdIcon4
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon icon-voucher"
+                                                                        tag="span"
+                                                                        text="PD Icon Voucher"/>
+                                                                    <PdIcon5
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon icon-redeem"
+                                                                        tag="span"
+                                                                        text="PD Icon Redeem"/>
+                                                                    <PdIcon6
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="icon icon-balance"
+                                                                        tag="span"
+                                                                        text="PD Icon Balance"/>
+                                                                    <percentValue
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="percent-value"
+                                                                        tag="span"
+                                                                        text="Percent value"/>
+                                                                    <subtitle
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="subtitle"
+                                                                        tag="span"
+                                                                        text="subtitle"/>
+                                                                    <cpDescription
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="cp_description"
+                                                                        tag="span"
+                                                                        text="Cp Description"/>
+                                                                    <cmpteasercallus
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="cmp-teaser__callus"
+                                                                        tag="span"
+                                                                        text="cmp teaser callus"/>
+                                                                    <cmpteaserdescription
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="cmp-teaser__description"
+                                                                        tag="span"
+                                                                        text="cmp teaser description"/>
+                                                                    <callUswrap
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="callUs-wrap"
+                                                                        tag="span"
+                                                                        text="callUs wrap"/>
+                                                                    <phonefill
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="phone-fill icon-phone-fill"
+                                                                        tag="span"
+                                                                        text="phone fill"/>
+                                                                    <callUslink
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="callUs-link"
+                                                                        tag="span"
+                                                                        text="callUs link"/>
+                                                                    <callLink
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="callLink"
+                                                                        tag="span"
+                                                                        text="callLink"/>
+                                                                    <card-title-container
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    cssName="card-title-container"
+                                                                    tag="span"
+                                                                    text="Card Title Container"/>
+                                                                    <icon-excellence
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    cssName="container-icon icon-excellence"
+                                                                    tag="span"
+                                                                    text="icon-excellence"/>
+                                                                    <icon-focus
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    cssName="container-icon icon-focus"
+                                                                    tag="span"
+                                                                    text="icon-focus"/>
+                                                                    <icon-leadership-1
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    cssName="container-icon icon-leadership-1"
+                                                                    tag="span"
+                                                                    text="icon-leadership-1"/>
+                                                                    <icon-people
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    cssName="container-icon icon-people"
+                                                                    tag="span"
+                                                                    text="icon-people"/>
+                                                                    <icon-sustainability-1
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    cssName="container-icon icon-sustainability-1"
+                                                                    tag="span"
+                                                                    text="icon-sustainability-1"/>
+
+                                                                </styles>
+                                                            </styles>
+                                                            <table
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                        </rtePlugins>
+                                                        <uiSettings jcr:primaryType="nt:unstructured">
+                                                            <cui jcr:primaryType="nt:unstructured">
+                                                                <inline
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    toolbar="[format#bold,format#italic,format#underline,#justify,#lists,subsuperscript#subscript,subsuperscript#superscript,links#modifylink,links#unlink,links#anchor,#image,findreplace#find,findreplace#replace,spellcheck#checktext,misctools#specialchars,misctools#sourceedit,#styles,#paraformat,table#table]">
+                                                                    <popovers jcr:primaryType="nt:unstructured">
+                                                                        <justify
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="[justify#justifyleft,justify#justifycenter,justify#justifyright,justify#justifyjustify]"
+                                                                            ref="justify"/>
+                                                                        <lists
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="[lists#unordered,lists#ordered,lists#outdent,lists#indent]"
+                                                                            ref="lists"/>
+                                                                        <paraformat
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="paraformat:getFormats:paraformat-pulldown"
+                                                                            ref="paraformat"/>
+                                                                        <styles
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="styles:getStyles:styles-pulldown"
+                                                                            ref="styles"/>
+                                                                    </popovers>
+                                                                    <dialogFullScreen
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        toolbar="[format#bold,format#italic,format#underline,justify#justifyleft,justify#justifycenter,justify#justifyright,lists#unordered,lists#ordered,lists#outdent,lists#indent,links#modifylink,links#unlink,table#createoredit,#paraformat,image#imageProps,experience-aem#colorPicker]">
+                                                                        <popovers jcr:primaryType="nt:unstructured">
+                                                                            <paraformat
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                items="paraformat:getFormats:paraformat-pulldown"
+                                                                                ref="paraformat"/>
+                                                                        </popovers>
+                                                                    </dialogFullScreen>
+                                                                    <tableEditOptions
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        toolbar="[table#insertcolumn-before,table#insertcolumn-after,table#removecolumn,-,table#insertrow-before,table#insertrow-after,table#removerow,-,table#mergecells-right,table#mergecells-down,table#mergecells,table#splitcell-horizontal,table#splitcell-vertical,-,table#selectrow,table#selectcolumn,-,table#ensureparagraph,-,table#modifytableandcell,table#removetable,-,undo#undo,undo#redo,-,table#exitTableEditing,-]"/>
+                                                                </inline>
+                                                            </cui>
+                                                        </uiSettings>
+                                                    </description>
+                                                    <descriptionFromLinkedPage
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        checked="{Boolean}true"
+                                                        fieldDescription="When checked, populate the description with the linked page's description."
+                                                        name="./descriptionFromPage"
+                                                        text="Get description from linked page"
+                                                        uncheckedValue="{Boolean}false"
+                                                        value="{Boolean}true"/>
+                                                </items>
+                                            </descriptionGroup>
+                                            <id
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldDescription="HTML ID attribute to apply to the component."
+                                                fieldLabel="ID"
+                                                name="./id"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </text>
+                    <image
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/apps/hdfcbankpws/components/hdfc/image/picture/cq:dialog/content/items/tabs/items/asset"/>
+                    <styletab
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/mnt/overlay/cq/gui/components/authoring/dialog/style/tab_edit/styletab"/>
+                    <aos
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Animation On Scroll"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        margin="{Boolean}true"
+                        path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/aos"/>
+                    <childAos
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/include"
+                        path="/apps/hdfcbankpws/components/hdfc/text/text/cq:dialog/content/items/tabs/items/childaos"/>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

@@ -15,6 +15,6 @@
   ~ limitations under the License.
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <workspaceFilter version="1.0">
-    <filter root="/apps/housingdevelopmentfinancecorp-packages"/>
-    <filter root="/apps/housingdevelopmentfinancecorp-vendor-packages"/>
+    <filter root="/apps/hdfcbankpws-packages"/>
+    <filter root="/apps/hdfcbankpws-vendor-packages"/>
 </workspaceFilter>

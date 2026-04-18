@@ -1,0 +1,50 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+  <sly data-sly-use.blogModelData="com.hdfcbank.pws.core.models.BlogsModel">
+    <sly data-sly-list.blogData="${blogModelData.getBlogsResponse}">
+      <div class="meta-wrapper" jsname="aosInit" data-aos="${dialogData.aosEffect}"
+        data-aos-duration="${dialogData.aosDuration}" data-aos-delay="${dialogData.aosDelay}"
+        data-aos-offset="${dialogData.aosOffset}" data-aos-anchor="${dialogData.aosAnchor}"
+        data-aos-anchor-placement="${dialogData.aosAnchorPlacement}" data-delaystep="${dialogData.aosDelayStep}"
+        data-onparent="${dialogData.listApplyParent}" data-durationstep="${dialogData.aosDurationStep}">
+
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'childAosField'}">
+            <sly data-sly-list.childAosItems="${caData.children}">
+              <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                data-multiple="${childAosItems.applyOnMultiple}" />
+            </sly>
+          </sly>
+        </sly>
+
+        <div class="meta-left">
+          <div aria-label="${blogData.authorName} profile picture" class="user-pic">
+            <img src="${blogData.authorImage}" alt="bd-avtar" width="47" height="47">
+          </div>
+          <div class="user-info">
+            <p class="user-title">${blogData.authorName}</p>
+            <div class="card-wrap">
+              <p aria-label="Posted on ${blogData.dateAndTime}" class="card-date">${blogData.dateAndTime}</p>
+              <p aria-label="Read time ${blogData.duration}" class="card-time">
+                <span>${blogData.duration}</span>
+              </p>
+              <div aria-label="Total views ${blogData.views}" class="card-view"><span
+                  class="icon-view viewIcon"></span><span>${blogData.views}</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="meta-right">
+          <div class="card-wrap">
+            <p class="card-time"><span class="icon icon-clock"> </span><span class="time">${blogData.duration}</span>
+            </p>
+            <a href="javascript:void(0)" aria-label="Read Loud" class="btn btn-primary speak-btn">
+              <span class="icon-audio icon-left"></span>
+              <span class="cmp-button__text">Read Loud</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </sly>
+  </sly>
+</sly>

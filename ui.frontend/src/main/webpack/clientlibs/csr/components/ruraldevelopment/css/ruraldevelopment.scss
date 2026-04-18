@@ -1,0 +1,900 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.ruraldevelopment-Container{
+    padding-top: 2.125rem;
+    padding-bottom: 40px;
+    @include respond-to(large){
+        padding-top: 1.5rem;
+    }
+    @include respond-to(medium){
+        padding-bottom: 30px;
+    }
+    >.cmp-container{
+        padding-bottom: unset;
+        padding-top: unset;
+        @include respond-to(medium){
+            padding-bottom: unset;
+            padding-top: unset;
+        }
+        .box-container{
+            >.cmp-container{
+                max-width: unset;
+                margin: unset;
+                display: flex;
+                justify-content: space-between;
+                max-width: 1280px;
+                margin: auto;
+                padding-bottom: unset;
+                padding-top: unset;
+               
+                @include respond-to(laptop){
+                    // max-width: unset;
+                    // margin: unset;
+                }
+                @include respond-to(mdlaptop){
+                    max-width: 1170px;
+                }
+                @include respond-to(extralarge){
+                    // max-width: unset;
+                    // margin: unset;
+                    max-width: 991px;
+                }
+                @include respond-to(smdesktop){
+                    // max-width: unset;
+                    // margin: unset;
+                    max-width: 920px;
+                }
+                @include respond-to(large){
+                    // max-width: unset;
+                    // margin: unset;
+                    max-width: 720px;
+                    flex-direction: column; 
+                }
+                @media (max-width:767px){
+                    max-width: 540px;
+                    flex-direction: column;        
+                }
+                @include respond-to(medium){
+                    // max-width: unset;
+                    // margin: unset;
+                }
+                @include respond-to(small){
+                    // max-width: unset;
+                    // margin: unset;
+                    // padding: unset;
+                    max-width:100%;
+                    padding: 0 16px;  
+                }
+                @include respond-to(xssmall){
+                    max-width:100%;
+                    padding: 0 16px; 
+                }
+                .left-wrap{
+                    flex: 0 0 497px;
+                    max-width: 497px;
+                    margin-right: 34px;
+                    @include respond-to(large){
+                        flex: 0 0 100%;
+                        margin-right: 0;
+                        max-width: 100%;
+                    }
+                    >.cmp-container{
+                        height:100%;
+                        .case-study-headwrapp{
+                            display: none;
+                            @include respond-to(large){
+                                display: block;
+                            }
+                            h2{
+                                @include respond-to(large){
+                                    font-family: $font-openbold;
+                                    font-size: 2.375rem;
+                                    margin-bottom: 1rem;
+                                    line-height: normal;
+                                    color: #292929;
+                                }
+                                @include respond-to(medium){
+                                    font-size: 1.75rem;
+                                }
+                                @include respond-to(xssmall){
+                                    font-size: 1.5rem;
+                                }
+                            }
+                            p{
+                                .section-title{
+                                    @include respond-to(large){
+                                        font-size: 1rem;
+                                        font-family: $font-openregular;
+                                        line-height: normal;
+                                        color: #292929;
+                                        margin-bottom: 16px;
+                                    }
+                                }
+        
+                            }
+                        }
+                        .rural-development-cards{
+                            padding-bottom: 2.375rem;
+                            @include respond-to(medium){
+                                padding-bottom: 0;
+                            }
+                            .cmp-container{
+                                position: relative;
+                                .rural-teaserWrapp{
+                                    position: absolute;
+                                    padding: 0 24px;
+                                    width: 100%;
+                                    top: auto;
+                                    bottom: 24px;
+                                    @include respond-to(medium){
+                                        padding: 0 12px;
+                                    }
+                                    >.cmp-container{
+                                        display: flex;
+                                        flex-wrap: wrap;
+                                        justify-content: space-between;
+                                        .teaserwithcards{
+                                            border-radius: 8px;
+                                            border: 1px solid rgba(255, 255, 255, .2);
+                                            background: rgba(255, 255, 255, .1);
+                                            backdrop-filter: blur(12.0500001907px);
+                                            padding: .9375rem;
+                                            color: #fff;
+                                            margin-bottom: 1.125rem;
+                                            text-align: center;
+                                            width: calc(50% - 9px);
+                                            @include respond-to(medium){
+                                                width: calc(50% - 7px);
+                                                margin-bottom: .875rem;
+                                                padding: 13px;
+                                            }
+                                            >.cmp-teaser{
+                                                @include respond-to(medium)
+                                                {
+                                                    padding-bottom: unset;
+                                                }
+                                                .cmp-teaser__content {
+                                                    display: flex;
+                                                    flex-direction: column-reverse;
+                                                    @include respond-to(medium){
+                                                        flex: none;
+                                                    }
+                                                    .cmp-teaser__description{
+                                                        p{
+                                                            @include respond-to(large){
+                                                                line-height: 0;
+                                                            }
+                                                        }
+                                                        .card-subtitle{
+                                                            @include respond-to(medium){
+                                                                font-size: .75rem;
+                                                            }
+                                                        }
+                                                    }
+                                                    .whatsnew-card{
+                                                        padding-bottom: .3125rem;
+                                                        @include respond-to(medium){
+                                                            padding-bottom: .1875rem;
+                                                        }
+                                                        .whatsnew-h4title_loan{
+                                                            .square-icons{
+                                                                .icon.icon-households-covered{
+                                                                    padding-bottom: .8125rem;
+                                                                    font-size: 1.9375rem;
+                                                                    display: block;
+                                                                    @include respond-to(medium){
+                                                                        font-size: 1.5rem;
+                                                                        padding-bottom: 7px;
+                                                                        &::before{
+                                                                            font-size: 1.5rem;
+                                                                        }
+                                                                    }
+                                                                    @include respond-to(medium){
+                                                                        font-size: 1.5rem;
+                                                                        line-height: normal;
+                                                                    }
+        
+                                                                }
+                                                                .icon.icon-villages-impacted{
+                                                                    padding-bottom: .8125rem;
+                                                                    font-size: 1.9375rem;
+                                                                    display: block;
+                                                                    @include respond-to(medium){
+                                                                        font-size: 1.5rem;
+                                                                        line-height: normal;
+                                                                        padding-bottom: 7px;
+                                                                    }
+                                                                }
+                                                            }
+                                                            .loan--links{
+                                                                font-size: 1.5rem;
+                                                                font-family: $font-openbold;
+                                                                line-height: 2rem;
+                                                                @include respond-to(medium){
+                                                                    font-size: 1.25rem;
+                                                                    line-height: 1.7rem;
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+        
+                                                }
+                                            }
+                                        }
+                                        .mar-bt-unset{
+                                            margin-bottom: unset;
+                                        }
+                                        .lh-set{
+                                            > .cmp-teaser{
+                                                .cmp-teaser__content{
+                                                    .whatsnew-card{
+                                                        .whatsnew-h4title_loan{
+                                                            .loan--links{
+                                                                line-height: 1.5rem;
+                                                                @include respond-to(large){
+                                                                    line-height: 1.5rem;
+                                                                }
+                                                                @include respond-to(large){
+                                                                    line-height: 1.7rem;
+                                                                }
+                                                            }
+                                                        } 
+                                                    } 
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                .picture.image{
+                                    .cmp-image__picture{
+                                        display: flex;
+                                        .cmp-image__image{
+                                            @include respond-to(large){
+                                                width: 100%;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        .desktop-dropdown{
+                            position: sticky;
+                            top: 8.25rem;
+                            @include respond-to(medium){
+                                display: none;
+                            }
+                            .cmp-extended-text{
+                                border-radius: 8px;
+                                border: 1px solid rgba(0, 0, 0, .1);
+                                background: #fff;
+                                margin-bottom: .75rem;
+                                h3{
+                                    position: relative;
+                                    &::after{
+                                        position: absolute;
+                                        font-size: 12px;
+                                        font-family: icomoon;
+                                        content: "\e928";
+                                        color: #004c8f;
+                                        transition: all .3s ease-in;
+                                        right: 16px;
+                                        transform: rotate(-90deg);
+                                        top: 0;
+                                        bottom: 0;
+                                        width: 8px;
+                                        height: 12px;
+                                        margin: auto;
+                                    }
+                                    &.active{
+                                        &::after{
+                                            transform: rotate(90deg);
+                                        }
+                                    }
+                                    a{
+                                        color: #292929;
+                                        font-family: OpenSans_Regular;
+                                        font-size: 1.125rem;
+                                        line-height: 1.6875rem;
+                                        padding: .75rem 1rem;
+                                        text-transform: capitalize;
+                                        display: block;
+                                    }
+        
+                                }
+                                h4{
+                                    display: none;
+                                }
+                                p{
+                                    display: none;
+                                }
+                                ul{
+                                    height: 100%;
+                                    opacity: 1;
+                                    visibility: visible;
+                                    padding: 0 1rem;
+                                    height: 0; 
+                                    opacity: 0; 
+                                    visibility: hidden; 
+                                    transition: all .3s cubic-bezier(.4,0,.2,1);
+                                    list-style: none;
+                                    li{
+                                        &:first-child{
+                                            border-top: 1px solid rgba(207, 208, 209, .6);
+                                            padding-top: .625rem;
+                                        }
+                                        a{
+                                            .section-title{
+                                                color: #292929;
+                                                font-family: $font-openregular;
+                                                font-weight: 400;
+                                                font-size: 1rem;
+                                                line-height: 1.5rem;
+                                                margin-bottom: .625rem;
+                                                transition: all .4s ease;
+                                                position: relative;
+        
+                                                &:hover{
+                                                    color: #004c8f;
+                                                    text-decoration: underline;
+                                                }
+                                            }
+                                        }
+                                        .active{
+                                            .section-title{
+                                                font-weight: 400;
+                                                font-size: 1rem;
+                                                line-height: 1.5rem;
+                                                margin-bottom: .625rem;
+                                                transition: all .4s ease;
+                                                position: relative;
+                                                color: #004c8f;
+                                                text-decoration-line: underline;
+                                                padding-left: 1rem;
+                                                font-family: $font-openbold;
+                                                &::after{
+                                                    content: "";
+                                                    position: absolute;
+                                                    left: 0;
+                                                    top: 0;
+                                                    height: 100%;
+                                                    width: .125rem;
+                                                    background: #004c8f;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                // .open{
+                                //     height: 0;
+                                //     opacity: 0;
+                                //     visibility: hidden;
+                                // }
+                                h3{
+                                    &.active{
+                                        ~ul{
+                                            height: 100%;
+                                            opacity: 1;
+                                            visibility: visible;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .right-wrap{
+                    flex-grow: 1;
+                    @include respond-to(large){
+                        max-width: none;
+                        width: 100%;
+                        padding-top: 15px;
+                    }
+                    >.cmp-container {
+                        .case-study-card-wrap{
+                            .text.case-study-headwrapp{
+                                @include respond-to(large){
+                                    display: none;
+                                }
+                                .cmp-extended-text{
+                                    h2{
+                                        .section-title{
+                                            margin-bottom: 1rem;
+                                        }
+                                    }
+                                    p{
+                                        .sub-title{
+                                            color: #000;
+                                        }
+                                    }
+                                }
+                            }
+                            .case-study-card-list{
+                                >.cmp-container {
+                                    .extendedteaser,.teaser{
+                                        &:last-child{
+                                            .cmp-teaser{
+                                                @include respond-to(large){
+                                                    margin-bottom: 0;
+                                                }
+                                            }
+                                        }
+                                        .cmp-teaser{
+                                            padding: 11px;
+                                            border-radius: 8px;
+                                            border: 1px solid #efefef;
+                                            background: #fff;
+                                            display: flex;
+                                            align-items: center;
+                                            justify-content: space-between;
+                                            margin-bottom: 24px;
+                                            flex-direction: row-reverse;
+                                            @include respond-to(large){
+                                                flex-direction: column-reverse;
+                                            }
+                                            .cmp-teaser__content{
+                                                flex: 65%;
+                                                .cmp-teaser__title{
+                                                    color: #292929;
+                                                    font-family: OpenSans_Bold;
+                                                    font-size: 1.5rem;
+                                                    line-height: 30px;
+                                                    letter-spacing: -.24px;
+                                                    margin-bottom: 1rem;
+                                                    @include respond-to(mdlaptop){
+                                                        font-size: 22.4px;
+                                                    }
+                                                    @include respond-to(large){
+                                                        font-size: 1.5rem;
+                                                        line-height: 1.875rem;
+                                                        margin-bottom: 1.125rem;
+                                                    }
+                                                    @include respond-to(medium){
+                                                        font-size: 1.25rem;
+                                                        line-height: 25px;
+                                                        margin-bottom: .75rem;
+                                                    }
+                                                }
+                                                .cmp-teaser__description{
+                                                    p{
+                                                        color: #292929;
+                                                        font-family: OpenSans_Regular;
+                                                        font-size: 1.125rem;
+                                                        line-height: 27px;
+                                                        margin-bottom: 34px;
+                                                        @include respond-to(large){
+                                                            font-size: 1rem;
+                                                            line-height: 20px;
+                                                            margin-bottom: 10px;
+                                                        }
+                                                        @include respond-to(medium){
+                                                            font-size: .875rem;
+                                                            line-height: 1.3125rem;
+                                                            margin-bottom: 1rem;
+                                                        }
+                                                    }
+                                                }
+                                                .cmp-teaser__action-container {
+                                                    .cmp-teaser__action-link {
+                                                        display: inline-flex;
+                                                        align-items: baseline;
+                                                        justify-content: center;
+                                                        font-family: OpenSans_Semibold;
+                                                        text-align: center;
+                                                        align-self: baseline;
+                                                        font-size: 1rem;
+                                                        // line-height: 1.5rem;
+                                                        padding: .775rem 1rem;
+                                                        color: #004c8f;
+                                                        border: 1px solid transparent;
+                                                        border-radius: 8px;
+                                                        position: relative;
+                                                        cursor: pointer;
+                                                        transition: all .3s ease-in;
+                                                        color: #fff;
+                                                        background-color: #004c8f;
+                                                        border-color: #004c8f;
+                                                        @include respond-to(large){
+                                                            padding: .65rem .97rem;
+                                                            font-size: .875rem;
+                                                        }
+                                                        @include respond-to(xssmall){
+                                                            font-size: 13px;
+                                                        }
+                                                    }
+                                                    .cmp-teaser__action-link-icon{
+                                                        transition: all .3s ease-in;
+                                                        display: inline-block;
+                                                        font-size: .75rem;
+                                                        margin-left: .625rem;
+                                                        line-height: 1;
+                                                    }
+                                                }
+                                            }
+                                            .cmp-teaser__image{
+                                                margin-right: 2.3125rem;
+                                                margin-left: 0;
+                                                @include respond-to(mdlaptop){
+                                                    margin-right: 1rem;
+                                                }
+                                                @include respond-to(medium){
+                                                    max-width: none;
+                                                    width: 100%;
+                                                    margin-bottom: 12px;
+                                                    margin-right: 0;
+                                                }
+                                                .cmp-image{
+                                                    display: flex;
+                                                    width: 100%;
+                                                    height: 100%;
+                                                    .cmp-image__picture{
+                                                        width: 100%;
+                                                        display: flex;
+                                                        .cmp-image__image{
+                                                            width: 100%;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    .column-reverse-teaser.extendedteaser,.column-reverse-teaser.teaser{
+                                        .cmp-teaser{
+                                            flex-direction: row;
+                                            @include respond-to(medium){
+                                                flex-direction: column-reverse;
+                                            }
+                                            .cmp-teaser__image{
+                                                margin-left: 2.3125rem;
+                                                margin-right: 0;
+                                                @include respond-to(mdlaptop){
+                                                    margin-left: 1rem;
+                                                }
+                                                @include respond-to(large){
+                                                    flex: none;
+                                                }
+                                                @include respond-to(medium){
+                                                    margin-left: 0;
+                                                }
+                                                .cmp-image__picture{
+                                                    width: 100%;
+                                                }
+                                             }
+                                            .cmp-teaser__content{
+                                                // flex: 85%;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        .desktop-dropdown{
+                            @include respond-to(medium){
+                                position: sticky;
+                                top: 3.5rem;
+                                z-index: 9;
+                                margin: 0 -16px;
+                                margin-bottom: 1.25rem;
+                                padding: 16px 0;
+                                box-shadow: 8px 8px 26px rgba(41, 41, 41, .12);
+                                background: #f6f7fb;
+                            }
+                            .cmp-extended-text{
+                                position: relative;
+                                margin: 0 16px;
+                                h3{
+                                    display: none;
+                                }
+                                p{
+                                    padding: 0 16px 10px 16px;
+                                    font-family: OpenSans_Semibold;
+                                    font-size: .875rem;
+                                    line-height: 1.3125rem;
+                                    color: #292929;
+                                    padding-left: unset;
+                                }
+                                h4{
+                                    width: 100%;
+                                    // padding: 0 16px;
+                                    &.active{
+                                        .info-text{
+                                            .des-text{
+                                                &::before{
+                                                    transform: rotate(180deg);
+                                                }
+                                            }
+                                        }
+                                    }
+                                    .info-text{
+                                        position: relative;
+                                        display: block;
+                                        .des-text{
+                                            border-radius: .384rem;
+                                            border: .048rem solid #d0d5dd;
+                                            background: #f9fafb;
+                                            width: 100%;
+                                            font-family: OpenSans_Regular;
+                                            font-size: .875rem;
+                                            &::before{
+                                                position: absolute;
+                                                right: .9063rem;
+                                                top: 0;
+                                                bottom: 0;
+                                                margin: auto;
+                                                height: 10px;
+                                                font-size: 10px;
+                                                color: #292929;
+                                                cursor: pointer;
+                                                content: "\e941";
+                                                font-family: icomoon;
+                                                transition: all .3s ease;
+                                                font-weight: 100;
+                                            }
+                                            cursor: pointer;
+                                            position: relative;
+                                            padding: .675rem .9063rem;
+                                            display: block;
+                                            .section-title{
+                                                padding-right: 15px;
+                                                text-overflow: ellipsis;
+                                                white-space: nowrap;
+                                                overflow: hidden;
+                                                font-size: 14px;
+                                                margin-bottom: unset;
+                                                color: #000000;
+                                                font-family: OpenSans_Regular;
+                                                font-size: .875rem;
+                                                font-weight: 100;
+                                                cursor: pointer;
+                                            }
+                                        }
+                                    }
+                                }
+                                ul{
+                                    position: absolute;
+                                    width: 100%;
+                                    margin-top: 0;
+                                    border-radius: .5rem;
+                                    background: #fff;
+                                    box-shadow: 0 0 .625rem rgba(0, 0, 0, .1);
+                                    opacity: 0;
+                                    z-index: 8;
+                                    padding: .25rem 0;
+                                    animation-name: fadeInUp;
+                                    animation-duration: .4s;
+                                    animation-fill-mode: both;
+                                    pointer-events: all;
+                                    max-height: 14rem;
+                                    overflow-y: auto;
+                                    display: none;
+                                    li{
+                                        cursor: pointer;
+                                        padding: .5rem 1rem;
+                                        -webkit-border-radius: .5rem;
+                                        border-radius: .5rem;
+                                        font-size: .875rem;
+                                        line-height: normal;
+                                        a{
+                                            .section-title{
+                                                margin-bottom: unset;
+                                                font-size: 14px;
+                                                font-family: $font-openregular;
+                                                color: #000000;
+                                            }
+                                        }
+                                    }
+                                }
+                                
+                            }
+                            .activeClass{
+                                h4{
+                                    &.active{
+                                        .info-text{
+                                            .des-text{
+                                                &::before{
+                                                    transform: rotate(180deg);
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                ul{
+                                    display: block;
+                                    opacity: 1;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+body.darkscreen{
+    .ruraldevelopment-Container
+    {
+        > .cmp-container{
+            .box-container{
+                >.cmp-container{
+                    .right-wrap {
+                        > .cmp-container{
+                            .case-study-card-wrap{
+                                .text.case-study-headwrapp{
+                                    .cmp-extended-text{
+                                       p{
+                                        .sub-title{
+                                            color: #fff;
+                                        }
+                                       }  
+                                    } 
+                                } 
+                                .case-study-card-list{
+                                    >.cmp-container{
+                                        .teaser{
+                                            .cmp-teaser{
+                                                background: #1b1b1b;
+                                                border: 1px solid rgba(255, 255, 255, .2);
+                                                .cmp-teaser__content {
+                                                    .cmp-teaser__title{
+                                                        color: #fff;
+                                                    }
+                                                    .cmp-teaser__description{
+                                                        p{
+                                                            color: #fff;
+                                                        }
+                                                    }
+                                                    .cmp-teaser__action-container {
+                                                        .cmp-teaser__action-link {
+                                                            background: #a3baf9;
+                                                            color: #292929;
+                                                            border: 1px solid #a3baf9;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }   
+                            .text.desktop-dropdown{
+                                background: #1b1b1b;
+                                .cmp-extended-text {
+                                    p{
+                                        color: #fff;
+                                    }
+                                }
+                            }
+                        } 
+                    }
+                    .left-wrap{
+                        >.cmp-container {
+                            .text.desktop-dropdown{
+                                .cmp-extended-text{
+                                    background: #161616;
+                                    border-color: rgba(255, 255, 255, .1);
+                                    h3{
+                                        &::after{
+                                            color: #a3baf9;
+                                        }
+                                        a{
+                                            color: #fff;
+                                        }
+                                    }
+                                    ul{
+                                         li{
+                                            .active{
+                                                .section-title{
+                                                    color: #a3baf9;
+                                                    &::after{
+                                                        background: #a3baf9;
+                                                    }
+                                                }
+                                            }   
+                                            a{
+                                                .section-title{
+                                                    color: #fff;
+                                                }
+                                            }
+                                         } 
+                                    }
+                                }
+                            }
+                            .text.case-study-headwrapp{
+                                .cmp-extended-text{
+                                    h2{
+                                        color: #fff;
+                                    }
+                                    p{
+                                        .section-title{
+                                            color: #fff;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        } 
+
+    }
+}
+
+//zoom 
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        .ruraldevelopment-Container > .cmp-container .box-container > .cmp-container .right-wrap > .cmp-container .case-study-card-wrap .text.case-study-headwrapp .cmp-extended-text h2 .section-title{
+            font-size: 3rem;
+        }
+        // .ruraldevelopment-Container > .cmp-container .box-container > .cmp-container{
+        //     zoom: 80%;
+        // }
+    }
+
+    @media (max-width: 1366px) {
+        .ruraldevelopment-Container > .cmp-container .box-container > .cmp-container .right-wrap > .cmp-container .case-study-card-wrap .text.case-study-headwrapp .cmp-extended-text h2 .section-title{
+            font-size: 3rem;
+        }
+        // .ruraldevelopment-Container > .cmp-container .box-container > .cmp-container{
+        //     zoom: 92%;
+        // }
+    }
+
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .ruraldevelopment-Container{
+            >.cmp-container {
+                max-width: unset;
+                margin: auto;
+                zoom: unset;
+                .box-container{
+                    >.cmp-container{
+                        max-width: 1070px;
+                        zoom: 70%;
+                        .left-wrap{
+                            flex: 0 0 45%;
+                        }
+                        .right-wrap{
+                            flex: 0 0 55%;
+                            > .cmp-container{
+                                .case-study-card-wrap{
+                                    .case-study-card-list{
+                                        > .cmp-container{
+                                            .teaser{
+                                                .cmp-teaser{
+                                                    opacity: 1;
+                                                    transform: none; 
+                                                    .cmp-teaser__content {
+                                                        flex: 85%;
+                                                        .cmp-teaser__title{
+                                                            font-size: 1.1rem;
+                                                            line-height: 20px;
+                                                            margin-bottom: .875rem;
+                                                        }
+                                                        .cmp-teaser__description{
+                                                            p{
+                                                                font-size: 1rem;
+                                                                line-height: 20px;
+                                                                margin-bottom: 10px;
+                                                            }
+                                                        }
+                                                        .cmp-teaser__action-container {
+                                                            .cmp-teaser__action-link {
+                                                                padding: .65rem .97rem;
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            } 
+                                        } 
+                                    } 
+                                } 
+                            } 
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+}

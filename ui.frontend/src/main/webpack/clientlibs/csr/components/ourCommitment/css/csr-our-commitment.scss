@@ -1,0 +1,397 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.pd-benefits_cardouter {
+    &.type4 {
+        background: #EEF0FF;
+
+        .pd-beneftis_contentwrap {
+            max-width: 100%;
+            margin-top: 34px;
+
+            @include respond-to(mdlaptop) {
+                margin-top: 0;
+            }
+        }
+
+        .pd-beneftis_title {
+            font-size: 38px;
+            // padding-bottom: 1rem;
+            line-height: 125%;
+            max-width: 512px;
+
+            @include respond-to(extralarge) {
+                font-size: 28px;
+            }
+
+            @include respond-to(large) {
+                font-size: 24px;
+                margin-bottom: 16px;
+            }
+        }
+
+        .pd-beneftis_contentwrap {
+            flex: 0 0 51%;
+            margin-left: 50px;
+            width: calc(51% - 50px);
+
+            @include respond-to(mdlaptop) {
+                flex: 0 0 54%;
+                width: calc(54% - 30px);
+            }
+
+            @include respond-to(large) {
+                padding-top: 0;
+                padding-bottom: 30px;
+                width: 100%;
+                margin-left: 0;
+            }
+        }
+
+        .pd-beneftis_imgwrapp {
+            flex: 0 0 48%;
+
+            @include respond-to(mdlaptop) {
+                flex: 0 0 40%;
+            }
+
+            @include respond-to(large) {
+                margin: 0 auto;
+            }
+        }
+
+        .pd_subtitle {
+            max-width: 505px;
+            font-size: 18px;
+
+            @include respond-to(large) {
+                max-width: 100%;
+                font-size: 16px;
+                margin-bottom: 0;
+                padding-bottom: 1rem;
+            }
+        }
+
+        .quick-kyc.pd-benefits.card {
+            align-items: flex-start;
+        }
+
+        .pd-beneftis_imgwrapp .pd-benefits_img:after {
+            background: #eef0ff;
+        }
+
+        .pd-benefits_cardouter .pd_subtitle {
+            font-size: 18px;
+        }
+
+        .ourMission-wrap {
+            display: flex;
+            margin-bottom: 29px;
+
+            @include respond-to(mdlaptop) {
+                flex-direction: column;
+            }
+
+            @include respond-to(large) {
+                margin-bottom: 1.5rem;
+            }
+
+            .ourMission {
+                display: flex;
+                justify-content: space-between;
+
+                @include respond-to(large) {
+                    justify-content: flex-start;
+                }
+
+                &:first-child {
+                    margin-right: 10px;
+                    flex: 0 0 331px;
+
+                    @include respond-to(mdlaptop) {
+                        margin-bottom: 1rem;
+                        flex: 0 0 100%;
+                    }
+
+                    @include respond-to(large) {
+                        margin-right: 0;
+                    }
+                }
+            }
+
+            .cmp-text {
+                margin-left: 15px;
+
+                @include respond-to(large) {
+                    margin-left: 4px;
+                }
+
+                .title {
+                    color: #292929;
+                    font-family: $font-openbold;
+                    font-size: 20px;
+                    line-height: 150%;
+                    margin-bottom: 10px;
+
+                    @include respond-to(mdlaptop) {
+                        font-size: 14px;
+                        margin-bottom: 4px;
+                    }
+                }
+
+                .desc {
+                    color: #292929;
+                    font-family: $font-openregular;
+                    font-size: 16px;
+                    line-height: 150%;
+
+                    @include respond-to(mdlaptop) {
+                        font-size: 12px;
+                    }
+                }
+            }
+        }
+
+        .icon-wrap {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 2.918px;
+            background: #E1EEFA;
+            align-self: baseline;
+
+            .icon {
+                color: #004C8F;
+                width: 30px;
+                height: 30px;
+                line-height: 30px;
+                text-align: center;
+                font-size: 1rem;
+
+                @include respond-to(mdlaptop) {
+                    width: 24px;
+                    height: 24px;
+                    line-height: 24px;
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}
+
+.csr {
+    .pd-benefits_cardouter.type4 .cmp-teaser__action-link .icon-share-external {
+        font-size: 1.125rem;
+
+        @include respond-to(medium) {
+            font-size: 0.8125rem;
+        }
+    }
+
+    .pd-benefits_cardouter.type4.csr-benefits_card .cmp-teaser__action-link {
+        align-items: center;
+    }
+
+    .pd-benefits_cardouter.type4 .icon-wrap .icon {
+        font-size: 0.7917rem;
+    }
+}
+
+body.darkscreen {
+
+    .pd-benefits_cardouter.type4 .ourMission .cmp-teaser__description .card-subtitle,
+    .pd-benefits_cardouter.type4 .ourMission-wrap .discription .desc,
+    .pd-benefits_cardouter.type4 .ourMission-wrap .cmp-text .title,
+    .pd-benefits_cardouter.type4 .ourMission-wrap .cmp-text .desc {
+        color: $white;
+    }
+
+    .pd-benefits_cardouter.type4 .icon-wrap {
+        background: $lightblueD;
+
+        .icon {
+            color: $colorgray;
+        }
+    }
+}
+
+.ourMission {
+    .ourMission-wrap {
+        >.cmp-container {
+            display: flex;
+            // margin-bottom: 29px;
+
+            @include respond-to(mdlaptop) {
+                flex-direction: column;
+            }
+
+            @include respond-to(large) {
+                margin-bottom: 1.5rem;
+            }
+
+            .text {
+                
+                
+                    flex:0 0 331px;
+                    margin-right: 10px;
+                    @include respond-to (mdlaptop){
+                        flex: 0 0 100%;
+                    }
+                
+               
+                .icon {
+                    color: #004c8f;
+                    font-size: 1rem;
+                    display: inline-flex;
+                    height: 30px;
+                    line-height: 30px;
+                    text-align: center;
+                    width: 30px;
+                    align-items: center;
+                    // justify-content: flex-end;
+                    justify-content: center;
+                    background: #e1eefa;
+                    margin-right: 15px;
+                
+    
+                    @include respond-to(mdlaptop) {
+                        width: 24px;
+                        height: 24px;
+                        line-height: 24px;
+                        font-size: 12px;
+                    }
+                }
+        // .icon-wrap {
+        //     display: flex;
+        //     justify-content: center;
+        //     align-items: center;
+        //     border-radius: 2.918px;
+        //     background: #E1EEFA;
+        //     align-self: baseline;
+
+
+        // }
+              
+            }
+        }
+    }
+
+    .card-subtitle {
+        display: block;
+        color: #292929;
+        font-family: OpenSans_Bold;
+        font-size: 20px;
+        line-height: 150%;
+        margin-bottom: 10px;
+        @include respond-to(mdlaptop) {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+    }
+
+    .sub-title {
+        color: #292929;
+        font-family: OpenSans_Regular;
+        font-size: 16px;
+        line-height: 150%;
+        margin-bottom: 0;
+        margin-left: 45px;
+        @include respond-to(mdlaptop) {
+            font-size: 12px;
+        }
+        @include respond-to (medium){
+            font-size: 12px;
+        }
+
+    }
+
+    .vigil-subtitle {
+        color: #292929;
+        line-height: 1.875rem;
+        font-size: 18px;
+        display: block;
+        margin-bottom: 1.375rem;
+        @include respond-to (medium){
+            font-size: 16px;
+        }
+    }
+}
+
+.csr-benefits_card {
+    &.pd-benefits_cardouter {
+        >.cmp-container {
+            .pd-benefits_container {
+                >.cmp-container {
+                    padding-left: 0;
+                    padding-right: 0;
+
+                    @include respond-to(medium) {
+                        padding: 0 16px;
+                        padding-top: 30px;
+                        padding-bottom: 30px;
+                    }
+                    
+                }
+            }
+        }
+    }
+}
+
+//zoom
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    
+    @media screen and (device-width: 1366px) {
+        .csr-benefits_card.pd-benefits_cardouter.pd-cc_application .pd-benefits .pd-beneftis_contentwrap {
+            margin-top: 0;
+        }
+        .csr-benefits_card.pd-benefits_cardouter.type4 .ourMission-wrap {
+            margin-bottom: 0;
+        }
+        .csr-benefits_card.pd-benefits_cardouter.type4 .pd-beneftis_imgwrapp {
+            flex: 0 0 45%;
+        }
+        .ourMission .sub-title {
+            margin-bottom: 0;
+        }
+        .ourMission .ourMission-wrap > .cmp-container {
+            margin-bottom: 29px;
+        }
+    }
+    @media (max-width: 1366px) {
+
+    }
+    @media screen and (device-width: 1280px) {
+        .csr-benefits_card.pd-benefits_cardouter > .cmp-container .pd-benefits_container > .cmp-container {
+            align-items: flex-start;
+        }
+        .ourMission .ourMission-wrap > .cmp-container {
+            flex-direction: column;
+            margin-bottom: 29px;
+        }
+        .csr-benefits_card.pd-benefits_cardouter.type4 .ourMission-wrap {
+            margin-bottom: 0;
+        }
+        .csr-benefits_card.pd-benefits_cardouter.type4 .pd-beneftis_imgwrapp {
+            flex: 0 0 45%;
+        }
+    }
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .ourMission .ourMission-wrap > .cmp-container .text:first-child {
+            flex: unset;
+        }
+        .csr-benefits_card.pd-benefits_cardouter.type4 .ourMission-wrap {
+            margin-bottom: 0;
+        }
+        .csr-benefits_card.pd-benefits_cardouter.type4 .pd-beneftis_imgwrapp {
+            flex: 0 0 45%;
+        }
+        .ourMission .ourMission-wrap > .cmp-container {
+            margin-bottom: 29px;
+        }
+        .csr-benefits_card.pd-benefits_cardouter > .cmp-container .pd-benefits_container > .cmp-container {
+            align-items: flex-start;
+        }
+       
+    }
+ 
+}

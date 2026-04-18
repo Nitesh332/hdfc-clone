@@ -1,0 +1,237 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.report-section {
+
+    @include respond-to(xssmall) {
+        padding-bottom: 0;
+    }
+
+    @include respond-to(medium) {
+        padding-bottom: 0;
+    }
+
+    &.support-serivce-card {
+        // padding-bottom: 0;
+
+        .breakLine {
+            display: block;
+        }
+
+        .boldpara {
+            color: rgba(41, 41, 41, 0.8);
+            font-size: 18px;
+            font-family: $font-openbold;
+            line-height: normal;
+        }
+
+        .report-box {
+            .cmp-teaser__content {
+                margin-right: 2.5em;
+            }
+        }
+    }
+
+    .report-row {
+        border-radius: 26px;
+
+        .cmp-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 0 auto;
+
+          
+            @include respond-to(large) {
+                margin: 0 auto;
+            }
+
+            @include respond-to(medium) {
+                margin: 0 auto;
+            }
+
+            @include respond-to(xssmall) {
+                padding-bottom: 0;
+            }
+        }
+    }
+
+    .report-box {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: calc(50% - 26px);
+        margin: 0 13px;
+
+        @include respond-to(large) {
+            width: calc(50% - 20px);
+            margin: 0 10px;
+            height: auto;
+            margin-bottom: 1rem;
+        }
+
+        @include respond-to(medium) {
+            width: 100%;
+            height: auto;
+        }
+
+        @include respond-to(small) {
+            margin: 0.875rem 0;
+        }
+
+        @include respond-to(xssmall) {
+            margin: 0.875rem 0;
+        }
+
+        .cmp-image__image {
+            border-radius: 26px;
+            display: block;
+
+            @include respond-to(large) {
+                width: 100%;
+                height: auto;
+            }
+
+            @include respond-to(small) {
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        .cmp-teaser__content {
+            position: absolute;
+            padding: 1.5rem;
+            margin-right: 2em;
+            top: 0;
+
+            @include respond-to(medium) {
+                margin-right: 0;
+                padding: 1rem;
+            }
+
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            h6,
+            p {
+                line-height: 0;
+
+                .teaser-title {
+                    color: $colorgray;
+                    font-family: $font-openbold;
+                    font-size: 28px;
+                    line-height: 42px;
+                    letter-spacing: -0.32px;
+                    margin-bottom: 15px;
+                    display: inline-block;
+
+                    @include respond-to(mdlaptop) {
+                        font-size: 28px;
+                        line-height: 40px;
+                    }
+
+                    @include respond-to(extralarge) {
+                        font-size: 24px;
+                        line-height: 30px;
+                    }
+
+                    @include respond-to(smdesktop) {
+                        font-size: 20px;
+                        line-height: 25px;
+                    }
+
+                    @include respond-to(large) {
+                        font-size: 18px;
+                        margin-bottom: 10px;
+                        line-height: normal;
+                    }
+
+                    @include respond-to(medium) {
+                        font-size: 25px;
+                        line-height: 35px;
+                    }
+
+                    @include respond-to(small) {
+                        font-size: 20px;
+                        line-height: normal;
+                    }
+
+                    @include respond-to(xssmall) {
+                        font-size: 19px;
+                        line-height: normal;
+                    }
+                }
+            }
+        }
+
+        .description {
+            color: $colorgray;
+            font-size: 18px;
+            margin-bottom: 1.5rem;
+            display: block;
+
+            a {
+                color: #292929;
+                font-weight: 600;
+                display: inline-block;
+
+            }
+
+            @include respond-to(extralarge) {
+                font-size: 16px;
+            }
+
+            @include respond-to(large) {
+                font-size: 12px;
+                margin-bottom: 1rem;
+            }
+
+            @include respond-to(medium) {
+                font-size: 14px;
+            }
+
+            @include respond-to(small) {
+                font-size: 12px;
+            }
+        }
+
+        .btn-secondary {
+            @include respond-to(large) {
+                padding: 0.5rem 0.75rem;
+            }
+        }
+
+        .cmp-teaser {
+            position: relative;
+        }
+    }
+
+    .btn {
+        @include respond-to(smdesktop) {
+            padding: 8px 12px;
+            font-size: 14px;
+        }
+    }
+}
+
+//ZOOM
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+
+    @media screen and (device-width: 1366px) {}
+
+    @media (max-width: 1366px) {}
+
+    @media screen and (device-width: 1280px) {
+        .report-section .report-row >.cmp-container {
+            zoom: 80%;
+        }
+    }
+
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+
+    }
+
+}

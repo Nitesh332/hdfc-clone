@@ -1,0 +1,47 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+<sly data-sly-use.blogModelData="com.hdfcbank.pws.core.models.BlogsModel">
+  <sly data-sly-list.blogData="${blogModelData.getBlogsResponse}">
+    <sly data-sly-list.innerData="${blogData.innerData}">
+
+      <div id="redirectContent${innerDataList.index}"
+        data-sly-test="${innerData.parentClass == 'summary-wrapper lines'}"
+        style="background-color : ${!innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? innerData.backgroundColor : '' @context='styleString'}"
+        class="${innerData.parentClass} ${!innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? 'bg-color' : ''}"
+        jsname="aosInit" data-aos="${dialogData.aosEffect}" data-aos-duration="${dialogData.aosDuration}"
+        data-aos-delay="${dialogData.aosDelay}" data-aos-offset="${dialogData.aosOffset}"
+        data-aos-anchor="${dialogData.aosAnchor}" data-aos-anchor-placement="${dialogData.aosAnchorPlacement}"
+        data-delaystep="${dialogData.aosDelayStep}" data-onparent="${dialogData.listApplyParent}"
+        data-durationstep="${dialogData.aosDurationStep}">
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'childAosField'}">
+            <sly data-sly-list.childAosItems="${caData.children}">
+              <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                data-multiple="${childAosItems.applyOnMultiple}" />
+            </sly>
+          </sly>
+        </sly>
+
+        <div class="title bd-content">
+          <div class="cmp-title">
+            <h3 aria-label="Overview" class="summary-title">
+              ${innerData.title}</h3>
+          </div>
+
+        </div>
+
+        <div
+          data-sly-test="${innerData.layout == '' || innerData.layout == 'withImage' || innerData.layout == 'contentOnly' || innerData.layout == 'withInfographic' }"
+          style="background-color : ${innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? innerData.backgroundColor : '' @context='styleString'}"
+          class="wrapper ${innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? 'bg-color' : ''}">
+
+          ${innerData.detailRte @context='html'}
+
+        </div>
+
+      </div>
+    </sly>
+  </sly>
+</sly>
+</sly>

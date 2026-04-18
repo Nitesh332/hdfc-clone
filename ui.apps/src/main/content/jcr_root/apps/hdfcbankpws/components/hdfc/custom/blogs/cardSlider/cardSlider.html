@@ -1,0 +1,388 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+
+  <sly data-sly-use.cardSlider="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+    <sly data-sly-test.cardSliderData="${cardSlider.getBlogsResponse}" />
+
+    <sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+
+      <div
+        class="${properties.swiperContainerClass ? 'swiper' : 'mc-tab-content-block type-left' } cardsSlider ${dialogData.isNotBlog ? 'other-section' : ''}"
+        jsname="aosInit" data-sly-test="${innerData.parentClass != 'summary-wrapper lines'}"
+        data-aos="${dialogData.aosEffect}" data-aos-duration="${dialogData.aosDuration}"
+        data-aos-delay="${dialogData.aosDelay}" data-aos-offset="${dialogData.aosOffset}"
+        data-aos-anchor="${dialogData.aosAnchor}" data-aos-anchor-placement="${dialogData.aosAnchorPlacement}"
+        data-delaystep="${dialogData.aosDelayStep}" data-onparent="${dialogData.listApplyParent}"
+        data-durationstep="${dialogData.aosDurationStep}">
+
+        <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'childAosField'}">
+            <sly data-sly-list.childAosItems="${caData.children}">
+              <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                data-multiple="${childAosItems.applyOnMultiple}" />
+            </sly>
+          </sly>
+        </sly>
+
+        <div data-sly-unwrap="${!properties.swiperContainerClass}"
+          data-swiperContainerClass="${properties.swiperContainerClass}" class="swiper-container">
+
+          <div data-sly-unwrap="${!properties.swiperContainerClass}" class="input_get_div"
+            data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+            data-autoheight="${properties.isAutoHeight @context='html'}"
+            data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+            data-infinite="${swiperModel.getInfinite @context='html'}"
+            data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+            data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+            data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+            data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+            data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+            data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+            data-delay="${swiperModel.getIsdelay @context='html'}"
+            data-speed="${swiperModel.getIsSpeed @context='html'}"
+            data-direction="${swiperModel.getDirection @context='html'}"
+            data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+            data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+            data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+            data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+            data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+            data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+            data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+            data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+            data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+            data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+            data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+            data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+            data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+            data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+            data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+            data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+            data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+            data-watchState="${swiperModel.getWatchState @context='html'}"
+            data-enabled="${swiperModel.getEnabled @context='html'}"
+            data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+            data-key="${swiperModel.getKey @context='html'}" data-control="${swiperModel.getControl}"
+            data-inverse="${swiperModel.inverse}" data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+            data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+            data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+            data-effectmobile="${properties.indicatoreffectsMobile}"
+            data-shadow="${swiperModel.getShadow @context='html'}"
+            data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+            data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+            data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+            data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+            data-next="${swiperModel.getNext @context='html'}" data-prev="${swiperModel.getPrev @context='html'}"
+            data-perspective="${swiperModel.getPerspective  @context='html'}"
+            data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+            data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+            data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+            data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+            data-crossFade="${swiperModel.getCrossFade @context='html'}"
+            data-depth="${swiperModel.getDepth  @context='html'}"
+            data-modifier="${swiperModel.getModifier  @context='html'}"
+            data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+            data-stretch="${swiperModel.getStretch @context='html'}"
+            data-scale="${swiperModel.getScale @context='html'}" data-accessibility="${swiperModel.accessibility}"
+            data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+            data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+            data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+            data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+            data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+            data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+            data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+            data-root="${swiperModel.getRoot  @context='html'}"
+            data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+            data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+            data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+            data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+            data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+            data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+            data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+            data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+            data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+            data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+            data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+            data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+            data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+            data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+            data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+            data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+            data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+            data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+            data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+            data-scaleMobile="${swiperModel.getScaleMobile @context='html'}" data-ismobilecheck="${properties.isMobile}"
+            data-isdesktop="${properties.isDesktop}" data-breakpointmobile="${properties.breakpointMobile}"
+            data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile}"
+            data-infiniteDifferentEffect="${properties.infiniteSecondEffect}"
+            data-jsonObject="${swiperModel.jsonObject}">
+          </div>
+
+          <sly data-sly-unwrap="${!properties.swiperContainerClass}"
+            data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+            <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints}"
+              data-sliderperview="${responsiveList.sliderperview}" data-spaceBetween="${responsiveList.spaceBetween}"
+              data-isArrowMulti="${responsiveList.isArrowMulti}" data-IsdotsMulti="${responsiveList.isDotMulti}"
+              data-direction="${responsiveList.directionResponsive}">
+            </div>
+          </sly>
+
+          <div data-sly-unwrap="${!properties.swiperContainerClass}" class="swiper-wrapper">
+
+            <sly data-sly-test="${dialogData.alignment == 'start'}">
+
+              <sly data-sly-use.card="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+                <sly data-sly-test.data="${card.getReletedData}" />
+
+                <sly data-sly-list.cardData="${data}">
+
+                  <div class="teaser mc-card swiper-slide authorable-start">
+                    <div class="cmp-teaser card-choice">
+                      <div class="cmp-teaser__image">
+                        <div class="cmp-image mc-card-img-wrap">
+
+                          <sly data-sly-list.image="${cardData.cardImage}">
+                            <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                          </sly>
+
+                          <a href="${cardData.redirection}">
+
+                            <span data-sly-test="${!dialogData.isNotBlog}" class="imgBadge">${cardData.type}</span>
+
+                            <picture class="d-block" data-sly-unwrap="${indexOfImage == 0}">
+
+                              <sly data-sly-list.image="${cardData.cardImage}">
+                                <sly data-sly-list.data="${image[0]}">
+                                  <source data-sly-test="${imageList.index != 0}" media="${image[1]}"
+                                    srcset="${data[0]}">
+                                </sly>
+                              </sly>
+                              <sly data-sly-list.image="${cardData.cardImage}">
+                                <sly data-sly-list.data="${image[0]}">
+                                  <img data-sly-test="${imageList.index == 0}" data-src="${data[0]}" loading="lazy"
+                                    class="cmp-image__image lazy" alt="img">
+                                </sly>
+                              </sly>
+
+                            </picture>
+
+                            <span data-sly-test="${cardData.type == 'Video'}" title="play icon"
+                              class="icon-play playManual"></span>
+                            <span data-sly-test="${cardData.type == 'Podcasts'}" title="Icon podcast"
+                              class="icon-podcast playManual"></span>
+
+                          </a>
+                        </div>
+                      </div>
+
+                      <div class="cmp-teaser__content mc-card-content">
+                        <div class="mainbadge-area">
+                          <sly data-sly-list.data="${cardData.tags}">
+                            <a href="javascript:void(0);" class="mcbadge">${data}</a>
+                          </sly>
+                        </div>
+                        <a href="${cardData.redirection}" aria-label="${cardData.title}" tabindex="0"
+                          class="cmp-teaser__title mc-card-title">
+                          ${cardData.title}
+                        </a>
+                        <div data-sly-test="${cardData.description}" class="cmp-teaser__description">
+                          <p aria-label="${cardData.description}" class="mc-card-desc">
+                            ${cardData.description}
+                          </p>
+                        </div>
+                     
+                        <div data-sly-test="${dialogData.isNotBlog}" class="bottom-info">
+                          <div class="card-wrap"> <span class="icon-clock manual"></span>
+                            <p data-sly-test="${cardData.dateAndTime}" aria-label="${cardData.dateAndTime}"
+                              class="card-date">
+                              ${cardData.dateAndTime}</p>
+                            <p aria-label="${cardData.duration}" class="card-time">${cardData.duration}</p>
+                          </div>
+                          <div aria-label="Total views ${cardData.views}" class="card-view"><span
+                              class="icon-view viewIcon"></span><span>${cardData.views}</span></div>
+                        </div>
+                      </div>
+
+                      <div data-sly-test="${!dialogData.isNotBlog}" class="bottom-info">
+                        <div class="card-wrap"> <span class="icon-clock manual"></span>
+                          <p data-sly-test="${cardData.dateAndTime}" aria-label="${cardData.dateAndTime}"
+                            class="card-date">${cardData.dateAndTime}</p>
+                          <p aria-label="${cardData.duration}" class="card-time">${cardData.duration}</p>
+                        </div>
+                        <div aria-label="Total views ${cardData.views}" class="card-view"><span
+                            class="icon-view viewIcon"></span><span>${cardData.views}</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                </sly>
+
+
+              </sly>
+
+            </sly>
+
+            <sly data-sly-use.card="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+              <sly data-sly-test.data="${card.getBlogsResponse}" />
+
+
+              <sly data-sly-list.cardData="${data}">
+
+                <div class="teaser mc-card swiper-slide dynamic">
+                  <div class="cmp-teaser card-choice">
+                    <div class="cmp-teaser__image">
+                      <div class="cmp-image mc-card-img-wrap">
+
+                        <sly data-sly-list.image="${cardData.cardImage}">
+                          <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                        </sly>
+
+                        <a href="${cardData.redirection}">
+
+                          <span class="imgBadge">${cardData.type}</span>
+
+                          <picture class="d-block" data-sly-unwrap="${indexOfImage == 0}">
+
+                            <sly data-sly-list.image="${cardData.cardImage}">
+                              <sly data-sly-list.data="${image[0]}">
+                                <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                              </sly>
+                            </sly>
+                            <sly data-sly-list.image="${cardData.cardImage}">
+                              <sly data-sly-list.data="${image[0]}">
+                                <img data-sly-test="${imageList.index == 0}" data-src="${data[0]}"
+                                  class="cmp-image__image lazy" loading="lazy" alt="img">
+                              </sly>
+                            </sly>
+
+                          </picture>
+                          <span data-sly-test="${cardData.type == 'Video'}" title="play icon"
+                            class="icon-play playManual"></span>
+                          <span data-sly-test="${cardData.type == 'Podcasts'}" title="Icon podcast"
+                            class="icon-podcast playManual"></span>
+                        </a>
+                      </div>
+                    </div>
+
+                    <div class="cmp-teaser__content mc-card-content">
+                      <div class="mainbadge-area">
+                        <sly data-sly-list.data="${cardData.tags}">
+                          <a href="javascript:void(0);" class="mcbadge">${data}</a>
+                        </sly>
+                      </div><a href="${cardData.redirection}" aria-label="${cardData.title}" tabindex="0"
+                        class="cmp-teaser__title mc-card-title">${cardData.title}</a>
+                      <div class="cmp-teaser__description">
+                        <p aria-label="${cardData.description}" class="mc-card-desc">
+                          ${cardData.description}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="bottom-info">
+                      <div class="card-wrap"> <span class="icon-clock manual"></span>
+                        <p aria-label="${cardData.dateAndTime}" class="card-date">${cardData.dateAndTime}</p>
+                        <p aria-label="${cardData.duration}" class="card-time">${cardData.duration}</p>
+                      </div>
+                      <div aria-label="Total views ${cardData.views}" class="card-view"><span
+                          class="icon-view viewIcon"></span><span>${cardData.views}</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </sly>
+            </sly>
+
+            <sly data-sly-test="${dialogData.alignment == 'end'}">
+              <sly data-sly-use.card="${'com.hdfcbank.pws.core.models.BlogsModel'}">
+                <sly data-sly-test.data="${card.getReletedData}" />
+
+                <sly data-sly-list.cardData="${data}">
+
+
+                  <div class="teaser mc-card swiper-slide authorable-end">
+                    <div class="cmp-teaser card-choice">
+                      <div class="cmp-teaser__image">
+                        <div class="cmp-image mc-card-img-wrap">
+
+                          <sly data-sly-list.image="${cardData.cardImage}">
+                            <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+                          </sly>
+
+                          <a href="${cardData.redirection}">
+
+                            <span class="imgBadge">${cardData.type}</span>
+
+                            <picture class="d-block" data-sly-unwrap="${indexOfImage == 0}">
+                              <sly data-sly-list.image="${cardData.cardImage}">
+                                <sly data-sly-list.data="${image[0]}">
+                                  <source data-sly-test="${imageList.index != 0}" media="${image[1]}"
+                                    srcset="${data[0]}">
+                                </sly>
+                              </sly>
+                              <sly data-sly-list.image="${cardData.cardImage}">
+                                <sly data-sly-list.data="${image[0]}">
+                                  <img data-sly-test="${imageList.index == 0}" data-src="${data[0]}"
+                                    class="cmp-image__image lazy" loading="lazy" alt="img">
+                                </sly>
+                              </sly>
+
+                            </picture>
+                            <span data-sly-test="${cardData.type == 'Video'}" title="play icon"
+                              class="icon-play playManual"></span>
+                            <span data-sly-test="${cardData.type == 'Podcasts'}" title="Icon podcast"
+                              class="icon-podcast playManual"></span>
+                          </a>
+                        </div>
+                      </div>
+
+                      <div class="cmp-teaser__content mc-card-content">
+                        <div class="mainbadge-area">
+                          <sly data-sly-list.data="${cardData.tags}">
+                            <a href="javascript:void(0);" class="mcbadge">${data}</a>
+                          </sly>
+                        </div><a href="${cardData.redirection}" aria-label="${cardData.title}" tabindex="0"
+                          class="cmp-teaser__title mc-card-title">${cardData.title}</a>
+                        <div class="cmp-teaser__description">
+                          <p aria-label="${cardData.description}" class="mc-card-desc">
+                            ${cardData.description}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div class="bottom-info">
+                        <div class="card-wrap"> <span class="icon-clock manual"></span>
+                          <p aria-label="${cardData.dateAndTime}" class="card-date">${cardData.dateAndTime}</p>
+                          <p aria-label="${cardData.duration}" class="card-time">${cardData.duration}</p>
+                        </div>
+                        <div aria-label="Total views ${cardData.views}" class="card-view"><span
+                            class="icon-view viewIcon"></span><span>${cardData.views}</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                </sly>
+
+              </sly>
+            </sly>
+
+
+          </div>
+
+          <div class="swiper-pagination ${properties.swiperContainerClass}-pagination"
+            data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+
+          <div class="swiper-btn-wrap" data-sly-unwrap="${!swiperModel.getWrapperForBtn @ context='html'}">
+            <div class="swiper-button-prev ${properties.swiperContainerClass}-prev"
+              data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+            <div class="swiper-button-next ${properties.swiperContainerClass}-next"
+              data-sly-test="${swiperModel.getSliderNavigation  @context='html'}"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+    </sly>
+
+  </sly>
+</sly>

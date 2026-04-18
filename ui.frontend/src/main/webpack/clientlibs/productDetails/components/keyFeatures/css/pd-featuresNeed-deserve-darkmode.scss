@@ -1,0 +1,112 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .pd-features_wrapper {
+        >.cmp-container {
+            background: #171718 !important;
+
+            .section-title {
+                color: $white;
+            }
+
+            .sub-title {
+                color: $white;
+            }
+
+            .tabs-blocks .cmp-tabs__tablist>li {
+                background-color: #1b1b1b;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                color: $white;
+            }
+
+            .tabs-blocks {
+                >.cmp-tabs {
+                    .cmp-tabs__tabpanel {
+                        .cmp-teaser__description {
+                            @include respond-to(large) {
+                                background: unset;
+                                border-color: rgba(255, 255, 255, 0.2);
+                            }
+
+                            a {
+                                @include respond-to(large) {
+                                    color: #a3baf9;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .tabs-blocks .cmp-tabs__tablist>li.cmp-tabs__tab--active {
+                margin-right: -32px;
+                background-color: $lightblueD;
+                color: $colorgray;
+                box-shadow: 0px 8px 12.3px 0px rgba(0, 0, 0, 0.08);
+            }
+
+            .cmp-teaser__title {
+                @include respond-to(large) {
+                    background: #1b1b1b;
+                    color: #fff;
+                }
+            }
+        }
+    }
+    .cmp-feature-benefitscard {
+        
+        >.cmp-container{
+            .text{
+                >.cmp-extended-text{
+                    background:#292929 !important;
+                    .section-title{
+                        color: #FFF;
+                        border-bottom: 1px solid rgba(65, 69, 73, .4);;
+                    }
+                    ul{
+                        li{
+                            color:#fff;
+                            .item-heading{
+                                .icon-right-tick
+                                {
+                                    color: #fff;
+                                }
+                            }
+                        }
+                    }
+                    
+                }
+            }
+        }
+    }
+
+    @include respond-to(large) {
+
+        .tabs-blocks .cmp-tabs__tabpanel .cmp-teaser__title,
+        .tabs-blocks .cmp-tabs__tabpanel .cmp-teaser__title.active {
+            background-color: #1b1b1b;
+            color: #fff;
+            border-color:  rgba(255, 255, 255, 0.2);
+        }
+
+        .tabs-blocks .cmp-teaser__description {
+            background: #1b1b1b;
+            color: #fff;
+
+            &.show-acc {
+                background: #1b1b1b;
+                border-color: rgba(255, 255, 255, 0.2);
+            }
+
+            ::-webkit-scrollbar-thumb {
+                border-radius: 3px;
+                background: $lightblueD;
+            }
+
+            ::-webkit-scrollbar-track {
+                border-radius: 3px;
+                background: rgba(255, 255, 255, 0.2);
+            }
+        }
+    }
+}

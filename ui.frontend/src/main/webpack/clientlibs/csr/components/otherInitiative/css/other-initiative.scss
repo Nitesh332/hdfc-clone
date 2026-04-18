@@ -1,0 +1,127 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.other-initiative {
+  >.cmp-container {
+
+    .msme-whatslooking-wrap {
+
+      >.cmp-container {
+
+        .swiper {
+
+          .swiper-container {
+            max-width: 1038px;
+            margin: 0 auto;
+
+            .swiper-wrapper {
+              flex-wrap: wrap;
+              justify-content: flex-start;
+
+              @include respond-to(large) {
+                flex-wrap: nowrap;
+              }
+
+              .swiper-slide {
+                width: 326px;
+                margin-right: 1.875rem;
+                margin-bottom: 1.875rem;
+
+                &:nth-child(3n) {
+                  margin-right: 0;
+                }
+
+                &:nth-child(n+4):nth-child(-n+6) {
+                  margin-bottom: 0;
+                }
+
+                @include respond-to(extralarge) {
+                  margin-right: 18px;
+                  margin-bottom: 18px;
+                  // flex: 0 0 32%;
+                }
+
+                @include respond-to(large) {
+                  // flex: 0 0 auto;
+                  // width: auto;
+                  margin-bottom: 0;
+                  width: unset;
+                }
+
+                .card-img-container {
+                  .cmp-teaser {
+
+                    .cmp-teaser__content {
+                      .cmp-teaser__description {
+                        bottom: -16px;
+
+                        p {
+                          margin-top: 4px;
+                          margin-bottom: 4px;
+                        }
+
+                        h5 {
+                          a {
+                            margin-bottom: 2px;
+                          }
+                        }
+
+                        .teaser-desc {
+                          color: #fff;
+                          font-size: 1rem;
+                          font-family: OpenSans_Semibold;
+                          line-height: 20px;
+                          margin-bottom: 8px;
+
+                          .viewarrow-icon {
+                            margin-left: -8px;
+                            font-size: 12px;
+
+                            @include respond-to(large) {
+                              margin-left: 4px;
+                            }
+
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// DarkScreen 
+body.darkscreen {
+  .other-initiative-container {
+    >.cmp-container {
+      background: #161616 !important;
+    }
+  }
+}
+
+// Zoom Changes 
+
+@media screen and (min-width: 1080px) and (max-width: 1094px) {
+  .other-initiative {
+    >.cmp-container {
+      .msme-whatslooking-wrap {
+        >.cmp-container {
+          .swiper {
+            .swiper-container {
+              .swiper-wrapper {
+                .swiper-slide {
+                  flex: 0 0 32%;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

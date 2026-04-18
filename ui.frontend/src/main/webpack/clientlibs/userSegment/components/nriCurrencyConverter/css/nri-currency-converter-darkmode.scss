@@ -1,0 +1,140 @@
+@import "../../../../global/css/_variables";
+body.darkscreen {
+    .nri-currency-converter {
+        .currency-bannerbox-wrapper .form-control label,
+        .currency-bannerbox-wrapper .calc-amt-wrap .amt-val,
+        .currency-bannerbox-wrapper .calc-amt-wrap .amt-text,
+        .currency-bannerbox-wrapper .you-send-wrap .rupee,
+        .currency-bannerbox-wrapper .you-send-wrap .currency-input,
+        .currency-bannerbox-wrapper .dropdown-label .currency-label,
+        .currency-bannerbox-wrapper .dropdown-label::after,
+        .view-detail-wrap .view-detail,
+        .view-detail-wrap .view-detail::after {
+            color: $white;
+        }
+        .currency-bannerbox-wrapper {
+            .dropdown-menu a {
+                color: $black;
+            }
+        }
+        .banner_wrapper .banner-btn .btn {
+            color: $colorgray;
+            background-color: $lightblueD;
+            span {
+                color: $colorgray;
+            }
+        }
+        .banner_wrapper .banner-title,
+        .select-button_wrap .icon-arrow-down {
+            color: $white;
+        }
+        &.hl-type4 {
+            .banner-text_wrap {
+                .banner-title {
+                    color: $black700;
+                }
+            }
+        }
+        .bannerbox-innerbox,
+        .currency-bannerbox-innerbox_interest {
+            background: #1b1b1b;
+        }
+        .currency-bannerbox-innerbox_interest {
+            border: 1px solid rgba($color: $white, $alpha: 0.2);
+            .btn {
+                background: #A3BAF9;
+                color: #292929;
+            }
+        }
+        .bannerbox-contentwrap-inner {
+            background: rgba(175, 175, 175, 0.1);
+        }
+        .currency-bannerbox-wrapper .you-send-wrap,
+        .select-btn,
+        .currency-bannerbox-wrapper .calc-amt-wrap .icon {
+            background: $black800;
+            border: 0.888px solid rgba(249, 250, 251, 0.6);
+            color: $white;
+        }
+        .view-detail-wrap .view-detail {
+            background: $white;
+            border: 0.888px solid rgba(249, 250, 251, 0.6);
+            color: $black800;
+            &::after {
+                color: #292929;
+            }
+        }
+        // .button-parent .icon-arrow-down,
+        // .know-more-parent .know-more,
+        // .rateinterest,
+        // .form-group input[type="radio"]:checked+label,
+        // .form-group label {
+        //     color: $white;
+        // }
+        // .form-group label::after {
+        //     background: $colorPrimary;
+        // }
+        // .form-group label::before {
+        //     background: $white;
+        // }
+        // .form-group input[type="radio"]:checked+label::before {
+        //     border-color: $white;
+        //     background: $white;
+        // }
+        // .know-more-parent .know-more:hover {
+        //     text-decoration: underline;
+        // }
+        // .select-btn:before {
+        //     color: $neutral100;
+        // }
+        // .selector-wraplist .options {
+        //     background: $black800;
+        //     color: $white;
+        // }
+        // .selector-wraplist .options .select-option:hover {
+        //     color: $lightblueD;
+        // }
+        // .know-more-parent .apply-now:hover {
+        //     color: $neutral100;
+        //     background: transparent;
+        //     border: 1px solid $neutral100;
+        // }
+        // .offer-card_slider {
+        //     background: $black700;
+        //     .offer_description,
+        //     .offer-card_name,
+        //     .offer-small_text,
+        //     .offer_btn {
+        //         color: $white;
+        //     }
+        // }
+        // .offer-card_slider {
+        //     .swiper-pagination-bullet {
+        //         background-color: $primary50;
+        //     }
+        //     .swiper-pagination-bullet-active {
+        //         background: $lightblueD;
+        //     }
+        // }
+        // &.cl-banner {
+        //     .banner_wrapper .banner-title {
+        //         color: $black;
+        //     }
+        // }
+    }
+    .nri-currency-converter-two > .cmp-container .currency-bannerbox-wrapper .currency-bannerbox-innerbox_interest .you-send-wrap .rgt-wrap .rupee
+    {
+        color:#fff;
+    }
+    .nri {
+        .split-slide-panel {
+            &.type2 {
+                background: #000;
+                .sub-title,
+                .section-title {
+                    color: #fff;
+                }
+            }
+        }
+    }
+}

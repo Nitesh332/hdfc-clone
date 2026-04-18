@@ -1,0 +1,217 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.bd-container {
+  &.pt-0 {
+    padding-top: 0;
+  }
+}
+
+
+  .blog-details {
+    .money-choices {
+      .section-title {
+        margin-bottom: 1.375rem;
+      }
+    }
+  }
+
+
+.blogPage {
+  .faq-accordion {
+    .section-title {
+      display: block;
+    }
+
+    @include respond-to(small) {
+      padding-top: var(--padding-xs);
+      padding-bottom: var(--padding-xs);
+
+    }
+  }
+}
+
+.blog-details-wrapper {
+  >.cmp-container {
+
+    display: flex;
+    margin: 0 -0.9375rem;
+    position: relative;
+    align-items: flex-start;
+    outline: initial;
+
+    &.active {
+      display: block;
+      margin: 0;
+
+      .blog-details-head,
+      .bd-right,
+      .meta-right .btn,
+      .bd-bestThingSlider,
+      .social-share-wrapper {
+        display: none;
+      }
+
+      .bd-left {
+        max-width: 100%;
+      }
+
+      .bd-right {
+        max-width: none;
+        flex: 0;
+      }
+
+      .card-time {
+        margin-right: 5px;
+      }
+
+
+    }
+
+    @include respond-to(medium) {
+      .order-xs-1 {
+        order: 1;
+      }
+
+      .order-xs-2 {
+        order: 2;
+      }
+    }
+
+    @include respond-to(large) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    @include respond-to(medium) {
+      margin: 0;
+    }
+
+    .bd-left {
+      flex: 0 0 63%;
+      max-width: 63%;
+      padding: 0 0.875rem;
+      z-index: 1;
+
+      @include respond-to(large) {
+        padding: 0;
+        flex: 0 0 100%;
+        max-width: 100%;
+      }
+
+      .teaser-sec .category-best_wrap .teaser-despBox {
+        // padding: 2.625rem 0.9375rem 2.625rem 6.1875rem;
+        // max-width: 50%;
+        // @include respond-to(large) {
+        //     max-width: 100%;
+        //     padding: 1.9806rem 1.5rem 1.7469rem 1rem;
+        // }
+      }
+
+      .teaser-sec .container {
+        @include respond-to(small) {
+          padding: 0;
+        }
+      }
+
+    }
+
+    .bd-right {
+      flex: 0 0 37%;
+      max-width: 37%;
+      position: -webkit-sticky;
+      position: sticky;
+      top: 8.25rem;
+      margin-top: 1.75rem;
+      padding: 0 0.875rem;
+
+      &.stick {
+        position: fixed;
+        top: 0;
+      }
+
+      @include respond-to(large) {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 1rem;
+      }
+
+      @include respond-to(medium) {
+        position: static;
+        padding: 0;
+        margin-top: 0;
+      }
+    }
+
+    .d-xs-none {
+      @include respond-to(large) {
+        display: none;
+      }
+    }
+
+    .d-xs {
+      display: none;
+
+      .bd-link-wrap-dynamic {
+        @include respond-to(large) {
+           margin: 0;
+          }
+      }
+
+      @include respond-to(large) {
+        display: block;
+      }
+    }
+  }
+}
+
+.blog-details {
+  &.pageWrapper {
+    padding: 1px;
+  }
+}
+
+.progress-bar-container {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 6.95rem;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  border-radius: 0.25rem;
+  background: rgba(219, 220, 221, 0.4);
+  box-shadow: 0 0 5px $white;
+  z-index: 8;
+  margin-top: 0.5rem;
+
+  @include respond-to(large) {
+    top: 3.95rem;
+  }
+
+  >.cmp-container {
+    border-radius: 0.25rem;
+    height: 100%;
+    background-color: $colorPrimary;
+    transition: all 0.3s ease;
+  }
+}
+
+.blog-details {
+  .faq-accordion {
+    background-color: $neutral100;
+    display: block;
+
+    .btn-viewmore {
+      .btn {
+        font-family: $font-openregular;
+      }
+    }
+  }
+}
+
+.mob-hide-list {
+  @include respond-to(medium) {
+    display: none;
+  }
+}
+
+@import "blog-details-darkmode";

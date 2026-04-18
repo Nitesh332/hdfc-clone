@@ -1,0 +1,27 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+    .looking-options_wrapper {
+        .section-title,
+        .subtitle {
+            color: $white;
+        }
+        // .card-perks {
+        // background-color: #555;
+        // }
+        // .cp-content_wrap .cp-content_title,
+        // .cp-content_wrap .cp_description {
+        //     color: $white;
+        // }
+        // .cp-content_wrap .btn {
+        // background: $lightblueD;
+        // &:hover,
+        // &:focus {
+        // border-color: $lightblueD;
+        // }
+        // .icon-right {
+        // color: $colorgray;
+        // }
+        // }
+    }
+}

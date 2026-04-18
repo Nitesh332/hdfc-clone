@@ -1,0 +1,254 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+// Career Page (How We Hire)
+body.darkscreen {
+    .careers_hire-wrap {
+        background: #000;
+
+        picture {
+            img {
+                // filter: grayscale(1);
+                filter: brightness(0);
+            }
+        }
+    }
+}
+
+.careers_hire-wrap {
+    background: #00284b;
+    margin: 3.75rem 2rem 0 0;
+    // padding: 3rem 2.5625rem 4.25rem 2.5625rem;
+    border-radius: 1.5rem;
+    position: relative;
+
+    @include respond-to(extralarge) {
+        padding: 2rem;
+    }
+
+    @include respond-to(large) {
+        margin-top: 30px;
+        overflow: hidden;
+    }
+
+    @include respond-to(defaulttab) {
+        padding: 0;
+        // width: 300px;
+        margin: 30px 0;
+    }
+
+    .hire-main-title {
+        color: $white;
+        margin-bottom: 2.625rem;
+        text-align: center;
+
+        @include respond-to(mdlaptop) {
+            margin-bottom: 0;
+        }
+
+        @include respond-to(medium) {
+            margin-bottom: 2rem;
+        }
+
+        a {
+            color: $white;
+            text-align: center;
+        }
+    }
+
+    .hire-content {
+        .cmp-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 0;
+
+            @include respond-to(medium) {
+                flex-direction: column;
+            }
+        }
+    }
+
+    .hire-steps {
+        position: relative;
+        padding: 2.8125rem 0.5625rem;
+        width: calc(20% - 1.125rem);
+        margin: 0 0.5625rem;
+        border-radius: 1rem;
+        transition: ease-in-out 0.3s all;
+
+        .icon-wrap {
+            width: 3rem;
+            height: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            transition: ease-in-out 0.3s all;
+
+            &.card-icon {
+                color: $white;
+                font-size: 2.375rem;
+                line-height: 2.375rem;
+            }
+        }
+
+        .item-title {
+            display: block;
+            color: $white;
+            font-size: 18px;
+            font-family: $font-openbold;
+            line-height: 1.375rem;
+            text-align: center;
+            margin-top: 1.125rem;
+            transition: ease-in-out 0.3s all;
+            border: 0;
+            margin-bottom: 1rem;
+
+            @include respond-to(medium) {
+                font-size: 1rem;
+                margin-top: 1rem;
+                margin-bottom: .625rem;
+            }
+        }
+
+        .para {
+            display: block;
+            margin-top: 0.75rem;
+            color: $white;
+            text-align: center;
+            font-size: 0.75rem;
+            line-height: 1rem;
+            transition: ease-in-out 0.3s all;
+
+            @include respond-to(medium) {
+                font-size: 0.75rem;
+            }
+        }
+
+        &::after {
+            content: "";
+            width: 2px;
+            height: 70px;
+            border-right: 1px dashed #fff;
+            opacity: 0.3;
+            display: block;
+            position: absolute;
+            top: 2.5rem;
+            right: -10px;
+
+            @include respond-to(medium) {
+                display: none;
+            }
+
+            // transform: translateY(-50%);
+        }
+
+        &:last-child::after {
+            display: none;
+        }
+
+        &:hover {
+            background: $white;
+
+            .card-icon,
+            .item-title,
+            .para {
+                color: #00284b;
+            }
+        }
+
+        &:first-child {
+            @include respond-to(defaulttab) {
+                margin-top: 0;
+            }
+        }
+
+        @include respond-to(extralarge) {
+            padding: 1.875rem 0.625rem;
+            width: calc(33.33% - 1.125rem);
+            // width: 991px;
+            margin: 0.5625rem;
+
+            &:nth-child(3)::after {
+                display: none;
+            }
+        }
+
+        @include respond-to(medium) {
+            width: 100%;
+            margin: 1rem 0;
+            padding: 0.625rem 0;
+
+            &::after {
+                display: none;
+            }
+
+            &:hover {
+                background: #00284b;
+
+                .card-icon {
+                    color: $white;
+                }
+
+                .item-title {
+                    color: $white;
+                }
+
+                .para {
+                    color: $white;
+                }
+            }
+        }
+    }
+
+    .hire-contentwrapp {
+        position: absolute;
+        top: 50%;
+        z-index: 6;
+        left: 0;
+        transform: translateY(-50%);
+
+        @include respond-to(defaulttab) {
+            transform: translate(-50%, -50%);
+            left: 50%;
+            width: 100%;
+            padding: 1.875rem;
+        }
+
+        @include respond-to(large) {
+            position: relative;
+            top: inherit;
+            transform: none;
+        }
+
+        @include respond-to(medium) {
+            padding: 1.875rem 3.125rem;
+            top: 0;
+            transform: none;
+            left: 0;
+        }
+    }
+
+    picture {
+        object-fit: cover;
+
+        @include respond-to(extralarge) {
+            height: 500px;
+            display: block;
+        }
+
+        @include respond-to(large) {
+            object-fit: cover;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+        }
+    }
+}

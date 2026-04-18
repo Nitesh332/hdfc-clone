@@ -1,0 +1,151 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+  >.cmp-container {
+    .careEmployeeText {
+      padding-bottom: 1.875rem;
+
+      @include respond-to(large) {
+        padding-bottom: 1.5rem;
+        text-align: center;
+      }
+
+      .section-title {
+        padding-bottom: 0;
+        margin-bottom: 1rem;
+      }
+
+      .sub-title {
+        margin-bottom: 0;
+
+        @include respond-to(large) {
+          font-size: .875rem;
+        }
+      }
+
+      .sub-sec-heading {
+        font-size: 1.125rem;
+        color: #004c8f;
+        font-family: OpenSans_Bold;
+
+        @include respond-to(large) {
+          font-size: 1rem;
+        }
+      }
+    }
+
+    .carreers-our-employees.csr-ourvalues-slidewrapp {
+      &.query-cardwrapp-type1 {
+        >.cmp-container {
+          .csr-ourvalues-item {
+            width: calc(25% - 1rem);
+
+            a {
+              text-decoration: underline;
+              font-family: OpenSans_Semibold;
+            }
+
+            &:last-child {
+              margin-right: 0;
+            }
+
+            @include respond-to(large) {
+              &:last-child {
+                margin-bottom: 1rem;
+              }
+            }
+          }
+        }
+      }
+
+      &.query-cardwrapp-type2 {
+        >.cmp-container {
+          .csr-ourvalues-item {
+            width: calc(33.8% - 1rem);
+
+            &:last-child {
+              margin-right: 0;
+            }
+
+            @include respond-to(large) {
+              &:last-child {
+                margin-bottom: 0;
+              }
+            }
+          }
+        }
+      }
+      &.query-cardwrapp-type1,
+      &.query-cardwrapp-type2 {
+
+        >.cmp-container {
+          padding-bottom: 2rem;
+          display: flex;
+          justify-content: space-between;
+
+          @include respond-to(large) {
+            flex-direction: column;
+            padding-bottom: 0;
+          }
+
+          .csr-ourvalues-item {
+            margin: 0 1rem 0 0;
+            position: relative;
+            @include respond-to(large) {
+              width: 100%;
+              max-width: none;
+              margin-right: 0;
+              margin-bottom: 1rem;
+            }
+
+            >.cmp-teaser {
+              height: 305px;
+              @include respond-to(large) {
+                height: auto;
+                min-height: 100%;
+              }
+            }
+
+            p:first-child {
+              .vigil-subtitle {
+                @include respond-to(large) {
+                  width: 7.375rem;
+                  height: 7.375rem;
+                }
+
+              }
+            }
+
+            .cmp-teaser__action-container {
+              width: calc(100% - 3rem);
+            }
+
+            a {
+              text-decoration: underline;
+              font-family: OpenSans_Semibold;
+            }
+
+            &:last-child {
+              margin-right: 0;
+            }
+
+          }
+        }
+      }
+
+    }
+
+  }
+}
+
+body.darkscreen {
+  .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+    >.cmp-container {
+      .careEmployeeText {
+        .sub-sec-heading {
+          color: #a3baf9;
+        }
+      }
+    }
+  }
+}

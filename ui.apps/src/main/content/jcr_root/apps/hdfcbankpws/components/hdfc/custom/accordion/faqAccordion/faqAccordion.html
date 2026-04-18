@@ -1,0 +1,106 @@
+<sly data-sly-use.detailObj="${'com.hdfcbank.pws.core.models.AccordionModal'}">
+  <sly data-sly-test.detailObjCFData="${detailObj.getContentFragmentData}" />
+  <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+  <sly data-sly-list.detailProps="${caConfig.getCAProperties}">
+    <div class="accordion panelcontainer cl-accordion ${detailProps.accordionType}" jsname="aosInit"
+      data-aos="${detailProps.aosEffect}" data-aos-duration="${detailProps.aosDuration}"
+      data-aos-delay="${detailProps.aosDelay}" data-aos-offset="${detailProps.aosOffset}"
+      data-aos-anchor="${detailProps.aosAnchor}" data-aos-anchor-placement="${detailProps.aosAnchorPlacement}"
+      data-delaystep="${detailProps.aosDelayStep}" data-onparent="${detailProps.listApplyParent}"
+      data-durationstep="${detailProps.aosDurationStep}">
+      <div id="detailed-accordion" class="cmp-accordion" data-bgcolor="${detailProps.backgroundColor}">
+        <sly data-sly-list.detailEntry="${detailObjCFData.keySet}">
+          <sly data-sly-list.detailData="${detailObjCFData[detailEntry]}">
+            <div class="cmp-accordion__item">
+              <h2
+                class="cmp-accordion__header ${detailDataList.count.toString == detailProps.expandedItems.toString ? 'active' : ''}"
+                data-sly-element="${detailProps.headingElement @ context='elementName'}">
+                <button id="detailed-accordion-item-fbe5440e0${detailDataList.count}-button"
+                  class="cmp-accordion__button ${detailDataList.count.toString == detailProps.expandedItems.toString ? 'active' : ''} ${detailProps.iconBeforeTitle}"
+                  data-bgcolor="${detailProps.backgroundColor}" data-titlebgcolor="${detailProps.titleBgColor}"
+                  type="button">
+                  <span class="cmp-accordion__title">${detailData.accordion_title @ context='html'}</span>
+                  <span class="cmp-accordion__icon" data-iconAfter="${detailProps.iconAfterTitle}"
+                    data-iconAfterExpended="${detailProps.iconAfterTitleExpended}"
+                    data-accordIcon="${detailProps.iconArrowColor}"></span>
+                </button>
+              </h2>
+              <div id="detailed-accordion-item-${detailDataList.count}-panel"
+                class="cmp-accordion__panel ${detailDataList.count.toString == detailProps.expandedItems.toString ? 'active' : ''}"
+                data-bgcolor="${detailProps.backgroundColor}"
+                data-sly-test="${detailProps.accordionType == 'detailAccordion'}">
+                <div class="container responsivegrid accordion-content">
+                  <div id="container-text-panel" class="cmp-container">
+                    <div class="text accord-subtitle">
+                      <div id="text-${detailDataList.count}" class="cmp-extended-text">
+                        ${detailData.accordion_item @ context='html'}
+                      </div>
+                    </div>
+                    <div class="container data-content_wrap">
+                      <div class="cmp-container">
+                        <sly data-sly-list.detailSecondData="${detailData.innerData}">
+                          <div class="extendedteaser teaser accord-content_box"
+                            style="background-color: ${detailProps.cardBackgroundColor @ context='styleString'}">
+                            <div id="extendedteaser-24ea3c435f" class="cmp-teaser">
+                              <div class="cmp-teaser__content">
+                                <div class="cmp-teaser__description">
+                                  <h4 data-sly-element="${detailProps.descHeadingElement @ context='elementName'}">
+                                    <span class="${detailSecondData.cardIcon}"
+                                      style="background-color: ${detailProps.iconBackgroundColor @ context='styleString'}; color: ${detailProps.iconColor @ context='styleString'}"></span>
+                                    <span class="sub-title">${detailSecondData.cardTitle @ context='html'}</span>
+                                  </h4>
+                                  <span class="accordion-description">
+                                    ${detailSecondData.cardDesc @ context='html'}
+                                  </span>
+                                </div>
+                                <div class="cmp-teaser__action-container">
+                                  <a class="cmp-teaser__action-link rmaccordion-link ${detailSecondData.linkClassName @ context='text'}"
+                                    target="${detailSecondData.target?'_blank':'_self'}"
+                                    rel="${detailSecondData.enableNoFollow?'nofollow':''}"
+                                    title="${detailSecondData.accordionLinkText}"
+                                    href="${detailSecondData.accordionLink}"
+                                    aria-label="${detailSecondData.accordionLinkText}"
+                                    style="background-color: ${detailSecondData.linkBackgroundColor @ context='styleString'}; color: ${detailSecondData.linkTextColor @ context='styleString'}">${detailSecondData.accordionLinkText
+                                    @ context='html'}
+                                  </a>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </sly>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="faq-accordion-item${detailDataList.count}-panel"
+                class="cmp-accordion__panel ${detailDataList.count.toString == detailProps.expandedItems.toString ? 'active' : ''}"
+                role="region" aria-labelledby="${detailDataList.count}-button" data-cmp-hook-accordion="panel"
+                data-sly-test="${detailProps.accordionType == 'faqAccordion'}">
+                <div class="accordion-faq_content">
+                  <div id="text-${detailDataList.count}" class="accordion-faq_description">
+                    ${detailData.accordion_item @context='html'}
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </sly>
+        </sly>
+      </div>
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'childAosField'}">
+          <sly data-sly-list.childAosItems="${caData.children}">
+            <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+              data-multiple="${childAosItems.applyOnMultiple}" />
+          </sly>
+        </sly>
+      </sly>
+    </div>
+  </sly>
+  <sly data-sly-test="${!pageProperties.faqschema}">
+    ${detailObj.getSchema @context='scriptComment'}
+  </sly>
+</sly>

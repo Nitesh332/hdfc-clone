@@ -1,0 +1,196 @@
+<sly data-sly-use.footerData="${'com.hdfcbank.pws.core.models.HeaderMenuModel'}">
+  <sly data-sly-test.footerCFData="${footerData.getDataRefrence}" />
+  <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+  <sly data-sly-list.footer="${caConfig.getCAProperties}">
+
+    <footer id="footer" jsname="aosInit" data-aos="${footer.aosEffect}" data-aos-duration="${footer.aosDuration}"
+      data-aos-delay="${footer.aosDelay}" data-aos-offset="${footer.aosOffset}" data-aos-anchor="${footer.aosAnchor}"
+      data-aos-anchor-placement="${footer.aosAnchorPlacement}" data-delaystep="${footer.aosDelayStep}"
+      data-onparent="${footer.listApplyParent}" data-durationstep="${footer.aosDurationStep}">
+
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'childAosField'}">
+          <sly data-sly-list.childAosItems="${caData.children}">
+            <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+              data-multiple="${childAosItems.applyOnMultiple}" />
+          </sly>
+        </sly>
+      </sly>
+
+      <div class="box-container">
+        <div class="cmp-container">
+          <div class="footer-head">
+            <h3 
+              aria-label="${footer.heading}" tabindex="0" class="footer-heading aos-init aos-animate">
+              ${footer.heading}</h3>
+            <ul class="top-actions">
+              <sly data-sly-list.contactMulti="${caConfig.getCAResource.children}">
+                <sly data-sly-test="${contactMulti.name=='actionMultifield'}">
+                  <sly data-sly-list.contactMultiItem="${contactMulti.children}">
+                    <li><a  href="${contactMultiItem.link}" title="${contactMultiItem.text}"
+                        aria-label="${contactMultiItem.text}" class="ft-action-box"> <span
+                          class="icon ${contactMultiItem.actionOption}"></span>${contactMultiItem.text}</a>
+                    </li>
+                  </sly>
+                </sly>
+              </sly>
+            </ul>
+          </div>
+          <div class="footer-body">
+            <sly data-sly-list.levelOneKey="${footerCFData.keySet}">
+              <sly data-sly-list.levelOneData="${footerCFData[levelOneKey]}">
+                <div data-sly-test="${levelOneData.text && levelOneData.text != 'Quick Links'}" 
+                   class="ft-list-wrap">
+                  <h4 tabindex="0" class="ft-list-title">${levelOneData.text}<span class="icon icon-arrow-right"></span>
+                  </h4>
+                  <ul class="ft-list">
+                    <sly data-sly-list.levelTwoKey="${levelOneData.keySet}">
+                      <sly data-sly-list.levelTwoData="${levelOneData[levelTwoKey]}">
+                        <li data-sly-test="${levelTwoData.text}"><a href="${levelTwoData.link}"
+                            title="${levelTwoData.text}" aria-label="${levelTwoData.text}"
+                            class="ft-link">${levelTwoData.text}</a></li>
+                      </sly>
+                    </sly>
+                  </ul>
+                </div>
+              </sly>
+            </sly>
+          </div>
+          <div  
+            class="footer-quicklinks">
+            <sly
+              data-sly-use.quickLinkData="${'com.hdfcbank.pws.core.models.HeaderMenuModel' @dataRefrenceQuickLink=footer.dataRefrenceQuickLink.toString}">
+              <sly data-sly-test.quickLinkCFData="${quickLinkData.getDataRefrence}" />
+              <sly data-sly-list.levelOneKey="${quickLinkCFData.keySet}">
+                <sly data-sly-list.levelOneData="${quickLinkCFData[levelOneKey]}">
+                  <div data-sly-test="${levelOneData.text}" class="ql-wrap">
+                    <h4 data-sly-test="${levelOneData.text}" tabindex="0" class="ql-index">
+                      ${levelOneData.text} </h4>
+                    <ul class="ql-list">
+                      <sly data-sly-list.levelTwoKey="${levelOneData.keySet}">
+                        <sly data-sly-list.levelTwoData="${levelOneData[levelTwoKey]}">
+                          <li data-sly-test="${levelTwoData.text}"><a href="${levelTwoData.link}"
+                              title="${levelTwoData.text}" class="ql-link">${levelTwoData.text}</a>
+                          </li>
+                        </sly>
+                      </sly>
+                    </ul>
+                  </div>
+                </sly>
+              </sly>
+            </sly>
+            <div class="btnWrap">
+              <button id="ql-viewmore" type="button">View More</button>
+            </div>
+          </div>
+          <div class="footer-form">
+            <div class="form-group hdfc-group">
+              <div 
+                class="field-wrap select-wrap icon-arrow-down">
+                <select id="hdfcwebsite" aria-label="select hdfc websites">
+                  <sly data-sly-list.hdfcGroupmulti="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${hdfcGroupmulti.name=='hdfcGroupmultifield'}">
+                      <sly data-sly-list.hdfcGroupmultiItem="${hdfcGroupmulti.children}">
+                        <option data-sly-test="${hdfcGroupmultiItemList.first}" data-href="${hdfcGroupmultiItem.groupLink}" data-target="${hdfcGroupmultiItem.groupLinkTarget}"
+                        data-follow-index="${hdfcGroupmultiItem.groupOtionCheck ? 'nofollow' :''}" selected="">
+                          ${hdfcGroupmultiItem.hdfcGroupOption}</option>
+                        <option data-sly-test="${!hdfcGroupmultiItemList.first}" data-href="${hdfcGroupmultiItem.groupLink}"  data-target="${hdfcGroupmultiItem.groupLinkTarget}"
+                        data-follow-index="${hdfcGroupmultiItem.groupOtionCheck ? 'nofollow' :''}">${hdfcGroupmultiItem.hdfcGroupOption}</option>
+                      </sly>
+                    </sly>
+                  </sly>
+                </select>
+              </div>
+              <div 
+                class="field-wrap icon-arrow-down">
+                <select id="hdfcgroup" aria-label="select hdfc groups">
+                  <sly data-sly-list.hdfcSubGroupmulti="${caConfig.getCAResource.children}">
+                    <sly data-sly-test="${hdfcSubGroupmulti.name=='hdfcSubGroupmultifield'}">
+                      <sly data-sly-list.hdfcSubGroupmultiItem="${hdfcSubGroupmulti.children}">
+                        <option data-sly-test="${hdfcSubGroupmultiItemList.first}" selected="" data-href="${hdfcSubGroupmultiItem.subGroupLink}"  data-target="${hdfcSubGroupmultiItem.subGroupLinkTarget}"
+                        data-follow-index="${hdfcSubGroupmultiItem.subGroupOtionCheck ? 'nofollow' :''}">${hdfcSubGroupmultiItem.hdfcSubGroupOption}</option>
+                        <option data-sly-test="${!hdfcSubGroupmultiItemList.first}" data-href="${hdfcSubGroupmultiItem.subGroupLink}" data-target="${hdfcSubGroupmultiItem.subGroupLinkTarget}"
+                        data-follow-index="${hdfcSubGroupmultiItem.subGroupOtionCheck ? 'nofollow' :''}">${hdfcSubGroupmultiItem.hdfcSubGroupOption}</option>
+                      </sly>
+                    </sly>
+                  </sly>
+                </select>
+              </div>
+            </div>
+            <div data-sly-test="${footer.emailSubscription}" data-element="fields" data-stacked="false" class="form-group subscribe">
+              <div id="email-wrap" class="field-wrap icon-envelope">
+                <input id="member_email" name="email_address" type="email" aria-label="Email Address"
+                  placeholder="Enter your email" required="" class="defaultInput emailsubcribe required">
+                <button type="button" class="subscribe-btn">${footer.subscriptionCta}</button>
+                <div class="error_message email_errorcolor">${footer.subscriptionError}
+                </div>
+                <div class="success_message">${footer.subscribeSuccessMessage}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="box-container">
+          <div class="cmp-container">
+            <div class="top-info">
+              <div class="brand-logo"><a target="${footer.linkTarget}" href="${footer.brandIconLink}"
+                  title="${footer.brandAlt}"><img data-src="${footer.brandImage @ context='html'}" src
+                    alt="${footer.brandAlt}" width="178" height="35" class="hdfclogo lazy"></a></div>
+              <div class="ragistered-dicgc-wrap">
+                <div class="dicgc-content">
+                  <div class="image-wrap">
+                    <img data-src="${footer.qrCodeIcon @ context='html'}" src title="${footer.qrCodeAlt}"
+                      alt="${footer.qrCodeAlt}" loading="lazy" width="88" height="90" tabindex="0" class="lazy">
+                    <img data-src="${footer.dicgcLogo @ context='html'}" src title="${footer.dicgcLogoAlt}"
+                      alt="${footer.dicgcLogoAlt}" loading="lazy" width="92" height="91" tabindex="0" class="lazy">
+                  </div>
+                  <div class="txt-wrap">
+                    <h3 tabindex="0" class="txt-content">${footer.dicgcText}</h3><a href="${footer.dicgcLink}"
+                      target="_blank" class="dicgclink">${footer.dicgcLink}</a>
+                  </div>
+                </div>
+                <div class="logo-image-wrap">
+                  <img data-src="${footer.nortonSecuredIcon @ context='html'}" src
+                    title="${footer.nortonSecuredAlt} logo" alt="${footer.nortonSecuredAlt}" loading="lazy"
+                    width="60" height="35" tabindex="0" class="lazy">
+                  <img data-src="${footer.secureBankingIcon @ context='html'}" src
+                    title="${footer.secureBankingAlt} Logo" alt="${footer.secureBankingAlt}" loading="lazy"
+                    width="66" height="29" tabindex="0" class="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="bottom-links border-top">
+              <div class="copy-mobile">
+                <p>${footer.copyRight}</p>
+              </div>
+              <ul class="copytext">
+                <li class="copy-desktop">
+                  <p tabindex="0">${footer.copyRight}</p>
+                </li>
+                <sly data-sly-list.copyrightMulti="${caConfig.getCAResource.children}">
+                  <sly data-sly-test="${copyrightMulti.name=='copyrightMultifield'}">
+                    <sly data-sly-list.copyrightMultItem="${copyrightMulti.children}">
+                      <li><a href="${copyrightMultItem.link}" target="${copyrightMultItem.coprightTarget}"
+                          title="Cookie Policy">${copyrightMultItem.text}</a></li>
+                    </sly>
+                  </sly>
+                </sly>
+              </ul>
+              <div class="social-links">
+                <sly data-sly-list.socialMulti="${caConfig.getCAResource.children}">
+                  <sly data-sly-test="${socialMulti.name=='socialMultifield'}">
+                    <sly data-sly-list.socialMultiItem="${socialMulti.children}">
+                      <a href="${socialMultiItem.socialLink}" aria-label="${socialMultiItem.socialLabel}"
+                        class="social-icon"><span class="icon ${socialMultiItem.socialIcon}"></span></a>
+                    </sly>
+                  </sly>
+                </sly>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </sly>
+</sly>

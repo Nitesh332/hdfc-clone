@@ -14,7 +14,9 @@
     "prod": "webpack --config ./webpack.prod.js && clientlib --verbose",
     "start": "webpack-dev-server --open --config ./webpack.dev.js",
     "sync": "aemsync -d -p ../ui.apps/src/main/content",
-    "watch": "webpack-dev-server --config ./webpack.dev.js --env writeToDisk & chokidar -c \"clientlib\" ./dist & aemsync -w ../ui.apps/src/main/content"
+    "chokidar": "chokidar -c \"clientlib\" ./dist",
+    "aemsyncro": "aemsync -w ../ui.apps/src/main/content",
+    "watch": "npm-run-all --parallel start chokidar aemsyncro"
   },
   "devDependencies": {
     "@babel/core": "^7.0.0",
@@ -23,7 +25,7 @@
     "@typescript-eslint/eslint-plugin": "^5.7.0",
     "@typescript-eslint/parser": "^5.7.0",
     "acorn": "^6.1.0",
-    "aem-clientlib-generator": "^1.4.3",
+    "aem-clientlib-generator": "^1.8.0",
     "aemsync": "^4.0.1",
     "autoprefixer": "^9.2.1",
     "browserslist": "^4.2.1",
@@ -34,9 +36,7 @@
     "css-minimizer-webpack-plugin": "^3.2.0",
     "cssnano": "^5.0.12",
     "glob-import-loader": "^1.2.0",
-    "highcharts": "^10.3.1",
     "html-webpack-plugin": "^5.5.0",
-    "jquery": "^3.6.1",
     "mini-css-extract-plugin": "^2.4.5",
     "postcss": "^8.2.15",
     "postcss-loader": "^3.0.0",
@@ -47,17 +47,27 @@
     "terser-webpack-plugin": "^5.2.5",
     "ts-loader": "^9.2.6",
     "tsconfig-paths-webpack-plugin": "^3.2.0",
-    "typescript": "^4.8.3",
-    "webpack": "^5.65.0",
+    "typescript": "^4.8.2",
+    "webpack": "^5.76.0",
     "webpack-cli": "^4.9.1",
     "webpack-dev-server": "^4.6.0",
     "webpack-merge": "^5.8.0"
   },
+  "dependencies": {
+    "@google/generative-ai": "^0.15.0",
+    "@lottiefiles/lottie-player": "^2.0.4",
+    "aos": "^2.3.4",
+    "highcharts": "^11.4.1",
+    "html2canvas": "^1.4.1",
+    "html2pdf": "^0.0.11",
+    "html2pdf.js": "^0.10.1",
+    "install": "^0.13.0",
+    "jspdf": "^2.5.1",
+    "nouislider": "^15.7.1",
+    "responsivevoice": "^0.4.1"
+  },
   "browserslist": [
     "last 2 version",
     "> 1%"
-  ],
-  "dependencies": {
-    "virtual-select-plugin": "^1.0.47"
-  }
+  ]
 }

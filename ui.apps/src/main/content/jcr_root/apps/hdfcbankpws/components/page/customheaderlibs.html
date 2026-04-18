@@ -1,0 +1,53 @@
+<sly data-sly-test="${pageProperties.organizationschema}">
+    ${pageProperties.organizationschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.faqschema}">
+    ${pageProperties.faqschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.blogschema}">
+    ${pageProperties.blogschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.breadcrumbsschema}">
+    ${pageProperties.breadcrumbsschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.productschema}">
+    ${pageProperties.productschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.logoschema}">
+    ${pageProperties.logoschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.articleschema}">
+    ${pageProperties.articleschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.websiteschema}">
+    ${pageProperties.websiteschema @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${pageProperties.otherschema}">
+    ${pageProperties.otherschema @ context='scriptComment'}
+</sly>
+
+<sly data-sly-list.videoMultifield="${resource.children}">
+    <sly data-sly-test="${videoMultifield.name=='videoschema'}">
+        <sly data-sly-list.videoschema="${videoMultifield.children}" data-sly-test="${videoschema.video}">
+            ${videoschema.video @ context='scriptComment'}
+        </sly>
+    </sly>
+</sly>
+
+<sly data-sly-use.clientlib="core/wcm/components/commons/v1/templates/clientlib.html">
+    <sly data-sly-call="${clientlib.css @ categories='hdfcbankpws.base'}"/>
+</sly>
+<sly data-sly-include="categories-css.html"></sly>
+
+<sly data-sly-resource="${'contexthub' @ resourceType='granite/contexthub/components/contexthub'}"/>
+
+
+<sly data-sly-test="${!properties.disablegtm}">
+    ${inheritedPageProperties.googletagmanager @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!properties.disableanalytics}">
+    ${inheritedPageProperties.analytics @ context='scriptComment'}
+</sly>
+<sly data-sly-test="${!properties.disablesearchconsole}">
+    ${inheritedPageProperties.searchconsole @ context='scriptComment'}
+</sly>

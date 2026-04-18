@@ -1,0 +1,465 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.grievancelevel {
+    color: $colorPrimary;
+    font-family: $font-openbold;
+    font-size: 1.125rem;
+    line-height: normal;
+    text-align: center;
+}
+
+.gr-offer-wrapper {
+    position: relative;
+    text-align: center;
+    color: $white;
+
+    .officer-container {
+        position: relative;
+    }
+
+    .sec-description {
+        font-family: $font-openregular;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        @include respond-to(medium) {
+            font-size: 1rem;
+        }
+    }
+
+    .pic-grievance {
+      picture {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+      }
+
+      .cmp-image__image {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    .info-text {
+        font-family: $font-openbold;
+        font-size: 1.125rem;
+        margin-bottom: 0.75rem;
+        display: block;
+
+        @include respond-to(large) {
+            font-size: 1rem;
+        }
+    }
+
+    .sub-head {
+        color: $white;
+        text-align: center;
+        display: block;
+    }
+
+    .text {
+        padding-bottom: 1.875rem;
+
+        @include respond-to(large) {
+            padding-bottom: 1.5rem;
+        }
+    }
+
+    .officer-card-wrapper {
+      >.cmp-container {
+        margin-bottom: 2.125rem;
+        display: flex;
+
+        .grievanceRedressalOfficer {
+            padding: 1rem;
+            @include rounded(0.5rem);
+            background: linear-gradient(0deg, #FFF 0%, #FFF 100%), #FFF;
+            width: calc(33.33% - 16px);
+  
+            &:not(:last-child) {
+                margin-right: 1rem;
+            }
+  
+            &:last-of-type{
+                margin-bottom: 0;
+            }
+  
+            .card-head {
+                color: $colorDarkGrey900;
+                font-family: $font-openbold;
+                font-size: 1.125rem;
+                text-align: left;
+                margin-bottom: 1.125rem;
+  
+                @include respond-to(large) {
+                    font-size: 1rem;
+                    margin-bottom: 1rem;
+  
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+                }
+            }
+  
+            .hr {
+                height: 0.125rem;
+                @include rounded(0.25rem);
+                background: rgba(217, 217, 217, 0.50);
+            }
+  
+            .office-name {
+                color: $colorPrimary;
+                font-family: $font-opensemibold;
+                font-size: 1.125rem;
+                text-align: left;
+                margin-top: 1rem;
+                margin-bottom: 0.75rem;
+  
+                @include respond-to(large) {
+                    font-size: 1rem;
+                }
+            }
+  
+            .contact-wrapper {
+                display: flex;
+  
+                // gap: 1rem;
+                @media screen and (max-width: 1200px) {
+                    flex-direction: column;
+                }
+  
+                @include respond-to(large) {
+                    flex-direction: column;
+                }
+            }
+  
+            .breakline {
+                display: block;
+  
+                @media screen and (max-width: 1200px) {
+                    display: inline;
+                }
+  
+                @include respond-to(large) {
+                    display: inline;
+                }
+            }
+  
+            .phone-no {
+                color: $colorPrimary;
+                font-family: $font-opensemibold;
+                font-size: 1rem;
+                line-height: 1.25rem;
+                margin-top: 0.5rem;
+                margin-bottom: 0.3125rem;
+                display: block;
+            }
+  
+            .online-form {
+                color: $colorDarkGrey900;
+                font-size: 1rem;
+                line-height: 1.4rem;
+                font-family: $font-opensemibold;
+                margin-bottom: 0.5rem;
+                margin-top: 0.5rem;
+            }
+  
+            .font-icon {
+                width: 28px;
+                height: 28px;
+                padding: 0.1875rem;
+                background: #e1eefa;
+                color: #004c8f;
+                margin-right: 0.625rem;
+                display: inline-block;
+                font-size: 1.375rem;
+                @include rounded(0.3125rem);
+            }
+  
+            .phone-day {
+                font-size: 0.875rem;
+                font-family: $font-openregular;
+                color: $colorgray;
+                line-height: 1.4rem;
+  
+                @include respond-to(large) {
+                    margin-top: 0.75rem;
+                    display: block;
+                    width: 100%;
+                }
+            }
+  
+            .phone-wrap {
+                padding: 1rem;
+                @include rounded(0.25rem);
+                background: rgba(217, 217, 217, 0.20);
+                text-align: left;
+                width: 50%;
+                margin-right: 1rem;
+  
+                @media screen and (max-width: 1200px) {
+                    width: 100%;
+                    width: 100%;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                    margin-bottom: 0.75rem;
+                }
+  
+                @include respond-to(large) {
+                    width: 100%;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                    margin-right: 0;
+                    margin-bottom: 0.75rem;
+                }
+            }
+  
+            .form-wrap {
+                padding: 1rem;
+                @include rounded(0.25rem);
+                background: rgba(217, 217, 217, 0.20);
+                text-align: left;
+                width: 50%;
+  
+                @media screen and (max-width: 1200px) {
+                    width: 100%;
+                    width: 100%;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                }
+  
+                @include respond-to(large) {
+                    width: 100%;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                }
+            }
+  
+            .grievance-cell-wrap {
+                display: flex;
+                @include rounded(0.25rem);
+                background: rgba(217, 217, 217, 0.20);
+                margin-top: 1rem;
+                padding: 1rem;
+                align-items: start;
+                // gap: 6px;
+                color: #000;
+                text-align: left;
+                margin-bottom: 1.5rem;
+  
+                @media screen and (max-width: 1200px) {
+                    padding: 0.5625rem;
+                }
+  
+                @include respond-to(large) {
+                    padding: 0.6875rem;
+                    margin-bottom: 1.0625rem;
+                }
+            }
+  
+            .location {
+                // width: 5%;
+                margin-top: 0.3125rem;
+  
+                @include respond-to(large) {
+                    margin-top: 0.1125rem;
+                }
+            }
+  
+            .icon-map-marker {
+                margin-right: 0.375rem;
+                font-size: 1rem;
+            }
+  
+            .icon-map-marker:before {
+                color: $colorPrimary;
+  
+                @include respond-to(large) {
+                    font-size: 0.875rem;
+                }
+            }
+  
+            .cell-wrap {
+                display: flex;
+                width: 95%;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 0.5rem;
+  
+                @media screen and (max-width: 1200px) {
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
+  
+                @include respond-to(large) {
+                    flex-direction: inherit;
+                    align-items: unset;
+                }
+            }
+  
+            .cell-address {
+                color: $colorgray;
+                font-family: $font-openregular;
+                font-size: 0.875rem;
+                line-height: 1.3125rem;
+            }
+  
+            .cell-head {
+                color: $colorgray;
+                font-family: $font-opensemibold;
+                font-size: 1rem;
+                line-height: 1.5rem;
+  
+                @include respond-to(large) {
+                    font-size: 0.875rem;
+                    line-height: 1.3125rem;
+                }
+            }
+  
+            .form-link {
+                display: flex;
+                align-items: center;
+                cursor: pointer;
+  
+                .online-link {
+                    color: $colorPrimary;
+                    font-family: $font-opensemibold;
+                    font-size: 0.75rem;
+                    margin-right: 0.25rem;
+                }
+  
+                .icon {
+                    font-size: 0.75rem;
+                }
+  
+                .icon-arrow-right-bold {
+                    transition: all .3s ease-in;
+                }
+  
+                .icon-arrow-right-bold:before {
+                    color: #ED232A;
+                }
+  
+                .write-to-us {
+                    color: $colorPrimary;
+                    font-family: $font-opensemibold;
+                    font-size: 0.75rem;
+                    font-style: normal;
+                    line-height: 1.5rem;
+                    margin-right: 0.25rem;
+                    width: max-content;
+                }
+  
+                &:hover {
+                    text-decoration: none;
+  
+                    .icon-arrow-right-bold {
+                        transform: translateX(0.375rem);
+                    }
+                }
+            }
+  
+            .notes {
+                // list-style-image: url("../images/astrict.svg");
+                list-style-position: outside;
+                text-align: left;
+                padding: 0 1rem 0.5rem 1rem;
+  
+                li {
+                    // color: $colorgray;
+                    color: #292929;
+                    position: relative;
+                    font-family: $font-openregular;
+                    font-size: 0.75rem;
+                    line-height: 1.125rem;
+  
+                    &:before {
+                        content: "*";
+                        position: absolute;
+                        top: 1px;
+                        left: -15px;
+                        color: #292929;
+                    }
+                }
+            }
+  
+            @include respond-to(large) {
+                width: 100%;
+                padding: 1rem 0.75rem;
+                margin-bottom: 1.5rem;
+            }
+  
+            &:last-child {
+                @include respond-to(large) {}
+            }
+        }
+  
+        @include respond-to(large) {
+            flex-direction: column;
+        }
+      
+      }
+
+    }
+
+    .officer-note {
+      padding-bottom: 0;
+      
+      .cmp-extended-text {
+
+        color: $white;
+        text-align: center;
+        font-family: $font-openbold;
+        font-size: 1.125rem;
+        line-height: normal;
+        
+        @include respond-to(large) {
+            font-size: 0.875rem;
+            font-family: $font-opensemibold;
+            padding: 0 1.75rem;
+          }
+        }
+    }
+}
+
+
+body.darkscreen {
+
+    .gr-offer-wrapper .officer-card-wrapper .officer-card,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .font-icon {
+        background: #161616;
+    }
+
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .office-name,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .phone-no,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .form-link .online-link,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .form-link .write-to-us,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .font-icon,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .icon-map-marker:before,
+    .level4,
+    .gr-offer-wrapper .level-head {
+        color: #A3BAF9;
+    }
+
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .notes li,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .notes li:before {
+        color: #b5b5b5;
+    }
+
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .card-head,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .phone-day,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .online-form,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .cell-address,
+    .gr-offer-wrapper .officer-card-wrapper .officer-card .cell-head {
+        color: $white;
+    }
+
+}

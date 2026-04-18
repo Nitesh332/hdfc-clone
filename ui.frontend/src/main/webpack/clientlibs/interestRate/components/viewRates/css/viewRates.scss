@@ -1,0 +1,239 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+.fixedDepo-Container{
+  .box-container{
+    >.cmp-container{
+      @include respond-to(medium){
+        padding: unset;
+      }
+      @include respond-to(xssmall){
+        padding: 0 16px;
+      }
+    }
+  }
+  .fixedDepo-wrap{
+    .cmp-container{
+      @include respond-to(large){
+        align-items: flex-start;
+      }
+      .ineterestrateleftdropdown{
+        @include respond-to(laptop){
+          flex: 0 0 275px;
+          max-width: 275px;
+        }
+        @include respond-to(large){
+          display: none;
+        }
+      }
+      .right-wrap{
+        @include respond-to(laptop){
+          flex: 0 0 calc(100% - 290px);
+          max-width: calc(100% - 290px);
+        }
+        @include respond-to(large){
+          max-width: unset;
+          flex: unset;
+        }
+        .viewrate{
+          .ir-accounts-details{
+            padding-bottom: 2rem;
+            @include respond-to(large){
+              padding-bottom: 1.5rem;
+            }
+            li{
+              a{
+                border-radius: 8px;
+                background: rgba(219, 220, 221, .3);
+                padding: 1.25rem;
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 1rem;
+                &:hover{
+                  .ir-acc-viewrate{
+                    .icon-arrow-right-bold{
+                      transform: translateX(5px);
+                    }
+                  }
+                }
+                @include respond-to(large){
+                  flex-direction: column;
+                  padding: 1rem;
+                  margin-bottom: .5rem;
+                }
+  
+                h1,h2,h3,h4,h5,h6{
+                  color: #004c8f;
+                  font-size: 1.125rem;
+                  line-height: 1.875rem;
+                  font-family: $font-openregular;
+                  @include respond-to(large){
+                    font-size: .875rem;
+                    line-height: 1.125rem;
+                    padding-bottom: .625rem;
+                  }
+                }
+                .ir-acc-viewrate{
+                  display: inline-flex;
+                  align-items: center;
+                  color: #374151;
+                  font-size: .875rem;
+                  line-height: 1.3125rem;
+                  font-family: $font-opensemibold;
+                  @include respond-to(large){
+                    font-size: .75rem;
+                    line-height: 1.125rem;
+                  }
+             
+                  .icon-arrow-right-bold{
+                    transform: translateX(0px);
+                    padding-left: .5rem;
+                    color: #ed232a;
+                    font-size: 12px;
+                    transition: all .3s ease-in;
+                    @include respond-to(large){
+                      padding-left: .3125rem;
+                      font-size: 10px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+          .buttonwithcolors{
+            text-align: center;
+          }
+        }
+        .need-section.ir-panel{
+          >.cmp-container{
+            padding-bottom: unset;
+            @include respond-to(medium){
+              padding-top: unset;
+            }
+          }
+        }
+        .ir-panel{
+          .il-senior-citizens{
+            >.cmp-container{
+              padding: unset;
+              .teaser_slider2{
+                  .cmp-teaser__content{
+                    .cmp-teaser__description{
+                      p{
+                        .sub-title{
+                          font-family: $font-openregular;
+                        }
+                      }
+                    }
+                  
+                }
+              }
+            }
+          }
+          .int-tab-lists{
+            .cmp-tabs__tablist{
+              &::-webkit-scrollbar{
+                display: none;
+              }
+              .cmp-tabs__tab{
+                .cmp-tabs__tab-tile{
+                  @include respond-to(large){
+                    font-size: .75rem;
+                    line-height: 1.125rem;
+                  }
+                }
+              }
+            }
+          }
+          .detailed-accordion{
+            .cl-accordion{
+              .cmp-accordion__item{
+                .cmp-accordion__header{
+                  .cmp-accordion__button{
+                    .cmp-accordion__title{
+                      font-size: 20px;
+                      line-height: 1.25rem;
+                      @media (max-width:1366px) {
+                        font-size: 16px;
+                      }
+                    }
+                  } 
+                } 
+              } 
+            
+            } 
+          }
+        }
+      }
+    }
+  }
+}
+
+
+body.darkscreen{
+  .fixedDepo-Container{
+    .fixedDepo-wrap {
+      >.cmp-container{
+        .right-wrap{
+          .viewrate {
+            .viewrates{
+                .ir-accounts-details{
+                  .ir-account-item{
+                    a{
+                      .ir-account-heading{
+                        color: #fff;
+                      }
+                      .ir-acc-viewrate{
+                        color: #a3baf9;
+                      }
+                      }
+                    }
+                  }
+                
+              }
+            }
+            .ir-panel{
+              .int-tab-lists{
+                .cmp-tabs__tabpanel{
+                  .fdAmtContent{
+                    >.cmp-container {
+                      .fdAmount-tablewrap{
+                        table{
+                          tbody{
+                            tr{
+                              .bgcolor01{
+                                background-color: #2d2d2d;
+                                color: #fff;
+                              }
+                              td{
+                                border-bottom: 1px solid rgba(255, 255, 255, .1);
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+              .detailed-accordion{
+                .accordion-content{
+                  > .cmp-container{
+                    .fdAmount-tablewrap{
+                      table{
+                        tbody{
+                          tr{
+                            td{
+                              border-bottom: 1px solid rgba(255, 255, 255, .1);
+                            }
+                          } 
+                        } 
+                      } 
+                    } 
+                  } 
+                } 
+              } 
+            }
+          }
+        }
+      } 
+    }
+  } 

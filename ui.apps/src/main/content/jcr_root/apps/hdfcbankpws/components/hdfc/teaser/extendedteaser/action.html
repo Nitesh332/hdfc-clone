@@ -1,0 +1,9 @@
+<sly data-sly-template.action="${@ action}">
+  <a class="cmp-teaser__action-link ${action.ctaClassName}" href="${action.link}" target='${action.linkTarget}' data-textcolor='${action.textColor}'
+    data-bgcolor='${action.bgColor}' data-bordercolor='${action.borderColor}' data-hoverbgcolor='${action.hoverBgColor}' rel="${action.enableNofollow}"
+    data-hovertextcolor='${action.hoverTextColor}'
+    data-iconcolor="${action.iconColor}" data-iconcolorhover="${action.iconColorHover}" title="${action.linkAltText ? action.linkAltText : action.text}">${action.text}
+    <span class="${action.iconClassName @context='html'} cmp-teaser__action-link-icon" data-unicode="${action.checkForCode ? action.unicode : '' @context='html'}"></span>
+  </a>
+  
+</sly>

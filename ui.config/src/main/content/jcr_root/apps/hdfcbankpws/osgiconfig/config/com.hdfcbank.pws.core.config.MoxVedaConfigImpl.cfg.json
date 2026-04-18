@@ -1,0 +1,13 @@
+{
+  "apiPath": "/etc/hdfcbankpws/processnine",
+  "languages": [
+    "hindi"
+  ],
+  "count": "5",
+  "domainUrl": "https://pws-hdfcsites-sit.adobecqms.net",
+  "notificationAuthenticationKey": "CF4B-2BCF-BDC8-186F-498D-141A-4CB9-604D",
+  "enabled": "false",
+  "notificationAPIURL": "https://pws-hdfcsites-sit.adobecqms.net/hindi/processpage",
+  "notificationHeader": "AuthKey",
+  "apiMethod": "Post"
+}

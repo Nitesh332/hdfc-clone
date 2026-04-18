@@ -1,0 +1,2213 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+
+  .split-slide-panel,
+  .corporatetrade {
+    .cmp-teaser__content {
+      .cmp-list__item {
+        .bf-checkmark {
+          color: $white;
+        }
+      }
+    }
+  }
+
+  .beneFeat-cards {
+    .cmp-teaser {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          >ul {
+            li {
+              .icon-right-tick {
+                color: $white;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .cmp-button-cbsMobileBtnCta {
+    .cmp-button-cta {
+      .cmp-button__icon {
+        color: #e02424;
+      }
+    }
+  }
+
+  // Corporate Banking Services
+  .corporate-page{
+    .container.corporate-bank-service{
+      >.cmp-container{
+        .container.linear-gradient{
+          >.cmp-container{
+            .grid-right{
+              >.cmp-container{
+                .msme-gloabltrade-slider{
+
+                  .swiper-container{
+
+                    .swiper-wrapper{
+                      .swiper-slide{
+
+                        &:last-child{
+                          margin-right: 0;
+                        }
+                        .beneFeat-cards{
+                          .cmp-teaser__content {
+                            .cmp-teaser__action-container{
+                              .kc-btn-outline{
+                                border-color: #fff;
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .corporate-page.linear-gradient{
+    >.cmp-container{
+      background: #15161a !important;
+    }
+  }
+
+  // Corporate Trade Component
+  .corporate-page{
+    .corTrade-tab_slider{
+      >.cmp-container{
+        .box-container.container{
+          >.cmp-container{
+            .container{
+              >.cmp-container{
+                .tabsWithSwiper{
+                  .cmp-tabs{
+                    .cmp-tabs__tabpanel{
+                      .container{
+                        >.cmp-container{
+                          .ka-card-wrapper{
+                            .swiper-container{
+                              .swiper-wrapper{
+                                .swiper-slide{
+                                  .teaser{
+                                    .cmp-teaser__content{
+                                      .cmp-teaser__action-container{
+                                        .kc-btn-outline{
+                                          &:hover{
+                                            border-color: #a3baf9;
+                                            color: #a3baf9;
+                                            background-color: transparent;
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.corporatetrade {
+
+  .uniq-tabsWrap {
+    .btn-viewall {
+      margin-top: 1.5rem;
+    }
+  }
+}
+.corporate-page section.corTrade-tab_slider
+{
+  .sub-title
+  {
+    @include respond-to(defaulttab) {
+      margin-bottom: .625rem;
+    }
+  }
+}
+.corporate-page section.corTrade-tab_slider > .cmp-container .container > .cmp-container .uniq-tabsWrap.corporatetabsWrap 
+{
+  .cmp-tabs .cmp-tabs_swiper .swiper-container .cmp-tabs__tablist
+  {
+    margin-top: 0;
+  }
+}
+.corporate-page .corTrade-tab_slider > .cmp-container .container > .cmp-container .uniq-tabsWrap.corporatetabsWrap .cmp-tabs .cmp-tabs_swiper .swiper-container
+{
+    margin-bottom: 0;
+   
+    .cmp-tabs__tablist{
+      @include respond-to(medium) {
+        box-shadow: none;
+      }
+      .cmp-tabs__tab
+      {
+        @include respond-to(defaulttab) {
+          width: auto !important;
+          line-height: 150%;
+       }
+      }
+    }
+    @include respond-to(defaulttab) {
+      margin-bottom: 1rem;
+      
+    }
+    @include respond-to(medium) {
+      box-shadow: .5rem .5rem 1.625rem .25rem rgba(137, 143, 150, .2);
+    }
+}
+.corporate-trade-swiper {
+  .corporate-trade-tabs-wrap {
+    position: relative;
+    border-radius: 8px;
+    border: 1px solid rgba(41, 41, 41, 0.1);
+    background: $white;
+    box-shadow: 8px 8px 26px var(--a, 4px) #898f9633;
+    padding: 0.75rem 0.625rem;
+    max-width: 61%;
+    min-width: 61%;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+    margin-top: 1.625rem;
+
+    @include respond-to(large) {
+      max-width: 100%;
+      min-width: 100%;
+    }
+
+    .corporate-trade-btns {
+      margin-bottom: 0;
+
+      .kd-tab-link {
+        background: none;
+        border: 0;
+        padding: 1rem;
+        font-size: 0.875rem;
+
+        &.cmp-tabs__tab--active {
+          background-color: #004c8f;
+          border-color: #004c8f;
+          color: $white;
+          font-family: $font-openbold;
+          padding: 1rem 1.75rem;
+        }
+      }
+
+      .swiper-wrapper {
+        justify-content: center;
+
+        .swiper-slide {
+          width: auto !important;
+        }
+      }
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-14px);
+      background: none;
+
+      &::after {
+        color: #004c8f;
+      }
+
+      &.swiper-button-disabled {
+        &::after {
+          color: rgba(0, 76, 143, 0.4);
+        }
+      }
+    }
+
+    .swiper-button-next {
+      right: -40px;
+    }
+
+    .swiper-button-prev {
+      left: -40px;
+    }
+  }
+}
+// .corporate-page{
+//   .split-slide-panel.corporate-bank-service
+//   {
+    
+//   }
+// }
+.split-slide-panel,
+.corporatetrade {
+  &.linear-gradient {
+    background-color: $white;
+  }
+
+  position: relative;
+  overflow: hidden;
+
+  &.corporate-bank-service {
+  
+    // padding: 5rem 0rem;
+    .swiper-pagination.benefit-slider-container-pagination
+    {
+      .swiper-pagination-bullet{
+        // background: rgba(255, 255, 255, .8);
+        &.swiper-pagination-bullet-active
+        {
+          // background: #fff;
+        }
+      }  
+    }
+    &.linear-gradient {
+      background: #1dd3dc;
+    }
+
+    @include respond-to(medium) {
+      // padding: 2.5rem 0rem;
+    }
+
+    >.cmp-container {
+      .cor-buisness-service {
+        img {
+          position: absolute;
+          top: 0;
+          z-index: 0;
+          width: 100%;
+
+          @include respond-to(medium) {
+            height: 100%;
+            opacity: 0.5;
+          }
+        }
+      }
+
+      .cbs--box-container {
+        padding: 0;
+        >.cmp-container {
+          // padding: 0;
+          position: absolute;
+          left: 0;
+          margin: auto;
+          right: 0;
+          bottom: 0;
+          top: 0;
+          display: flex;
+          align-items: center;
+
+          @include respond-to(large) {
+            position: static;
+            margin-bottom: 1.5rem;
+          }
+
+          @include respond-to(medium) {
+            position: relative;
+            z-index: 1;
+            padding: unset;
+            margin-bottom: 0;
+          }
+
+          .grid-wrap {
+            @include respond-to(large) {
+              justify-content: center;
+              width: 100%;
+            }
+
+            >.cmp-container {
+              @include respond-to(medium) {
+                flex: 0 0 345px;
+                max-width: 0 0 345px;
+                padding:0 16px;
+              }
+
+              .grid-left {
+                .cmp-container {
+                  .text {
+                    .cmp-extended-text {
+                      p {
+                        line-height: 0;
+
+                        .section-title {
+                          display: inline-block;
+                          margin-bottom: 0.75rem;
+                        }
+                      }
+                    }
+                  }
+
+                  .cmp-button-cbsDeskBtnCta {
+                    @include respond-to(large) {
+                      display: none;
+                    }
+
+                    .cmp-button-cta {
+                      padding: 0.85rem 1rem;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .cmp-button-cbsMobileBtnCta {
+        display: none;
+
+        @include respond-to(large) {
+          display: block;
+          text-align: center;
+        }
+
+        .cmp-button-cta {
+          margin: unset;
+        }
+      }
+    }
+
+    .swiper-btn-wrap {
+      &.d-none {
+        display: none;
+      }
+
+      position: absolute;
+      top: 53.5%;
+      margin-top: 1.5rem;
+    }
+
+    .btn-secondary {
+      margin-top: 6rem;
+    }
+
+    .section-title {
+      font-size: 2.375rem;
+
+      @include respond-to(extralarge) {
+        font-size: 2.175rem;
+      }
+
+      @include respond-to(medium) {
+        font-size: 1.5rem;
+      }
+    }
+
+    .btn-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .sub-title {
+      font-size: 1.25rem;
+
+      @include respond-to(extralarge) {
+        font-size: 1.15rem;
+      }
+
+      @include respond-to(medium) {
+        font-size: 1rem;
+      }
+    }
+
+    .desk-btn {
+      @include respond-to(large) {
+        display: none;
+      }
+    }
+
+    .mob-btn {
+      display: none;
+
+      @include respond-to(large) {
+        display: inline-block;
+        margin-top: 1rem;
+      }
+    }
+
+    .grid-right {
+      max-width: 65%;
+      background-color: unset;
+
+      @include respond-to(large) {
+        max-width: -webkit-calc(100% - 2.5rem);
+        max-width: calc(100% - 2.5rem);
+        margin: auto;
+      }
+
+      @include respond-to(large) {
+        overflow: visible;
+      }
+
+      .cmp-container {
+        .msme-gloabltrade-slider {
+          padding-right: 10px;
+          padding-bottom: unset;
+
+          .swiper-container {
+            .swiper-wrapper {
+              .swiper-slide {
+                .beneFeat-cards {
+                  border: unset;
+                  height: 100%;
+
+                  .cmp-teaser {
+                    padding: unset;
+                    height: 100%;
+                    @include respond-to(extralarge)
+                    {
+                      height: 100%;
+                    }
+                    @include respond-to(mdlaptop)
+                    {
+                      height: 100%;
+                    }
+                    .cmp-teaser__content {
+                      .cmp-teaser__description {
+                        >ul {
+                          overflow-y: auto;
+
+                          &::-webkit-scrollbar {
+                            width: 0.3125rem;
+                          }
+
+                          li {
+                            margin-bottom: 0.5rem;
+                            padding-left: 1.125rem;
+                            padding-bottom: unset;
+
+                            @include respond-to(medium) {
+                              font-size: 12px;
+                            }
+
+                            .icon-right-tick {
+                              top: 4px;
+                              font-size: 0.75rem;
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .swiper-button-next {
+      background-color: #f9fafb;
+
+      &.swiper-button-disabled {
+        background-color: rgba(255, 255, 255, 0.7);
+      }
+
+      &::after {
+        color: #004c8f;
+      }
+    }
+
+    .swiper-button-prev {
+      background-color: #f9fafb;
+
+      &.swiper-button-disabled {
+        background-color: rgba(255, 255, 255, 0.7);
+      }
+
+      &::after {
+        color: #004c8f;
+      }
+    }
+
+    .cmp-teaser__image {
+      .cmp-image__image {
+        @include respond-to(large) {
+          height: 8.75rem;
+        }
+      }
+    }
+  }
+
+  .uniq-tabs {
+    max-width: fit-content;
+    padding: 0.625rem 0.75rem;
+  }
+
+  .swiper-pagination {
+    display: none;
+
+    @include respond-to(large) {
+      display: block;
+      position: static;
+      // margin-top: 1rem;
+      margin-top: 0.625rem;
+      margin-bottom: unset;
+    }
+  }
+
+  .section-title {
+    margin-bottom: 0.75rem;
+  }
+
+  .sub-title {
+    font-size: 1.125rem;
+    line-height: normal;
+
+    @include respond-to(large) {
+      font-size: 1rem;
+      line-height: 1.5rem;
+    }
+  }
+
+  .grid-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 33%; 
+    @include respond-to(large){
+      position: unset;
+      top: 0%;
+    }
+
+    >.cmp-container {
+      flex: 0 0 19.9900rem;
+      max-width: 0 0 20.3125rem;
+    }
+  }
+
+  .grid-right {
+    max-width: 60%;
+    margin-left: auto;
+
+    @include respond-to(large) {
+      max-width: calc(100% - 2.5rem);
+      margin: auto;
+    }
+  }
+
+  .swiper-pagination {
+    display: none;
+
+    @include respond-to(large) {
+      display: block;
+    }
+  }
+
+  .swiper-slide {
+    height: auto;
+  }
+
+  .swiper-btn-wrap {
+    margin-top: 1.5rem;
+
+    @include respond-to(large) {
+      display: none;
+    }
+  }
+
+  .text-md-center {
+    @include respond-to(large) {
+      text-align: center;
+    }
+  }
+
+  .panelSlider {
+    @include respond-to(large) {
+      overflow: visible;
+    }
+  }
+
+  .cmp-teaser {
+    @include rounded(0.5rem);
+    border: 1px solid rgba(41, 41, 41, 0.1);
+    background: #fff;
+    height: 100%;
+    transition: all 0.3s ease;
+
+    .cmp-image__image {
+      transition: all 0.3s ease;
+    }
+
+    .cmp-teaser__content {
+      padding: 0.75rem 1.5rem 1.1875rem;
+
+      @include respond-to(medium) {
+        padding: 1rem 0.75rem 1.5rem;
+      }
+
+      .cmp-teaser__title {
+        color: $colorDarkGrey900;
+        font-family: $font-openbold;
+        font-size: 1.25rem;
+        line-height: 1.875rem;
+        margin-bottom: 1rem;
+
+        @include respond-to(medium) {
+          font-size: 1.125rem;
+          line-height: normal;
+          margin-bottom: 0.75rem;
+        }
+      }
+
+      ul {
+        height: 9.125rem;
+        overflow-y: auto;
+        margin-bottom: 1rem;
+        padding-right: 0.375rem;
+
+        &::-webkit-scrollbar {
+          width: 0.3125rem;
+        }
+      }
+
+      .cmp-list__item {
+        color: $colorgray;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        line-height: 1.3125rem;
+        margin-bottom: 0.5rem;
+        padding-left: 1.125rem;
+        position: relative;
+
+        @include respond-to(medium) {
+          font-size: 0.75rem;
+          line-height: normal;
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        .bf-checkmark {
+          color: #31c48d;
+          font-size: 0.75rem;
+          position: absolute;
+          left: 0;
+          top: 5px;
+        }
+      }
+
+      p {
+        color: $colorgray;
+        font-family: $font-openregular;
+        font-size: 0.875rem;
+        line-height: 1.3125rem;
+        margin-bottom: 1.5rem;
+      }
+
+      &:hover {
+        .cmp-image__image {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .cmp-teaser__image {
+    padding: 1rem 1rem 0;
+
+    .cmp-image {
+      border-radius: 0.5rem;
+      overflow: hidden;
+    }
+
+    .cmp-image__image {
+      object-fit: cover;
+      width: 100%;
+      border-radius: 0.5rem;
+
+      @include respond-to(extralarge) {
+        height: 8.75rem;
+      }
+    }
+  }
+
+  .cmp-teaser__content {
+    padding: 0.75rem 1.5rem 1.1875rem;
+
+    @include respond-to(medium) {
+      padding: 1rem 0.75rem 1.5rem;
+    }
+
+    .cmp-teaser__title {
+      color: $colorDarkGrey900;
+      font-family: $font-openbold;
+      font-size: 1.25rem;
+      line-height: 1.875rem;
+      margin-bottom: 1rem;
+
+      @include respond-to(medium) {
+        font-size: 1.125rem;
+        line-height: normal;
+        margin-bottom: 0.75rem;
+      }
+    }
+
+    .list {
+      height: 9.125rem;
+      overflow-y: auto;
+      margin-bottom: 1rem;
+      padding-right: 0.375rem;
+
+      &::-webkit-scrollbar {
+        width: 0.3125rem;
+      }
+    }
+
+    .cmp-list__item {
+      color: $colorgray;
+      font-family: $font-openregular;
+      font-size: 0.875rem;
+      line-height: 1.3125rem;
+      margin-bottom: 0.5rem;
+      padding-left: 1.125rem;
+      position: relative;
+
+      @include respond-to(medium) {
+        font-size: 0.75rem;
+        line-height: normal;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .bf-checkmark {
+        color: #31c48d;
+        font-size: 0.75rem;
+        position: absolute;
+        left: 0;
+        top: 5px;
+      }
+    }
+
+    p {
+      color: $colorgray;
+      font-family: $font-openregular;
+      font-size: 0.875rem;
+      line-height: 1.3125rem;
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  .cmp-teaser__action-container {
+    display: flex;
+    align-items: center;
+
+    .kc-btn {
+      margin-right: 1.25rem;
+      padding: 0.5625rem 1rem;
+
+      @include respond-to(smdesktop) {
+        margin-right: 0.5rem;
+        padding: 0.375rem 0.75rem;
+      }
+    }
+
+    .kc-btn-outline {
+      @include rounded(0.5rem);
+      border: 1px solid #004c8f;
+      color: #292929;
+      padding: 0.5625rem 1rem;
+
+      @include respond-to(smdesktop) {
+        margin-right: 0.5rem;
+        padding: 0.375rem 0.75rem;
+      }
+
+      &:hover {
+        color: $white;
+        background-color: $colorPrimary;
+      }
+    }
+  }
+}
+
+.agriOther-loans {
+  background: #fcf9f1;
+  position: relative;
+
+  .bg-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .cmp-teaser__content {
+    .cmp-list__item {
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0.25rem;
+        top: 0.5rem;
+        width: 0.25rem;
+        height: 0.25rem;
+        border-radius: 50%;
+        background-color: $colorgray;
+      }
+    }
+  }
+}
+
+.agriOther-loans {
+  .cmp-image {
+    display: flex;
+  }
+}
+
+
+
+.corporate {
+  .corporate-trade-swiper .corporate-trade-tabs-wrap .corporate-trade-btns {
+    .kd-tab-link.cmp-tabs__tab--active {
+      font-family: $font-openregular;
+    }
+
+    .kd-tab-link {
+      padding: 0.625rem 1.75rem;
+    }
+  }
+
+  .split-slide-panel .sub-title,
+  .corporatetrade .sub-title {
+    font-size: 1.25rem;
+  }
+}
+
+// Corporate Banking Service
+.corporate-page {
+  .split-slide-panel {
+    padding: 2.5rem 0;
+
+    @include respond-to(large) {
+      padding: 30px 0;
+    }
+
+    >.cmp-container {
+      .container {
+        >.cmp-container {
+          .grid-wrap {
+            position: unset;
+            @include respond-to(large) {
+              margin-bottom: 1.5rem;
+            }
+
+            .cmp-container {
+              @include respond-to(large) {
+                flex: 0 0 20.3125rem;
+              }
+
+              @include respond-to(medium) {
+                flex: 0 0 345px;
+                max-width: 345px;
+              }
+
+              @include respond-to(small) {
+                flex: 0 0 100%;
+                max-width: 100%;
+              }
+
+              .grid-left {
+                @include respond-to(large) {
+                  text-align: center;
+                }
+
+                .text {
+                  .cmp-extended-text {
+                    p {
+                      &:nth-child(2) {
+                        margin-bottom: 1.375rem;
+                      }
+                    }
+
+                    .section-title {
+                      line-height: normal;
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          .cor-buisness-service {
+            .cmp-image {
+              .cmp-image__image {
+                top: -40px;
+              
+                @include respond-to(defaulttab) {
+                  top: -30px;
+                }
+
+              }
+            }
+          }
+
+          .grid-right {
+            >.cmp-container {
+              .panelcontainer {
+                .swiper-container {
+                  .swiper-wrapper {
+                    .beneFeat-cards {
+                      .cmp-teaser {
+                        max-width: unset;
+                        min-width: unset;
+
+                        .cmp-teaser__content {
+                          .cmp-teaser__description {
+                            >ul {
+                              height: 9.125rem;
+                              margin-right: 0;
+                              @include respond-to(small) {
+                                height: 7.125rem;
+                              }
+                              li{
+                                line-height: normal;
+                                margin-bottom: 0.6rem;
+                              }
+                            }
+
+                            .section-title {
+                              font-size: 1.25rem;
+
+                              @include respond-to(small) {
+                                font-size: 1.125rem;
+                                margin-bottom: 0.75rem;
+                              }
+                            }
+                          }
+                        }
+
+                        .cmp-teaser__image {
+                          margin-bottom: 0;
+                        }
+                      }
+                    }
+                  }
+
+                  .swiper-pagination-bullet { 
+                    background: rgba(255, 255, 255, .8);
+                  }
+
+                  .swiper-pagination-bullet-active {
+                    background: #fff;
+                  }
+
+                  .swiper-pagination {
+                      @include respond-to(small) {
+                      margin-bottom: 1.125rem;
+                      }
+                  }
+                }
+              }
+            }
+          }
+
+          .button {
+            .btn {
+              @include respond-to(large) {
+                margin-top: 1rem;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Corporate Page Trade Component
+.corporate-page {
+  .corTrade-tab_slider {
+    
+    >.cmp-container {
+      padding: 40px 0;
+      @include respond-to(medium) {
+        padding: 30px 16px;
+      }
+
+      .container {
+        >.cmp-container {
+          @include respond-to(small) {
+            padding: unset;
+          }
+
+          // @include respond-to(xssmall){
+          //     padding: 0 1rem;
+          // }
+          .uniq-tabsWrap {
+            .cmp-tabs {
+              .cmp-tabs_swiper {
+                .swiper-container {
+                  position: relative;
+                  overflow: hidden;
+                  margin: 0 0 1rem;
+                  border-radius: 6px;
+                  @include respond-to(medium) {
+                    border: 1px solid rgba(0, 0, 0, 0.1);
+                  }
+
+                  .cmp-tabs__tablist {
+                    margin-bottom: 2rem;
+                    // margin-top: 0;
+                    display: flex;
+                    width: fit-content;
+
+                    @include respond-to(medium) {
+                      // margin: 0 0 1rem;
+                      margin: 0;
+                      padding: 0.6875rem 1.5625rem;
+                      // border: 1px solid rgba(0, 0, 0, 0.1);
+                      // border-radius: 6px;
+                      flex-wrap: nowrap;
+                      max-height: 29px;
+                      width: auto;
+                    }
+
+                    // .cmp-tabs__tab {
+                    //     .cmp-tabs__tab-tile {
+                    //         padding: .5938rem 1.45rem;
+
+                    //         @include respond-to(medium) {
+                    //             padding: .25rem .875rem;
+                    //             font-size: .75rem;
+                    //         }
+                    //     }
+                    // }
+
+                    .cmp-tabs__tab {
+                      // display: inline;
+                      color: #292929;
+                      background-color: transparent;
+                      cursor: pointer;
+                      padding: 0.5938rem 1.45rem;
+                      line-height: 1.3125rem;
+                      font-size: 0.875rem;
+                      font-weight: 500;
+                      text-align: center;
+                      border-radius: 0.375rem;
+                      transition: all 0.3s ease-in;
+                      display: inline-block;
+                      font-family: $font-openregular;
+                      // width: fit-content;
+                      width: auto;
+
+                      &.cmp-tabs__tab--active {
+                        color: #fff;
+                        background-color: #004c8f;
+                      }
+
+                      @include respond-to(medium) {
+                        padding: 0.25rem 0.875rem;
+                        font-size: 0.75rem;
+                      }
+                    }
+                  }
+
+                  .swiper-btn-wrap {
+                    display: inline;
+
+                    .swiper-button-prev {
+                      background: #fff;
+                      position: absolute;
+                      top: 50%;
+                      transform: translateY(-50%);
+                      border-radius: 0;
+                      width: 1.5rem;
+                      right: auto;
+                      left: 0;
+
+                      &::after {
+                        color: #004c8f;
+                      }
+
+                      &.swiper-button-disabled {
+                        &::after {
+                          color: rgba(0, 76, 143, 0.4);
+                        }
+                      }
+                    }
+
+                    .swiper-button-next {
+                      background: #fff;
+                      position: absolute;
+                      top: 50%;
+                      transform: translateY(-50%);
+                      border-radius: 0;
+                      width: 1.5rem;
+                      right: auto;
+                      left: 0;
+                      left: auto;
+                      right: 0;
+
+                      &::after {
+                        color: #004c8f;
+                      }
+
+                      &.swiper-button-disabled {
+                        &::after {
+                          color: rgba(0, 76, 143, 0.4);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+
+              .cmp-tabs__tabpanel {
+                .ka-card-wrapper {
+                  .swiper-container {
+                    .swiper-wrapper {
+                      
+
+                      .swiper-slide {
+                        margin-bottom: 1.5rem;
+                        width: 22rem;
+                        margin-right: 1.5rem;
+                        margin-bottom: 1.5rem;
+                        height: auto;
+
+                        @include respond-to(medium){
+                          margin-bottom: 0;
+                        }
+
+                        &:last-child {
+                          margin-right: 0;
+                        }
+                        .teaser {
+                          height: 100%;
+
+                          .cmp-teaser__content {
+                            .cmp-teaser__title {
+                              font-size: 1.125rem;
+                            }
+
+                            .cmp-teaser__description {
+                              max-height: 150px;
+                              overflow-y: auto;
+                              margin-bottom: 1.25rem;
+                              padding-right: 5px;
+
+                              @include respond-to(xssmall) {
+                                max-height: 150px;
+                                overflow-y: auto;
+                                margin-bottom: 1.25rem;
+                                padding-right: 5px;
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          .button {
+            .btn {
+              padding: 0.775rem 1rem;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .corpo-trade {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+}
+
+body.darkscreen {
+
+  .split-slide-panel.corporate-bank-service.linear-gradient,
+  .corporatetrade {
+    background: #15161a;
+  }
+
+  .split-slide-panel .section-title,
+  .split-slide-panel .sub-title,
+  .corporatetrade .section-title,
+  .corporatetrade .sub-title {
+    color: $white;
+  }
+
+  .split-slide-panel,
+  .corporatetrade {
+    .cmp-teaser {
+      background: linear-gradient(0deg, #1b1b1b, #1b1b1b),
+        linear-gradient(0deg,
+          rgba(255, 255, 255, 0.2),
+          rgba(255, 255, 255, 0.2));
+      box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.078);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cmp-teaser__content .cmp-teaser__title,
+    .cmp-teaser__content .cmp-list__item {
+      color: $white;
+    }
+
+    .cmp-teaser__action-container .kc-btn-outline {
+      border-color: #a3baf9;
+      color: $white;
+
+      &:hover {
+        color: $white;
+        background-color: transparent;
+      }
+    }
+
+    .cmp-teaser__content p {
+      color: $white;
+    }
+  }
+
+  .split-slide-panel,
+  .corporatetrade {
+    &.corporate-bank-service {
+      .cor-buisness-service {
+        opacity: 0.2;
+      }
+    }
+  }
+
+  .corporate {
+    .uniq-tabs {
+      background: transparent;
+      // border: 1px solid rgba(255, 255, 255, 0.2);
+      border: 0;
+      box-shadow: none;
+
+      .tab-btn {
+        color: $white;
+
+        &.cmp-tabs__tab--active {
+          color: #0d0d0d;
+          background-color: #a3baf9;
+        }
+      }
+    }
+  }
+
+  .corporate-Trade .corTrade-tab_slider .swiper-button-next,
+  .corporate-Trade .corTrade-tab_slider .swiper-button-prev {
+    background-color: #000;
+
+    &::after {
+      color: #fff;
+    }
+  }
+
+  body.darkscreen .swiper-button-next.swiper-button-disabled,
+  body.darkscreen .swiper-button-prev.swiper-button-disabled {
+    &::after {
+      opacity: 0.5;
+    }
+  }
+
+  .corporate-trade-swiper {
+    .mc-card-outer {
+      .cmp-teaser__content {
+        .list {
+          .cmp-list {
+            padding: 0 0.5rem;
+          }
+        }
+      }
+    }
+
+    .corporate-trade-tabs-wrap {
+      background: none;
+      border-color: rgba($color: $white, $alpha: 0.2);
+
+      .corporate-trade-btns {
+        .kd-tab-link {
+          color: $white;
+
+          &.cmp-tabs__tab--active {
+            background-color: #a3baf9;
+            border-color: #a3baf9;
+            color: #1b1b1b;
+          }
+        }
+      }
+
+      .swiper-button-prev,
+      .swiper-button-next {
+        &::after {
+          color: $white;
+        }
+
+        &.swiper-button-disabled {
+          background: none;
+
+          &::after {
+            color: $white;
+            opacity: 0.7;
+          }
+        }
+      }
+    }
+  }
+
+  // Corporate Trade Component
+  .corporate-page {
+    .corTrade-tab_slider {
+      >.cmp-container {
+        .container {
+          >.cmp-container {
+            .uniq-tabsWrap {
+              .cmp-tabs {
+                .cmp-tabs_swiper {
+                  .swiper-container {
+                    .cmp-tabs__tablist {
+                      background: #000;
+                      border: 1px solid rgba(255, 255, 255, 0.2);
+
+                      .cmp-tabs__tab {
+                        color: #fff;
+                      }
+
+                      .cmp-tabs__tab {
+                        &.cmp-tabs__tab--active {
+                          color: #0d0d0d;
+                          background-color: #a3baf9;
+                        }
+                      }
+                    }
+
+                    .swiper-btn-wrap {
+                      .swiper-button-prev {
+                        background: #000;
+
+                        &::after {
+                          color: #fff;
+                        }
+                      }
+
+                      .swiper-button-next {
+                        background: #000;
+
+                        &::after {
+                          color: #fff;
+                        }
+                      }
+                    }
+                  }
+
+                  .cmp-tabs__tabpanel {
+                    >.cmp-container {
+                      .ka-card-wrapper {
+                        .swiper-container {
+                          .swiper-wrapper {
+                            .swiper-slide {
+                              .teaser {
+                                .cmp-teaser {
+                                  border: 1px solid rgba(255, 255, 255, 0.2);
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Corporate Banking Services
+  .corporate-page {
+    .corporate-bank-service {
+      >.cmp-container {
+        .grid-wrap {
+          .swiper-btn-wrap {
+            .swiper-button-prev {
+              background: #a3baf9;
+
+              &.swiper-button-disabled {
+                background-color: rgba(163, 186, 249, 0.6);
+              }
+            }
+
+            .swiper-button-next {
+              background: #a3baf9;
+
+              &.swiper-button-disabled {
+                background-color: rgba(163, 186, 249, 0.6);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.kisanLoans.corporate-bank-service.split-slide-panel {
+  &.linear-gradient{
+    background-color: #faf4e5;
+  }
+  padding: 40px 0;
+
+  @include respond-to(defaulttab) {
+    padding: 30px 0;
+  }
+
+  
+  .section-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+
+    @include respond-to(laptop) {
+      font-size: 2.375rem;
+    }
+
+    @include respond-to(medium) {
+      font-size: 1.5rem;
+    }
+  }
+  .sub-title {
+    font-size: 1.125rem;
+    line-height: normal;
+
+    @include respond-to(extralarge) {
+      font-size: 1.125rem;
+    }
+
+    @include respond-to(medium) {
+      font-size: 1rem;
+    }
+  }
+
+  .beneFeat-cards>.cmp-teaser {
+    box-shadow: unset;
+  }
+
+  >.cmp-container .cbs--box-container>.cmp-container .grid-wrap>.cmp-container .grid-left .cmp-container .text .cmp-extended-text p .section-title {
+    margin-bottom: 1rem;
+  }
+  
+  &.other-loans {
+    &.linear-gradient{
+      background-color: #fcf9f1;
+    }
+    .beneFeat-cards {
+      .cmp-teaser__content {
+        .cmp-teaser__description {
+          margin-bottom: 1rem;
+
+          >ul {
+            margin-bottom: unset;
+
+            >li {
+              line-height: initial;
+            }
+          }
+        }
+
+      }
+    }
+    .msme-gloabltrade-slider {
+      .beneFeat-cards {
+        .cmp-teaser__content {
+
+          .cmp-teaser__description {
+            > ul {
+              height: 10rem;
+            }
+  
+          }
+          .cmp-list__item-title {
+            margin-bottom: 5px;
+            display: inline-block;
+          }
+        }
+      }
+    }
+  }
+
+  .beneFeat-cards {
+    >.cmp-teaser {
+      min-width: unset;
+      max-width: unset;
+
+      .cmp-teaser__image {
+        margin-bottom: 0;
+      }
+
+      .cmp-teaser__content {
+        padding: 0.75rem 1rem 1.1875rem;
+        flex: 1 0 0;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+
+        .cmp-teaser__description {
+          p {
+            padding-right: 3px;
+          }
+
+          >.cmp-teaser__title {
+            line-height: 1.875rem;
+            margin-bottom: 1rem;
+          }
+
+          >ul {
+            height: 9.125rem;
+            // margin-right: 0;
+            padding-right: 0.5rem;
+            @include respond-to(xssmall)
+            {
+             height: 7.563rem
+            }
+
+            li::before {
+              content: "";
+              position: absolute;
+              left: 0.25rem;
+              top: 0.5rem;
+              width: 0.25rem;
+              height: 0.25rem;
+              -webkit-border-radius: 50%;
+              border-radius: 50%;
+              background-color: #292929;
+            }
+          }
+        }
+      }
+    }
+  }
+
+    .swiper-btn-wrap {
+        position: relative;
+        right: 27.1%;
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            margin-top: 0;
+            position: static;
+            width: 2rem;
+            height: 2rem;
+            background-color: #004c8f;
+            -webkit-border-radius: 50%;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .swiper-button-prev.swiper-button-disabled,
+        .swiper-button-next.swiper-button-disabled {
+            background: #7ebaff4d;
+            opacity: 1;
+        }
+
+        .swiper-button-prev.swiper-button-disabled::after,
+        .swiper-button-next.swiper-button-disabled::after {
+            color: #004c8f;
+        }
+
+
+        .swiper-button-prev:after {
+            font-size: 12px;
+            font-family: icomoon;
+            content: "\e927";
+            color: #fff;
+            transition: all .3s ease-in;
+        }
+
+        .swiper-button-next:after {
+            font-size: 12px;
+            font-family: icomoon;
+            content: "\e928";
+            color: #fff;
+            transition: all .3s ease-in;
+        }
+    }
+
+    .grid-right .msme-gloabltrade-slider {
+    @include respond-to(large) {
+        overflow: visible;
+    }
+
+    >.swiper-container {
+        padding-right: 10px;
+    }
+    }
+
+    .cor-buisness-service {
+    .cmp-image__picture {
+        img {
+        width: auto;
+        height: auto;
+
+        @include respond-to(small) {
+            display: none;
+        }
+
+        }
+    }
+    }
+
+    .swiper-button-prev:after {
+    font-size: 12px;
+    font-family: icomoon;
+    content: "\e927";
+    color: #fff;
+    transition: all 0.3s ease-in;
+    }
+
+    .swiper-button-next:after {
+    font-size: 12px;
+    font-family: icomoon;
+    content: "\e928";
+    color: #fff;
+    transition: all 0.3s ease-in;
+    }
+
+  .cor-buisness-service {
+    .cmp-image__picture {
+      img {
+        width: auto;
+        height: auto;
+      }
+    }
+  }
+}
+
+.kisanLoansType2.kissan-account {
+  overflow: hidden;
+  padding-top: var(--padding-40);
+  padding-bottom: var(--padding-40);
+
+  .type2 {
+    background-color: #faf4e5;
+
+    .sub-title {
+      display: block;
+      margin-bottom: 1.5rem;
+      font-size: var(--subtitle-size);
+      // margin-bottom: 1.375rem;
+      font-family: OpenSans_Regular;
+      line-height: normal;
+      color: #292929;
+    }
+  }
+
+  .section-title {
+    margin-bottom: 1rem;
+    font-family: OpenSans_Bold;
+    font-size: var(--section-title);
+    // margin-bottom: 1.375rem;
+    line-height: normal;
+    color: #292929;
+  }
+
+  .text-center {
+    text-align: center;
+  }
+
+  margin-bottom: 1.5rem;
+}
+
+.nri-loans-container.split-slide-panel.linear-gradient {
+  background: linear-gradient(115deg,
+      #31c47d 2.8%,
+      #31c48d 27.09%,
+      #0e7955 77.34%);
+  padding: 3.75rem 0;
+  @include respond-to(medium) {
+    padding: 2.5rem 0;
+  }
+
+  >.cmp-container {
+    padding-top:0;
+    padding-bottom:0;
+    .cbs--box-container {
+      >.cmp-container {
+        .grid-wrap {
+          position: unset;
+          >.cmp-container {
+            flex: 0 0 360px;
+            max-width: 360px;
+            position: relative;
+
+            @include respond-to(medium) {
+              flex: 0 0 345px;
+              max-width: 345px;
+            }
+          }
+
+          .grid-left {
+            .cmp-container {
+              .text {
+                .cmp-extended-text {
+                  @include respond-to(medium) {
+                    padding-right: 0.625rem;
+                    margin-bottom: 1.5rem;
+                  }
+
+                  p {
+                    @include respond-to(medium) {
+                      text-align: center;
+                    }
+
+                    .section-title {
+                      color: #ffffff;
+                      margin-bottom: 16px;
+                      font-size: 48px;
+                      font-family: $font-openbold;
+
+                      @include respond-to(laptop) {
+                        font-size: 38px;
+                      }
+
+                      @include respond-to(medium) {
+                        font-size: 28px;
+                      }
+
+                      @include respond-to(xssmall) {
+                        font-size: 24px;
+                      }
+                    }
+
+                    .sub-title {
+                      color: #ffffff;
+                      font-family: $font-opensemibold;
+                      margin-bottom: 1.375rem;
+                      display: inline-block;
+                      line-height: normal;
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          .swiper-btn-wrap {
+            top: 50%;
+
+            .benefit-slider-container-prev {
+              margin-right: 16px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .grid-right {
+    max-width: 60%;
+    overflow-x: hidden;
+
+    @include respond-to(medium) {
+      max-width: calc(100% - 2.5rem);
+      margin: auto;
+      overflow: visible;
+    }
+
+    .cmp-container {
+      // padding-right: 10px;
+      // @include respond-to(medium) {
+      //   padding-right: 10px;
+      // }
+
+      .msme-gloabltrade-slider {
+        overflow: visible;
+
+        .swiper-container {
+          .swiper-wrapper {
+            .swiper-slide {
+              .beneFeat-cards {
+                .cmp-teaser {
+                  max-width: unset;
+                  min-width: unset;
+                  height: 100%;
+
+                  .cmp-teaser__image {
+                    margin-bottom: unset;
+
+                    @include respond-to(medium) {
+                      padding: 0.75rem;
+                    }
+                  }
+
+                  .cmp-teaser__content {
+                    padding: 16px;
+                    flex: 1;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+
+                    @include respond-to(medium) {
+                      padding: 1rem 0.75rem;
+                    }
+
+                    .cmp-teaser__description {
+                      .section-title {
+                        font-size: 18px;
+                        margin-bottom: 17px;
+                      }
+
+                      ul {
+                        height: 137.6px;
+                        overflow-y: auto;
+                        margin-bottom: 1rem;
+                        margin-right: unset;
+                        li{
+                          @include respond-to(defaulttab)
+                          {
+                            line-height: normal;
+                          }
+                        }
+                      }
+                    }
+
+                    .cmp-teaser__action-container {
+                      .gloabservce-btn {
+                        padding: 9px 16px;
+                        margin-right: 20px;
+
+                        @include respond-to(smdesktop) {
+                          padding: 6px 12px;
+                        }
+
+                        @include respond-to(small) {
+                          margin-right: 0.5rem;
+                        }
+                      }
+
+                      .gloabservce-btn_outline {
+                        padding: 9px 16px;
+                        border: 1px solid #004c8f;
+                        color: #292929;
+
+                        @include respond-to(smdesktop) {
+                          padding: 6px 12px;
+                        }
+
+                        &:hover {
+                          background-color: #004c8f;
+                          color: #ffffff;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          .benefit-slider-container-pagination {
+            margin-top: 16px;
+            margin-bottom: unset;
+
+            .swiper-pagination-bullet {
+              background: rgba(255, 255, 255, .8);
+              &.swiper-pagination-bullet-active{
+                background: #ffffff;
+              }
+                
+            }
+          }
+        }
+      }
+
+      .cmp-button-cbsMobileBtnCta {
+        @include respond-to(medium) {
+          margin-top: 20px;
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+
+  .kisanLoans.corporate-bank-service.split-slide-panel .swiper-btn-wrap .swiper-button-next,
+  .kisanLoans.corporate-bank-service.split-slide-panel .swiper-btn-wrap .swiper-button-prev {
+    background-color: #a3baf9;
+    opacity: 1;
+  }
+
+  .kisanLoans.corporate-bank-service.split-slide-panel .swiper-btn-wrap .swiper-button-next::after,
+  .kisanLoans.corporate-bank-service.split-slide-panel .swiper-btn-wrap .swiper-button-prev::after {
+    color: #292929;
+  }
+
+  .kisanLoans.corporate-bank-service.split-slide-panel .swiper-btn-wrap .swiper-button-next.swiper-button-disabled,
+  .kisanLoans.corporate-bank-service.split-slide-panel .swiper-btn-wrap .swiper-button-prev.swiper-button-disabled {
+    background: rgba(163, 186, 249, 0.6);
+  }
+
+  .kisanLoans.split-slide-panel .beneFeat-cards.teaser .cmp-teaser__action-container>.kc-btn-outline {
+    border-color: #fff;
+    color: #fff;
+
+    &:hover {
+      border-color: #a3baf9;
+      color: #a3baf9;
+      background-color: transparent;
+    }
+  }
+  .kisanLoans.corporate-bank-service.split-slide-panel .beneFeat-cards>.cmp-teaser .cmp-teaser__content .cmp-teaser__description>ul li:before {
+    background-color: #fff;
+  }
+  .kisanLoans.corporate-bank-service.split-slide-panel.other-loans.linear-gradient{
+    background: #15161a;
+  }
+
+  .nri-loans-container.split-slide-panel.linear-gradient {
+    >.cmp-container {
+      .cbs--box-container {
+        >.cmp-container {
+          .grid-wrap {
+            >.cmp-container {
+              flex: 0 0 360px;
+              max-width: 360px;
+              position: relative;
+
+              @include respond-to(medium) {
+                flex: 0 0 345px;
+                max-width: 345px;
+              }
+            }
+
+            .grid-left {
+              .cmp-container {
+                .text {
+                  .cmp-extended-text {
+                    @include respond-to(medium) {
+                      padding-right: .625rem;
+                    }
+
+                    p {
+                      line-height: 0;
+
+                      @include respond-to(medium) {
+                        text-align: center;
+                      }
+
+                      .section-title {
+                        color: #ffffff;
+                        margin-bottom: 16px;
+                        font-size: 48px;
+                        font-family: $font-openbold;
+
+                        @include respond-to(laptop) {
+                          font-size: 38px;
+                        }
+
+                        @include respond-to(medium) {
+                          font-size: 28px;
+                        }
+
+                        @include respond-to(xssmall) {
+                          font-size: 24px;
+                        }
+                      }
+
+                      .sub-title {
+                        color: #ffffff;
+                        font-family: $font-opensemibold;
+                        margin-bottom: 1.375rem;
+                        display: inline-block;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+
+            .swiper-btn-wrap {
+              top: 50%;
+
+              .benefit-slider-container-prev {
+                margin-right: 16px;
+              }
+            }
+          }
+        }
+      }
+
+      .cbs--box-container {
+        >.cmp-container {
+          .grid-wrap {
+            >.cmp-container {
+              .grid-left {
+                .cmp-container {
+                  .cmp-button-cbsDeskBtnCta {
+                    .cmp-button-cta {
+                      background-color: #a3baf9;
+                      color: #292929;
+                      border: 1px solid #a3baf9;
+
+                      &:hover {
+                        border: 1px solid #292929;
+                      }
+
+                      .icon-right {
+                        color: #292929;
+                      }
+                    }
+                  }
+                }
+
+                .swiper-btn-wrap {
+
+                  .swiper-button-prev,
+                  .swiper-button-next {
+                    background-color: #a3baf9;
+                  }
+
+                  .swiper-button-disabled {
+                    background-color: rgba(163, 186, 249, 0.6);
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .grid-right {
+        .cmp-container {
+          .msme-gloabltrade-slider {
+            .swiper-container {
+              .swiper-wrapper {
+                .swiper-slide {
+                  .beneFeat-cards {
+                    .cmp-teaser {
+                      .cmp-teaser__content {
+                        .cmp-teaser__action-container {
+                          .gloabservce-btn_outline {
+                            border-color: #fff;
+                            color: #fff;
+
+                            &:hover {
+                              border-color: #a3baf9;
+                              color: #a3baf9;
+                              background-color: transparent;
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+
+              .swiper-btn-wrap {
+
+                .swiper-button-prev,
+                .swiper-button-next {
+                  background-color: #a3baf9;
+                }
+
+                .swiper-button-disabled {
+                  background-color: rgba(163, 186, 249, 0.6);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .kisanLoans.corporate-bank-service.split-slide-panel {
+    .beneFeat-cards>.cmp-teaser .cmp-teaser__content {
+      @include respond-to(defaulttab) {
+        padding: 1rem .75rem 1.5rem;
+      }
+    }
+
+    .section-title {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+
+      @include respond-to(laptop) {
+        font-size: 2.375rem;
+      }
+
+    //   @include respond-to(extralarge) {
+    //     font-size: 2.175rem;
+    //   }
+
+      @include respond-to(medium) {
+        font-size: 1.5rem;
+      }
+    }
+
+    .sub-title {
+      font-size: 1.125rem;
+      line-height: normal;
+
+      @include respond-to(extralarge) {
+        font-size: 1.125rem;
+      }
+
+      @include respond-to(medium) {
+        font-size: 1rem;
+      }
+    }
+  }
+
+  .kisanLoansType2 {
+    .beneFeat-cards>.cmp-teaser .cmp-teaser__content {
+      @include respond-to(defaulttab) {
+        padding: 0.75rem 1rem 1.1875rem;
+      }
+    }
+  }
+  .corporate-page .corTrade-tab_slider > .cmp-container .container > .cmp-container .uniq-tabsWrap.corporatetabsWrap .cmp-tabs .cmp-tabs_swiper .swiper-container{
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    .cmp-tabs__tablist{
+      border: unset;
+    }
+  }
+}
+
+.corporate-page .corTrade-tab_slider > .cmp-container .container > .cmp-container .uniq-tabsWrap.corporatetabsWrap .cmp-tabs .cmp-tabs_swiper .swiper-container{
+  box-shadow: .5rem .5rem 1.625rem .25rem rgba(137, 143, 150, .2);
+  margin-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: max-content;
+  .cmp-tabs__tablist{
+    margin-bottom: unset;
+  }
+}
+.linear-gradient.corporate-page{
+  .split-slide-panel.corporate-bank-service.type1{
+    padding: 0;
+  }
+}

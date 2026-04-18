@@ -1,0 +1,31 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.extendedTitle="${caConfig.getCAProperties}">
+  <div data-sly-use.title="com.adobe.cq.wcm.core.components.models.Title"
+    data-sly-use.template="core/wcm/components/commons/v1/templates.html" 
+    data-sly-test.text="${title.text}"
+    id="${title.id}" class="cmp-title" 
+    data-aos="${extendedTitle.aosEffect}"
+    data-aos-duration="${extendedTitle.aosDuration}" 
+    data-aos-offset="${extendedTitle.aosOffset}"
+    data-aos-delay="${extendedTitle.aosDelay}" 
+    data-aos-anchor="${extendedTitle.aosAnchor}"
+    jsname="aosInit"
+    data-onparent="${extendedTitle.listApplyParent}"
+    data-delaystep="${extendedTitle.aosDelayStep}" data-durationstep="${extendedTitle.aosDurationStep}"
+    data-aos-anchor-placement="${extendedTitle.aosAnchorPlacement}">
+
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'childAosField'}">
+          <sly data-sly-list.childAosItems="${caData.children}">
+            <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+              data-multiple="${childAosItems.applyOnMultiple}" />
+          </sly>
+        </sly>
+      </sly>
+    <h1 class="cmp-title__text" data-sly-element="${title.type}">
+      <a data-sly-unwrap="${!title.link.valid || title.linkDisabled}" class="cmp-title__link"
+        data-sly-attribute="${title.link.htmlAttributes}" data-cmp-clickable="${title.data ? true : false}">${extendedTitle['jcr:title']}</a>
+    </h1>
+  </div>
+  <sly data-sly-call="${template.placeholder @ isEmpty=!text, classAppend='cmp-title'}"></sly>
+</sly>

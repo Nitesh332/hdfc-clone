@@ -1,0 +1,27 @@
+
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.needHelpObj="${caConfig.getCAProperties}">
+<div class="nhsearchBlock aos-init">
+	<div data-aos="fade-up" data-aos-anchor="#needHelp" data-aos-anchor-placement="top-bottom" data-aos-delay="100"
+		data-aos-duration="800" data-aos-offset="0" class="input-wrap aos-init aos-animate">
+		<label for="needhelp-search" class="sr-only">Need Help search</label>
+		<input id="needhelp-search" placeholder="Type in what you're looking for" required=""
+			class="focus:ring-blue-500 block w-full">
+		<button aria-label="close search details button" class="icon-close nhseach-close"
+			style="display: none;"></button><a href="javascript:void(0);" aria-label="mic button"
+			class="microicon icon-mic2"></a>
+	</div>
+	<ul id="nh-search-list" class="nhsearchGroup">
+		<li aria-label="Xpress saving account" tabindex="0" class="nhsearchList"><span class="icon-search"></span>Xpress
+			saving account</li>
+		<li aria-label="Xpress Credit Card" tabindex="0" class="nhsearchList"><span class="icon-search"></span>Xpress
+			Credit Card</li>
+		<li aria-label="Xpress Loan On Card" tabindex="0" class="nhsearchList"><span class="icon-search"></span>Xpress
+			Loan On Card</li>
+		<li aria-label="Xpress Personal Loan" tabindex="0" class="nhsearchList"><span class="icon-search"></span>Xpress
+			Personal Loan</li>
+		<li aria-label="Xpress Car Loan" tabindex="0" class="nhsearchList"><span class="icon-search"></span>Xpress Car
+			Loan</li>
+	</ul>
+</div>
+</sly>

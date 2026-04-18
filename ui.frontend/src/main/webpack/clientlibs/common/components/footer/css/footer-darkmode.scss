@@ -1,0 +1,190 @@
+@import "../../../../global/css/global.scss";
+
+body.darkscreen {
+    footer {
+        background: #252525;
+
+        .footer-heading {
+            color: $white;
+        }
+    }
+
+    .footerBox h4 {
+        color: $neutral100;
+    }
+
+    .footerBox li a {
+        color: $neutral100;
+    }
+
+    .footer-bottom {
+        background: #171717;
+    }
+
+    .emailWrapp .subscribe-btn {
+        color: $colorgray;
+    }
+
+    .darkscreen .hdfclogo {
+        filter: none !important;
+    }
+
+    .ragistered-dicgc-wrap .dicgc-content .image-wrap img {
+        filter: none;
+    }
+
+    .txt-content,
+    .dicgclink,
+    .copyright-txt,
+    .ragistered-dicgc-wrap .dicgc-content .txt-wrap .txt-content,
+    .ragistered-dicgc-wrap .dicgc-content .txt-wrap .dicgclink {
+        color: $white;
+    }
+
+    .ragistered-dicgc-wrap .dicgc-content .txt-wrap .dicgclink {
+        &:hover {
+            color: $lightblueD;
+        }
+    }
+
+    .copytext {
+
+        a,
+        p {
+            color: $white;
+        }
+
+        a {
+            &:hover {
+                color: $lightblueD;
+            }
+        }
+    }
+
+    .btsocialLink a span {
+        color: #dbdcddcc;
+
+        &:hover {
+            color: $darkModeBlue;
+        }
+    }
+
+    .dropdown-wrapp .select-wrap select {
+        background: #252525;
+    }
+
+    .btsocialLink a {
+        background: #171717;
+    }
+
+    .emailWrapp .subscribe-btn {
+        background: $darkModeBlue;
+    }
+
+    .copyright-links li a:hover {
+        text-decoration: underline;
+    }
+
+    .ragistered-dicgc-wrap .dicgc-content {
+        border: none;
+    }
+
+    .top-actions {
+        .ft-action-box {
+            color: $white;
+
+            &:hover {
+                background-color: $lightblueD;
+                color: $black;
+            }
+        }
+    }
+
+    .hdfc-group {
+        .field-wrap select {
+            background: #252525;
+            color: $white;
+        }
+    }
+
+    .social-links .social-icon .icon {
+        color: #dbdcddcc;
+        background: #171717;
+
+        &:hover {
+            color: $lightblueD;
+            background: $black;
+        }
+    }
+
+    .ft-list-wrap {
+        .ft-list-title {
+            color: $white;
+        }
+
+        .ft-list li .ft-link {
+            color: $white;
+
+            &:hover {
+                color: $lightblueD;
+            }
+        }
+    }
+
+    .footer-quicklinks .ql-wrap .ql-index {
+        color: $white;
+    }
+
+    .footer-quicklinks .ql-wrap .ql-list .ql-link {
+        color: $white;
+
+        &:hover {
+            color: $lightblueD;
+        }
+    }
+
+    .footer-quicklinks #ql-viewmore {
+        color: $white;
+    }
+
+    .subscribe .field-wrap .defaultInput {
+        color: $neutral600;
+    }
+
+    .subscribe .field-wrap.errorInput .defaultInput {
+        color: $errorRed;
+    }
+
+    .subscribe .field-wrap:before {
+        color: $neutral600;
+    }
+
+    .subscribe .field-wrap.errorInput:before {
+        color: $errorRed;
+    }
+
+    .footer-bottom .border-top,
+    .footer-bottom .copy-mobile {
+        color: $white;
+    }
+
+    // .ft-list-wrap.active .ft-list-title {
+    //     background: $neutral100;
+    //     color: $colorPrimary;
+    // }
+    .hdfc-group .field-wrap::before {
+        color: #ffffff;
+    }
+
+    .subscribe {
+        .subscribe-btn {
+            background: $lightblueD;
+            color: $black;
+        }
+    }
+
+    .ft-list-wrap.active .ft-list-title {
+        background: transparent;
+        color: #fff;
+    }
+}

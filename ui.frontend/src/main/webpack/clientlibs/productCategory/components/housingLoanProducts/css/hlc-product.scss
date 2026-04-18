@@ -1,0 +1,499 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+.home-loan-category {
+  .hlp-title {
+    text-align: center;
+  }
+
+  .hlc-housing-loan-products {
+    padding-bottom: 0;
+    // padding-top: 80px;
+
+    @include respond-to(laptop) {
+      padding-top: 60px;
+    }
+
+    @include respond-to(medium) {
+      padding-top: 2.5rem;
+    }
+
+    .section-title {
+      text-align: center;
+    }
+
+    .container {
+      @include respond-to(small) {
+        padding: 0;
+      }
+    }
+
+    .loan-card {
+      @include respond-to(small) {
+        margin: 0 0.5rem 0 0;
+        width: 31.5%;
+
+        &:nth-child(3n) {
+          margin-right: 0;
+        }
+      }
+
+      .lc-link {
+        @include respond-to(small) {
+          padding: 0.875rem 0.25rem;
+        }
+      }
+    }
+  }
+
+  .loan-interest {
+    .sec-description
+    {
+      text-align: center;
+      // color: #292929;
+      font-family: $font-openregular;
+      font-size: .875rem;
+      line-height: 1.25rem;
+    }
+    .section-title {
+      padding-bottom: 1rem;
+    }
+    // .section-title {
+    //   margin-bottom: 1rem;
+    // }
+    // .sub-title{
+    //   margin-bottom: 0;
+    // }
+
+    .cmp-container {
+      .box-container {
+        .section-title {
+          margin-bottom: 0px;
+        }
+      }
+    }
+  }
+
+  .calculate_interest {
+    background: rgba(219, 220, 221, 0.18);
+
+    .pattrn_wrap,
+    .sub-title {
+      display: none;
+    }
+  }
+
+  .home-banner {
+    img {
+      width: 100%;
+    }
+  }
+
+  .home-banner {
+    .breakLine {
+      display: block;
+    }
+
+    .banner-text_wrap {
+      @include respond-to(large) {
+        width: 100%;
+      }
+    }
+
+    .banner_wrapper {
+      @include respond-to(large) {
+        padding-top: 2.5rem;
+      }
+    }
+  }
+
+  .loan-listing-wrapp {
+    padding-right: 4rem;
+
+    &.type2 {
+      padding: 0;
+    }
+
+    @include respond-to(large) {
+      padding-right: 0;
+    }
+  }
+
+  .loan-listing-wrapp.type1 .pannel-imgWrapper .cmp-image__image {
+    @include respond-to(laptop) {
+      padding-right: 40px;
+    }
+
+    @include respond-to(large) {
+      max-width: 320px;
+    }
+  }
+
+  .loan-listing-wrapp.type1 .pannel-imgWrapper .cmp-image__image.cmp-image__image2 {
+    @include respond-to(large) {
+      max-width: 320px;
+    }
+  }
+
+
+
+  .uniq-tabs {
+    @include respond-to(large) {
+      margin-top: 1.625rem;
+    }
+  }
+
+  .hlc-housing-loan-products {
+    .loan-listing-wrapp {
+      .cmp-container {
+        display: flex;
+      }
+    }
+  }
+
+  .hlc-housing-loan-products {
+    .cmp-container {
+      .section-title {
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  .hlc-housing-loan-products {
+    .cmp-container {
+      .loan-listing-wrapp {
+        .cmp-container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+      }
+    }
+  }
+}
+
+.msme.hlc-housing-loan-products.looking-for-cnt.loanproduct {
+    padding: 2.5rem 0 0;
+
+    @include respond-to(medium){
+      padding-top: 1.875rem;
+    }
+
+    @include respond-to(small){
+      padding-top: 1.875rem;
+    }
+    >.cmp-container {
+      .looking-for-boxcnt {
+        >.cmp-container {
+          @include respond-to(small) {
+            padding: 0;
+          }
+
+          // @include respond-to(xssmall){
+          //   padding: 0 1rem;
+          // }
+
+          // @media screen and (max-width:579px) {
+          //   padding: 0 1rem;
+          // }
+
+          .text {
+            .section-title {
+              display: block;
+              text-align: center;
+
+              @include respond-to(large) {
+                font-size: 2.375rem;
+              }
+
+              @include respond-to(medium) {
+                font-size: 1.75rem;
+              }
+
+              @include respond-to(xssmall) {
+                font-size: 1.5rem;
+              }
+            }
+
+            .sub-title {
+              display: block;
+              text-align: center;
+            }
+          }
+
+          .loan-listing-wrapp.type1 {
+            @include respond-to(xssmall){
+              padding: 0 1rem;
+            }
+            padding-right: 0;
+            // &.type1{
+            //   padding-right: 6.6875rem;
+            // }
+            >.cmp-container {
+              // padding-right: 3rem;
+              padding-right: 6.6875rem;
+              @include respond-to(mdlaptop){
+                padding-right: 0;
+              }
+
+              @include respond-to(extralarge) {
+                padding-right: 0;
+              }
+
+              .pannel-imgWrapper {
+                .cmp-image {
+                  padding-right: 15px;
+                  @include respond-to(small){
+                    padding-right: 0;
+                  }
+                  .cmp-image__picture {
+                    img {
+                      padding-right: 0;
+                      @include respond-to(large){
+                        max-width: unset;
+                      }
+                      @include respond-to(small) {
+                        width: 100%;
+                      }
+                    }
+                  }
+                }
+              }
+
+              .panel-wrapper {
+                position: relative;
+                padding: 1rem .75rem;
+
+                @include respond-to(small){
+                  padding: 1.25rem .375rem 1.25rem;
+                }
+
+                .section-title{
+                  margin-bottom: .625rem;
+                }
+
+                .loan-card-wrap {
+
+                  @include respond-to(mdlaptop) {
+                    max-height: 310px;
+                  }
+
+                  @include respond-to(medium) {
+                    max-height: unset;
+                    display: flex;
+                    justify-content: center;
+                    padding: 0;
+                  }
+
+                  .loan-card {
+                    box-shadow: none;
+                    @include respond-to(medium) {
+                      width: 46%;
+                      min-height: 8rem;
+                    }
+
+                    @include respond-to(small){
+                      margin: 0 .25rem .5rem .25rem;
+                    }
+
+                    .lc-link {
+                      padding: .625rem .548rem;
+                      @include respond-to(medium){
+                        justify-content: center;
+                      }
+
+                      .lc-title {
+                        .arrow {
+                          padding-left: 0;
+                        }
+                      }
+                    }
+                  }
+                }
+
+                .view_all_card {
+                  display: none;
+                  border-radius: 8px;
+                  background: #fff;
+                  color: #292929;
+                  font-family: OpenSans_Regular;
+                  font-size: .6875rem;
+                  line-height: normal;
+                  padding: .25rem .375rem;
+                  position: absolute;
+                  left: 0;
+                  right: 0;
+                  box-shadow: 0 2px 4px #ccc;
+                  margin: 0 auto;
+                  width: fit-content;
+                  bottom: -9px;
+
+                  @include respond-to(medium) {
+                    display: block;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+}
+
+
+.home-loan-category {
+  .loanproduct {
+    // padding-top: 80px;
+    padding-bottom: 0;
+
+    .cmp-container {
+      padding: 0;
+    }
+  }
+
+  .loancat-storybox {
+    padding-bottom: 5rem;
+
+    @include respond-to(large) {
+      padding-bottom: 0;
+    }
+
+    .storybox-bg {
+      .cmp-teaser {
+        .cmp-teaser__image {
+          img {
+            height: auto;
+          }
+        }
+      }
+    }
+  }
+}
+
+.home-loan-category {
+  .loan-interest {
+    @include respond-to(defaulttab) {
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+
+    .cmp-container {
+      .box-container {
+        .cmp-container {
+          .loan-cat-housing {
+            .cmp-title {
+              .cmp-title__text {
+                padding-bottom: 1rem;
+              }
+            }
+          }
+
+          .text {
+            margin-bottom: 1.375rem;
+            text-align: center;
+
+            &.loan-disclaimer {
+              margin-bottom: 0;
+              // @include respond-to(laptop){
+              //   margin-bottom: 1.375rem;
+              // }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// home loan Category Loan Interest
+.hlc-interest.loan-interest_Rate {
+  >.cmp-container {
+    .box-container {
+      >.cmp-container {
+        .section-title {
+          margin-bottom: 1.375rem;
+        }
+
+        .uniq-tabsWrap {
+          .cmp-tabs {
+            .cmp-tabs__tablist {
+              @include respond-to(medium){
+                margin-top: 2rem;
+              }
+              .cmp-tabs__tab {
+                .cmp-tabs__tab-tile {
+                  @include respond-to(medium){
+                    font-size: .875rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+}
+
+body.darkscreen {
+  .home-loan-category .hlc-housing-loan-products .section-title {
+    color: $white;
+  }
+  .home-loan-category
+    .loan-interest {
+      .sec-description
+      {
+        text-align: center;
+        color: #fff;
+        font-family: $font-openregular;
+        font-size: .875rem;
+        line-height: 1.25rem;
+      }
+    }
+  
+
+
+  .panel-wrapper {
+    background: #1b1b1b;
+  }
+
+  .loan-card .lc-img-wrap {
+    background: #1b1b1b;
+  }
+
+  .loan-card .lc-img-wrap .icon {
+    color: $white;
+  }
+
+  .hlc-housing-loan-products {
+    .cmp-container {
+      .panel-wrapper {
+        .loan-card-wrap {
+          .loan-card {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: #0d0d0d;
+
+            .lc-link:hover {
+              border: 1px solid #fff;
+            }
+
+            .lc-title {
+              color: #fff;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+//abc

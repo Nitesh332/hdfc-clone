@@ -1,0 +1,129 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+  <sly data-sly-use.cardData="${'com.hdfcbank.pws.core.models.BlogsListingModel'}">
+
+    <section class="money-choices type2 bl-money-choices" jsname="aosInit"
+      data-aos="${dialogData.aosEffect}"
+      data-aos-duration="${dialogData.aosDuration}" data-aos-delay="${dialogData.aosDelay}"
+      data-aos-offset="${dialogData.aosOffset}" data-aos-anchor="${dialogData.aosAnchor}"
+      data-aos-anchor-placement="${dialogData.aosAnchorPlacement}" data-delaystep="${dialogData.aosDelayStep}"
+      data-onparent="${dialogData.listApplyParent}" data-durationstep="${dialogData.aosDurationStep}">
+
+      <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'childAosField'}">
+          <sly data-sly-list.childAosItems="${caData.children}">
+            <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+              data-multiple="${childAosItems.applyOnMultiple}" />
+          </sly>
+        </sly>
+      </sly>
+
+
+      <div class="subCategoryMatch box-container" data-category="${cardData.getCategory.category}"
+        data-subcategory="${cardData.getCategory.subCategory}" data-tags="${cardData.getCategory.tags}"
+        data-type="${cardData.getCategory.type}" data-limit="${dialogData.limitPerPage}"
+        data-all="${dialogData.displayAllBlog}">
+
+        <div class="cmp-container">
+
+          <div class="cmp-title">
+            <h2 aria-label="${dialogData.title}" class="cmp-title__text bl-title">${dialogData.title}</h2>
+          </div>
+
+          <div class="responsivegrid mc-tab-content-block">
+
+            <sly data-sly-list.data="${cardData.getBlogsListingData}">
+
+              <div class="teaser mc-card">
+                <sly data-sly-list.subCategoryObj="${data.subCategory}">
+                  <input type="hidden" class="subCategoryMatchSingleData" value="${subCategoryObj.getAsString}" />
+                </sly>
+                <div class="cmp-teaser">
+                  <div class="cmp-teaser__image">
+                    <div class="cmp-image">
+                      <span class="imgBadge">${data.type.getAsString}</span>
+
+                      <a href="${data.redirection}" title="">
+                        <picture class="d-block">
+
+                          <source data-sly-test="${data.desktopImage}" media="${data.desktopImage}"
+                            srcset="(max-width=1024px)">
+                          <source data-sly-test="${data.tabViewImage}" media="${data.tabViewImage}"
+                            srcset="(max-width=767px)">
+                          <source data-sly-test="${data.mobileViewImage}" media="${data.mobileViewImage}"
+                            srcset="(max-width=540px)">
+                              
+                          <img data-sly-test="${data.main}" data-src="${data.main}" loading="lazy"
+                                class="cmp-image__image lazy" alt="img">
+
+                        </picture>
+
+                        <span data-sly-test="${item.type.getAsString == 'Video'}" title="play icon"
+                          class="icon-play playManual"></span>
+                        <span data-sly-test="${item.type.getAsString == 'Podcast'}" title="Icon podcast"
+                          class="icon-podcast playManual"></span>
+
+                      </a>
+
+                    </div>
+
+                  </div>
+
+                  <div class="cmp-teaser__content">
+
+                    <div class="mainbadge-area">
+                      <sly data-sly-list="${data.tags}">
+                        <a href="javascript:void(0);" class="mcbadge">${item.getAsString}</a>
+                      </sly>
+                    </div>
+
+                    <a href="${data.redirection}" aria-label="${data.title.getAsString}" tabindex="0"
+                      class="cmp-teaser__title">${data.title.getAsString}</a>
+
+                    <div class="cmp-teaser__description">
+                      ${data.description.toString @ context='html'}
+                    </div>
+
+                  </div>
+
+                  <div class="bottom-info">
+
+                    <div class="card-wrap">
+                      <span class="icon-clock manual"></span>
+                      <p aria-label="Posted on ${data.dateAndTime}" class="card-date">${data.dateAndTime}
+                      </p>
+                      <p aria-label="${data.duration.getAsString}" class="card-time">${data.duration.getAsString}</p>
+                    </div>
+
+                    <div aria-label="Total views ${data.views.getAsString}" class="card-view"><span
+                        class="icon-view viewIcon"></span><span>${data.views.getAsString}</span></div>
+
+                  </div>
+                </div>
+              </div>
+
+            </sly>
+
+          </div>
+
+          <div class="pagination-wrapper">
+            <ul class="pagination-list">
+              <li class="prev-item prev disabled pagination-item">
+                <a href="javascript:void(0)" aria-label="previous list navigation "> <span
+                    class="icon icon-arrow-left"></span></a>
+              </li>
+              <li class="next-item next pagination-item"> <a href="javascript:void(0)"
+                  aria-label="Next list navigation">
+                  <span class="icon icon-arrow-right"></span></a></li>
+            </ul>
+          </div>
+
+
+        </div>
+
+      </div>
+
+
+    </section>
+  </sly>
+</sly>

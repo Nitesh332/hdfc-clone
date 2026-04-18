@@ -1,0 +1,227 @@
+<template data-sly-template.head="${ @ page, pwa }" data-sly-use.headlibRenderer="headlibs.html"
+  data-sly-use.headResources="head.resources.html">
+  <meta charset="UTF-8">
+  <title>${page.title @context='unsafe'}${page.brandSlug ? ' | ' : ''}${page.brandSlug}</title>
+  <meta data-sly-test.keywords="${page.keywords || pageProperties.keyword}" name="keywords" content="${pageProperties.keyword || keywords @context='unsafe'}" />
+  <meta data-sly-test.description="${page.description || properties['jcr:description']}" name="description"
+    content="${description @context='unsafe'}" />
+  <meta data-sly-test.templateName="${page.templateName}" name="template" content="${templateName}" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta data-sly-test="${page.robotsTags}" name="robots" content="${page.robotsTags @ join=', '}">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="robots" content="noindex, nofollow" />
+  <!--/* Open Graph Tag Code: */-->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${request.requestURL.toString}">
+  <meta property="og:title" content="${page.title @context='unsafe'}">
+  <meta property="og:description" content="${page.description @context='unsafe'}">
+  <!--/* Twitter Card Tag Code: */-->
+  <meta name="twitter:card" content="website">
+  <meta name="twitter:url" content="${request.requestURL.toString}">
+  <meta name="twitter:title" content="${page.title @context='unsafe'}">
+  <meta name="twitter:description" content="${page.description @context='unsafe'}">
+
+  <!--/*============Meta Tags Start=============*/-->
+  <sly data-sly-list.ogTags="${resource.children}">
+    <sly data-sly-test="${ogTags.name=='ogTags'}">
+      <sly data-sly-list.listItem="${ogTags.children}">
+        <meta property="${listItem.propertyName}" content="${listItem.ogContent}" />
+      </sly>
+    </sly>
+  </sly>
+  <!--/*============Meta Tags End=============*/-->
+  <!--/*============Robort Tag Start=============*/-->
+  <meta name="robots" content="${properties.noindexnofollow}" data-sly-test="${properties.noindexnofollow}">
+  <!--/*============Robort Tag End=============*/-->
+  <sly data-sly-use.langData="${'com.hdfcbank.pws.core.models.LanguageSlingModel'}">
+    <sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+      <sly data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+        <link rel="alternate" href="${languageData.href}" hreflang="${languageData.hrefLang}">
+      </sly>
+    </sly>
+  </sly>
+  <!--/* Fonts */-->
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/icomoon.woff2" rel="preconnect"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-ExtraBold.woff2" rel="preconnect"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-Bold.woff2" rel="preconnect"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-Regular.woff2" rel="preconnect"
+    type="font/woff2" />
+  <link as="font" crossorigin="" href="/content/hdfcbankpws/resources/bank-fonts/OpenSans-SemiBold.woff2" rel="preconnect"
+    type="font/woff2" />
+  <style>
+    @font-face {
+      font-family: "OpenSans_Regular";
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+      src: url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-Regular.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "OpenSans_Semibold";
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      src: url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-SemiBold.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: 'OpenSans_Bold';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('/content/hdfcbankpws/resources/bank-fonts/OpenSans-Bold.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: "OpenSans_Extrabold";
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+      src: url("/content/hdfcbankpws/resources/bank-fonts/OpenSans-ExtraBold.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "icomoon";
+      src: url("/content/hdfcbankpws/resources/bank-fonts/icomoon.woff2");
+      font-weight: normal;
+      font-display: swap;
+      font-style: normal;
+    }
+  </style>
+
+  <!--/* Fonts */-->
+  <sly data-sly-test="${pwa.enabled}">
+    <link rel="manifest" href="${pwa.manifestPath}" crossorigin="use-credentials" />
+    <meta name="theme-color" content="${pwa.themeColor}" />
+    <link rel="apple-touch-icon" href="${pwa.iconPath}" />
+    <sly data-sly-use.clientlib="core/wcm/components/commons/v1/templates/clientlib.html"
+      data-sly-call="${clientlib.css @ categories='core.wcm.components.page.v2.pwa'}"></sly>
+    <meta name="cq:sw_path" content="${pwa.serviceWorkerPath @ context ='text'}" />
+  </sly>
+  <sly data-sly-include="head.links.html"></sly>
+  <link data-sly-test="${properties.canonical || request.requestURL.toString}" rel="canonical" href="${properties.canonical || request.requestURL.toString}">
+  <sly data-sly-include="customheaderlibs.html"></sly>
+  <sly data-sly-call="${headlibRenderer.headlibs @
+                        page                      = page,
+                        designPath                = page.designPath,
+                        staticDesignPath          = page.staticDesignPath,
+                        clientLibCategories       = page.clientLibCategories,
+                        clientLibCategoriesJsHead = page.clientLibCategoriesJsHead,
+                        hasCloudconfigSupport     = page.hasCloudconfigSupport}"></sly>
+  <sly data-sly-call="${headResources.favicons @ path = '/content/dam/hdfcbankpws/in/en/favicons'}"></sly>
+  <sly data-sly-list="${page.htmlPageItems}">
+    <script data-sly-test="${item.location.name == 'header'}" data-sly-element="${item.element.name @ context='unsafe'}"
+      data-sly-attribute="${item.attributes}"></script>
+  </sly>
+  <script src="/sw-registration.js"></script>
+  <script>
+    var nv = nv || function() {
+        (window.nv.q = window.nv.q || []).push(arguments)
+    };
+nv.l = new Date;
+var notify_visitors = notify_visitors || function() {
+    var t = {
+        initialize: !1,
+        ab_overlay: !1,
+        async: !0,
+        on_load: !1,
+        auth: {
+            bid_e: "403942A121E35F041DDCED96762773B8",
+            bid: "9049",
+            t: "420"
+        }
+    };
+    return t.data = {
+        bid_e: t.auth.bid_e,
+        bid: t.auth.bid,
+        t: t.auth.t,
+        iFrame: window !== window.parent,
+        trafficSource: document.referrer,
+        link_referrer: document.referrer,
+        pageUrl: document.location,
+        path: location.pathname,
+        domain: location.origin,
+        gmOffset: 60 * (new Date).getTimezoneOffset() * -1,
+        screenWidth: screen.width,
+        screenHeight: screen.height,
+        isPwa: window.matchMedia && window.matchMedia("(display-mode: standalone)").matches ? 1 : 0
+    }, t.options = function(e) {
+        if (t._option = {
+                ab_overlay: !1,
+                async: !0,
+                on_load: !1,
+                cookie_domain: null
+            }, e && "object" == typeof e)
+            for (var n in t._option) void 0 !== e[n] && (t[n] = e[n]);
+        else console.log("Not a valid option")
+    }, t.tokens = function(e) {
+        t.data.tokens = e && "object" == typeof e ? JSON.stringify(e) : ""
+    }, t.ruleData = function(e) {
+        t.data.ruleData = e && "object" == typeof e ? JSON.stringify(e) : ""
+    }, t.cookies = function(e) {
+        t.data.cookies = e && (Array.isArray(e) || "all" === e) ? e : []
+    }, t.getParams = function(e) {
+        var url = window.location.href.toLowerCase(),
+            e = e.replace(/[\[\]]/g, "\\$&").toLowerCase();
+        var t = new RegExp("[?&]" + e + "(=([^&#]*)|&|#|$)").exec(url);
+        return t && t[2] ? decodeURIComponent(t[2].replace(/\+/g, " ")) : ""
+    }, t.init = function() {
+        if ("complete" != document.readyState && t.on_load) {
+            if (window.addEventListener) window.addEventListener("load", t._init);
+            else if (window.attachEvent) return window.attachEvent("onload", t._init)
+        } else t._init()
+    }, t._init = function() {
+        if (t.auth && !t.initialize && (t.data.storage = t.browserStorage(), t.data.cookieData = t.filterCookies(t.data.cookies), t.cookie_domain && (t.data.cookieDomain = t.cookie_domain), t.js_callback = "nv_json1", !t.data.iFrame && "noapi" !== t.getParams("nvcheck"))) {
+            var n = "?";
+            if (t.ab_overlay) {
+                var o = document.createElement("style"),
+                    i = "body{opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;}",
+                    a = document.getElementsByTagName("head")[0];
+                o.setAttribute("id", "_nv_hm_hidden_element"), o.setAttribute("type", "text/css"), o.styleSheet ? o.styleSheet.cssText = i : o.appendChild(document.createTextNode(i)), a.appendChild(o), setTimeout(function() {
+                    var t = this.document.getElementById("_nv_hm_hidden_element");
+                    if (t) try {
+                        t.parentNode.removeChild(e)
+                    } catch (e) {
+                        t.remove()
+                    }
+                }, 2e3)
+            }
+            for (var r in t.data) t.data.hasOwnProperty(r) && (n += encodeURIComponent(r) + "=" + encodeURIComponent(t.data[r]) + "&");
+            t.load("https://ext-api.notifyvisitors.com/ext/v1/settings" + n), t.initialize = !0
+        }
+    }, t.browserStorage = function() {
+        var e = {
+            session: t.storage("sessionStorage"),
+            local: t.storage("localStorage")
+        };
+        return JSON.stringify(e)
+    }, t.storage = function(e) {
+        var t = {};
+        return window[e] && window[e].length > 0 && Object.keys(window[e]).forEach(function(n) {
+            -1 !== n.indexOf("_nv_") && (t[n] = window[e][n])
+        }), t
+    }, t.filterCookies = function(e) {
+        e = e || [];
+        var t = [];
+        if (document && document.cookie) {
+            var n = document.cookie.split(";");
+            "all" === e && (t = n), Array.isArray(e) && n && n.length > 0 && (t = n.filter(function(t) {
+                var n = t.trim().split("=")[0];
+                return -1 !== e.indexOf(n) || 0 === n.indexOf("_nv_")
+            }))
+        }
+        return t.join(";")
+    }, t.load = function(e) {
+        var n = document,
+            o = n.createElement("script");
+        o.type = "text/javascript", o.async = t.async, o.src = e, n.body ? n.body.appendChild(o) : n.head.appendChild(o)
+    }, t
+}();
+notify_visitors.options({
+    ab_overlay: false,
+    on_load: false
+});
+notify_visitors.init(); 
+  </script>
+
+</template>

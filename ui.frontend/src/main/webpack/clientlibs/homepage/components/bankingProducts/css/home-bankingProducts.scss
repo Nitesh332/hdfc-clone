@@ -1,0 +1,599 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+// @import "../../../../global/css/zoomed-home.scss";
+
+
+.banking-product {
+  overflow: hidden;
+
+  @include respond-to(laptop) {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  >.cmp-container {
+    @include respond-to (laptop) {
+      padding: 0;
+    }
+    @include respond-to(defaulttab) {
+      padding-right: 0;
+    }
+
+    // @include respond-to(large) {
+    //   padding: 40px 0;
+    // }
+  }
+
+
+  .section-title {
+    text-align: center;
+    display: block;
+
+    @include respond-to(small) {
+      width: 314px;
+      margin: 0 auto 1.25rem;
+    }
+
+    .breakline {
+      display: inline;
+
+      @include respond-to(large) {
+        display: block;
+      }
+    }
+  }
+
+  .sub-sec-heading,
+  .subtitle {
+    text-align: center;
+    p {
+      font-size: var(--subtitle-size);
+      margin-bottom: 1.375rem;
+      font-family: $font-openregular;
+      line-height: normal;
+      color: var(--colorgray);
+  
+      @include respond-to(large) {
+          font-size: 1rem;
+      }
+    }
+  }
+}
+
+.never-tabs {
+  padding: 0 5.5rem;
+
+  @include respond-to(laptop) {
+    padding: 0 3rem;
+  }
+
+  @include respond-to(extralarge) {
+    padding: 0;
+  }
+}
+
+.product-tab-item {
+
+  .cmp-tabs {
+    @include respond-to(defaulttab) {
+      overflow-y: hidden;
+    }
+  }
+
+  .cmp-tabs__tablist {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: nowrap;
+    max-width: 42.625rem;
+    margin: 0 auto 1.375rem;
+
+    @include respond-to(defaulttab) {
+      overflow-y: hidden;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    @include respond-to(medium) {
+      overflow-x: auto;
+      justify-content: flex-start;
+    }
+
+    @include respond-to(defaulttab) {
+        margin: 0 auto 2.8125rem;
+    }
+
+    @media (min-width: 580px) and (max-width: 767px) {
+      max-width: 540px;
+    }
+
+    // @media (min-width: 767px) {
+    //     max-width: 720px;
+    // }
+
+    .cmp-tabs__tab {
+      list-style-type: none;
+      color: #535353;
+      text-align: center;
+      // min-width: 100px;
+      // border-bottom: 1px solid transparent;
+      // border-bottom: 1px solid #a5a6a7;
+      border-bottom: 1px solid rgba(165, 166, 167, 0.4);
+      // padding-bottom: 0.3125rem;
+      padding: 0 0 0.3125rem 0;
+      position: relative;
+      cursor: pointer;
+      flex: 1;
+
+      @include respond-to(defaulttab) {
+        flex-shrink: 0;
+        // margin-right: 0.75rem;
+        // min-width: 100px;
+        // padding: 0 1rem 0.3125rem;
+        padding: 0 1rem 0.32rem;
+      }
+
+      &.cmp-tabs__tab--active {
+        color: #004c8f;
+        font-size: 1rem;
+        outline: unset;
+
+        &::after {
+          opacity: 1;
+          width: 100%;
+        }
+      }
+
+      // .tab-text {
+      //     font-family: $font-opensemibold;
+      //     font-size: 1rem;
+      //     line-height: normal;
+      // }
+      .cmp-tabs__tab-tile {
+        font-family: $font-opensemibold;
+        font-size: 1rem;
+        line-height: normal;
+      }
+
+
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      &::after {
+        position: absolute;
+        content: "";
+        display: table;
+        clear: both;
+        bottom: -1px;
+        left: 50%;
+        width: 0;
+        height: 1px;
+        background: #004c8f;
+        transition:
+          width 0.5s ease,
+          opacity 0.5s ease;
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+      }
+
+      &.active,
+      &:hover {
+        color: $colorPrimary;
+
+        &::after {
+          opacity: 1;
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  @include respond-to(medium) {
+    overflow-x: auto;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  // @include respond-to(defaulttab) {
+  //   margin: 0 auto 2.8125rem;
+  // }
+
+  @media (min-width: 580px) and (max-width: 767px) {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  // @media (min-width: 767px) {
+  //     max-width: 720px;
+  // }
+
+  .cmp-tabs__tab {
+    list-style-type: none;
+    color: #535353;
+    text-align: center;
+    // min-width: 100px;
+    // border-bottom: 1px solid transparent;
+    // border-bottom: 1px solid #a5a6a7;
+    border-bottom: 1px solid rgba(165, 166, 167, 0.4);
+    // padding-bottom: 0.3125rem;
+    padding: 0 0 0.3125rem 0;
+    position: relative;
+    cursor: pointer;
+    flex: 1;
+
+    @include respond-to(defaulttab) {
+      flex-shrink: 0;
+      // margin-right: 0.75rem;
+      // min-width: 100px;
+      // padding: 0 1rem 0.3125rem;
+      padding: 0 1rem 0.32rem;
+    }
+
+    &.cmp-tabs__tab--active {
+      color: #004c8f;
+      font-size: 1rem;
+      outline: unset;
+
+      &::after {
+        opacity: 1;
+        width: 100%;
+      }
+    }
+
+    // .tab-text {
+    //     font-family: $font-opensemibold;
+    //     font-size: 1rem;
+    //     line-height: normal;
+    // }
+    .cmp-tabs__tab-tile {
+      font-family: $font-openbold;
+      font-size: 1rem;
+      line-height: normal;
+    }
+
+
+
+    &:last-child {
+      margin-right: 0;
+    }
+
+    &::after {
+      position: absolute;
+      content: "";
+      display: table;
+      clear: both;
+      bottom: -1px;
+      left: 50%;
+      width: 0;
+      height: 1px;
+      background: #004c8f;
+      transition:
+        width 0.5s ease,
+        opacity 0.5s ease;
+      -ms-transform: translateX(-50%);
+      transform: translateX(-50%);
+    }
+
+    &.active,
+    &:hover {
+      color: $colorPrimary;
+
+      &::after {
+        opacity: 1;
+        width: 100%;
+      }
+    }
+  }
+}
+
+
+// .product-panel {
+//     margin-bottom: 6rem;
+
+//     // overflow: hidden;
+//     @include respond-to(medium) {
+//         margin-bottom: 4rem;
+//     }
+
+//     // @include respond-to(small) {
+//     // padding-right: 1.25rem;
+//     // }
+// }
+
+
+.banking-product .cmp-tabs .cmp-tabs__tabpanel {
+  margin-bottom: 2.9rem;
+  // margin-bottom: 6rem;
+
+  @include respond-to(medium) {
+    padding-bottom: 4rem;
+    overflow: hidden;
+    margin-bottom: 0;
+  }
+}
+
+.product-btn-wrapper {
+  // margin-top: 1rem;
+  text-align: center;
+
+  .btn {
+    align-items: baseline;
+  }
+
+}
+
+// swiper button
+
+.banking-prod-wrap {
+  // overflow: visible;
+
+  >.swiper-container {
+    margin: 0 auto;
+
+    @media (min-width: 991px) {
+      max-width: 920px;
+    }
+
+    @media (min-width: 1024px) {
+      max-width: 991px;
+    }
+
+    @media (min-width: 1200px) {
+      max-width: 1170px;
+    }
+
+    @media (min-width: 1366px) {
+      max-width: 1280px;
+    }
+  }
+
+  @include respond-to(defaulttab) {
+    width: 18.75rem;
+    height: 28.75rem;
+    margin: 0 auto;
+    overflow: visible;
+  }
+
+  .swiper-wrapper .swiper-slide {
+    overflow: hidden;
+    display: flex;
+    width: 100%;
+    transition: all 0.4s ease;
+    border-radius: 0.625rem;
+    transform: scale(0.92);
+    opacity: 0.5;
+
+    @include respond-to(defaulttab) {
+      opacity: 0;
+    }
+
+    .teaser {
+      display: flex;
+      width: 100%;
+      cursor: grab;
+
+      .cmp-teaser {
+        border-radius: 0.5rem;
+        background: #f9b5b6;
+        width: 41.25rem;
+        height: 24.6875rem;
+        position: relative;
+        overflow: hidden;
+        padding: 3.75rem 0 0 2.8125rem;
+
+        @include respond-to(extralarge) {
+          // width: 34.375rem;
+          height: 17.8125rem;
+          padding: 3.125rem 0 0 1.875rem;
+        }
+
+        @include respond-to(defaulttab) {
+          width: 18.75rem;
+          height: 28.75rem;
+          padding: 1.6875rem 1.25rem 0;
+        }
+
+        .cmp-teaser__content {
+          position: relative;
+          z-index: 2;
+          width: 100%;
+          max-width: 20.225rem;
+        }
+
+        .cmp-teaser__image {
+          position: absolute;
+          bottom: -7px;
+          right: -2px;
+
+          @include respond-to(extralarge) {
+            // width: 100%;
+            // right: 0;
+            height: inherit;
+          }
+
+          @include respond-to(large) {
+            height: auto;
+            // width: unset;
+          }
+
+          .cmp-image__image {
+            width: revert-layer;
+          }
+
+          // @include respond-to(medium) {
+          //     height: auto;
+          // }
+        }
+
+        .cmp-teaser__title {
+          color: #111928;
+          font-family: $font-openexbold;
+          font-size: 1.375rem;
+          line-height: 2.0625rem;
+          margin-bottom: 1rem;
+
+          @include respond-to(defaulttab) {
+            font-size: 1.25rem;
+            line-height: normal;
+          }
+        }
+
+        .cmp-teaser__description {
+          margin-bottom: 1rem;
+        }
+
+        .bp-card-desc {
+          display: block;
+          color: $neutral600;
+          font-family: $font-openregular;
+          font-size: 0.875rem;
+          line-height: normal;
+
+          @include respond-to(defaulttab) {
+            font-size: 0.875rem;
+            line-height: normal;
+            margin: 1rem 0;
+          }
+
+          br {
+            @include respond-to(defaulttab) {
+              display: none;
+            }
+          }
+        }
+
+        .cmp-teaser__action-container {
+
+          .cmp-teaser__action-link {
+            color: $white;
+            font-size: 0.875rem;
+            line-height: 150%;
+            padding: 0.5rem 0.625rem;
+            border: 1px solid #004c8f;
+            margin-right: 10px;
+
+            @include respond-to(defaulttab) {
+              font-size: 0.75rem;
+              line-height: 1.125rem;
+              max-width: 6.625rem;
+              height: 2.125rem;
+              width: 100%;
+              padding: 0.3125rem;
+              display: inline-flex;
+              align-items: center;
+            }
+
+            &:hover {
+              background-color: #fff;
+              color: #004c8f;
+              border: 1px solid #004c8f;
+            }
+          }
+
+          .outline-btn {
+            color: $colorPrimary;
+            font-family: $font-opensemibold;
+            font-size: 0.875rem;
+            line-height: normal;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 0.5rem;
+            border: 1px solid $colorPrimary;
+            padding: 0.5625rem 1.125rem;
+
+            @include respond-to(defaulttab) {
+              font-size: 0.75rem;
+              line-height: 1.125rem;
+              max-width: 6.625rem;
+              height: 2.125rem;
+              width: 100%;
+            }
+
+            &:hover {
+              background-color: $colorPrimary;
+              border-color: $colorPrimary;
+              color: #fff;
+            }
+          }
+        }
+      }
+    }
+
+  }
+
+  .swiper-wrapper .swiper-slide-active {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  .swiper-slide.swiper-slide-next,
+  .swiper-slide.swiper-slide-prev {
+    @include respond-to(defaulttab) {
+      opacity: 0.5;
+    }
+  }
+
+  .swiper-btn-wrap {
+    // position: relative;
+    margin-top: 3.125rem;
+
+    @include respond-to(large) {
+      top: 1.875rem;
+    }
+
+    @include respond-to(medium) {
+      display: none;
+    }
+  }
+
+  .swiper-pagination {
+    bottom: -4.0625rem;
+    display: none;
+
+    @include respond-to(medium) {
+      bottom: -2.5rem;
+      display: block;
+    }
+  }
+
+  .swiper-slide {
+    -webkit-transition-property: initial;
+    -o-transition-property: initial;
+    transition-property: initial;
+  }
+
+  .swiper-slide.swiper-slide-prev,
+  .swiper-slide.swiper-slide-next {
+    opacity: 0.5;
+  }
+
+  .swiper-slide.swiper-slide-active {
+    opacity: 1;
+    box-shadow: 0px 0.5925rem 1.185rem 0px rgba(9, 55, 115, 0.22);
+
+    @include respond-to(defaulttab) {
+      box-shadow: none;
+    }
+  }
+}
+
+.blue-bg>.cmp-teaser {
+  background: #8cd7f6 !important;
+}
+
+.teal-bg>.cmp-teaser {
+  background: #ffca56 !important;
+}
+
+@import "./home-bankingProducts-darkmode.scss";

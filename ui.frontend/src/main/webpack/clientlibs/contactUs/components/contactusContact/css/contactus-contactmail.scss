@@ -1,0 +1,362 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+    >.cmp-container {
+        padding-bottom: 0;
+
+        @include respond-to(defaulttab) {
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        @include respond-to(small) {
+            padding: 30px 16px 0px 16px;
+        }
+    }
+
+
+    .carreers-our-employees {
+        &.csr-ourvalues-slidewrapp {
+            justify-content: center;
+            padding-bottom: 0;
+
+            @include respond-to(medium) {
+                flex-direction: row;
+            }
+
+            @include respond-to(small) {
+                flex-direction: column;
+            }
+
+            .swiper-slide {
+                width: calc(25% - 20px);
+                margin: 10px;
+                flex: none;
+                max-width: 100%;
+
+                @include respond-to(smdesktop) {
+                    width: calc(33.33% - 20px);
+                }
+
+                @include respond-to(large) {
+                    width: calc(50% - 20px);
+                }
+
+                @include respond-to(medium) {
+                    width: calc(50% - 20px);
+                    height: 288px;
+                    // margin: 0.5rem 0;
+                }
+
+                @include respond-to(small) {
+                    // width: calc(100% - 28px);
+                    margin: 0.5rem 0;
+                    width: 100% !important;
+
+                }
+
+                @include respond-to(xssmall) {
+                    width: calc(100% - 0px);
+                }
+
+                @include respond-to(defaulttab) {
+                    height: auto;
+                    margin: 0.5rem 10px;
+                }
+            }
+
+            .csr-ourvalues-item {
+                >.cmp-teaser {
+                    height: 333px;
+
+                    @include respond-to(medium) {
+                        height: 288px;
+                    }
+                }
+
+
+
+                // @include respond-to(xssmall) {
+                //     margin: 0.5rem 0;
+                // }
+
+                // &:last-child {
+                //     margin-right: 10px !important;
+                // }
+
+                .link-span {
+                    color: #004C8F;
+                    font-weight: 600;
+                    text-decoration: underline;
+                    word-break: break-all;
+                }
+
+                .cmp-teaser__action-link {
+                    display: flex;
+                    align-items: center;
+
+                    .cmp-button__text {
+                        padding-right: .3em;
+                    }
+
+                    .icon-right {
+                        font-size: 12px;
+                        font-weight: 600;
+                        color: #ED232A;
+                        padding-left: 0.3rem;
+                    }
+                }
+
+                .cmp-teaser__image.image-visible {
+                    .icon {
+                        font-size: 2.7rem;
+
+                        &.icon-phone {
+                            font-size: 3.75rem;
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+
+    >.cmp-container {
+
+        // @include respond-to(small) {
+        //     padding: 0 16px;
+        // }
+
+        // @include respond-to(medium) {
+        //     // padding: 0;
+        // }
+
+        .csr-ourvalues-slidewrapp {
+            .swiper-wrapper {
+                padding-bottom: 0;
+
+                @include respond-to(medium) {
+                    flex-direction: column;
+                    justify-content: unset;
+                }
+
+                @include respond-to(defaulttab) {
+                    justify-content: center;
+                    gap: 0;
+                    flex-direction: row;
+                    flex-wrap: wrap;
+                    padding-bottom: 0;
+                }
+
+                @include respond-to(tabonly) {
+                    justify-content: unset;
+                    gap: 0;
+                    flex-wrap: wrap;
+                    padding-bottom: 0;
+                }
+
+                .swiper-slide {
+                    width: calc(25% - 20px);
+                    margin: 10px;
+                    flex: none;
+                    max-width: 100%;
+
+                    @include respond-to(smdesktop) {
+                        width: calc(33.33% - 20px);
+                    }
+
+                    @include respond-to(large) {
+                        width: calc(50% - 20px);
+                        height: 333px;
+                    }
+
+                    @include respond-to(medium) {
+                        width: calc(50% - 20px);
+                        height: 288px;
+                        // margin:  0;
+                    }
+
+                    @include respond-to(small) {
+                        // width: calc(100% - 28px);
+                        margin: 0;
+                        width: 100% !important;
+
+                    }
+
+                    @include respond-to(xssmall) {
+                        width: calc(100% - 0px);
+                    }
+
+                    @include respond-to(defaulttab) {
+                        height: auto;
+                        margin: 0.5rem 10px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.contactus-popup {
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+
+    &.popup-show {
+        visibility: visible;
+        opacity: 1;
+        ;
+    }
+
+    .sp-inner-wrap {
+        position: relative;
+        width: 410px;
+        background: #fff;
+        padding: 1em 2em;
+        border-radius: 8px;
+
+        @include respond-to(medium) {
+            width: 212px;
+            padding: 1em 1.8em;
+        }
+
+        .popup-close {
+            position: absolute;
+            right: 0;
+            top: -2.5em;
+            border: none;
+            outline: none;
+            border-radius: 50px;
+            cursor: pointer;
+
+            .icon-close {
+                cursor: pointer;
+                color: #004c8f;
+                font-size: .75rem;
+                font-weight: 700;
+                padding: .5rem;
+                -webkit-border-radius: 50%;
+                border-radius: 50%;
+                background: #fff;
+                -webkit-transition: all .4s ease;
+                -o-transition: all .4s ease;
+                transition: all .4s ease;
+
+                &::before {
+                    content: "";
+                }
+
+                @include respond-to(medium) {
+                    font-size: .65rem;
+                }
+            }
+        }
+
+        .menu-list {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            @include respond-to(medium) {
+                flex-direction: column;
+            }
+
+            .menu-list-item {
+                text-align: center;
+                padding: 0.5em;
+                border-bottom: 2px solid transparent;
+
+                &:not(:last-child) {
+                    margin-right: 0.5em;
+                }
+
+                @include respond-to(medium) {
+                    padding: 0.7em;
+                    margin-right: 0 !important;
+                    width: 100%;
+
+                    &:not(:last-child) {
+                        border-bottom: 2px solid rgba(0, 76, 143, .2);
+                    }
+                }
+
+                .menu-link {
+                    display: block;
+                    color: #004C8F;
+                    text-decoration: none;
+                    font-size: 16px;
+                    font-weight: 600;
+
+                    &:hover {
+                        border-bottom: 2px solid #004C8F;
+                        transform: translateY(-.2em);
+                        transition: all ease .4s;
+                    }
+
+                    @include respond-to(medium) {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.darkscreen {
+    .contactus-contact .carreers-our-employees .csr-ourvalues-item .callLink {
+        color: #A3BAF9;
+    }
+}
+
+//ZOOM
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+
+    @media screen and (device-width: 1366px) {
+        .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+            padding-bottom: 0;
+        }
+
+        .contact-us.bmc-banner.contact-banner.type2>.cmp-container {
+            zoom: unset;
+        }
+
+        .contact-us.bmc-banner.contact-banner.type2>.cmp-container .box-container>.cmp-container {
+            zoom: 92%;
+        }
+    }
+
+    @media (max-width: 1366px) {}
+
+    @media screen and (device-width: 1280px) {
+        .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact .carreers-our-employees .swiper-wrapper {
+            justify-content: unset;
+            gap: 0;
+        }
+
+        .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+            padding-bottom: 0;
+        }
+    }
+
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact .carreers-our-employees .swiper-wrapper {
+            justify-content: unset;
+            gap: 0;
+        }
+
+        .careers-lifeHDFC.csr-corporate-government-wrapp.contactus-contact {
+            padding-bottom: 0;
+        }
+    }
+
+}

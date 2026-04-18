@@ -1,0 +1,22 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.teaser-sec.agritheBestThing {
+        padding-top: 2.1875rem;
+        padding-bottom: 2.8125rem;
+
+        @include respond-to(small) {
+            padding: 2.5rem 0;
+        }
+
+        >.cmp-container {
+        padding: 0;
+        
+        @include respond-to(xssmall) {
+            padding: 0 1rem;
+        }
+    }
+
+    .teaser_slider .swiper-wrapper {
+        // padding-top: 4.5rem;
+    }
+}

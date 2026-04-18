@@ -1,0 +1,236 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+
+  &.money-choices {
+    background: #0d0d0d;
+
+    &.type2 {
+      background: #0d0d0d;
+    }
+
+    #mc-block02 {
+      .swiper-pagination-bullet {
+        background: $white;
+        opacity: 1;
+        // &.active {
+        //     background: #A3BAF9;
+        // }
+      }
+
+      .section-title {
+        color: $white;
+
+        .smalltext {
+          color: $white;
+          border-color: $white;
+        }
+      }
+
+      .sub-title {
+        color: $white;
+      }
+    }
+  }
+
+  .money-choices.type2 .shape2 {
+    opacity: 0.4;
+  }
+
+  .money-choices.type2 .cmp-tabs__tab {
+    color: $white;
+    border-color: #a5a6a7;
+
+    @include respond-to(medium) {
+      // color: $black;
+    }
+
+    &.active {
+      font-family: $font-openbold;
+    }
+
+    &::after {
+      background-color: $white;
+    }
+  }
+
+  .money-choices.type2 .cmp-tabs__tablist {
+    border-bottom: none;
+  }
+
+  .money-choices.type2 .cmp-tabs__tablist .cmp-tabs__tab--active {
+    border-color: $white;
+
+    @include respond-to(medium) {
+      background-color: $lightblueD;
+      border-color: $lightblueD;
+      color: $black;
+    }
+  }
+
+  .money-choices .cmp-tabs__tablist {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .money-choices li.cmp-tabs__tab.cmp-tabs__tab--active,
+  .money-choices .card-date,
+  .money-choices .card-time,
+  .money-choices .bottom-info .card-view .viewIcon,
+  .money-choices .card-wrap .icon-clock.manual,
+  .money-choices .bottom-info .card-view span,
+  .money-choices.type2 .mc-card-title,
+  .money-choices.type2 .mc-card-desc {
+    color: $white;
+  }
+
+            .money-choices.type2 {
+              .mc-card {
+                .cmp-teaser__image {
+                  .playManual {
+                    background: $lightblueD;
+                    color: $colorgray;
+                  }
+                }
+              }
+            } 
+
+  .money-choices .card-date::after {
+    background-color: $white;
+  }
+
+  .money-choices .mainbadge-area .mcbadge {
+    background: rgba(255, 255, 255, 0.2);
+    color: $white;
+  }
+
+  .mcbadge {
+    color: $black;
+    background: #e1eefa;
+  }
+
+            .money-choices .mc-card .cmp-teaser__image .playManual {
+              background: $lightblueD;
+              color: $colorgray;
+            }
+
+  .card-text,
+  .mc-card-title,
+  .mc-card-desc {
+    color: $white;
+  }
+
+  .mc-card-btn {
+    color: $white;
+    border-color: $white;
+  }
+
+  .mc-card,
+  .money-choices.type2 .mc-card {
+    background: #1b1b1b;
+  }
+
+  .moneychoice-panel {
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      background-color: $darkModeBlue;
+
+      &::after {
+        color: #292929;
+      }
+    }
+
+    .swiper-button-next.swiper-button-disabled,
+    .swiper-button-prev.swiper-button-disabled {
+      background-color: rgba(126, 186, 255, 0.3);
+      opacity: 1;
+
+      &::after {
+        color: $darkModeBlue;
+      }
+    }
+  }
+
+  .money-choices li.cmp-tabs__tab.cmp-tabs__tab--active {
+    color: $white;
+
+    .tab-text {
+      font-family: $font-openbold;
+    }
+  }
+
+  .money-choices .mainbadge-area .mcbadge {
+    background: #494949;
+    color: #fff;
+  }
+
+  .money-choices {
+    .mc-card-title:hover {
+      color: $white;
+    }
+
+    .card-date,
+    .card-time,
+    .bottom-info .card-view .viewIcon,
+    .bottom-info .card-view span {
+      color: $white;
+    }
+  }
+
+  .money-choices {
+    &.type2 {
+      background-color: $black;
+
+      .btn-primary-outline {
+        color: #fff;
+
+        &:hover {
+          background: transparent;
+          border: 1px solid #bebfc0;
+        }
+      }
+    }
+  }
+
+  .money-choices .swiper-pagination-bullet-active {
+    background: #a3baf9;
+  }
+
+  .money-choices.type2 {
+    background: #0d0d0d;
+
+    .section-title {
+      color: $white;
+
+      .smalltext {
+        color: $white;
+        border-color: $white;
+      }
+    }
+
+    .sub-title {
+      color: $white;
+    }
+
+    .mc-card {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+  }
+
+  .compare {
+    .money-choices.type2 {
+      background: #0d0d0d;
+    }
+  }
+
+  .product-details {
+    .money-choices.type2 {
+      background: #0d0d0d;
+    }
+  }
+
+  .category .money-choices.type2 {
+    background: #000;
+  }
+}

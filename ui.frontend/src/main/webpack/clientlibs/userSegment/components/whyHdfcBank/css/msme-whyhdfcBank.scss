@@ -1,0 +1,1090 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+// body.darkscreen {
+//     .container-whyhdfc {
+//         .bg-whyhdfc {
+//             filter: grayscale(1);
+//         }
+//     }
+
+//     .why-hdfcbank-wrap {
+//         .fullcircle-sec-wrap {
+//             .fullcircle-border {
+//                 background: $black;
+//             }
+
+//             .fullcricle {
+//                 background: linear-gradient(135deg, #575656 -59.88%, rgba(255, 255, 255, 0.7) 87.52%);
+//             }
+//         }
+//     }
+// }
+
+// .why-hdfcbank {
+//     padding: 5rem 0;
+
+//     @include respond-to(medium) {
+//         padding: 0;
+//     }
+// }
+
+// .container-whyhdfc {
+//     >.cmp-container {
+//         position: relative;
+//         border-radius: 18px;
+//         overflow: hidden;
+
+//         @include respond-to(medium) {
+//             padding: 2.5rem 1rem;
+//             border-radius: 0;
+//         }
+//     }
+
+//     .picture {
+//         .cmp-image__picture {
+//             img {
+//                 // bg-whyhdfc
+//                 position: absolute;
+//                 height: 100%;
+//                 width: 100%;
+//                 top: 0;
+
+//                 @include respond-to(medium) {
+//                     left: 0;
+//                     right: 0;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .why-hdfcbank-wrap {
+//     position: relative;
+//     border-radius: 1rem;
+//     text-align: center;
+//     padding: 3.75rem 7.0625rem 4.75rem;
+//     z-index: 1;
+
+//     @include respond-to(extralarge) {
+//         padding: 3.75rem 3rem 4.75rem;
+//     }
+
+//     @include respond-to(large) {
+//         border-radius: 0;
+//         padding: 2.5rem 1.5rem;
+//     }
+
+//     @include respond-to(medium) {
+//         padding: 0;
+//     }
+
+//     .why-hdfc-title {
+//         color: $neutral100;
+//         margin-bottom: 1.6rem;
+//     }
+
+//     // .why-hdfc-desc {
+//     //     font-family: $font-openregular;
+//     //     color: $neutral100;
+//     //     margin-bottom: 2.125rem;
+//     //     font-size: 1.125rem;
+
+//     //     @include respond-to(large) {
+//     //         margin-bottom: 1.5rem;
+//     //     }
+//     // }
+
+//     .fullcircle-sec-wrap {
+//         >.cmp-container {
+//             .cardvarient {
+//                 .cardvarient-content {
+//                     .trust-cards-wrap {
+//                         display: flex;
+//                         justify-content: space-between;
+//                         gap: 3.5rem;
+
+//                         @include respond-to(medium) {
+//                             flex-wrap: wrap;
+//                             width: 20.1875rem;
+//                             margin: 0 auto;
+//                             gap: 1.375rem;
+//                             padding: 0 0.25rem;
+//                         }
+
+//                         .left {
+//                             display: flex;
+//                             justify-content: space-between;
+//                             width: 100%;
+
+//                             .card {
+//                                 // teaser
+//                                 width: 13.75rem;
+//                                 height: 13.75rem;
+//                                 border-radius: 50%;
+//                                 padding: 0.625rem;
+//                                 background: linear-gradient(313deg, #E40000 -59.88%, #004C8F 87.52%);
+
+//                                 @include respond-to(extralarge) {
+//                                     width: 12rem;
+//                                     height: 12rem;
+//                                 }
+
+//                                 @include respond-to(large) {
+//                                     width: 9.0625rem;
+//                                     height: 9.0625rem;
+//                                     padding: 0.5rem;
+//                                 }
+
+//                                 &.fullcircle-gradient1 {
+//                                     background: linear-gradient(313deg, #E40000 -59.88%, #004C8F 87.52%);
+//                                 }
+
+
+//                                 .card-num {
+//                                     // cmp-teaser
+//                                     background: #00194C;
+//                                     width: 100%;
+//                                     height: 100%;
+//                                     border-radius: 50%;
+//                                     display: flex;
+//                                     justify-content: center;
+//                                     align-items: center;
+//                                     padding-top: 2.6875rem;
+
+//                                     @include respond-to(large) {
+//                                         padding-top: 0;
+//                                     }
+
+//                                     .num {
+//                                         // why-hdfc-title
+//                                         color: $neutral100;
+//                                         font-size: 3rem;
+//                                         line-height: 3.62rem;
+//                                         font-family: $font-openbold;
+
+//                                         @include respond-to(large) {
+//                                             font-size: 28px;
+//                                             margin-bottom: 0;
+//                                         }
+//                                     }
+
+//                                     .numvalue {
+//                                         // why-hdfc-title
+//                                         color: $neutral100;
+//                                         font-size: 3rem;
+//                                         line-height: 3.62rem;
+//                                         font-family: $font-openbold;
+
+//                                         @include respond-to(large) {
+//                                             font-size: 28px;
+//                                             margin-bottom: 0;
+//                                         }
+//                                     }
+
+//                                     .symbol {
+//                                         // why-hdfc-title
+//                                         color: $neutral100;
+//                                         font-size: 3rem;
+//                                         line-height: 3.62rem;
+//                                         font-family: $font-openbold;
+
+//                                         @include respond-to(large) {
+//                                             font-size: 28px;
+//                                             margin-bottom: 0;
+//                                         }
+//                                     }
+
+//                                     .symbol {
+//                                         // plus
+//                                         font-size: 2.25rem;
+//                                         color: #ED232A;
+//                                     }
+//                                 }
+//                                 .trust-title { // why-hdfc-desc
+//                                     font-family: OpenSans_Regular;
+//                                     color: #f9fafb;
+//                                     margin-bottom: 2.125rem;
+//                                     font-size: 1.125rem;
+
+//                                     @include respond-to(large) {
+//                                         margin-bottom: 0;
+//                                         font-size: 1rem;
+//                                     }  
+//                             }
+//                             }
+//                         }
+
+//                         .right {
+//                             display: flex;
+//                             justify-content: space-between;
+//                             width: 100%;
+
+//                             .card {
+//                                 // teaser
+//                                 width: 13.75rem;
+//                                 height: 13.75rem;
+//                                 border-radius: 50%;
+//                                 padding: 0.625rem;
+//                                 background: linear-gradient(313deg, #E40000 -59.88%, #004C8F 87.52%);
+
+//                                 @include respond-to(extralarge) {
+//                                     width: 12rem;
+//                                     height: 12rem;
+//                                 }
+
+//                                 @include respond-to(large) {
+//                                     width: 9.0625rem;
+//                                     height: 9.0625rem;
+//                                     padding: 0.5rem;
+//                                 }
+
+//                                 &.fullcircle-gradient1 {
+//                                     background: linear-gradient(313deg, #E40000 -59.88%, #004C8F 87.52%);
+//                                 }
+
+
+//                                 .card-num {
+//                                     // cmp-teaser
+//                                     background: #00194C;
+//                                     width: 100%;
+//                                     height: 100%;
+//                                     border-radius: 50%;
+//                                     display: flex;
+//                                     justify-content: center;
+//                                     align-items: center;
+//                                     padding-top: 2.6875rem;
+
+//                                     @include respond-to(large) {
+//                                         padding-top: 0;
+//                                     }
+
+//                                     .num {
+//                                         // why-hdfc-title
+//                                         color: $neutral100;
+//                                         font-size: 3rem;
+//                                         line-height: 3.62rem;
+//                                         font-family: $font-openbold;
+
+//                                         @include respond-to(large) {
+//                                             font-size: 28px;
+//                                             margin-bottom: 0;
+//                                         }
+//                                     }
+
+//                                     .numvalue {
+//                                         // why-hdfc-title
+//                                         color: $neutral100;
+//                                         font-size: 3rem;
+//                                         line-height: 3.62rem;
+//                                         font-family: $font-openbold;
+
+//                                         @include respond-to(large) {
+//                                             font-size: 28px;
+//                                             margin-bottom: 0;
+//                                         }
+//                                     }
+
+//                                     .symbol {
+//                                         // why-hdfc-title
+//                                         color: $neutral100;
+//                                         font-size: 3rem;
+//                                         line-height: 3.62rem;
+//                                         font-family: $font-openbold;
+
+//                                         @include respond-to(large) {
+//                                             font-size: 28px;
+//                                             margin-bottom: 0;
+//                                         }
+//                                     }
+
+//                                     .symbol {
+//                                         // plus
+//                                         font-size: 2.25rem;
+//                                         color: #ED232A;
+//                                     }
+//                                 }
+//                                 .trust-title { 
+//                                     // why-hdfc-desc
+//                                     font-family: OpenSans_Regular;
+//                                     color: #f9fafb;
+//                                     margin-bottom: 2.125rem;
+//                                     font-size: 1.125rem;
+
+//                                     @include respond-to(large) {
+//                                         margin-bottom: 0;
+//                                         font-size: 1rem;
+//                                     }
+//                             }
+//                             }
+//                         }
+//                     }
+//                 }
+//             }
+
+//         }
+//     }
+
+//     // .countwrap {
+//     //     display: flex;
+//     //     justify-content: center;
+
+//     //     .why-hdfc-title { 
+//     //         color: $neutral100;
+//     //         font-size: 3rem;
+//     //         line-height: 3.62rem;
+//     //         font-family: $font-openbold;
+
+//     //         @include respond-to(large) {
+//     //             font-size: 28px;
+//     //         }
+//     //     }
+//     // }
+
+//     .section-title {
+
+//         h1,
+//         h2,
+//         h3,
+//         h4,
+//         h5,
+//         h6 {
+//             // font-family: OpenSans_Bold;
+//             // font-size: 3rem;
+//             // line-height: normal;
+//             color: $white;
+//             padding-bottom: 1rem;
+
+//             @include respond-to(large) {
+//                 padding-bottom: 0.8125rem;
+//             }
+//         }
+//     }
+
+//     .sub-title {
+
+//         h1,
+//         h2,
+//         h3,
+//         h4,
+//         h5,
+//         h6,
+//         p {
+//             color: $white;
+//             padding-bottom: 3.125rem;
+
+//             @include respond-to(large) {
+//                 padding-bottom: 1.5rem;
+//             }
+//         }
+//     }
+// }
+
+body.darkscreen {
+  .msme.why-hdfcbank {
+    .container-whyhdfc {
+      .picture {
+        .cmp-image__picture {
+          img {
+            filter: grayscale(1);
+          }
+        }
+      }
+    }
+
+    .why-hdfcbank-wrap {
+      >.cmp-container {
+        .fullcircle-sec-wrap {
+          >.cmp-container {
+            .cmp-teaser {
+              // fullcircle-border
+              background: $black;
+            }
+
+            .teaser {
+              // fullcircle
+              background: linear-gradient(135deg, #575656 -59.88%, rgba(255, 255, 255, 0.7) 87.52%);
+
+              .cmp-teaser {
+                background: #000;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .corporate-page {
+    .why-hdfcbank {
+      >.cmp-container {
+        .container-whyhdfc {
+          .cmp-container {
+            .why-hdfcbank-wrap {
+              >.cmp-container {
+                .teaser {
+                  .cmp-teaser {
+                    .trust-cards-wrap {
+                      .card {
+                        background: #292929;
+
+                        .trust-value {
+                          color: #fff;
+                        }
+
+                        .numvalue {
+                          color: #fff;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.msme {
+  &.why-hdfcbank {
+    padding: 2.5rem 0;
+
+    @include respond-to(medium) {
+      padding: 0;
+    }
+
+    .container-whyhdfc {
+      >.cmp-container {
+        position: relative;
+        border-radius: 18px;
+        overflow: hidden;
+
+        @include respond-to(medium) {
+          padding: 2.5rem 1rem;
+          border-radius: 0;
+        }
+      }
+
+      .picture {
+        .cmp-image__picture {
+          img {
+            // bg-whyhdfc
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            top: 0;
+
+            @include respond-to(medium) {
+              left: 0;
+              right: 0;
+            }
+          }
+        }
+      }
+    }
+
+    .why-hdfcbank-wrap {
+      >.cmp-container {
+        position: relative;
+        border-radius: 1rem;
+        text-align: center;
+        padding: 3.75rem 7.0625rem 3.75rem;
+        z-index: 1;
+
+        @include respond-to(extralarge) {
+          padding: 3.75rem 3rem 4.75rem;
+        }
+
+        @include respond-to(large) {
+          border-radius: 0;
+          padding: 2.5rem 1.5rem;
+        }
+
+        @include respond-to(medium) {
+          padding: 0;
+        }
+
+        .section-title {
+          // why-hdfc-title
+
+          h1,
+          h2,
+          h3,
+          h4,
+          h5,
+          h6 {
+            color: $neutral100;
+            margin-bottom: 1.375rem;
+
+            @include respond-to(large) {
+              margin-bottom: 1.375rem;
+            }
+          }
+        }
+
+        .sub-title {
+          // why-hdfc-desc
+          font-family: $font-openregular;
+          color: $neutral100;
+          // margin-bottom: 2.125rem;
+          margin-bottom: 1.375rem;
+          padding-bottom: 3.125rem;
+          font-size: 1.25rem;
+
+          @include respond-to(large) {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            font-size: 1rem;
+          }
+        }
+
+        .fullcircle-sec-wrap {
+          >.cmp-container {
+            display: flex;
+            justify-content: space-between;
+
+            @include respond-to(medium) {
+              flex-wrap: wrap;
+              width: 20.1875rem;
+              margin: 0 auto;
+              gap: 1.375rem;
+              padding: 0 0.25rem;
+            }
+
+            .teaser {
+              // fullcricle
+              width: 13.75rem;
+              height: 13.75rem;
+              border-radius: 50%;
+              padding: 0.625rem;
+              background: linear-gradient(313deg, #E40000 -59.88%, #004C8F 87.52%);
+
+              @include respond-to(extralarge) {
+                width: 12rem;
+                height: 12rem;
+              }
+
+              @include respond-to(large) {
+                width: 9.0625rem;
+                height: 9.0625rem;
+                padding: 0.5rem;
+              }
+
+              &.fullcircle-gradient1 {
+                background: linear-gradient(313deg, #E40000 -59.88%, #004C8F 87.52%);
+              }
+
+              .cmp-teaser {
+                // fullcircle-border
+                background: #00194C;
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding-top: 2.6875rem;
+
+                @include respond-to(large) {
+                  padding-top: 0;
+                }
+
+                .cmp-teaser__content {
+                  .cmp-teaser__description {
+                    .why-hdfc-title {
+                      display: block;
+                      color: $neutral100;
+                      font-size: 3rem;
+                      line-height: 3.62rem;
+                      font-family: $font-openbold;
+                      margin-bottom: 1.6rem;
+
+                      @include respond-to(large) {
+                        font-size: 28px;
+                        margin-bottom: 0;
+                      }
+                    }
+
+                    .why-hdfc-desc {
+                      display: block;
+                      font-family: OpenSans_Regular;
+                      color: #f9fafb;
+                      margin-bottom: 2.125rem;
+                      font-size: 1.125rem;
+
+                      @include respond-to(large) {
+                        margin-bottom: 0;
+                        font-size: 1rem;
+                      }
+                    }
+
+                    .plus {
+                      font-size: 2.25rem;
+                      color: #ED232A;
+                      font-family: $font-openbold;
+                    }
+                  }
+                }
+
+              }
+
+              &.why-hdfc-teaser {
+                .cmp-teaser__content {
+                  .cmp-teaser__description {
+
+                    h1,
+                    h2,
+                    h3,
+                    h4,
+                    h5,
+                    h6 {
+                      display: flex;
+                      justify-content: center;
+                      align-items: baseline;
+                    }
+                  }
+
+
+                  // .countwrap {
+                  //     display: flex;
+                  //     justify-content: center;
+
+                  //     .why-hdfc-title {
+                  //         color: $neutral100;
+                  //         font-size: 3rem;
+                  //         line-height: 3.62rem;
+                  //         font-family: $font-openbold;
+
+                  //         @include respond-to(large) {
+                  //             font-size: 28px;
+                  //         }
+                  //     }
+                  // }
+
+                  .section-title {
+
+                    h1,
+                    h2,
+                    h3,
+                    h4,
+                    h5,
+                    h6 {
+                      color: $white;
+                      padding-bottom: 1rem;
+
+                      @include respond-to(laptop) {
+                        padding-bottom: 0;
+                      }
+
+                      @include respond-to(mdlaptop) {
+                        padding-bottom: 0;
+                      }
+
+                      @include respond-to(large) {
+                        padding-bottom: 0.8125rem;
+                        font-size: 1.75rem;
+                      }
+
+                      @include respond-to(xssmall) {
+                        font-size: 1.5rem;
+                      }
+                    }
+                  }
+
+                  .sub-title {
+                    color: $white;
+                    padding-bottom: 3.125rem;
+
+                    // @include respond-to(laptop){
+                    //     padding-bottom: 0;
+                    // }
+
+                    @include respond-to(mdlaptop) {
+                      font-size: 1rem;
+                    }
+
+                    @include respond-to(large) {
+                      padding-bottom: 1.5rem;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+
+      }
+    }
+
+    .hdfc-information {
+      >.cmp-container {
+
+        border-radius: 22px;
+
+        @include respond-to(defaulttab) {
+          border-radius: 0;
+        }
+
+        .fullcircle-sec-wrap {
+          padding-bottom: 1rem;
+
+          @include respond-to(large) {
+            padding-bottom: 3.3rem;
+          }
+        }
+
+        .why-hdfcbank-info-text {
+          position: absolute;
+          left: 40px;
+          bottom: 30px;
+          color: #f9fafb;
+          font-size: .75rem;
+          font-family: OpenSans_Regular;
+
+          @include respond-to(large) {
+            bottom: -1px;
+            left: 63px;
+            width: 65%;
+
+          }
+        }
+      }
+    }
+  }
+}
+
+
+// Corporate Why Hdfc
+
+.corporate-page {
+  &.why-hdfcbank {
+    >.cmp-container {
+      .container-whyhdfc {
+        >.cmp-container {
+          @include respond-to(small) {
+            padding: 2.5rem 0;
+          }
+
+          .picture {
+            .cmp-image__picture {
+              img {
+                object-position: top right;
+                object-fit: cover;
+              }
+            }
+          }
+
+          .why-hdfcbank-wrap {
+            >.cmp-container {
+              padding: 3.75rem 6.875rem;
+
+              @include respond-to(smdesktop) {
+                padding: 40px 3.9063rem 24px;
+                ;
+              }
+
+              @include respond-to(medium) {
+                padding: unset;
+              }
+
+              .teaser {
+                .cmp-teaser {
+                  padding: 0;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+
+                  @include respond-to(smdesktop) {
+                    flex-direction: column;
+                  }
+
+                  .cmp-teaser__content {
+                    max-width: 30rem;
+
+                    @include respond-to(extralarge) {
+                      max-width: 20rem;
+                    }
+
+                    @include respond-to(smdesktop) {
+                      max-width: unset;
+                    }
+
+                    .cmp-teaser__description {
+                      .section-title {
+                        color: #fff;
+                        text-align: left;
+                        margin-bottom: .5625rem;
+                        font-family: $font-openregular;
+                        line-height: normal;
+
+                        @include respond-to(smdesktop) {
+                          text-align: center;
+                        }
+
+                        @include respond-to(large) {
+                          font-size: 1.75rem;
+                        }
+                      }
+
+                      p {
+                        margin-bottom: 0;
+
+                        @include respond-to(large) {
+                          padding-bottom: 0;
+                        }
+
+                      }
+
+                      .subtitle {
+                        color: #fff;
+                        font-size: 1.125rem;
+                        display: block;
+                        text-align: left;
+                        margin-bottom: 0;
+
+                        @include respond-to(large) {
+                          font-size: 1rem;
+                        }
+
+                        @include respond-to(medium) {
+                          padding-bottom: 1.5rem;
+                          margin: 0;
+                        }
+
+                        @include respond-to(small) {
+                          text-align: center;
+                        }
+                      }
+                    }
+                  }
+
+                  .trust-cards-wrap {
+                    column-count: 2;
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    width: 28rem;
+                    z-index: 1;
+
+                    @include respond-to(extralarge) {
+                      width: 26rem;
+                    }
+
+                    @include respond-to(large) {
+                      width: 23.4rem;
+                    }
+
+                    @include respond-to(xssmall) {
+                      padding: 0 1rem;
+                      width: 100%;
+                    }
+
+                    .card {
+                      display: flex;
+                      flex-direction: column;
+                      justify-content: center;
+                      align-items: center;
+                      width: 13.5rem;
+                      text-align: center;
+                      // background: #e1eefa;
+                      background: #fff;
+                      box-shadow: 0 1px 2px -1px rgba(0, 0, 0, .1), 0 1px 3px 0 rgba(0, 0, 0, .1);
+                      border-radius: .5rem;
+                      margin-bottom: 1rem;
+
+                      @include respond-to(extralarge) {
+                        width: 12.5rem;
+                      }
+
+                      @include respond-to(large) {
+                        width: 11.125rem;
+                      }
+
+                      @include respond-to(small) {
+                        width: 100%;
+                      }
+
+                      .card-num {
+                        display: flex;
+                        align-items: baseline;
+
+                        .trust-value {
+                          font-size: 3rem;
+                          line-height: 3.75rem;
+                          font-family: OpenSans_Bold;
+                          color: #004c8f;
+
+                          @include respond-to(large) {
+                            line-height: 1;
+                          }
+
+                          @include respond-to(small) {
+                            font-size: 2.625rem;
+                          }
+
+                          @include respond-to(xssmall) {
+                            font-size: 2.25rem;
+                          }
+                        }
+
+                        .numvalue {
+                          font-size: 3rem;
+                          line-height: 3.75rem;
+                          font-family: OpenSans_Bold;
+                          color: #004c8f;
+
+                          @include respond-to(large) {
+                            line-height: 1;
+                          }
+
+                          @include respond-to(small) {
+                            font-size: 2.625rem;
+                          }
+
+                          @include respond-to(xssmall) {
+                            font-size: 2.25rem;
+                          }
+                        }
+
+                        .symbol {
+                          color: #ed232a;
+                          font-size: 2.25rem;
+                          font-weight: 700;
+
+                          @include respond-to(medium) {
+                            font-size: 1.75rem;
+                          }
+                        }
+                      }
+
+                      .trust-title {
+                        @include respond-to(small) {
+                          font-size: 1rem;
+                        }
+                      }
+                    }
+
+                    .left {
+                      padding-right: .5rem;
+
+                      @include respond-to(small) {
+                        width: 50%;
+                        padding-right: 1rem;
+                      }
+
+                      .one:nth-child(1) {
+                        height: 12.6875rem;
+
+                        @include respond-to(large) {
+                          height: 11.125rem;
+                        }
+                      }
+
+                      .one:nth-child(2) {
+                        height: 9.1875rem;
+
+                        @include respond-to(large) {
+                          height: 8.0825rem;
+                          margin-bottom: 0;
+                        }
+                      }
+                    }
+
+                    .right {
+                      @include respond-to(small) {
+                        width: 50%;
+                      }
+
+                      .one:nth-child(1) {
+                        height: 9.1875rem;
+
+                        @include respond-to(large) {
+                          height: 8.0825rem;
+                        }
+                      }
+
+                      .one:nth-child(2) {
+                        height: 12.6875rem;
+
+                        @include respond-to(large) {
+                          height: 11.125rem;
+                          margin-bottom: 0;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      // .countwrap {
+      //     display: flex;
+      //     justify-content: center;
+
+      //     .why-hdfc-title {
+      //         color: $neutral100;
+      //         font-size: 3rem;
+      //         line-height: 3.62rem;
+      //         font-family: $font-openbold;
+
+      //         @include respond-to(large) {
+      //             font-size: 28px;
+      //         }
+      //     }
+      // }
+
+      .section-title {
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          color: $white;
+          padding-bottom: 1rem;
+
+          @include respond-to(laptop) {
+            padding-bottom: 0;
+          }
+
+          @include respond-to(mdlaptop) {
+            padding-bottom: 0;
+          }
+
+          @include respond-to(large) {
+            padding-bottom: 0.8125rem;
+            font-size: 1.75rem;
+          }
+
+          @include respond-to(xssmall) {
+            font-size: 1.5rem;
+          }
+        }
+      }
+
+      .sub-title {
+        color: $white;
+        padding-bottom: 3.125rem;
+
+        // @include respond-to(laptop){
+        //     padding-bottom: 0;
+        // }
+
+        @include respond-to(mdlaptop) {
+          font-size: 1rem;
+        }
+
+        @include respond-to(large) {
+          padding-bottom: 1.5rem;
+        }
+      }
+    }
+  }
+}

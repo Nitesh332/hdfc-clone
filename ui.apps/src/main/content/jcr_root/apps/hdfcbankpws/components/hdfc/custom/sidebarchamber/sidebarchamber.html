@@ -1,0 +1,18 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<div id="sidebarChamber">
+  <ul class="sidebar-list">
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+        <sly data-sly-test="${caData.name == 'menuList'}">
+            <sly data-sly-list.iconData="${caData.children}">
+              <li>
+                <a href="${iconData.iconredirecturl}">
+                      <span class="icon ${iconData.iconClass}"></span>
+                      <h3 class="title">${iconData.icontext}</h3>
+                </a>
+              </li>
+            </sly>
+        </sly>
+    </sly>
+  </ul>
+</div>
+

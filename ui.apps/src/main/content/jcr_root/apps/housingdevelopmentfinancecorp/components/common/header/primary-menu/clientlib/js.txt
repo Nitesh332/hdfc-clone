@@ -1,4 +1,0 @@
-#base=js
-cb-toggle.js
-side-cb-toggle.js
-dd-toggle.js

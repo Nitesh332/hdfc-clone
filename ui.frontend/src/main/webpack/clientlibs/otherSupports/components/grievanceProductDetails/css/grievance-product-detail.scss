@@ -1,0 +1,106 @@
+
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+
+.grievance-digital-product-detail{
+    .card.pd-benefits_container{
+
+        >.cmp-container{
+            align-items: start;
+            @include respond-to(large){
+                display: flex;
+                align-items: start;
+            }
+
+            @include respond-to(medium){
+                flex-direction: column;
+                align-items: center;
+            }
+
+            @include respond-to(small){
+                padding: 30px 20px;
+            }
+        }
+
+        .pd-beneftis_contentwrap{
+            .cmp-teaser__content{
+                .section-title{
+                    font-size: 2.25rem;
+                    margin-bottom: 1rem;
+
+                    @include respond-to(medium){
+                        font-size: 1.625rem;
+                    }
+                    @include respond-to(small){
+                        margin-bottom: 12px;
+                    }
+                }
+                .sub-title{
+                    font-size: 1.25rem;
+                    font-family: $font-openbold;
+                    margin-bottom: .75rem;
+
+                    @include respond-to(medium){
+                        font-size: 14px;
+                    }
+                    .description{
+                        @include respond-to(xssmall){
+                            line-height: normal;
+                        }
+                    }
+                }
+
+                ul{
+                    li{
+                        .icon{
+                            color: #004c8f;
+                        }
+                        a{
+                            color: #292929;
+                        }
+                        .icon-right-tick{
+                            color: #31c48d;
+                        }
+
+                        @include respond-to(medium){
+                            font-size: 0.87rem;
+                        }
+
+                        br{
+                            @include respond-to(small){
+                                display: none;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .pd-beneftis_imgwrapp{
+            @include respond-to(small){
+                margin-bottom: 0;
+            }
+        }
+    }
+}
+
+body.darkscreen{
+    .grievance-digital-product-detail{
+        .quick-benefit_list.pd-beneftis_contentwrap{
+            .cmp-teaser__content{
+                ul{
+                    li{
+                        color: #fff;
+
+                        .icon{
+                            color: #a3baf9;
+                        }
+
+                        a{
+                            color: #fff;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

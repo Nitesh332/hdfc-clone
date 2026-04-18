@@ -1,0 +1,22 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.quickLinksObj="${caConfig.getCAProperties}">
+
+<div class="sticky_quickylinks show">
+	<ul class="quicklist-list"> 
+		<sly data-sly-list.quickLinksItem="${caConfig.getCAResource.children}">
+			<sly data-sly-test="${quickLinksItem.name == 'quickLinksField'}">
+			  	<sly data-sly-list.quickLinkObj="${quickLinksItem.children}">
+					<li class="${quickLinkObj.enablePopup == 'true' ? 'bannerform-active' : ''}">
+						<a href="${quickLinkObj.link}" title="${quickLinkObj.quicklinkstitle}" data-sly-attribute.target="${quickLinkObj.link ? quickLinkObj.linkTarget : ''}"
+						data-sly-attribute.rel="${quickLinkObj.link ? quickLinkObj.enableNofollow : ''}">
+							<span class="listing-icon ${quickLinkObj.icon}"></span>
+							<span class="listing-tabs">${quickLinkObj.quicklinkstitle}</span>
+						</a>
+					</li>
+				</sly>
+			</sly>
+		</sly>
+		
+	</ul>
+</div>
+</sly>

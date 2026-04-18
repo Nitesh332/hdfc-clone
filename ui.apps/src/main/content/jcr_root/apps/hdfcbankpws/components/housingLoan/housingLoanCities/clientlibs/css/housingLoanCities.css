@@ -1,0 +1,406 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!./node_modules/postcss-loader/src/index.js??ruleSet[1].rules[1].use[2]!./node_modules/sass-loader/dist/cjs.js!./node_modules/glob-import-loader/index.js??ruleSet[1].rules[1].use[4]!./src/main/webpack/clientlibs/housingLoan/components/housingLoanCities/css/homeloan-cities-darkmode.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* colors variables start*/
+/*Primary Color*/
+/*Secondary Color */
+/* Neutral Color*/
+/* Common */
+/*Category Listing - Looking for options */
+/*Category */
+/*Category page card color */
+/*font-1*/
+/*media query variables*/
+body.darkscreen .homeloan-cities .cmp-container .section-header h1,
+body.darkscreen .homeloan-cities .cmp-container .section-header h2,
+body.darkscreen .homeloan-cities .cmp-container .section-header h3,
+body.darkscreen .homeloan-cities .cmp-container .section-header h4,
+body.darkscreen .homeloan-cities .cmp-container .section-header h5,
+body.darkscreen .homeloan-cities .cmp-container .section-header h6 {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser {
+  background: #1b1b1b;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+      -ms-flex-direction: column-reverse;
+          flex-direction: column-reverse;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 10.75rem;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 10.75rem;
+          flex: 0 0 10.75rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.9375rem;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover {
+  color: #fff;
+  border: 1px solid #fff;
+  -webkit-box-shadow: 4px 8px 42px rgba(0, 0, 0, 0.1);
+          box-shadow: 4px 8px 42px rgba(0, 0, 0, 0.1);
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover .cmp-teaser__description {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover .cities-name {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__description {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cities-name {
+  color: #fff;
+}
+body.darkscreen .cities-wrap {
+  background: #1b1b1b;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+body.darkscreen .cities-wrap:hover {
+  border-color: white;
+}
+body.darkscreen .cities-wrap .cities-desc .cities-description {
+  color: #fff;
+}
+body.darkscreen .cities-wrap .cities-desc .cities-description .cities-name {
+  color: #fff;
+}
+body.darkscreen .btn_wrap .btn_blue {
+  background: #a3baf9;
+  color: #292929;
+}
+body.darkscreen .btn_wrap .btn_outline {
+  color: white;
+  background-color: transparent;
+  border: 1px solid #fff;
+}
+body.darkscreen .btn_wrap .btn_outline .icon {
+  color: #fff;
+}
+body.darkscreen .btn_wrap .btn_outline:hover .icon-right {
+  color: #fff;
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!./node_modules/postcss-loader/src/index.js??ruleSet[1].rules[1].use[2]!./node_modules/sass-loader/dist/cjs.js!./node_modules/glob-import-loader/index.js??ruleSet[1].rules[1].use[4]!./src/main/webpack/clientlibs/housingLoan/components/housingLoanCities/css/homeloan-cities.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* colors variables start*/
+/*Primary Color*/
+/*Secondary Color */
+/* Neutral Color*/
+/* Common */
+/*Category Listing - Looking for options */
+/*Category */
+/*Category page card color */
+/*font-1*/
+/*media query variables*/
+.homeloan-cities {
+  padding: 3.75rem 0;
+}
+.homeloan-cities .section-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .section-header {
+    padding: 0 1rem;
+  }
+}
+.homeloan-cities .section-Title {
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .section-Title {
+    font-size: 1.5rem;
+    line-height: 2.0625rem;
+    padding: 0 1rem;
+  }
+}
+.homeloan-cities .section-cont {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-bottom: 1.5rem;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .section-cont {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .swiper-wrapper {
+  margin-bottom: 1.5rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .swiper-wrapper {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .swiper-wrapper .swiper-slide {
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .swiper-wrapper .swiper-slide {
+    width: 48.6%;
+  }
+  .homeloan-cities .homeloan-slide-wrap .swiper-wrapper .swiper-slide:nth-child(n+7) {
+    display: none;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser {
+  border: 1px solid #b1d5f4;
+  border-radius: 0.5rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+      -ms-flex-direction: column-reverse;
+          flex-direction: column-reverse;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 10.75rem;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 10.75rem;
+          flex: 0 0 10.75rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.9375rem;
+  -webkit-transition: all 0.3s ease-in;
+  transition: all 0.3s ease-in;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 calc(100% - 4px);
+            flex: 0 0 calc(100% - 4px);
+    margin-bottom: 0.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1.125rem;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover {
+  color: #004C8F;
+  border: 1px solid #1A74C1;
+  -webkit-box-shadow: 4px 8px 42px rgba(0, 0, 0, 0.1);
+          box-shadow: 4px 8px 42px rgba(0, 0, 0, 0.1);
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover .cmp-teaser__description {
+  color: #004C8F;
+  -webkit-transition: all 0.3s ease-in;
+  transition: all 0.3s ease-in;
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover .cmp-teaser__description .cities-name {
+  color: #004C8F;
+  font-family: "OpenSans_Bold";
+  -webkit-transition: all 0.3s ease-in;
+  transition: all 0.3s ease-in;
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__image {
+  font-size: 4.1875rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  color: #428DFF;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__image {
+    font-size: 2.75rem;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__image img {
+  width: 4.1875rem;
+  height: 4.1875rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__image img {
+    width: auto;
+    height: 2.75rem;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cities-desc {
+  text-align: center;
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__description {
+  font-size: 1rem;
+  line-height: 1.1875rem;
+  font-family: "OpenSans_Regular";
+  color: #292929;
+  text-align: center;
+  font-weight: 400;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__description {
+    font-size: 0.75rem;
+    line-height: 0.875rem;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__description .cities-name {
+  font-size: 1.25rem;
+  font-family: "OpenSans_Semibold";
+  line-height: 1.5rem;
+  color: #292929;
+  display: block;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__description .cities-name {
+    font-size: 0.875rem;
+    line-height: 1.0625rem;
+  }
+}
+.homeloan-cities .homeloan-slide-wrap .swiper-btn-wrap {
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .homeloan-slide-wrap .swiper-btn-wrap {
+    display: none;
+  }
+}
+.homeloan-cities .btn_wrap {
+  text-align: center;
+  margin-top: 1.5rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .homeloan-cities .btn_wrap {
+    margin-top: 0px;
+  }
+}
+
+.housing-loans section.homeloan-cities {
+  padding-top: 1.25rem;
+  /*767px*/
+}
+@media only screen and (max-width: 768px) {
+  .housing-loans section.homeloan-cities {
+    padding-top: 2.5rem;
+  }
+}
+
+.homeloan-cities .section-header h1,
+.homeloan-cities .section-header h2,
+.homeloan-cities .section-header h3,
+.homeloan-cities .section-header h4,
+.homeloan-cities .section-header h5,
+.homeloan-cities .section-header h6 {
+  text-align: center;
+  /*991px*/
+}
+@media only screen and (max-width: 991px) {
+  .homeloan-cities .section-header h1,
+.homeloan-cities .section-header h2,
+.homeloan-cities .section-header h3,
+.homeloan-cities .section-header h4,
+.homeloan-cities .section-header h5,
+.homeloan-cities .section-header h6 {
+    font-size: 1.5rem;
+    line-height: 2.0625rem;
+    padding: 0 1rem;
+  }
+}
+
+/* colors variables start*/
+/*Primary Color*/
+/*Secondary Color */
+/* Neutral Color*/
+/* Common */
+/*Category Listing - Looking for options */
+/*Category */
+/*Category page card color */
+/*font-1*/
+/*media query variables*/
+body.darkscreen .homeloan-cities .cmp-container .section-header h1,
+body.darkscreen .homeloan-cities .cmp-container .section-header h2,
+body.darkscreen .homeloan-cities .cmp-container .section-header h3,
+body.darkscreen .homeloan-cities .cmp-container .section-header h4,
+body.darkscreen .homeloan-cities .cmp-container .section-header h5,
+body.darkscreen .homeloan-cities .cmp-container .section-header h6 {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser {
+  background: #1b1b1b;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+      -ms-flex-direction: column-reverse;
+          flex-direction: column-reverse;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 10.75rem;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 10.75rem;
+          flex: 0 0 10.75rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.9375rem;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover {
+  color: #fff;
+  border: 1px solid #fff;
+  -webkit-box-shadow: 4px 8px 42px rgba(0, 0, 0, 0.1);
+          box-shadow: 4px 8px 42px rgba(0, 0, 0, 0.1);
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover .cmp-teaser__description {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser:hover .cities-name {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cmp-teaser__description {
+  color: #fff;
+}
+body.darkscreen .homeloan-cities .homeloan-slide-wrap .teaser .cmp-teaser .cities-name {
+  color: #fff;
+}
+body.darkscreen .cities-wrap {
+  background: #1b1b1b;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+body.darkscreen .cities-wrap:hover {
+  border-color: white;
+}
+body.darkscreen .cities-wrap .cities-desc .cities-description {
+  color: #fff;
+}
+body.darkscreen .cities-wrap .cities-desc .cities-description .cities-name {
+  color: #fff;
+}
+body.darkscreen .btn_wrap .btn_blue {
+  background: #a3baf9;
+  color: #292929;
+}
+body.darkscreen .btn_wrap .btn_outline {
+  color: white;
+  background-color: transparent;
+  border: 1px solid #fff;
+}
+body.darkscreen .btn_wrap .btn_outline .icon {
+  color: #fff;
+}
+body.darkscreen .btn_wrap .btn_outline:hover .icon-right {
+  color: #fff;
+}

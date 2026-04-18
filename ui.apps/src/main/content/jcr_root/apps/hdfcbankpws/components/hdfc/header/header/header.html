@@ -1,0 +1,941 @@
+<sly data-sly-use.headerData="${'com.hdfcbank.pws.core.models.HeaderMenuModel'}">
+	<sly data-sly-test.headerCFData="${headerData.getDataRefrence}" />
+	<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+	<sly data-sly-list.headerConfig="${caConfig.getCAProperties}">
+	<header>
+		<nav>
+			<div id="desktop-header" class="desktop-header fixed-header">
+				<div class="navtopbar box-container">
+					<div class="cmp-container">
+						<div class="logo"><a href="${headerConfig.logoLink}" title="${headerConfig.logoAltText}"><img
+									src="${headerConfig.brandLogo @ context='html'}" alt="${headerConfig.logoAltText}"
+									width="178px" height="35px"></a></div>
+						<div class="top-rightnav">
+							<div class="navMain">
+								<div class="mainDopDownwrapp mainTabKey">
+									<div class="mainDopDown">
+										<div data-target="productlist" tabindex="0"
+											class="selectProductList jsOpenmenu">
+											<div class="selectedNav"> <span>You are in </span>
+												<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+													<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+														<span data-sly-test="${levelOneData.activated=='true'}"
+															class="youareIn">${levelOneData.activated=='true' ?
+															levelOneData.text : ''} Banking</span>
+													</sly>
+												</sly>
+											</div><span class="icon-arrow-down"></span>
+										</div>
+									</div>
+									<ul id="productlist" class="mainDDList jsopenDropdown">
+										<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+											<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+												<li><a data-value="${levelOneData.text}"
+														href="${levelOneData.categoryPath @extension='html'}"
+														class="nav_inner_anchor ${levelOneData.activated=='true' ? 'active' : ''}">${levelOneData.text}</a>
+												</li>
+											</sly>
+										</sly>
+									</ul>
+								</div>
+								<div class="submenu show">
+									<div tabindex="-1" class="navLevel2Wrapp container">
+										<div class="navLevelOuter">
+											<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+												<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+													<ul data-target="${levelOneData.text}"
+														class="navLevel2 ${levelOneData.text} ${levelOneData.activated=='true' ? 'show' : ''}">
+														<sly data-sly-list.levelTwoKey="${levelOneData.keySet}">
+															<sly
+																data-sly-list.levelTwoData="${levelOneData[levelTwoKey]}">
+																<li data-sly-test="${levelTwoData.text}"
+																	class="${levelTwoDataList.first ? 'nav2dropdown' : ''}">
+																	<a data-sly-test="${levelTwoData.text}"
+																		href="${levelTwoData.link}"
+																		title="${levelTwoData.text}"
+																		class="nav_level2_anchor prdLink ${levelTwoDataList.first ? 'active' : ''}">${levelTwoData.text}
+																		<span class="icon-arrow-down"
+																			data-sly-test="${levelTwoData.innerData}"></span>
+																	</a>
+																	<ul class="navLevel3"
+																		data-sly-test="${levelTwoData.innerData}">
+																		<sly
+																			data-sly-list.levelThreeKey="${levelTwoData.keySet}">
+																			<sly
+																				data-sly-list.levelThreeData="${levelTwoData[levelThreeKey]}">
+																				<li
+																					data-sly-test="${levelThreeData.text}">
+																					<a href="${levelThreeData.link}"
+																						class="navLevel3Link ${levelThreeData.customClass}">${levelThreeData.text} <span data-sly-test="${levelThreeData.innerData}" class="icon-arrow-down"></span></a>
+																					<div class="navLevel4 accounts"
+																						data-sly-test="${levelThreeData.innerData}">
+																						<div class="level4-wrapp">
+																							<div class="leftMenuWrap">
+																								<div class="leftMenu">
+																									<ul
+																										class="leftMenuul ">
+																										<sly
+																											data-sly-list.levelFourKey="${levelThreeData.keySet}">
+																											<sly
+																												data-sly-list.levelFourData="${levelThreeData[levelFourKey]}">
+																												<li 
+																													data-sly-test="${levelFourData.text && !levelFourData.isCreditCard}">
+																													<a data-sly-test="${levelFourData.text}"
+																														data-menu="${levelFourData.text}"
+																														href="${levelFourData.link}"
+																														tabindex="0"
+																														class="leftulLink ${levelFourData.customClass} ${levelFourDataList.first ? 'active' : ''} ">${levelFourData.text}
+																														<span
+																															class="arrow icon-arrow-right"></span>
+																													</a>
+																													<div data-sly-test="${levelFourData.innerData}"
+																														class="rightMenu headcustom-scroll level4accountWrapp ${levelFourDataList.first ? 'show' : ''}">
+																														<div
+																															class="level4account">
+																															<div
+																																class="rightSection headcustom-scroll">
+																																<a data-sly-test="${levelFourData.heading}" href="${levelFourData.headingLink}"
+																																	rel="${levelFourData.enableNoFollowHeading}"
+																																	target="${levelFourData.headingTarget}"
+																																	class="headkmlink">${levelFourData.heading}<span
+																																		data-sly-test="${levelFourData.heading}"
+																																		class="arrow icon-arrow-right"></span></a>
+																																<div
+																																	class="menulist leftmenuContent">
+																																	<sly
+																																		data-sly-use.headerData="${'com.hdfcbank.pws.core.models.HeaderMenuModel' @levelFiveData=levelFourData.innerData.toString}">
+																																		<sly
+																																			data-sly-test="${!levelFourData.isSingleList}">
+																																			<ul data-sly-test="${levelFourData.enableSectionDetailPara}"
+																																				class="fullwidth">
+																																				<li>
+																																					<p
+																																						class="para">
+																																						${levelFourData.sectionDetailPara}
+																																					</p>
+																																				</li>
+																																			</ul>
+																																			<ul
+																																				class="leftmenuul">
+																																				<sly
+																																					data-sly-list.data="${headerData.getFirstLevelMenu}">
+																																					<li
+																																						data-sly-test="${data.text}">
+																																						<a href="${data.link}"
+																																							title="${data.text}">${data.text}
+																																							<div data-sly-test="${data.flagImage && data.flagText}"
+																																								class="bestseller">
+																																								<img data-src="${data.flagImage}"
+																																									src="${data.flagImage}"
+																																									alt="${data.flagText}"
+																																									width="67px"
+																																									height="17px"
+																																									class=""
+																																									style="">
+																																								<span
+																																									style="">${data.flagText}</span>
+																																							</div>
+																																						</a>
+																																					</li>
+																																				</sly>
+																																			</ul>
+																																			<ul
+																																				data-sly-test="${headerData.getSecondLevelMenu}">
+																																				<sly
+																																					data-sly-list.data="${headerData.getSecondLevelMenu}">
+																																					<li
+																																						data-sly-test="${data.text}">
+																																						<a href="${data.link}"
+																																							title="${data.text}">${data.text}
+																																							<div data-sly-test="${data.flagImage && data.flagText}"
+																																								class="bestseller">
+																																								<img data-src="${data.flagImage}"
+																																									src
+																																									alt="${data.flagText}"
+																																									width="67px"
+																																									height="17px"
+																																									class="lazy"
+																																									style="">
+																																								<span
+																																									style="">${data.flagText}</span>
+																																							</div>
+																																						</a>
+																																					</li>
+																																				</sly>
+																																			</ul>
+																																			<ul
+																																				data-sly-test="${headerData.getThirdLevelMenu}">
+																																				<sly
+																																					data-sly-list.data="${headerData.getThirdLevelMenu}">
+																																					<li
+																																						data-sly-test="${data.text}">
+																																						<a href="${data.link}"
+																																							title="${data.text}">${data.text}
+																																							<div data-sly-test="${data.flagImage && data.flagText}"
+																																								class="bestseller">
+																																								<img data-src="${data.flagImage}"
+																																									src="${data.flagImage}"
+																																									alt="${data.flagText}"
+																																									width="67px"
+																																									height="17px"
+																																									class=""
+																																									style="">
+																																								<span
+																																									style="">${data.flagText}</span>
+																																							</div>
+																																						</a>
+																																					</li>
+																																				</sly>
+																																			</ul>
+																																		</sly>
+																																		<sly
+																																			data-sly-test="${levelFourData.isSingleList}">
+																																			<ul
+																																				class="leftmenuul fullwidth">
+																																				<li
+																																					data-sly-test="${levelFourData.enableSectionDetailPara}">
+																																					<p
+																																						class="para">
+																																						${levelFourData.sectionDetailPara}
+																																					</p>
+																																				</li>
+																																				<sly
+																																					data-sly-list.levelFourInnerData="${levelFourData.innerData}">
+																																					<li
+																																						data-sly-test="${levelFourInnerData.text}">
+																																						<a href="${levelFourInnerData.link}"
+																																							title="${levelFourInnerData.text}">${levelFourInnerData.text}
+																																							<div data-sly-test="${levelFourInnerData.flagImage && levelFourInnerData.flagText}"
+																																								class="bestseller">
+																																								<img data-src="${levelFourInnerData.flagImage}"
+																																									src="${levelFourInnerData.flagImage}"
+																																									alt="${levelFourInnerData.flagText}"
+																																									width="67px"
+																																									height="17px"
+																																									class=""
+																																									style="">
+																																								<span
+																																									style="">${levelFourInnerData.flagText}</span>
+																																							</div>
+																																						</a>
+																																					</li>
+																																				</sly>
+																																			</ul>
+																																		</sly>
+																																	</sly>
+																																</div>
+																															</div>
+																															<div data-sly-test="${levelFourData.panelView}"
+																																class="popularMenu ${levelFourData.panelView=='list' ? 'savingPopular' : ''} ${levelFourData.panelView=='image' ? 'salarygPopular' : ''} ${levelFourData.panelView=='listImage' ? 'currentPopur' : '' } ">
+																																<div data-sly-test="${levelFourData.panelView=='list' || levelFourData.panelView=='listImage' }"
+																																	tabindex="0"
+																																	class="heading">
+																																	${levelFourData.panelHeading}
+                                                                																</div>
+
+																																<div data-sly-test="${levelFourData.panelView=='image'}"
+																																	tabindex="0"
+																																	class="heading">
+																																	${levelFourData.imagePanelHeading}
+																																</div>
+																																<p data-sly-test="${levelFourData.panelView=='image'}"
+																																	tabindex="0">
+																																	${levelFourData.imagePanelSubHeading}
+																																</p>
+																																<a data-sly-test="${levelFourData.panelView=='image'}"
+																																	href="${levelFourData.buttonLink}"
+																																	title="${levelFourData.button}"
+																																	class="btn btn-primary-outline btn_outline openInstantbtn">${levelFourData.button}</a>
+																																<div data-sly-test="${levelFourData.panelView=='image'}"
+																																	tabindex="0"
+																																	class="salaryImg">
+																																	<img data-src="${levelFourData.image}"
+																																		src="${levelFourData.image}"
+																																		title="current opensalaryacc"
+																																		alt="current opensalaryacc"
+																																		width="269px"
+																																		height="274px"
+																																		loading="lazy"
+																																		class="lazy openaccount">
+																																</div>
+																																<ul data-sly-test="${levelFourData.panelView=='list' || levelFourData.panelView=='listImage'}"
+																																	class="items">
+																																	<sly
+																																		data-sly-list.levelFiveData="${levelFourData.panelData}">
+																																		<li><a href="${levelFiveData.link}"
+																																				title="${levelFiveData.text}"
+																																				class="managelist">${levelFiveData.text}</a>
+																																		</li>
+																																	</sly>
+																																</ul>
+																																<div data-sly-test="${levelFourData.panelView=='listImage' || levelFourData.panelView=='list'}"
+																																	class="popular-knowmore">
+																																	<a href="${levelFourData.viewMoreLink}"
+																																		class="headkmlink">${levelFourData.viewMoreText}<span
+																																			class="arrow icon-arrow-right-bold"></span></a>
+																																</div>
+																																<div data-sly-test="${levelFourData.panelView=='listImage'}"
+																																	class="salarygPopular">
+																																	<div
+																																		class="opensalarycontent">
+																																		<h3 tabindex="0"
+																																			class="heading">
+																																			${levelFourData.imagePanelHeading}
+																																		</h3>
+																																		<p
+																																			tabindex="0">
+																																			${levelFourData.imagePanelSubHeading}
+																																		</p>
+																																		<a href="${levelFourData.buttonLink}"
+																																			title="Open Instantly"
+																																			class="btn btn-primary-outline btn_outline openInstantbtn">${levelFourData.button}</a>
+																																	</div>
+																																	<div tabindex="0"
+																																		class="salaryImg">
+																																		<img data-src="${levelFourData.image}"
+																																			src="${levelFourData.image}"
+																																			title="current opensalaryacc"
+																																			alt="current opensalaryacc"
+																																			width="137px"
+																																			height="140px"
+																																			loading="lazy"
+																																			class="lazy openaccount">
+																																	</div>
+																																</div>
+																															</div>
+																														</div>
+																													</div>
+																												</li>
+																												<li 
+																													data-sly-test="${levelFourData.text && levelFourData.isCreditCard}">
+																													<a data-sly-test="${levelFourData.text}"
+																														data-menu="${levelFourData.text}"
+																														href="${levelFourData.link}"
+																														tabindex="0"
+																														class="savingslink leftulLink ${levelFourDataList.first ? 'active' : ''} ">${levelFourData.text}
+																														<span
+																															class="arrow icon-arrow-right"></span>
+																													</a>
+																													<div
+																														class="rightMenu level4accountWrapp ${levelFourDataList.first ? 'show' : ''}">
+																														<div
+																															class="level4account">
+																															<div
+																																class="rightSection headcustom-scroll">
+																																<div class="headkmlink choosecategori-link"><span class="filterIcon icon-list"></span>
+																																	<p class="categorlabel">Choose from categories<a href="${levelFourData.headingLink}" class="headkmlink">${levelFourData.heading}<span class="arrow icon-arrow-right"></span></a></p>
+																																</div>
+																																<div class="menulist leftmenuContent cc-pad">
+																																	<div class="categoriesDDOuter tabbed-content">
+																																		<ul role="tablist" class="categoriesDD tabs-list">
+																																			<sly data-sly-list.creditCardData="${levelFourData.innerData}">
+																																				<sly data-sly-list.keyset="${creditCardData.keySet}">
+																																					<li data-target="box${keysetList.index}" class="${keysetList.first ? 'active' :''}">
+																																						<a id="${keyset}" href="javascript:void(0);" title="${keyset}" aria-selected="true"
+																																							class="tab">${keyset}<span class="nos">${creditCardData[keyset].size}</span></a>
+																																					</li>
+																																				</sly>
+																																		</ul>
+																																		<div class="right-arrow"><span class="arrow icon-arrow-right"></span></div>
+																																		<div class="left-arrow"><span class="arrow icon-arrow-right"></span></div>
+																																	</div>
+																																	<sly data-sly-list.creditCardData="${levelFourData.innerData}">
+																																		<sly data-sly-list.keyset="${creditCardData.keySet}">
+																																			<div data-sly-test="${creditCardData[keyset]}" data-index="box${keysetList.index}" role="tabpanel"
+																																				aria-labelledby="${keyset}" tabindex="0"
+																																				class="cardListWap tab-panel ${keysetList.first ? 'show' :''}">
+																																				<sly data-sly-list.cardData="${creditCardData[keyset]}">
+																																					<div class="cardlist">
+																																						<a href="${cardData.secondaryButtonLink}">
+																																							<div class="imgWrap"><img data-src="${cardData.cardImage}" src="${cardData.cardImage}"
+																																									alt="${cardData.cardTitle}" width="60px" height="39px" loading="lazy" class="lazy">
+																																							</div>
+																																							<div class="content">
+																																								<h3>${cardData.cardTitle}</h3>
+																																								<p>${cardData.cardDescription}</p>
+																																							</div>
+																																						</a>
+																																					</div>
+																																				</sly>
+																																			</div>
+																																		</sly>
+																																	</sly>
+																																</div>
+																															</div>
+																															<div data-sly-test="${levelFourData.panelView}"
+																																class="popularMenu ${levelFourData.panelView=='list' ? 'savingPopular' : ''} ${levelFourData.panelView=='image' ? 'salarygPopular' : ''} ${levelFourData.panelView=='listImage' ? 'currentPopur' : '' } ">
+																																<div data-sly-test="${levelFourData.panelView=='list' || levelFourData.panelView=='listImage' }"
+																																	tabindex="0"
+																																	class="heading">
+																																	${levelFourData.panelHeading}
+                                                                																</div>
+
+																																<div data-sly-test="${levelFourData.panelView=='image'}"
+																																	tabindex="0"
+																																	class="heading">
+																																	${levelFourData.imagePanelHeading}
+																																</div>
+																																<p data-sly-test="${levelFourData.panelView=='image'}"
+																																	tabindex="0">
+																																	${levelFourData.imagePanelSubHeading}
+																																</p>
+																																<a data-sly-test="${levelFourData.panelView=='image'}"
+																																	href="${levelFourData.buttonLink}"
+																																	title="${levelFourData.button}"
+																																	class="btn btn-primary-outline btn_outline openInstantbtn">${levelFourData.button}</a>
+																																<div data-sly-test="${levelFourData.panelView=='image'}"
+																																	tabindex="0"
+																																	class="salaryImg">
+																																	<img data-src="${levelFourData.image}"
+																																		src="${levelFourData.image}"
+																																		title="current opensalaryacc"
+																																		alt="current opensalaryacc"
+																																		width="269px"
+																																		height="274px"
+																																		loading="lazy"
+																																		class="lazy openaccount">
+																																</div>
+																																<ul data-sly-test="${levelFourData.panelView=='list' || levelFourData.panelView=='listImage'}"
+																																	class="items">
+																																	<sly
+																																		data-sly-list.levelFiveData="${levelFourData.panelData}">
+																																		<li><a href="${levelFiveData.link}"
+																																				title="${levelFiveData.text}"
+																																				class="managelist">${levelFiveData.text}</a>
+																																		</li>
+																																	</sly>
+																																</ul>
+																																<div data-sly-test="${levelFourData.panelView=='listImage' || levelFourData.panelView=='list'}"
+																																	class="popular-knowmore">
+																																	<a href="${levelFourData.viewMoreLink}"
+																																		class="headkmlink">${levelFourData.viewMoreText}<span
+																																			class="arrow icon-arrow-right-bold"></span></a>
+																																</div>
+																																<div data-sly-test="${levelFourData.panelView=='listImage'}"
+																																	class="salarygPopular">
+																																	<div
+																																		class="opensalarycontent">
+																																		<h3 tabindex="0"
+																																			class="heading">
+																																			${levelFourData.imagePanelHeading}
+																																		</h3>
+																																		<p
+																																			tabindex="0">
+																																			${levelFourData.imagePanelSubHeading}
+																																		</p>
+																																		<a href="${levelFourData.buttonLink}"
+																																			title="Open Instantly"
+																																			class="btn btn-primary-outline btn_outline openInstantbtn">${levelFourData.button}</a>
+																																	</div>
+																																	<div tabindex="0"
+																																		class="salaryImg">
+																																		<img data-src="${levelFourData.image}"
+																																			src="${levelFourData.image}"
+																																			title="current opensalaryacc"
+																																			alt="current opensalaryacc"
+																																			width="137px"
+																																			height="140px"
+																																			loading="lazy"
+																																			class="lazy openaccount">
+																																	</div>
+																																</div>
+																															</div>
+																														</div>
+																													</div>
+																												</li>
+																											</sly>
+																										</sly>
+																									</ul>
+																								</div>
+																							</div>
+																						</div>
+																					</div>
+																				</li>
+																			</sly>
+																		</sly>
+																	</ul>
+																</li>
+															</sly>
+														</sly>
+														<li>
+															<a data-sly-test="${levelOneData.brandLogoLightTheme &&levelOneData.brandLogoDarkTheme}"
+																href="${levelOneData.BrandLink}"
+																title="${levelOneData.altText} link"
+																class="nav_level2_anchor prod_logo">
+																<img src="${levelOneData.brandLogoLightTheme}"
+																	title="${levelOneData.altText}"
+																	alt="${levelOneData.altText}" width="120px"
+																	height="19px" loading="lazy"
+																	class="normal xpresshlogo">
+																<img src="${levelOneData.brandLogoDarkTheme}"
+																	title="${levelOneData.altText}"
+																	alt="${levelOneData.altText}" width="120px"
+																	height="19px" loading="lazy"
+																	class="dark xpresshlogo" style="display: none;">
+															</a>
+														</li>
+													</ul>
+												</sly>
+											</sly>
+										</div>
+										<div class="search">
+										  <div class="sf-search-wrapper"></div> 
+										</div>
+										<div class="loginWrap mainTabKey">
+											<button data-target="target1" type="button"
+												class="btn btn-primary btnLogin jsOpenmenu">Login<span
+													class="icon-arrow-down"></span></button>
+											<div id="target1" class="login_dropdown headcustom-scroll jsopenDropdown">
+												<div class="login-ddwrap">
+													<sly data-sly-list.loginMulti="${caConfig.getCAResource.children}">
+														<sly data-sly-test="${loginMulti.name=='loginSectionMulti'}">
+															<sly data-sly-list.loginMultiItem="${loginMulti.children}">
+																<div class="dropdown_list">
+																	<a data-sly-test="${loginMultiItem.title && !loginMultiItem.lightLogo && !loginMultiItem.darkLogo }"
+																		href="${loginMultiItem.titleLink}"
+																		target="${loginMultiItem.linkTarget}"
+																		rel="${loginMultiItem.titleLinkCheck}"
+																		title="${loginMultiItem.title}"
+																		class="mainTitle">${loginMultiItem.title}</a>
+																	<a data-sly-test="${!loginMultiItem.title && loginMultiItem.lightLogo && loginMultiItem.darkLogo }"
+																		href="${loginMultiItem.logoLink}"
+																		title="${loginMultiItem.logoAltText}"
+																		class="mainTitle prod_logo"
+																		style="font-size: 0.9375rem;">
+																		<img src="${loginMultiItem.lightLogo}"
+																			title="${loginMultiItem.logoAltText}"
+																			alt="${loginMultiItem.logoAltText}"
+																			width="120px" height="19px" loading="lazy"
+																			class="xpresshlogo normal"
+																			style="font-size: 0.875rem; display: block;">
+																		<img src="${loginMultiItem.darkLogo}"
+																			title="${loginMultiItem.logoAltText}"
+																			alt="${loginMultiItem.logoAltText}"
+																			width="120px" height="19px" loading="lazy"
+																			class="xpresshlogo dark"
+																			style="font-size: 0.875rem; display: none;">
+																	</a>
+																	<p tabindex="0" class="subtitle">
+																		${loginMultiItem.subTitle}</p>
+																	<div class="reg-know-btn">
+																		<sly
+																			data-sly-list.catMulti="${loginMultiItem.children}">
+																			<sly
+																				data-sly-test="${catMulti.name=='loginCtaMulti'}">
+																				<sly
+																					data-sly-list.catMultiItem="${catMulti.children}">
+																					<a data-sly-test="${catMultiItem.primaryCtaText}"
+																						href="${catMultiItem.primaryCtaLink}"
+																						target="${catMultiItem.primaryCtaTarget}"
+																						rel="${catMultiItem.PrimaryCtaLinkCheck}"
+																						title="${catMultiItem.primaryCtaText}"
+																						class="know-more">${catMultiItem.primaryCtaText}<span
+																							class="arrow icon-arrow-right-bold ldd-right_bold"></span></a>
+																				</sly>
+																			</sly>
+																		</sly>
+																	</div>
+																</div>
+															</sly>
+														</sly>
+													</sly>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="overLay"></div>
+							<div class="right-nav">
+								<div class="nav-list">
+									<div tabindex="0" class="selectAboutus selectLink">About Us<span
+											class="icon-arrow-down"></span></div>
+									<ul class="tooltipDroplist navItems aboutusType2 openlinkList">
+										<sly data-sly-list.rightNavMulti="${caConfig.getCAResource.children}">
+											<sly data-sly-test="${rightNavMulti.name=='rightNavMulti'}">
+												<sly data-sly-list.rightNavMultiItem="${rightNavMulti.children}">
+													<li><a href="${rightNavMultiItem.link}"
+															target="${rightNavMultiItem.linkTarget}"
+															rel="${rightNavMultiItem.linkCheck}"
+															title="${rightNavMultiItem.linkText}">${rightNavMultiItem.linkText}</a>
+													</li>
+												</sly>
+											</sly>
+										</sly>
+									</ul>
+								</div>
+								<div class="lang">
+									<sly data-sly-use.langData="${'com.hdfcbank.pws.core.models.LanguageSlingModel'}"/>
+									<div tabindex="0" class="selectedLang selectLink"> 
+										<sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+											<sly data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+												<span data-sly-test="${languageDataList.first}" class="pageLang">${languageDataList.first ? languageData.languageName : ''}</span>
+											</sly>
+										</sly>
+									<span data-sly-test="${pageProperties.enableTranslation}" class="icon-arrow-down"></span></div>
+									<ul  data-sly-test="${pageProperties.enableTranslation}" class="tooltipDroplist langList openlinkList" p9Ignore="true">
+											<sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+												<sly
+													data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+													<li class="${languageData.disableLanguage ? 'langDisabled' : ''}">
+														<a  data-lang="${languageData.languageCode}"
+															href="${languageData.href}"
+															title="${languageData.languageName}"
+															class="${languageDataList.first ? 'active first' : ''} ${languageData.disableLanguage ? 'langDisabled' : ''}">${languageData.languageName}</a>
+													</li>
+												</sly>
+											</sly>
+									</ul>
+								</div>
+								<div class="separator"> </div>
+								<sly data-sly-list.fontOptionMulti="${caConfig.getCAResource.children}">
+									<sly data-sly-test="${fontOptionMulti.name=='fontOptionMulti'}">
+										<sly data-sly-list.fontOptionMultiItem="${fontOptionMulti.children}">
+											<div
+												class="accessSel ${fontOptionMultiItem.font} ${fontOptionMultiItemList.first ? 'active' : ''}">
+												<a href="${fontOptionMultiItem.fontLink}"
+													rel="${fontOptionMultiItem.fontLink ? fontOptionMultiItem.fontLinkCheck : ''}"
+													title="${fontOptionMultiItem.fontTitle}"
+													aria-label="font resize normal"
+													class="${fontOptionMultiItem.classOption}">${fontOptionMultiItem.fontText}</a>
+											</div>
+										</sly>
+									</sly>
+								</sly>
+								<div id="desktopToggle" tabindex="0" class="screenmode-toggle toggle"><span
+										class="changer"><i class="moon changer"><a name="cloudy-night-outline"
+												href="javascript:void(0);" title="dark screen mode access" tabindex="-1"
+												class="icon-lightmode"></a></i><i class="sun changer"><a
+												name="partly-sunny-outline" href="javascript:void(0);"
+												title="normal screen mode access" tabindex="-1"
+												class="icon-moon"></a></i></span></div>
+								<div class="notificationwrapp mainTabKey"><a data-target="target2"
+										href="javascript:void(0);" title="notification" aria-label="notification"
+										tabindex="0" class="notification jsOpenmenu"><span class="icon-bell"></span>
+										<div class="notifi-number notif_pulse"></div>
+									</a>
+									<div id="target2" class="notificationDropdown tooltipDroplist jsopenDropdown">
+										<div class="notifyBox">
+											<sly
+												data-sly-use.notificationData="${'com.hdfcbank.pws.core.models.NotificationModel'}">
+												<sly
+													data-sly-list.notificationKey="${notificationData.getNotification.keySet}">
+													<sly
+														data-sly-list.notificationData="${notificationData.getNotification[notificationKey]}">
+														<div
+															class="notificationBox ${notificationDataList.first ? 'active' : ''}">
+															<div class="imgWrapp">
+																<img data-src="${notificationData.notificationImage}"
+																	src
+																	title="${notificationData.imageAltText}"
+																	alt="${notificationData.imageAltText}" width="115px"
+																	height="142px" loading="lazy" tabindex="0"
+																	class="lazy">
+															</div>
+															<div class="contentwrapp">
+																<img data-src="${notificationData.brandLogoLightTheme}"
+																	src="${notificationData.brandLogoLightTheme}"
+																	title="${notificationData.brandLogoAlt}"
+																	alt="${notificationData.brandLogoAlt}"
+																	width="${notificationData.brandLogoWidth}px"
+																	height="${notificationData.brandLogoHeight}px"
+																	loading="lazy" tabindex="0" class="lazy">
+																${notificationData.description @context='html'}
+																<a data-sly-test="${notificationData.primaryCta}"
+																	href="${notificationData.linkPrimaryCta}"
+																	target="${notificationData.targetPrimaryCta}"
+																	rel="${notificationData.noFollowPrimaryCta}"
+																	title="goibibo knowmore"
+																	aria-label="goibibo knowmore"
+																	class="knowmore">${notificationData.primaryCta}</a>
+																<a data-sly-test="${notificationData.secondaryCta}"
+																	href="${notificationData.linkSecondaryCta}"
+																	target="${notificationData.targetSecondaryCta}"
+																	rel="${notificationData.noFollowSecondaryCta}"
+																	title="goibibo knowmore"
+																	aria-label="goibibo knowmore"
+																	class="knowmore">${notificationData.secondaryCta}</a>
+															</div>
+														</div>
+													</sly>
+												</sly>
+											</sly>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+			<div class="fixed-header header-mobile">
+				<div class="navtopbar">
+					<div class="logo"><a href="${headerConfig.logoLink}" title="hdfc logo"><img
+								src="${headerConfig.brandLogo @ context='html'}" alt="${headerConfig.logoAltText}"
+								width="178px" height="35px"></a></div>
+					<div class="top-rightbar">
+						<div class="loginWrapdesktopToggle">
+							<button type="button" class="btn btn-primary btnLogin selectLink">Login<span
+									class="icon-arrow-down-bold"></span></button>
+							<div class="login_dropdown mobile-login openlinkList">
+								<div class="close-btn">
+									<a href="javascript:void(0);" title="login close button" class="closelogin"><span
+											class="icon-close-cricle"></span></a>
+								</div>
+								<sly data-sly-list.loginMulti="${caConfig.getCAResource.children}">
+									<sly data-sly-test="${loginMulti.name=='loginSectionMulti'}">
+										<sly data-sly-list.loginMultiItem="${loginMulti.children}">
+											<div
+												class="dropdown_list ${loginMultiItemList.first ? 'dropdownListone' : ''}">
+												<a data-sly-test="${loginMultiItem.title && !loginMultiItem.lightLogo && !loginMultiItem.darkLogo }"
+													href="${loginMultiItem.titleLink}"
+													target="${loginMultiItem.linkTarget}"
+													rel="${loginMultiItem.titleLinkCheck}"
+													title="${loginMultiItem.title}"
+													class="mainTitle">${loginMultiItem.title}</a>
+												<a data-sly-test="${!loginMultiItem.title && loginMultiItem.lightLogo && loginMultiItem.darkLogo }"
+													href="${loginMultiItem.logoLink}"
+													title="${loginMultiItem.logoAltText}" class="mainTitle">
+													<img src="${loginMultiItem.lightLogo}"
+														title="${loginMultiItem.logoAltText}"
+														alt="${loginMultiItem.logoAltText}" width="120px" height="19px"
+														width="120px" height="19px" class="">
+												</a>
+												<p tabindex="0" class="subtitle">${loginMultiItem.subTitle}</p>
+												<div class="reg-know-btn">
+													<sly data-sly-list.catMulti="${loginMultiItem.children}">
+														<sly data-sly-test="${catMulti.name=='loginCtaMulti'}">
+															<sly data-sly-list.catMultiItem="${catMulti.children}">
+																<a data-sly-test="${catMultiItem.primaryCtaText}"
+																	href="${catMultiItem.primaryCtaLink}"
+																	target="${catMultiItem.primaryCtaTarget}"
+																	rel="${catMultiItem.PrimaryCtaLinkCheck}"
+																	title="${catMultiItem.primaryCtaText}"
+																	class="know-more">${catMultiItem.primaryCtaText}<span
+																		class="icon-arrow-right-bold"></span></a>
+															</sly>
+														</sly>
+													</sly>
+												</div>
+											</div>
+										</sly>
+									</sly>
+								</sly>
+							</div>
+						</div>
+						<div class="btn_hamberger mobile_btn"> <a href="javascript:void(0);" title="menu-toggle"
+								class="menu-toggle"><span></span></a></div>
+					</div>
+				</div>
+				<div class="menuListwrapp">
+					<div class="navMain">
+						<div class="mainDopDownwrapp outerSelectmenu mainTabKey">
+							<div class="mainDopDown">
+								<div data-target="mob-productlist" tabindex="0" class="selectedDD jsOpenmenu">
+									<div class="selectedNav"><span class="youareIn">
+											<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+												<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+													<span data-sly-test="${levelOneData.activated=='true'}"
+														class="youareIn">${levelOneData.activated=='true' ?
+														levelOneData.text : ''} Banking</span>
+												</sly>
+											</sly>
+										</span></div><span class="icon-arrow-down"></span>
+								</div>
+							</div>
+							<ul id="mob-productlist" class="mainDDList jsopenDropdown">
+								<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+									<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+										<li><a data-value="${levelOneData.text}"
+												href="${levelOneData.categoryPath @extension='html'}"
+												class="nav_inner_anchor ${levelOneData.activated=='true' ? 'active' : ''}">${levelOneData.text}</a>
+										</li>
+									</sly>
+								</sly>
+							</ul>
+						</div>
+						<div class="overLay"></div>
+						<div class="right-nav">
+							<div class="notificationwrapp mainTabKey mr-8"><a data-target="mobtarget2"
+									href="javascript:void(0);" title="notification" aria-label="notification"
+									tabindex="0" class="notification jsOpenmenu"><span class="icon-bell"></span>
+									<div class="notifi-number notif_pulse"></div>
+								</a>
+								<div id="mobtarget2" class="notificationDropdown tooltipDroplist jsopenDropdown">
+									<div class="notifyBox">
+										<sly
+											data-sly-use.notificationData="${'com.hdfcbank.pws.core.models.NotificationModel'}">
+											<sly
+												data-sly-list.notificationKey="${notificationData.getNotification.keySet}">
+												<sly
+													data-sly-list.notificationData="${notificationData.getNotification[notificationKey]}">
+													<div
+														class="notificationBox ${notificationDataList.first ? 'active' : ''}">
+														<div class="imgWrapp">
+															<img data-src="${notificationData.notificationImage}"
+																src
+																title="${notificationData.imageAltText}"
+																alt="${notificationData.imageAltText}" width="115px"
+																height="142px" loading="lazy" tabindex="0" class="lazy">
+														</div>
+														<div class="contentwrapp"><img
+																data-src="${notificationData.brandLogoLightTheme}"
+																src="${notificationData.brandLogoLightTheme}"
+																title="${notificationData.brandLogoAlt}"
+																alt="${notificationData.brandLogoAlt}"
+																width="${notificationData.brandLogoWidth}px"
+																height="${notificationData.brandLogoHeight}px"
+																loading="lazy" tabindex="0" class="lazy">
+															  ${notificationData.description @context='html'}
+															<a data-sly-test="${notificationData.primaryCta}"
+																href="${notificationData.linkPrimaryCta}"
+																target="${notificationData.targetPrimaryCta}"
+																rel="${notificationData.noFollowPrimaryCta}"
+																title="goibibo knowmore" aria-label="goibibo knowmore"
+																class="knowmore">${notificationData.primaryCta}</a>
+															<a data-sly-test="${notificationData.secondaryCta}"
+																href="${notificationData.linkSecondaryCta}"
+																target="${notificationData.targetSecondaryCta}"
+																rel="${notificationData.noFollowSecondaryCta}"
+																title="goibibo knowmore" aria-label="goibibo knowmore"
+																class="knowmore">${notificationData.secondaryCta}</a>
+														</div>
+													</div>
+												</sly>
+											</sly>
+										</sly>
+									</div>
+								</div>
+							</div>
+							<div class="accessibility outerSelectmenu mr-8">
+								<div id="mobileToggle" class="toggle changer"><span class="changer"><i
+											class="moon changer"> <a name="cloudy-night-outline"
+												href="javascript:void(0);" tabindex="-1"
+												class="icon-lightmode"></a></i><i class="sun changer"><a
+												name="partly-sunny-outline" href="javascript:void(0);" tabindex="-1"
+												class="icon-moon"> </a></i></span></div>
+							</div>
+							<div class="lang outerSelectmenu">
+								<div class="selectedLang selectLink"> 
+									<sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+										<sly data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+											<span data-sly-test="${languageDataList.first}" class="pageLang">${languageDataList.first ? languageData.languageCode : ''}</span>
+										</sly>
+									</sly>
+									<span data-sly-test="${pageProperties.enableTranslation}" class="icon-arrow-down"></span></div>
+								<ul data-sly-test="${pageProperties.enableTranslation}" class="langList openlinkList" p9Ignore="true">
+										<sly data-sly-list.languageKey="${langData.getLanguageData.keySet}">
+											<sly data-sly-list.languageData="${langData.getLanguageData[languageKey]}">
+												<li class="${languageData.disableLanguage ? 'langDisabled' : ''}">
+													<a data-lang="${languageData.languageCode}"
+														href="${languageData.href}"  title="${languageData.languageName}"
+														class="${languageDataList.first ? 'active first' : ''} ${languageData.disableLanguage ? 'langDisabled' : ''}">${languageData.languageName}</a>
+												</li>
+											</sly>
+										</sly>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="submenu show">
+						<div class="navLevelOuter">
+							<sly data-sly-list.levelOneKey="${headerCFData.keySet}">
+								<sly data-sly-list.levelOneData="${headerCFData[levelOneKey]}">
+									<ul data-target="${levelOneData.text}"
+										class="menuLevel2  ${levelOneData.activated=='true' ? 'show' : ''}">
+										<sly data-sly-list.levelTwoKey="${levelOneData.keySet}">
+											<sly data-sly-list.levelTwoData="${levelOneData[levelTwoKey]}">
+												<hr data-sly-test="${levelTwoData.innerData && !levelTwoDataList.first}"
+													class="mob-menu-seprator">
+												<sly data-sly-list.levelThreeKey="${levelTwoData.keySet}">
+													<sly data-sly-list.levelThreeData="${levelTwoData[levelThreeKey]}">
+														<li data-sly-test="${levelThreeData.text}">
+															<a data-sly-test="${levelThreeData.text}"
+																href="${levelThreeData.link}"
+																title="${levelThreeData.text}"
+																class="nav_level2_anchor ${levelThreeDataList.first && levelTwoDataList.first  ? 'active' : ''}">${levelThreeData.text}<span
+																	class="icon-arrow-right"></span></a>
+															<div
+																class="menuLevel3  ${levelTwoDataList.first && levelThreeDataList.first ? 'show' : ''}">
+																<ul class="menuLevel3UL">
+																	<sly
+																		data-sly-list.levelFourKey="${levelThreeData.keySet}">
+																		<sly
+																			data-sly-list.levelFourData="${levelThreeData[levelFourKey]}">
+																			<li data-sly-test="${levelFourData.text}">
+																				<a data-menu="${levelFourData.text}"
+																					href="${levelFourData.link}"
+																					class="${levelThreeDataList.first ? 'active' : ''} menuLevel3Link menulevel3head">${levelFourData.text}
+																					<div data-sly-test="${levelFourData.flagImage}"
+																						class="bestseller">
+																						<img data-src="${levelFourData.flagImage}"
+																							src
+																							title="best-seller"
+																							alt="best-seller"
+																							width="67px" height="17px"
+																							class="lazy">
+																						<span>${levelFourData.flagText}</span>
+																					</div>
+																				</a>
+																			</li>
+																		</sly>
+																	</sly>
+																</ul>
+																<div class="popularMenu">
+																	<sly
+																		data-sly-list.levelFourKey="${levelThreeData.keySet}">
+																		<sly
+																			data-sly-list.levelFourData="${levelThreeData[levelFourKey]}">
+																			<sly
+																				data-sly-test="${levelFourDataList.first}">
+																				<div data-sly-test="${levelFourData.panelHeading}"
+																					class="heading">
+																					${levelFourData.panelHeading}</div>
+																			</sly>
+																			<ul data-sly-test="${levelFourData.panelHeading && levelFourDataList.first}"
+																				class="items">
+																				<sly
+																					data-sly-list.levelFiveData="${levelFourDataList.first ? levelFourData.panelData : ''}">
+																					<li
+																						data-sly-test="${levelFiveData.text}">
+																						<a href="${levelFiveData.link}"
+																							title="${levelFiveData.text}"
+																							class="managelist">${levelFiveData.text}</a>
+																					</li>
+																				</sly>
+																			</ul>
+																		</sly>
+																	</sly>
+																</div>
+															</div>
+														</li>
+													</sly>
+												</sly>
+											</sly>
+										</sly>
+										<li>
+											<a data-sly-test="${levelOneData.brandLogoLightTheme &&levelOneData.brandLogoDarkTheme}"
+												href="${levelOneData.BrandLink}" title="${levelOneData.altText} link"
+												class="nav_level2_anchor prod_logo">
+												<img src="${levelOneData.brandLogoLightTheme}"
+													title="${levelOneData.altText}" alt="${levelOneData.altText}"
+													width="120px" height="19px" loading="lazy"
+													class="normal xpresshlogo">
+												<img src="${levelOneData.brandLogoDarkTheme}"
+													title="${levelOneData.altText}" alt="${levelOneData.altText}"
+													width="120px" height="19px" loading="lazy" class="dark xpresshlogo"
+													style="display: none;">
+											</a>
+										</li>
+									</ul>
+								</sly>
+							</sly>
+						</div>
+					</div>
+				</div>
+			</div>
+		</nav>
+	</header>
+</sly>
+</sly>

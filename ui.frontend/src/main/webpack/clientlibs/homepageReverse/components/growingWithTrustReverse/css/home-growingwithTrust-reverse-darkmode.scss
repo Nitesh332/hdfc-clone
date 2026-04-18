@@ -1,0 +1,83 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+
+body.darkscreen {
+    .growing-with-trust-reverse-comp {
+        .cmp-container {
+            .growing-with-trust {
+                background: $colorDarkGrey;
+
+                .teaser {
+                    .cmp-teaser {
+                        .cmp-teaser__content {
+                            .cmp-teaser__title {
+                                color: $white;
+                            }
+
+                            .section-title {
+                                color: #fff;
+                            }
+
+                            .cmp-teaser__description {
+                                color: $white;
+                            }
+                        }
+
+                    }
+                }
+
+                .trust-cards-wrap .card {
+                    border: 1px solid rgba(255, 255, 255, 0.2);
+                    background: #1b1b1b;
+                }
+
+                .swiper-container {
+                    // growkey-list
+                    border-top: 1px solid rgba(255, 255, 255, 0.12);
+                }
+
+                .growing-with-trust .heading,
+                .description p,
+                .trust-cards-wrap .card .trust-value,
+                .trust-cards-wrap .card .trust-title,
+                .trust-cards-wrap .card .trust-value .symbol,
+                .growkey-item .read-more,
+                .growkey-item .heading,
+                .growkey-item .description,
+                .growkey-item .read-more span,
+                .card-num .numvalue,
+                .card-num .symbol,
+                .growing-with-trust .description .desc {
+                    color: $white;
+                }
+
+                .growtrust-slider {
+                    .swiper-pagination-bullet {
+                        background: $primary50;
+                        opacity: 1;
+                    }
+
+                    .swiper-pagination-bullet-active {
+                        background: $lightblueD;
+                    }
+                }
+
+                .grow-arrow-icon {
+                    img {
+                        // filter: invert(1);
+                        // filter: opacity(0.3);
+                        opacity: 0.1;
+                    }
+                }
+
+                .grow-pixel-icon {
+                    img {
+                        // filter: opacity(0.3);
+                        opacity: 0.6;
+                    }
+                }
+            }
+        }
+    }
+}

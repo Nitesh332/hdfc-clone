@@ -1,0 +1,291 @@
+
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables" ;
+
+.service-online {
+
+    @include respond-to(small) {
+        padding: 30px 0;
+    }
+
+    >.cmp-container {
+
+        @include respond-to(small) {
+            padding: 0;
+        }
+
+        @include respond-to(xssmall) {
+            padding: 0 16px;
+        }
+
+    }
+    .service-online-heading {
+        .cmp-title__text{
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-size: 38px;
+    
+            @include respond-to(medium) {
+                font-size: 24px;
+            }
+    
+            @include respond-to(large) {
+                font-size: 30px;
+            }
+
+        }
+    }
+
+    .service-online-row {
+        >.cmp-container{
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+
+        }
+
+    .service-online-item {
+                width: calc(24% - 28px);
+                margin: 11px;
+                @include respond-to(large) {
+                    width: calc(50% - 20px);
+                }
+    
+                @include respond-to(medium) {
+                    width: calc(50% - 12px);
+                    margin: 6px;
+                }
+                
+                >.cmp-teaser{
+                    height: 156px;
+                    width: 100%;
+                    border-radius: 16px;
+                    border: 1px solid rgba(0, 0, 0, 0.1);
+                    text-align: center;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column-reverse;
+
+                    &:hover {
+                        border-color: #004C8F;
+                    }
+        
+                
+                
+    
+    
+                    >.cmp-teaser__content{
+                        .pd-loveoffer-title{
+                            font-family: OpenSans_Regular;;
+                            font-size: 18px;
+                            display: block;
+        
+                            @include respond-to(large) {
+                                font-size: 14px;
+                            }
+                            @include respond-to(medium) {
+                                font-size: 12px;
+                            }
+
+                        } 
+                            .viewarrow-icon {
+                                color: #f33737;
+                                font-size: 13px;
+                                padding-left: 4px;
+                                transition: all .3s ease-in;
+                            }
+                           
+                        }
+                        .cmp-teaser__image {
+                            height: 48px;
+                            width: 48px;
+                            margin: 0 auto;
+                            justify-content: center;
+                            display: flex;
+                            align-items: center;
+                            margin-bottom: 5px;
+                            .cmp-image{
+                                display: flex;
+                            }
+                        }
+               
+                }
+               
+        }
+    }
+
+    &.support-service-online {
+        padding-bottom: 0;
+        text-align: center;
+
+        .service-online-row {
+            margin-bottom: 1.5rem;
+        }
+
+        .service-online-item {
+            flex: 0 0 234px;
+            max-width: 234px;
+            width: 100%;
+
+            @include respond-to(medium) {
+                &:nth-child(9) {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+.support-home {
+    .service-online.support-service-online .service-online-item {
+        flex: auto;
+        width: calc(20% - 28px);
+    }
+}
+
+.service-online .btn-wrap{
+    text-align: center;
+    margin-top: 20px;
+}
+
+body.darkscreen {
+    .service-online {
+        .service-online-row {
+            .service-online-item {
+               >.cmp-teaser{
+                border-color: rgba(255, 255, 255, 0.2);
+                &:hover {
+                    
+                     border: 1px solid #fff;
+                    
+                 }
+                >.cmp-teaser__content .pd-loveoffer-title {
+                    color: $white;
+                }
+               }
+
+                
+
+                
+            }
+        }
+        .service-online-heading {
+            color: $white;
+        }
+
+
+
+    }
+}
+
+.support-home {
+    .service-online .service-online-heading {
+        @include respond-to(xldesktopup) {
+            font-size: 48px;
+        }
+
+        @include respond-to(laptop) {
+            font-size: 38px;
+        }
+
+        @include respond-to(medium) {
+            font-size: 24px;
+        }
+    }
+
+    .service-online .service-online-row .service-online-item {
+        @include respond-to(medium) {
+            flex: 0 0 30.33%;
+            height: auto;
+            margin: .3rem;
+            padding: 5px;
+
+            .mobbreak {
+                display: block;
+            }
+
+            .imgWrapp {
+                height: auto;
+                width: auto;
+                margin: 0;
+            }
+        }
+    }
+
+    .service-online .service-online-row .service-online-item .service-item-content .item-img {
+        @include respond-to(medium) {
+            margin-bottom: 0.5rem;
+            height: 2.125rem;
+            width: 2.125rem;
+        }
+    }
+
+    .core-values .visiontoreality-outer .cards-wrap .card {
+        @include respond-to(medium) {
+            flex: 0 0 6.0625rem;
+
+            &:nth-child(9) {
+                display: none;
+            }
+        }
+    }
+
+    .service-online .service-online-row .service-online-item .service-item-content .item-content .icon-right {
+        @include respond-to(medium) {
+            font-size: 0.5625rem;
+        }
+    }
+}
+
+.support-links {
+    .core-values .visiontoreality-outer .cards-wrap .card {
+        @include respond-to(medium) {
+            flex: 0 0 6.0625rem;
+
+            &:nth-child(9) {
+                display: none;
+            }
+        }
+    }
+}
+
+// ZOOM
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi){
+    @media screen and (width: 1366px) and (min-resolution: 120dpi){
+    }
+    @media screen and (device-width: 1280px){
+        .service-online {
+            .service-online-heading{
+                .cmp-title__text{
+                    font-size: 38px;
+                }
+               
+            }
+    }
+    //1366 * 768 - 100%
+  @media screen and (device-width: 1366px) {
+        .service-online {
+        .service-online-heading{
+            .cmp-title__text{
+                font-size: 38px;
+            }
+           
+        }
+}
+  
+  }
+    //1366 * 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px){
+        .service-online {
+            .service-online-heading{
+                .cmp-title__text {
+                    font-size: 38px;
+                }
+               
+            }
+    }
+       
+    }
+}
+}

@@ -1,0 +1,109 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.fixedDepo-wrap{
+  .right-wrap{
+    .int-tab-lists{
+      .share-wrap{
+        position: relative;
+        z-index: 2;
+        > .cmp-container{
+          .sharedropdown{
+            visibility: visible;
+            opacity: 1;
+            transition: all .3s ease;
+            position: absolute;
+            top: 130%;
+            background-color: #fff;
+            border-radius: .375rem;
+            box-shadow: 5px 5px 5px rgba(0, 0, 0, .2);
+            padding: 10px;
+            z-index: 1;
+            transition: all .2s ease-in-out;
+            right: -6px;
+            @include respond-to(large){
+              transform: none;
+              right: 0;
+              left: auto;
+            }
+            .list-share{
+              display: flex;
+              @include respond-to(large){
+                flex-direction: column;
+              }
+              li{
+                margin-right: 10px;
+                @include respond-to(large){
+                  margin-right: unset;
+                  margin-bottom: 10px;
+                }
+                &:last-child{
+                  margin-right: unset;
+                  @include respond-to(large){
+                    margin-bottom: unset;
+                  }
+                }
+                a{
+                  text-decoration: none;
+                  color: #004C8F;
+                  border: 1px solid rgba(0, 0, 0, .1);
+                  border-radius: .375rem;
+                  width: 32px;
+                  height: 32px;
+                  color: inherit;
+                  padding: 6px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  transition: all .2s ease-in-out;
+                  &:hover{
+                    color: #004c8f;
+                    border-color: #004c8f;
+                  }
+                }
+              }
+            }
+          }
+          .sharedropdown-hidden{
+            visibility: hidden;
+            opacity: 0;
+          }
+          .social-share-wrapper{
+            .social-share{
+              cursor: pointer;
+            }
+          }
+        } 
+      } 
+     
+    }
+  } 
+} 
+
+body.darkscreen{
+  .fixedDepo-wrap{
+    .right-wrap{
+      .int-tab-lists{
+        .share-wrap{
+          > .cmp-container{
+            .sharedropdown{
+              background-color: #1b1b1b;
+              box-shadow: 4.5px 4.5px 4.5px rgba(255, 255, 255, .18);
+              .list-share{
+                  li{
+                    a{
+                      color: #fff;
+                      border: .661px solid rgba(255, 255, 255, .1);
+                      &:hover{
+                        color: #a3baf9;
+                        border-color: #a3baf9;
+                      }
+                    }
+                  }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

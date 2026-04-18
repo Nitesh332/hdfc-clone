@@ -1,0 +1,14 @@
+
+<sly data-sly-template.actions="${@ teaser}">
+    <sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+    <div class="cmp-teaser__action-container ${teaser.actionContainerClassName == 'defaultOption' ? '' : teaser.actionContainerClassName @ context= 'html'}"  data-sly-use.actionTemplate="action.html">
+        <sly data-sly-list.actionData="${caConfig.getCAResource.children}">
+            <sly data-sly-test="${actionData.name == 'actions'}">
+              <sly data-sly-list="${actionData.children}">
+                  <sly data-sly-call="${actionTemplate.action @ action=item}"></sly>
+              </sly>
+            </sly>
+          </sly> 
+    </div>
+</sly>
+ 

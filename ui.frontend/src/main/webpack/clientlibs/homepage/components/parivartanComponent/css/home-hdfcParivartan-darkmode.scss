@@ -1,0 +1,20 @@
+@import "../../../../global/css/variables";
+
+body.darkscreen {
+    .hdfc-parivahan-container .hdfc-parivahan > .cmp-container .hdfc-parivahan-wrap 
+    .parivahan-well-being-card .card {
+        background: #1b1b1b;
+        .card-num,
+        .card-desc {
+        color: $white;
+        }
+    }
+    
+    .hdfc-parivahan-container .hdfc-parivahan > .cmp-container .hdfc-parivahan-wrap .cmp-teaser__action-container .cmp-teaser__action-link {
+        // background: $neutral100;
+        // color: $colorgray;
+        background: #a3baf9;  // changes
+        color: #292929;
+        border: 1px solid #a3baf9;
+    }
+}

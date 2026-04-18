@@ -1,0 +1,78 @@
+@import "../../../../global/css/_variables";
+
+body.darkscreen {
+    .needhelp-wrapper {
+
+        .service-left-wrap .input-wrap {
+            border: 1px solid #2f343c;
+            background: #161616;
+        }
+
+        .service-left-wrap .section-title {
+
+            h2,
+            h3,
+            h4,
+            h5,
+            h6 {
+                color: #292929;
+            }
+
+            .cmp-title__text {
+                color: #292929;
+            }
+        }
+
+        .service-left-wrap .input-wrap .microicon,
+        .listTitle,
+        .nhlist .nhanchor,
+        .viewmorebtn .viewarrow-icon,
+        .viewmorebtn,
+        .needhelp-wrapper.type2 .listTitle,
+        .needhelp-wrapper.type2 .ulgroup .nhlist .nhanchor {
+            color: #fff;
+        }
+
+        .service-left-wrap .input-wrap .nhseach-close:before {
+            color: #a3baf9;
+            // color: $white;
+            background-color: #161616;
+        }
+
+        .service-left-wrap .input-wrap input {
+            background: #161616;
+            color: $white;
+            border-color: #161616;
+
+            &::placeholder {
+                color: #fff;
+            }
+        }
+
+        .searchContents .searchbox .cmp-extended-text {
+            background: rgba(27, 27, 27, 0.8);
+            backdrop-filter: blur(17px);
+        }
+
+        .searchContents {
+            ul {
+                li {
+                    color: #fff;
+                }
+
+            }
+
+            a {
+                color: #fff;
+
+                .viewarrow-icon {
+                    color: #fff;
+                }
+            }
+
+            a:hover {
+                color: #fff;
+            }
+        }
+    }
+}

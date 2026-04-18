@@ -1,0 +1,88 @@
+@import "../../../../global/css/_variables";
+
+body.darkscreen {
+  .never-miss-deals {
+    >.cmp-container {
+      background-color: #161616 !important;
+    }
+
+    .section-title {
+      color: $white;
+    }
+  }
+
+  .deals-card-btn {
+    color: $white;
+
+    &:after {
+      background-color: $white;
+    }
+  }
+
+  .neverMiss-tabs {
+    .dealsIcon {
+      color: $white;
+    }
+
+    .deal-tab-title {
+      color: $white;
+    }
+
+    &:hover,
+    &.active {
+      background: $lightblueD;
+
+      .dealsIcon {
+        color: $colorgray;
+      }
+
+      .deal-tab-title {
+        color: $colorgray;
+      }
+    }
+  }
+
+  .teaser.deals-card {
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    background: #1B1B1B;
+    box-shadow: none;
+  }
+
+  .never-miss-deals .cmp-teaser__description {
+    color: $white;
+
+      b {
+          color: $lightblueD;
+        }
+  }
+
+
+  .neverMiss-panel {
+    .swiper-pagination-bullet {
+      background: #E1EEFA;
+    }
+
+    .swiper-pagination-bullet-active {
+      background: $lightblueD;
+    }
+  }
+
+  .neverMiss-tabs.cmp-tabs__tab--active {
+    background: $lightblueD;
+
+    &::after {
+      border-color: rgba(0, 0, 0, 0) $lightblueD $lightblueD rgba(0, 0, 0, 0);
+
+    }
+  }
+
+  .neverMiss-tabs:hover::after {
+    border-color: rgba(0, 0, 0, 0) $lightblueD $lightblueD rgba(0, 0, 0, 0);
+  }
+
+}
+
+body.darkscreen .neverMiss-tabs.cmp-tabs__tab--active .dealsIcon,
+body.darkscreen .neverMiss-tabs.cmp-tabs__tab--active .deal-tab-title {
+  color: $colorgray;
+}

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Compare Card"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/comparecard"
+    title="Compare Card">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <dataRefrence
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                        fieldLabel="Cards Freagment Refrance"
+                        name="./dataRefrence"
+                        rootPath="/content/dam/hdfcbankpws/in/en/content-fragments"
+                        useFixedInlineToolbar="{Boolean}true"/>
+                    <title
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Title"
+                        fieldLabel="Title"
+                        name="./titleValue"/>
+                    <mainPopupTitle
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Popup Title"
+                        fieldLabel="Popup Title"
+                        name="./mainPopupTitle"/>
+                    <filterText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Filter Text"
+                        fieldLabel="Filter Text"
+                        name="./filterText"/>
+                    <proceedCta
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Proceed Text"
+                        fieldLabel="Proceed CTA"
+                        name="./proceedText"/>
+                    <downloadText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Download CTA"
+                        fieldLabel="Download Text"
+                        name="./downloadText"/>
+                    <errorMessage
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Error Message For Compare Main Pop-Up"
+                        fieldLabel="Error Message"
+                        name="./errorMessage"/>
+                    <errorMessageOnZero
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Error Message For Compare Main Pop-Up If Zero or One Card Selected"
+                        fieldLabel="Error Message If Zero or One Card Selected"
+                        name="./errorMessageOnZeroOrOne"/>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

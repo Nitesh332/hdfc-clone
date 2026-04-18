@@ -1,0 +1,107 @@
+
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.innerPdp {
+    padding: 40px 0;
+
+    .sub-title,
+    .subtitle {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+        font-family: $font-openbold;
+        line-height: 2.383rem;
+        color: var(--colorgray);
+        display: block;
+
+        @include respond-to (large) {
+            font-size: 1.5rem;
+            line-height: 2.043rem;
+        }
+    }
+
+    .description {
+        font-size: 1rem;
+        margin-bottom: 1.375rem;
+        font-family: $font-openregular;
+        line-height: 1.362rem;
+        color: #535353;
+        display: block;
+
+        @include respond-to(large) {
+            font-size: 0.875rem;
+            line-height: 1.192rem;
+        }
+    }
+
+    a {
+        .description {
+            color: $colorPrimary;
+            font-size: 1rem;
+            font-family: $font-openregular;
+            line-height: 1.362rem;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    ul {
+        margin-left: 20px;
+
+        li {
+            list-style: disc;
+            font-size: 1rem;
+            line-height: 1.6rem;
+
+            &::marker {
+                color: #535353;
+                font-size: 11px;
+            }
+
+            .sub-sec-heading {
+                color: #535353;
+                font-family: $font-openregular;
+                font-size: 1rem;
+                line-height: 1.6rem;
+                margin-bottom: 1rem;
+
+                @include respond-to(large) {
+                    font-size: 0.875rem;
+                    line-height: 1.192rem;
+                    margin-bottom: 0;
+                }
+            }
+        }
+    }
+
+}
+
+body.darkscreen {
+    .innerPdp {
+
+        .description,
+        .sub-title,
+        .subtitle {
+            color: $white;
+        }
+
+        a {
+            .description {
+                color: #a3baf9;
+            }
+        }
+
+        ul {
+            li {
+                &::marker {
+                    color: $white;
+                }
+
+                .sub-sec-heading {
+                    color: $white;
+                }
+            }
+        }
+    }
+}

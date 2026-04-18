@@ -1,0 +1,448 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.services_wrapper {
+    >.cmp-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .section-title {
+            margin-bottom: 1rem;
+        }
+
+        .services_left {
+            width: 46%;
+            position: relative;
+            z-index: 1;
+
+            .mobile-dropdown {
+                &.active {
+                    .quicktitle {
+                        @include respond-to(large) {
+                            &:after {
+                                transform: rotate(180deg);
+                            }
+                        }
+                    }
+
+                    ul {
+                        @include respond-to(large) {
+                            display: block;
+                            opacity: 0;
+                            z-index: 8;
+                            padding: 0.25rem 0;
+                            animation-name: fadeInUp;
+                            animation-duration: 0.4s;
+                            pointer-events: all;
+                            max-height: 14rem;
+                            overflow-y: auto;
+                            margin-top: 4px;
+                        }
+                    }
+                }
+
+                >.cmp-extended-text {
+                    .listTitle {
+                        display: none;
+
+                        @include respond-to(large) {
+                            width: 100%;
+                            position: relative;
+                            display: block;
+                            //   margin-bottom: 1.625rem;
+                        }
+                    }
+
+                    .quicktitle {
+                        @include respond-to(large) {
+                            border-radius: 0.384rem;
+                            border: 0.048rem solid #d0d5dd;
+                            background: #f9fafb;
+                            width: 100%;
+                            appearance: none;
+                            font-family: OpenSans_Regular;
+                            font-size: 0.875rem;
+                            cursor: pointer;
+                            position: relative;
+                            padding: 0.675rem 0.9063rem;
+                            display: block;
+
+                            &::after {
+                                position: absolute;
+                                right: 0.9063rem;
+                                top: 0;
+                                bottom: 0;
+                                margin: auto;
+                                height: 10px;
+                                font-size: 0.6563rem;
+                                color: #292929;
+                                cursor: pointer;
+                                content: "\e941";
+                                font-family: icomoon;
+                                transition: all 0.3s ease;
+                            }
+                        }
+                    }
+
+                    @include respond-to(large) {
+                        display: block;
+                    }
+                }
+            }
+
+            @include respond-to(extralarge) {
+                width: 100%;
+            }
+
+            @include respond-to(medium) {
+                width: 100%;
+            }
+
+            ul {
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 16px;
+
+                @include respond-to(large) {
+                    position: absolute;
+                    width: 100%;
+                    margin-top: 0;
+                    border-radius: 0.5rem;
+                    background: #fff;
+                    box-shadow: 0 0 0.625rem rgba(0, 0, 0, 0.1);
+                    animation-name: fadeInDown;
+                    animation-duration: 0.35s;
+                    animation-fill-mode: both;
+                    pointer-events: none;
+                    display: none;
+                }
+
+                li {
+                    padding: 10px 16px;
+                    @include rounded(8px);
+                    background: rgba(217, 217, 217, 0.2);
+                    color: $colorgray;
+                    font-family: $font-openregular;
+                    font-size: 16px;
+                    line-height: 125%;
+                    display: block;
+                    cursor: pointer;
+                    transition: all 0.2s ease-in-out;
+
+                    &:hover {
+                        background: #004c8f;
+                        color: #fff;
+
+                        @include respond-to(large) {
+                            color: #004c8f;
+                            background: #fff;
+                        }
+
+                        a {
+                            color: #fff;
+
+                            @include respond-to(large) {
+                                color: #004c8f;
+                            }
+
+                        }
+                    }
+
+                    @include respond-to(large) {
+                        cursor: pointer;
+                        padding: 0.5rem 1rem;
+                        border-radius: 0.5rem;
+                        font-size: 0.875rem;
+                        line-height: normal;
+                        background: #f9fafb;
+                    }
+                }
+
+                a {
+                    color: $colorgray;
+                    font-weight: normal;
+                }
+
+                .active {
+                    background: #004c8f;
+                    color: #fff;
+
+                    @include respond-to(large) {
+                        background: #fff;
+                        color: #000;
+                    }
+
+                    a {
+                        color: #fff;
+
+                        @include respond-to(large) {
+
+                            color: #000;
+                        }
+                    }
+                }
+
+                @include respond-to(large) {
+                    display: None;
+                }
+            }
+        }
+
+        .services_right {
+            width: 40%;
+
+            @include respond-to(large) {
+                width: 100%;
+                margin-top: 1.625rem;
+            }
+
+            a {
+                padding: 16px 32px;
+                -webkit-border-radius: 8px;
+                border-radius: 8px;
+                border: 1px solid rgba(41, 41, 41, 0.12);
+                background: #fff;
+                position: relative;
+                margin-bottom: 12px;
+                text-decoration: none;
+                color: #292929;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .service_name {
+                    font-family: $font-openregular;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 600;
+                    line-height: normal;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    width: 100%;
+
+                    @include respond-to(large) {
+                        font-size: 14px;
+                    }
+                }
+
+                @include respond-to(large) {
+                    padding: 9px 18px 9px 23px;
+                }
+
+                .icon-arrow-right-bold {
+                    color: #ed232a;
+                    font-size: 16px;
+                    transition: all 0.3s ease-in;
+
+                    @include respond-to(large) {
+                        font-size: 11px;
+                    }
+                }
+
+                &:hover {
+                    .icon-arrow-right-bold {
+                        transform: translateX(0.375rem);
+                    }
+                }
+            }
+
+            .clr1 {
+                a {
+                    border-left: 7px solid #7edce2;
+
+                    @include respond-to(large) {
+                        border-left: 8px solid #7edce2;
+                    }
+                }
+            }
+
+            .clr2 {
+                a {
+                    border-left: 7px solid #e53430;
+
+                    @include respond-to(large) {
+                        border-left: 8px solid #e53430;
+                    }
+                }
+            }
+
+            .clr3 {
+                a {
+                    border-left: 7px solid #83c0f5;
+
+                    @include respond-to(large) {
+                        border-left: 8px solid #83c0f5;
+                    }
+                }
+            }
+
+            .clr4 {
+                a {
+                    border-left: 7px solid #fdd775;
+
+                    @include respond-to(large) {
+                        border-left: 8px solid #fdd775;
+                    }
+                }
+            }
+
+            .tab-content {
+                display: none;
+            }
+
+            .active {
+                display: block;
+            }
+        }
+
+        @include respond-to(large) {
+            flex-direction: column;
+        }
+    }
+}
+
+.support-home {
+    .services-support-selector {
+        display: none;
+
+        .selector-wraplist {
+            width: 100%;
+            position: relative;
+            margin-bottom: 0.5075rem;
+
+            @include respond-to(large) {
+                margin-bottom: 1.625rem;
+            }
+        }
+
+        @include respond-to(large) {
+            display: block;
+            width: 100%;
+        }
+    }
+}
+
+.darkscreen {
+    .servicesmain_wrapper {
+        background: #161616;
+    }
+
+    .services_wrapper .services_left .services_badge_list .service-badge {
+        border: 1px solid #fff;
+        background: #1b1b1b;
+        color: #fff;
+    }
+
+    .services_wrapper .services_left .services_badge_list .service-badge:hover {
+        border: 1px solid #a3baf9;
+        background: #a3baf9;
+        color: #292929;
+    }
+
+    .services_wrapper .services_left .services_badge_list .active {
+        border: 1px solid #a3baf9;
+        background: #a3baf9;
+        color: #292929;
+    }
+
+    .services_wrapper .services_right .services {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        border-right: 1px solid rgba(255, 255, 255, 0.2);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        background: #1b1b1b;
+        color: #fff;
+    }
+}
+
+
+// For Emergency Service Component Darkscreee
+body.darkscreen {
+    .services_wrapper {
+        background: #161616 !important;
+
+        >.cmp-container {
+            .services_right {
+                a {
+                    border-top: 1px solid rgba(255, 255, 255, .2);
+                    border-right: 1px solid rgba(255, 255, 255, .2);
+                    border-bottom: 1px solid rgba(255, 255, 255, .2);
+                    background: #1b1b1b;
+                    color: #fff;
+                }
+            }
+
+            .services_left {
+                ul {
+                    li {
+                        border: 1px solid #fff;
+                        background: #1b1b1b;
+                        color: #fff;
+
+                        @include respond-to(large) {
+                            background: #f9fafb;
+                            color: #292929;
+                            border: none;
+
+                            a {
+                                color: #292929;
+                            }
+                        }
+
+                        &:hover {
+                            border: 1px solid #a3baf9;
+                            background: #a3baf9;
+                            color: #292929;
+
+                            a {
+                                color: #292929;
+                            }
+
+                            @include respond-to(large) {
+                                color: #004c8f;
+                                background: #fff;
+                                border: none;
+                                a{
+                                    @include respond-to(large) {
+                                        color: #004c8f;
+                                    }
+                                }
+                            }
+                        }
+
+                        a {
+                            color: #fff;
+                            @include respond-to(large) {
+                                color: #292929;
+                            }
+                        }
+                    }
+
+                    .active {
+                        border: 1px solid #a3baf9;
+                        background: #a3baf9;
+                        color: #292929;
+
+                        @include respond-to(large) {
+                            background: #fff;
+                            color: #292929;
+                            border: none;
+                        }
+
+                        a {
+                            color: #292929;
+
+                            @include respond-to(large) {
+                                color: #292929;
+                            }
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+}

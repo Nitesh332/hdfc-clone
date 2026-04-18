@@ -1,0 +1,491 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+.visiontoreality-outer {
+
+    >.cmp-container {
+        padding-top: 3.875rem;
+        padding-bottom: 0;
+    }
+
+    .visiontoreality-sec {
+        >.cmp-container {
+            // padding-top: 2.375rem;
+            // padding-bottom: 2.9375rem;
+            padding-bottom: 0;
+            display: flex;
+            align-items: center;
+
+            @include respond-to(large) {
+                flex-direction: column;
+                padding-top: 1rem;
+                padding-bottom: 1rem;
+            }
+
+            @include respond-to(medium) {
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+
+            .section-title {
+
+                h1,
+                h2,
+                h3,
+                h4,
+                h5,
+                h6 {
+                    font-size: 2.375rem;
+                    line-height: normal;
+
+                    @include respond-to(medium) {
+                        font-size: 1.50rem;
+                    }
+                }
+
+            }
+        }
+
+        &.defaultVision {
+            >.cmp-container {
+                display: block;
+                text-align: center;
+                max-width: 1280px;  
+                // flex-direction: column;
+                // padding-top: 4rem;
+                // h2{
+                //     text-align: center;
+                // }   
+                // .section-title{
+                //     margin-bottom: .875rem;
+                // }
+                // p{
+                //     .sub-title{
+                //         margin-bottom: 0;
+                //     }
+                // }
+                .cards-wrap {
+                    padding-top: 2rem;
+                    padding-bottom: 2.5rem;
+                    max-width: 1142px;
+                    margin: 0 auto;
+
+                    .cmp-container {
+                        justify-content: center;
+                        align-items: stretch;
+                        transition-delay: 0.7s;
+                    }
+
+                    .card {
+                        flex: 0 0 206px;
+                        max-width: 206px;
+                        margin-right: 1.75rem;
+                        padding: 0;
+
+                        &:last-child {
+                            margin-right: 0;
+                        }
+                    }
+
+                    .card .cmp-teaser {
+                        height: 100%;
+
+                        .cmp-teaser__content {
+                            height: 100%;
+                            // min-height: 100%;
+                            padding: 1.5rem 1rem;
+
+                            .card-title{
+                                margin-top: 0;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .left-wrap {
+        flex: 0 0 23.3125rem;
+        max-width: 23.3125rem;
+        padding-right: 7rem;
+        text-align: left;
+        margin-bottom: 1.375rem;
+
+        @include respond-to(extralarge) {
+            padding-right: 1rem;
+            flex: 0 0 17.0625rem;
+            max-width: 17.0625rem;
+        }
+
+        @include respond-to(large) {
+            padding-right: 0;
+            margin-bottom: 1.5rem;
+            flex: auto;
+            max-width: max-content;
+        }
+    }
+
+    .right-wrap {
+        flex: 0 0 calc(100% - 23.3125rem);
+        max-width: calc(100% - 23.3125rem);
+
+
+        @include respond-to(extralarge) {
+            flex: 0 0 calc(100% - 17.0625rem);
+            max-width: calc(100% - 17.0625rem);
+        }
+
+        @include respond-to(large) {
+            flex: 0 0 calc(100%);
+            max-width: calc(100%);
+        }
+    }
+
+    .cards-wrap {
+        .cmp-container {
+            display: flex;
+            align-items: flex-start;
+            margin: 0 -0.7813rem;
+
+            @include respond-to(large) {
+                flex-wrap: wrap;
+            }
+
+            @include respond-to(small) {
+                margin: 0 1rem;
+            }
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            flex: 0 0 25%;
+            max-width: 25%;
+            padding: 0 0.7813rem;
+
+            @include respond-to(large) {
+                flex: 0 0 50%;
+                max-width: 50%;
+                margin-bottom: 0.75rem;
+                padding: 0 0.375rem;
+            }
+
+            // .card-body {
+            .cmp-teaser {
+                width: 100%;
+                border-radius: 1rem;
+
+                .cmp-teaser__content {
+                    padding: 1.5rem;
+                    margin: 0.07rem;
+                    border-radius: 1rem;
+
+                    @include respond-to(large) {
+                        padding: 1.25rem;
+                        // padding: 1.2rem 0.84rem;
+                    }
+
+                    .cmp-teaser__description {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+
+                        h2,
+                        h3,
+                        h4,
+                        p {
+                            text-align: center;
+
+                        }
+
+                        .card-icon {
+                            font-size: 3rem;
+                        }
+                    }
+                }
+            }
+
+            .card-title {
+                margin-top: 0.75rem;
+                font-family: $font-opensemibold;
+                font-size: 1.125rem;
+                line-height: 1.5rem;
+                text-align: center;
+                font-weight: 600;
+                display: block;
+
+                @include respond-to(large) {
+                    font-size: 0.75rem;
+                    line-height: 1.0212rem;
+                }
+            }
+
+            &.color1-wrap {
+                .cmp-teaser {
+                    background: linear-gradient(to left, #fbd6b7, #fdf0e4);
+                }
+            }
+
+            &.color1 {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        background: linear-gradient(to right, #fef2e8, #fefbf8);
+                    }
+                }
+            }
+
+            &.color2-wrap {
+                .cmp-teaser {
+                    background: linear-gradient(to left, #bbe0cf, #bbe0cf);
+                }
+            }
+
+            &.color2 {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        background: linear-gradient(to right, #defbed, #f4fef9);
+                    }
+                }
+            }
+
+            &.color3-wrap {
+                .cmp-teaser {
+                    background: linear-gradient(to left, #cdedf9, #cdedf9);
+                }
+            }
+
+            &.color3 {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        background: linear-gradient(to right, #ddf3fc, #f1fafd);
+                    }
+                }
+            }
+
+            &.color4-wrap {
+                .cmp-teaser {
+                    background: linear-gradient(to left, #fab7a8, #fee9e9);
+                }
+            }
+
+            &.color4 {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        background: linear-gradient(to right, #ffe6e6, #fff2f3);
+                    }
+                }
+            }
+
+            &.color6 {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        background: linear-gradient(to left,#fcd9bd,#fff)
+                    }
+                }
+            }
+            &.color6-wrap {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        background: linear-gradient(to right, #f9e7d9, #fff)
+                    }
+                }
+            }
+
+            &.clr1 {
+                .cmp-teaser__content {
+                    .card-icon {
+                        color: $orange-400;
+                    }
+                }
+            }
+
+            &.clr2 {
+                .cmp-teaser__content {
+                    .card-icon {
+                        color: #31c48d;
+                    }
+                }
+            }
+
+            &.clr3 {
+                .cmp-teaser__content {
+                    .card-icon {
+                        color: $primary400;
+                    }
+                }
+            }
+
+            &.clr4 {
+                .cmp-teaser__content {
+                    .card-icon {
+                        color: $secondary500;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.personal-loan-category {
+
+    .visiontoreality-outer {
+        @include respond-to(medium) {
+            padding: 3.875rem 0 0 0;
+        }
+
+        >.cmp-container {
+            @include respond-to(medium) {
+                padding: 0
+            }
+        }
+    }
+
+}
+
+
+body.darkscreen{
+    .visiontoreality-outer{
+        >.cmp-container{
+            background: #000;
+        }
+        .visiontoreality-sec{
+            &.defaultVision{
+                >.cmp-container{
+                    .cards-wrap{
+                        .card {
+                            .cmp-teaser {
+                                background: rgba(255, 255, 255, .1);
+                                border: 1px solid rgba(255, 255, 255, .1);
+                                
+                                .cmp-teaser__content{
+                                    background: #000 !important;
+                                    // height: unset;
+                                    border: 1px solid rgba(255, 255, 255, .1);
+
+                                    .cmp-teaser__description .card-icon{
+                                        color: #FFF;
+                                    }
+
+                                    h2{
+                                        color: #FFF;
+                                    }
+                                    &:hover{
+                                        border: 1px solid #FFF;
+                                    }
+                                }
+                            }
+                        }  
+                    }
+                } 
+            } 
+        }
+    }
+    
+}
+
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        .visiontoreality-outer{
+            .visiontoreality-sec{
+                &.defaultVision{
+                    >.cmp-container{
+                        h2{
+                            .section-title{
+                                font-size: 3rem;
+                            }
+                        }
+                        .container.cards-wrap{
+                            zoom: 80%;
+                        }
+                    } 
+                } 
+            }
+        }  
+        // body.darkscreen{
+        //     .visiontoreality-outer{
+        //         .visiontoreality-sec{
+        //             &.defaultVision{
+        //                 >.cmp-container{
+        //                     h2{
+        //                         .section-title{
+        //                             font-size: 3rem;
+        //                         }
+        //                     }
+        //                     .cards-wrap{
+        //                         zoom: 80%;
+                                
+        //                     }
+        //                 } 
+        //             } 
+        //         }
+        //     }   
+        // } 
+    }
+
+    @media (max-width: 1366px) {
+        .visiontoreality-outer{
+            .visiontoreality-sec{
+                &.defaultVision{
+                    >.cmp-container{
+                        h2{
+                            .section-title{
+                                font-size: 3rem;
+                            }
+                        }
+                        .cards-wrap{
+                            zoom: 92%;
+                        }
+                    } 
+                } 
+            }
+        }  
+        // body.darkscreen{
+        //     .visiontoreality-outer{
+        //         .visiontoreality-sec{
+        //             &.defaultVision{
+        //                 >.cmp-container{
+        //                     h2{
+        //                         .section-title{
+        //                             font-size: 3rem;
+        //                         }
+        //                     }
+        //                     .cards-wrap{
+        //                         zoom: 80%;
+                                
+        //                     }
+        //                 } 
+        //             } 
+        //         }
+        //     }   
+        // }
+    }
+
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+        .visiontoreality-outer {
+            .visiontoreality-sec {
+                &.defaultVision {
+                    >.cmp-container {
+                        max-width: 1070px;
+                        .cards-wrap{
+                            zoom: 84%;
+                            .card .cmp-teaser .cmp-teaser__content .card-title{
+                                margin-top: 0.75rem;
+                            }
+                        }
+                        // .container.cards-wrap {
+                        //     zoom: 70%;
+                        //     max-width: 1070px;
+                        // }
+                    }
+                }
+            }               
+        }
+    }
+}
+
+//darkmode
+@import "./fromVision-reality-darkmode.scss";

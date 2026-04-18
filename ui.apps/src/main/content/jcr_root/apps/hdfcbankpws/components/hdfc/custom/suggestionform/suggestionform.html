@@ -1,0 +1,189 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<!-- ${com.hdfcbank.pws.core.models.CAConfigModel.toString} -->
+
+<sly data-sly-list.suggestionObj="${caConfig.getCAProperties}">
+  <div id="categorySelector" class="suggestor-popup" jsname="aosInit" data-aos="${suggestionObj.aosEffect}"
+    data-aos-duration="${suggestionObj.aosDuration}" data-aos-delay="${suggestionObj.aosDelay}"
+    data-aos-offset="${suggestionObj.aosOffset}" data-aos-anchor="${suggestionObj.aosAnchor}"
+    data-aos-anchor-placement="${suggestionObj.aosAnchorPlacement}" data-delaystep="${suggestionObj.aosDelayStep}"
+    data-onparent="${suggestionObj.listApplyParent}"
+    data-durationstep="${suggestionObj.aosDurationStep}">
+
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+            data-multiple="${childAosItems.applyOnMultiple}" />
+        </sly>
+      </sly>
+    </sly>
+
+    <button type="button" aria-label="close button" tabindex="0" class="popup-close"><span
+        class="icon-close"></span></button>
+    <div class="sp-inner-wrap">
+      <div class="sp-block">
+        <h3 tabindex="0" class="suggestor-title">${suggestionObj.occupationTitle}</h3>
+        <div class="occupation-radiogroup">
+          <div class="form-group">
+            <fieldset>
+              <legend> </legend>
+              <sly data-sly-list.radioButtonItems="${caConfig.getCAResource.children}">
+                <sly data-sly-test="${radioButtonItems.name == 'radiobuttonsOccupation'}">
+                  <sly data-sly-list.radioBtn="${radioButtonItems.children}">
+                    <input id="${radioBtn.radioValue}" name="selectOccupation" type="radio"
+                      value="${radioBtn.radioValue}" checked="${radioBtn.checkbyDefault ? 'true' : 'false'}">
+                    <label for="${radioBtn.radioValue}">${radioBtn.radioTitle}</label>
+                  </sly>${radioBtn.radioTitle}
+                </sly>
+              </sly>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+      <div class="sp-block range_main_wrap inner_form_wrap">
+        <div class="form_control">
+          <label for="anualIncomeAmt" aria-label="Loan Amount" tabindex="0" class="suggestor-title">
+            ${suggestionObj.titleforrangeslider}</label>
+          <div class="input_wrap amount_wrap"><span class="rupee">₹</span>
+            <input id="anualIncomeAmt" name="loan_amt" type="tel" placeholder="${suggestionObj.rangeSliderPlaceholder}"
+              value="${suggestionObj.rangeValue}" maxlength="${suggestionObj.maxlength}" class="numericOnly">
+          </div>
+        </div>
+        <div class="range_wrap">
+          <div id="anualIncome" name="loan_range_slider" type="range" min="100000" max="10000000" step="50000"
+            value="100000" class="slider"></div>
+        </div>
+        <div class="number_wrap"><span class="min_amt"> <span class="rupee">₹</span>1,00,000</span><span
+            class="max_amt"> <span class="rupee">₹</span>1,00,00,000</span></div>
+      </div>
+      <div class="sp-block">
+        <h3 tabindex="0" class="suggestor-title">${suggestionObj.upiTitle}</h3>
+        <div class="upiSpend-radiogroup">
+          <div class="form-group">
+            <fieldset>
+              <legend></legend>
+              <sly data-sly-list.radioButtonItemsUPI="${caConfig.getCAResource.children}">
+                <sly data-sly-test="${radioButtonItemsUPI.name == 'upiRadio'}">
+                  <sly data-sly-list.radioBtnUPI="${radioButtonItemsUPI.children}">
+                    <input id="${radioBtnUPI.upiValue}" name="upiSpend" type="radio" value="${radioBtnUPI.upiValue}"
+                      checked="${radioBtnUPI.checkbyDefault ? 'true' : 'false'}">
+                    <label for="${radioBtnUPI.upiValue}">${radioBtnUPI.upiSpendTitle}</label>
+                  </sly>
+                </sly>
+              </sly>
+              <!--/* <input id="thousand" name="upiSpend" type="radio" value="1000">
+							<label for="thousand">1000</label>
+							<input id="two-thousand" name="upiSpend" type="radio" value="2000">
+							<label for="two-thousand">2000</label>
+							<input id="five-thousand" name="upiSpend" type="radio" value="5000">
+							<label for="five-thousand">5000</label>
+							<input id="ten-thousand" name="upiSpend" type="radio" value="10000">
+							<label for="ten-thousand">10k</label> */-->
+            </fieldset>
+          </div>
+        </div>
+      </div>
+      <div class="sp-block">
+        <h3 tabindex="0" class="suggestor-title">${suggestionObj.cardtitle}
+        </h3>
+        <div class="category-card-wrap">
+          <sly data-sly-list.cardMultifield="${caConfig.getCAResource.children}">
+            <sly data-sly-test="${cardMultifield.name == 'cardSelectMulti'}">
+              <sly data-sly-list.cardItems="${cardMultifield.children}">
+                <button type="button" tabindex="0" class="category-card ${cardItems.cardSelectBg}">
+                  <h4 class="cc-title">${cardItems.cardSelectTitle}</h4>
+                  <div class="cc-img-wrap">
+                    <picture>
+                      <source type="image/webp" srcset="${cardItems.cardSelectIcon}"><img
+                        data-src="${cardItems.cardSelectIcon}" src="${cardItems.cardSelectIcon}	" alt="cashback_image"
+                        width="48" height="41" loading="lazy" class="lazy">
+                    </picture>
+                  </div>
+                </button>
+              </sly>
+            </sly>
+          </sly>
+          <!--/* <button type="button" tabindex="0" class="category-card lightredbg">
+						<h4 class="cc-title">Entertainment</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp"
+									srcset="assets/images/entertainment.webp, assets/images/entertainment.png"><img
+									data-src="assets/images/entertainment.png" src="" alt="entertainment_image"
+									width="54" height="41" loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button>
+					<button type="button" tabindex="0" class="category-card lightbrownbg">
+						<h4 class="cc-title">Travel</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp" srcset="assets/images/travel.webp, assets/images/travel.png">
+								<img data-src="assets/images/travel.png" src="" alt="travel_image" width="77"
+									height="66" loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button>
+					<button type="button" tabindex="0" class="category-card tealbg">
+						<h4 class="cc-title">Fuel</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp" srcset="assets/images/fuel.webp, assets/images/fuel.png"><img
+									data-src="assets/images/fuel.png" src="" alt="fuel_image" width="73" height="58"
+									loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button>
+					<button type="button" tabindex="0" class="category-card yellowbg">
+						<h4 class="cc-title">Shopping</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp"
+									srcset="assets/images/shopping.webp, assets/images/shopping.png"><img
+									data-src="assets/images/shopping.png" src="" alt="shopping_image" width="53"
+									height="49" loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button>
+					<button type="button" tabindex="0" class="category-card">
+						<h4 class="cc-title">Lifestyle</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp"
+									srcset="assets/images/lifestyle.webp, assets/images/lifestyle.png"><img
+									data-src="assets/images/lifestyle.png" src="" alt="lifestyle_image" width="43"
+									height="68" loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button>
+					<button type="button" tabindex="0" class="category-card greenbg">
+						<h4 class="cc-title">Entertainment</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp"
+									srcset="assets/images/entertainment.webp, assets/images/entertainment.png"><img
+									data-src="assets/images/entertainment.png" src="" alt="entertainment_image"
+									width="54" height="41" loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button>
+					<button type="button" tabindex="0" class="category-card graybg">
+						<h4 class="cc-title">Fuel</h4>
+						<div class="cc-img-wrap">
+							<picture>
+								<source type="image/webp" srcset="assets/images/fuel.webp, assets/images/fuel.png"><img
+									data-src="assets/images/fuel.png" src="" alt="fuel_image" width="73" height="58"
+									loading="lazy" class="lazy">
+							</picture>
+						</div>
+					</button> */-->
+        </div>
+      </div>
+    </div>
+    <div class="suggestor-btn-wrap">
+      <button id="suggestBtn" class="btn btn-primary disabled"> <span
+          class="cmp-button__text">${suggestionObj.popupButtonTitle}</span><span
+          class="icon-arrow-right-bold icon-right"> </span></button>
+    </div>
+  </div>
+</sly>

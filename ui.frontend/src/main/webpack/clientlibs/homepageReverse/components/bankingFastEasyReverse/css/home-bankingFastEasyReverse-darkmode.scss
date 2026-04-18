@@ -1,0 +1,44 @@
+@import "../../../../global/css/_variables";
+@import "../../../../global/css/_mixins";
+
+body.darkscreen {
+    .fast-easy {
+        background: #15161a;
+
+        .right-block .section-title, .right-block .heading {
+            color: $white;
+            margin-bottom: .75rem;
+        }
+    }
+    .heading,
+    .sub-heading,
+    .fe-block-content .desc {
+        color: #fff;
+    }
+
+    .badge-wrap {
+        .yellowBadge,
+        .greenBadge,
+        .blueBadge {
+            background: rgba(255, 255, 255, 0.2);
+            color: $white;
+            // background: transparent;
+            border: 0;
+        }
+        .badgeBtn {
+            background-color: #a3baf9;
+            color: $colorgray;
+        }
+        .activebadge {
+            background: rgba(255, 255, 255, 0.6);
+            color: $white;
+        }
+    }
+    .bfecard  {
+        background: $black700;
+       
+        .card-title,.card-content {
+            color: $white;
+        }
+    }
+}

@@ -1,0 +1,1072 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+body.darkscreen {
+  .fixedDepo-wrap {
+    .right-wrap {
+      .cmp-list__item {
+        .icon-bullet {
+          color: $white;
+        }
+      }
+      .loan-interest-wrapp {
+        .interest-rate {
+          .cmp-teaser.type1 {
+            .cmp-teaser__title,
+            .cmp-teaser__description {
+              color: $white;
+            }
+          }
+        }
+        .full-wrap {
+          background: $colorgray;
+          border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+      }
+      .loan-interest-wrapp {
+        > .cmp-container {
+          background: #292929;
+          border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .cmp-teaser__title,
+        .cmp-teaser__description {
+          color: $white;
+        }
+      }
+      .des-text,
+      .perValue,
+      .sidePerset .percent,
+      .sidePerset .pa {
+        color: $white;
+      }
+      .top-cont:before {
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.2) 0%,
+          rgba(255, 255, 255, 0.04) 88%,
+          rgba(255, 255, 255, 0.02) 98%
+        );
+      }
+      .loan-interest-wrapp {
+        .buttonwithcolors {
+          .cmp-button-cta.btn.btn-primary {
+            &:hover {
+              border-color: #fff;
+              color: #fff;
+              background-color: #1b1b1b;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.fixedDepo-wrap {
+  > .cmp-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    @include respond-to(large) {
+      flex-direction: column;
+    }
+  }
+
+  .ineterestrateleftdropdown {
+    flex: 0 0 28%;
+    position: sticky;
+    top: 8.25rem;
+  }
+  .left-wrap {
+    @include respond-to(mdlaptop) {
+      flex: 0 0 275px;
+      max-width: 275px;
+    }
+    @include respond-to(large) {
+      display: none;
+    }
+  }
+  .right-wrap {
+    flex: 0 0 65%;
+    @include respond-to(mdlaptop) {
+      flex: 0 0 calc(100% - 290px);
+      max-width: calc(100% - 290px);
+    }
+    @include respond-to(large) {
+      flex: 0 0 100%;
+      max-width: 100%;
+      width: 100%;
+    }
+    @include respond-to(medium) {
+      .ir-panel {
+        display: none;
+        &.showTab {
+          display: block;
+        }
+      }
+      .sec-container {
+        padding-top: 0;
+      }
+    }
+    .ir-mainTabs {
+      display: none;
+      &.show {
+        display: block;
+      }
+    }
+    .social-share-wrapper {
+      margin-right: 0;
+      display: flex;
+      @include respond-to(medium) {
+        // margin-left: auto;
+      }
+      .social-share {
+        border-radius: 2px;
+        border: 1px solid rgba(0, 76, 143, 0.2);
+        background: #003462;
+        margin-right: 8px;
+        color: $white;
+        width: 34px;
+        height: 34px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        // &:last-child {
+        //     margin-right: 0;
+        // }
+      }
+      .share-dropdown {
+        z-index: 4 !important;
+        left: 0;
+        right: auto;
+        @include respond-to(large) {
+          transform: none;
+          right: 0;
+          left: auto;
+        }
+        &::after {
+          left: auto;
+          right: 16px;
+        }
+      }
+    }
+
+    .fd-teaser {
+      .cmp-teaser__title {
+        color: #292929;
+        font-family: $font-openbold;
+        font-size: 36px;
+        line-height: normal;
+        margin-bottom: 1rem;
+        @include respond-to(medium) {
+          font-size: 24px;
+          margin-bottom: 1rem;
+        }
+      }
+    }
+
+    .sec-title {
+      color: #292929;
+      font-family: $font-openbold;
+      font-size: 36px;
+      line-height: normal;
+      margin-bottom: 1rem;
+      display: block;
+      @include respond-to(medium) {
+        font-size: 24px;
+        margin-bottom: 1rem;
+      }
+    }
+    // .desc {
+    //     margin-bottom: 1.5625rem;
+    // }
+    .sec-desTitle {
+      color: #111928;
+      font-family: $font-openregular;
+      font-size: 1.25rem;
+      line-height: normal;
+      margin-bottom: 1rem;
+      display: block;
+
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        margin-bottom: 1.5rem;
+      }
+      &.hiddenXs {
+        display: block;
+        @include respond-to(medium) {
+          display: none;
+          &.show {
+            display: block;
+          }
+        }
+      }
+      .readMoreXs,
+      .readLessXs {
+        display: none;
+        color: $colorPrimary;
+        font-family: $font-opensemibold;
+        @include respond-to(medium) {
+          display: inline-block;
+          margin-left: 0.3125rem;
+          &.hidden {
+            display: none;
+          }
+        }
+      }
+    }
+    .sec-description,
+    .sub-head {
+      color: #111928;
+      font-family: $font-openregular;
+      font-size: 1.25rem;
+      line-height: normal;
+      margin-bottom: 1rem;
+      display: block;
+      @include respond-to(medium) {
+        font-size: 0.875rem;
+        // margin-bottom: 0.5rem;
+        &:last-child {
+          font-size: 1rem;
+          font-family: $font-openregular;
+          @include respond-to(large) {
+            font-size: 14px;
+          }
+        }
+      }
+      // strong {
+      //     @include respond-to(medium) {
+      //         font-family: $font-openregular;
+      //         font-weight: 400;
+      //     }
+      // }
+    }
+    .sub-head {
+      font-family: $font-opensemibold;
+      margin-bottom: 0.25rem;
+      @include respond-to(medium) {
+        font-size: 1rem;
+      }
+    }
+    .fd-teaser {
+      .cmp-teaser__image {
+        margin-bottom: 1.5rem;
+        img {
+          width: 100%;
+        }
+      }
+    }
+    // loan-interest-wrapp css
+    .loan-interest-wrapp {
+      display: flex;
+      justify-content: space-between;
+      margin: 0 -1rem;
+      padding: 0 1rem 1.5rem;
+      @include respond-to(medium) {
+        padding-bottom: 0;
+      }
+      .full-wrap {
+        flex: 0 0 48.5%;
+        background: #fff;
+        padding: 1rem 1rem 18px 1rem;
+        border-radius: 8.55px;
+        @include respond-to(medium) {
+          margin-bottom: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          &:last-child {
+            margin-bottom: 0;
+          }
+        }
+        @include respond-to(large) {
+          width: 100%;
+        }
+        .cmp-extended-text {
+          @include respond-to(medium) {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+          }
+          p {
+            @include respond-to(medium) {
+              flex: 0 0 50%;
+            }
+            &:last-child {
+              @include respond-to(medium) {
+                flex: 0 0 42%;
+                text-align: left;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+              }
+              span {
+                @include respond-to(medium) {
+                  flex: 1;
+                }
+              }
+            }
+          }
+          p:last-of-type {
+            line-height: 0;
+          }
+        }
+      }
+      // .interest-rate {
+      > .cmp-container {
+        flex: 0 0 100%;
+        text-align: center;
+        // padding: 0 1rem;
+        background: #a8e8ce;
+        border-radius: 8px;
+        padding: 1.5rem 2rem;
+        @include respond-to(medium) {
+          padding: 1rem;
+        }
+        .type1 {
+          // background: #a8e8ce;
+          .cmp-teaser__title,
+          h1,
+          h2,
+          h3,
+          h4,
+          h5,
+          h6 {
+            font-size: 2rem;
+            // margin-bottom: 0.5rem;
+            padding-bottom: 0.5rem;
+            @include respond-to(medium) {
+              font-size: 18px;
+            }
+          }
+          .cmp-teaser__description,
+          p {
+            font-family: $font-opensemibold;
+            color: #292929;
+            text-align: center;
+            font-size: 1.25rem;
+            line-height: 1.875rem;
+            margin-bottom: 1.125rem;
+            padding-bottom: 0;
+            @include respond-to(medium) {
+              font-size: 14px;
+            }
+          }
+        }
+        .cmp-teaser__interest {
+          color: #292929;
+          max-width: 9.3125rem;
+          margin-bottom: 0;
+          text-align: center;
+        }
+        .cmp-teaser {
+          padding: 1.5rem 3rem;
+          @include respond-to(medium) {
+            padding: 1rem;
+          }
+        }
+      }
+    }
+    .perValue {
+      color: #004c8f;
+      text-align: center;
+      font-family: $font-openbold;
+      font-size: 3.5rem;
+      line-height: 125%;
+      @include respond-to(medium) {
+        font-size: 36px;
+      }
+    }
+    .top-cont {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      padding-bottom: 27px;
+      @include respond-to(medium) {
+        font-size: 36px;
+        flex: 0 0 50%;
+        padding-bottom: 0;
+      }
+      &:before {
+        position: absolute;
+        content: "";
+        height: 1px;
+        width: 90%;
+        bottom: 0.9375rem;
+        left: 0;
+        right: 0;
+        border-radius: 4.554px;
+        background: radial-gradient(
+          circle,
+          rgba(106, 106, 106, 0.2) 0%,
+          rgba(0, 0, 0, 0.04) 88%,
+          rgba(0, 0, 0, 0.02) 98%
+        );
+        margin: 0 auto;
+        @include respond-to(medium) {
+          width: 0.125rem;
+          height: 100%;
+          border-radius: 0.5rem;
+          background: rgba(190, 191, 192, 0.4);
+          bottom: 0;
+          left: auto;
+          right: -0.625rem;
+        }
+      }
+    }
+    .sidePerset {
+      padding-left: 0.625rem;
+      // display: inline-block;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      @include respond-to(medium) {
+        line-height: 9px;
+      }
+      .percent {
+        color: #004c8f;
+        font-family: $font-opensemibold;
+        font-size: 30px;
+        display: block;
+        @include respond-to(medium) {
+          font-size: 18px;
+        }
+      }
+      .pa {
+        color: #004c8f;
+        font-size: 18px;
+        font-family: $font-opensemibold;
+        @include respond-to(medium) {
+          font-size: 14px;
+        }
+      }
+    }
+    .des-text {
+      color: #292929;
+      text-align: center;
+      font-family: $font-opensemibold;
+      font-size: 1.125rem;
+      line-height: normal;
+      @include respond-to(medium) {
+        flex: 0 0 42%;
+        font-size: 12px;
+        text-align: left;
+      }
+    }
+    .cmp-wrap {
+      > .cmp-container {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 30px;
+        @include respond-to(medium) {
+          margin-bottom: 1rem;
+          flex-direction: column;
+        }
+      }
+    }
+    // loan-interest-wrapp css ends
+    .cmn-text {
+      margin-bottom: 1rem;
+      color: #292929;
+      font-family: "Open Sans";
+      font-size: 16px;
+      font-family: $font-opensemibold;
+    }
+    .desc-accord {
+      border-top: 1px solid rgba(219, 220, 221, 0.6);
+      padding-top: 18px;
+    }
+    .detailed-accordion {
+      padding: 0;
+      .accord-subtitle {
+        .cmp-extended-text {
+          p {
+            margin-bottom: 1rem;
+            color: #292929;
+            font-family: "Open Sans";
+            font-size: 16px;
+            font-family: $font-openregular;
+            line-height: normal;
+            @include respond-to(medium) {
+              font-size: 14px;
+            }
+          }
+          ul {
+            li {
+              position: relative;
+              // margin-bottom: 1rem;
+              display: flex;
+              .item-title {
+                color: #292929;
+                font-family: $font-openregular;
+                font-size: 16px;
+                padding-left: 20px;
+                margin-bottom: 12px;
+                margin-left: 10.7px;
+                @include respond-to(medium) {
+                  font-size: 14px;
+                  padding-left: 12px;
+                  margin-bottom: 0;
+                }
+              }
+              // margin-right: 10.7px;
+              .icon-bullet,
+              .icon-right-tick {
+                color: #0e9f6e;
+                font-size: 21.39px;
+                position: absolute;
+                left: 0;
+                top: 1px;
+                align-self: flex-start;
+                @include respond-to(medium) {
+                  font-size: 12px;
+                  top: 4px;
+                }
+              }
+            }
+          }
+        }
+      }
+      .accord-subtitle.text-margin-overwrite {
+        p {
+          &:nth-last-child(2) {
+            margin-bottom: unset;
+          }
+        }
+        p:last-of-type {
+          margin-bottom: unset;
+        }
+      }
+    }
+    .wef-text {
+      margin-bottom: 1rem;
+      color: #7d7d7d;
+      font-family: $font-opensemibold;
+      font-size: 16px;
+    }
+
+    // tabs css
+    .tabs-main {
+      margin-bottom: 24px;
+      @include respond-to(medium) {
+        overflow-x: scroll;
+        max-width: 92vw;
+      }
+    }
+    .fd-tabs {
+      display: flex;
+      .tab-anchor {
+        margin-right: 8px;
+        padding: 8px;
+        min-width: 252px;
+        display: inline-block;
+        text-align: center;
+        font-family: $font-openregular;
+        font-size: 14.8px;
+        border-radius: 6px;
+        color: #535353;
+        border: 1px solid rgba(41, 41, 41, 0.1);
+        background: #f3f4f6;
+        @include respond-to(mdlaptop) {
+          min-width: 12.8125rem;
+        }
+        &.active {
+          border: 1px solid rgba(0, 76, 143, 0.2);
+          background: #e1eefa;
+          color: #004c8f;
+        }
+        // &:last-child {
+        //     margin-right: 0;
+        // }
+      }
+    }
+    .info-text {
+      color: #535353;
+      font-family: $font-openregular;
+      font-size: 0.75rem;
+      line-height: normal;
+      margin-bottom: 0.1875rem;
+      display: block;
+      @include respond-to(medium) {
+        margin-bottom: 0.25rem;
+      }
+    }
+    .share-wrap {
+      > .cmp-container {
+        margin-bottom: 12px;
+        padding-top: 0;
+        position: relative;
+        z-index: 4;
+        display: flex;
+        justify-content: right;
+      }
+    }
+    .customersLink-wrap {
+      margin-top: 15px;
+      .linkTitle {
+        margin-bottom: 1rem;
+        color: #292929;
+        font-size: 16px;
+        line-height: normal;
+        font-family: $font-openbold;
+        display: block;
+      }
+      .customersLink,
+      ul {
+        margin-bottom: 1.5rem;
+        .customersLink-list {
+          margin-bottom: 12px;
+          color: #292929;
+          font-size: 16px;
+          font-family: $font-openregular;
+          line-height: normal;
+          display: block;
+          // &:last-child {
+          //     margin-bottom: 0;
+          // }
+          .redirectLink,
+          a {
+            color: #004c8f;
+            font-family: $font-opensemibold;
+          }
+        }
+      }
+    }
+    .loadMore-content {
+      display: none;
+      height: 0;
+      opacity: 0;
+      p:not(:last-child) {
+        margin-bottom: 1rem;
+      }
+      &.show {
+        display: block;
+        height: auto;
+        opacity: 1;
+      }
+    }
+    .loadMoreBtn {
+      margin-top: 24px;
+      margin-bottom: 32px;
+      text-align: center;
+      .btn-primary {
+        &:hover {
+          @include respond-to(large) {
+            color: #fff;
+            background-color: #004c8f;
+            border-color: #004c8f;
+          }
+        }
+      }
+    }
+    .text.load-content{
+      p{
+        margin-bottom: 1rem;
+        line-height: 0;
+        &:last-child{
+          margin-bottom: unset;
+        }
+        .para{
+          font-size: 1rem;
+        }
+      }
+    }
+    .readMore,
+    .read-more {
+      color: #004c8f;
+      font-family: $font-opensemibold;
+      font-size: 14px;
+      line-height: normal;
+      text-decoration-line: underline;
+      cursor: pointer;
+    }
+    .detailed-accordion .cl-accordion .cmp-accordion__panel.active {
+      padding-bottom: 36px;
+    }
+  }
+  .text-hidden {
+    display: none;
+    &.show {
+      display: block;
+    }
+  }
+}
+
+.rate-wrap {
+  .rate-wrap-select {
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: #fff;
+    margin-bottom: 0.75rem;
+    .rate-heading.active + .rate-list {
+      height: 100%;
+      opacity: 1;
+      visibility: visible;
+    }
+    .rate-heading {
+      position: relative;
+      display: block;
+      &:after {
+        position: absolute;
+        font-size: 12px;
+        font-family: "icomoon";
+        content: "\e928";
+        color: $colorPrimary;
+        @include transition(all, 0.3s, ease-in);
+        right: 16px;
+        transform: rotate(90deg);
+        top: 0;
+        bottom: 0;
+        width: 8px;
+        height: 12px;
+        margin: auto;
+      }
+      &.active {
+        &:after {
+          transform: rotate(-90deg);
+        }
+      }
+      h3 {
+        color: $colorgray;
+        font-family: $font-openregular;
+        font-size: 1.125rem;
+        line-height: 1.6875rem;
+        padding: 0.75rem 1rem;
+        text-transform: capitalize;
+      }
+    }
+    .rate-list {
+      padding: 0 1rem;
+      height: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      .rate-list-item {
+        &:first-child {
+          border-top: 1px solid rgba(207, 208, 209, 0.6);
+          padding-top: 0.625rem;
+        }
+        .rate-list-heading {
+          h4 {
+            font-family: $font-openbold;
+            position: relative;
+          }
+        }
+        .rate-list-heading {
+          &.active {
+            h4 {
+              text-decoration-line: underline;
+              padding-left: 1rem;
+              color: $colorPrimary;
+              font-family: $font-openbold;
+              &::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                height: 100%;
+                width: 0.125rem;
+                background: $colorPrimary;
+              }
+            }
+          }
+        }
+        .rate-list-heading.active + .rate-list-opt {
+          display: block;
+        }
+        .rate-list-heading {
+          h4 {
+            color: $colorgray;
+            font-family: $font-openregular;
+            font-weight: normal;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            margin-bottom: 0.625rem;
+            transition: all 0.4s ease;
+          }
+        }
+        .rate-list-opt {
+          margin-bottom: 1.25rem;
+          padding-left: 1.5rem;
+          display: none;
+          // &:last-child{
+          //     margin-bottom: 0;
+          // }
+          .rate-opt-item {
+            color: $colorgray;
+            font-family: $font-openregular;
+            font-size: 0.875rem;
+            line-height: normal;
+            margin-bottom: 0.5rem;
+            & > a {
+              color: #292929;
+            }
+            & > a.active {
+              color: $colorgray;
+              font-family: $font-opensemibold;
+            }
+            &:last-child {
+              margin-bottom: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.ir-account-tab-wrapper {
+  .ir-accounts-details {
+    padding-bottom: 2rem;
+    @include respond-to(large) {
+      padding-bottom: 1.5rem;
+    }
+  }
+  .ir-account-item {
+    &:last-child {
+      .ir-tab-link {
+        margin-bottom: 0px;
+      }
+    }
+  }
+  .ir-tab-link {
+    border-radius: 8px;
+    background: rgba(219, 220, 221, 0.3);
+    padding: 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    @include respond-to(large) {
+      flex-direction: column;
+      padding: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .ir-account-heading {
+      color: $colorPrimary;
+      font-size: 1.125rem;
+      line-height: 1.875rem;
+      font-family: $font-openregular;
+      @include respond-to(large) {
+        font-size: 0.875rem;
+        line-height: 1.125rem;
+        padding-bottom: 0.625rem;
+      }
+    }
+    .ir-acc-viewrate {
+      display: inline-flex;
+      align-items: center;
+      color: #374151;
+      font-size: 0.875rem;
+      line-height: 1.3125rem;
+      font-family: $font-opensemibold;
+      @include respond-to(large) {
+        font-size: 0.75rem;
+        line-height: 1.125rem;
+      }
+      .icon {
+        padding-left: 0.5rem;
+        color: #ed232a;
+        transition: all 0.3s ease-in;
+        font-size: 12px;
+        @include respond-to(large) {
+          padding-left: 0.3125rem;
+          font-size: 10px;
+        }
+      }
+    }
+    &:hover {
+      .icon {
+        transform: translateX(6px);
+      }
+    }
+  }
+}
+
+.deposite-desc {
+  section {
+    padding-top: 3.5rem;
+    padding-bottom: 0;
+  }
+}
+
+// interest choose FD tab
+.int-tab-lists {
+  .cmp-tabs__tablist {
+    list-style-type: none;
+    display: flex;
+    margin-bottom: 1.5rem;
+    flex-wrap: nowrap;
+    @include respond-to(medium) {
+      overflow-y: auto;
+      display: flex;
+    }
+
+    .cmp-tabs__tab {
+      width: 15.75rem;
+      margin-right: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: 0.375rem;
+      border: 1px solid rgba(41, 41, 41, 0.1);
+      background: rgba(243, 244, 246, 0.4);
+      cursor: pointer;
+      @include respond-to(medium) {
+        padding: 0.375rem 0.875rem;
+        white-space: nowrap;
+      }
+
+      .cmp-tabs__tab-tile {
+        font-size: 0.875rem;
+        line-height: 150%;
+        color: $neutral600;
+        text-align: center;
+        font-weight: 100;
+      }
+      @include respond-to(medium) {
+        font-size: 0.75rem;
+        line-height: 1.125rem;
+      }
+    }
+    .cmp-tabs__tab--active {
+      border: 1px solid rgba(0, 76, 143, 0.2);
+      background: $primary50;
+
+      .cmp-tabs__tab-tile {
+        color: $colorPrimary;
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .fixedDepo-wrap .right-wrap {
+    .fd-teaser .cmp-teaser__title,
+    .sec-desTitle,
+    .sec-title,
+    .sec-description,
+    .share-wrap .share-text,
+    .customersLink-wrap .linkTitle,
+    .customersLink-wrap ul .customersLink-list,
+    .sub-head,
+    .info-text,
+    .accord-subtitle,
+    .cmp-list__item-title,
+    .detailed-accordion .accord-subtitle .cmp-extended-text p,
+    .detailed-accordion .accord-subtitle .cmp-extended-text ul li .item-title,
+    .loan-interest-wrapp > .cmp-container .type1 h1,
+    .loan-interest-wrapp > .cmp-container .type1 h2,
+    .loan-interest-wrapp > .cmp-container .type1 h3,
+    .loan-interest-wrapp > .cmp-container .type1 h4,
+    .loan-interest-wrapp > .cmp-container .type1 h5,
+    .loan-interest-wrapp > .cmp-container .type1 h6,
+    .loan-interest-wrapp > .cmp-container .type1 p,
+    .detailed-accordion
+      .accord-subtitle
+      .cmp-extended-text
+      ul
+      li
+      .icon-right-tick,
+    .wef-text {
+      color: $white;
+    }
+    .customersLink-wrap ul .customersLink-list a {
+      color: $lightblueD;
+    }
+    .loan-interest-wrapp .interest-rate .cmp-teaser__title {
+      color: $colorgray;
+    }
+    .social-share-wrapper .social-share {
+      background: $lightblueD;
+      color: $colorgray;
+      .cmp-button__icon {
+        color: unset !important;
+      }
+    }
+    .readMore,
+    .read-more,
+    .ir-account-tab-wrapper .ir-tab-link .ir-acc-viewrate {
+      color: $lightblueD;
+    }
+  }
+  .sub-title {
+    color: $white;
+  }
+  .ir-account-tab-wrapper .ir-tab-link .ir-account-heading,
+  .rate-wrap .rate-wrap-select .rate-heading h3,
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-opt
+    .rate-opt-item
+    > a.active,
+  .rate-wrap .rate-wrap-select .rate-heading:after,
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-opt
+    .rate-opt-item,
+  .rate-wrap .rate-wrap-select .rate-list .rate-list-item .rate-list-heading h4,
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-opt
+    .rate-opt-item
+    > a {
+    color: $white;
+  }
+  // .ir-account-tab-wrapper .ir-tab-link .ir-acc-viewrate .icon {
+  //     color: $colorgray;
+  // }
+  .int-tab-lists {
+    .cmp-tabs__tablist {
+      .cmp-tabs__tab {
+        border: 1px solid rgba(41, 41, 41, 0.1);
+        background: $white;
+        color: $colorgray;
+      }
+      .cmp-tabs__tab--active {
+        border: 1px solid rgba(0, 76, 143, 0.2);
+        background: $lightblueD;
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          color: #292929;
+        }
+      }
+    }
+  }
+  .rate-wrap .rate-wrap-select {
+    background: #1b1b1b;
+  }
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-heading.active
+    h4 {
+    color: $lightblueD;
+  }
+  .rate-wrap
+    .rate-wrap-select
+    .rate-list
+    .rate-list-item
+    .rate-list-heading.active
+    h4::after {
+    background: $lightblueD;
+  }
+  .btn-secondary .icon-left,
+  .btn-secondary .icon-right {
+    color: #e02424;
+  }
+}
+body.darkscreen{
+  .fixedDepo-wrap .right-wrap .text.load-content p .para{
+    color: #fff;
+  }
+}

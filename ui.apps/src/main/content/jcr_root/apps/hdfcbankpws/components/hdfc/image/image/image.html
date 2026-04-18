@@ -1,0 +1,50 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.extendedImage="${caConfig.getCAProperties}">
+     <div data-sly-use.image="com.adobe.cq.wcm.core.components.models.Image"
+          data-sly-use.templates="core/wcm/components/commons/v1/templates.html" data-sly-test="${image.src}"
+          data-cmp-dmimage="${image.dmImage}" data-cmp-smartcroprendition="${image.smartCropRendition}"
+          data-cmp-src="${image.srcUriTemplate ? image.srcUriTemplate : image.src}" data-asset-id="${image.uuid}"
+          id="${image.id}"  data-cmp-hook-image="imageV3"
+          class="cmp-image${!wcmmode.disabled ? ' cq-dd-image' : ''}" itemscope itemtype="http://schema.org/ImageObject"
+          data-aos="${extendedImage.aosEffect}" data-aos-duration="${extendedImage.aosDuration}"
+          data-aos-offset="${extendedImage.aosOffset}" data-aos-delay="${extendedImage.aosDelay}"
+          data-aos-anchor="${extendedImage.aosAnchor}" jsname="aosInit" data-onparent="${extendedImage.listApplyParent}"
+          data-delaystep="${extendedImage.aosDelayStep}" data-durationstep="${extendedImage.aosDurationStep}"
+          data-aos-anchor-placement="${extendedImage.aosAnchorPlacement}">
+
+          <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+               <sly data-sly-test="${caData.name == 'childAosField'}">
+                    <sly data-sly-list.childAosItems="${caData.children}">
+                         <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                              data-multiple="${childAosItems.applyOnMultiple}" />
+                    </sly>
+               </sly>
+          </sly>
+
+          <a href="${extendedImage.link @ context='html'}" data-sly-unwrap="${!extendedImage.link @ context='html'}"
+               rel=${extendedImage.enableNoFollow} class="cmp-image__link" target=${extendedImage.linkTarget}
+               data-sly-attribute="${image.imageLink.htmlAttributes}" data-cmp-clickable="${image.data ? true : false}">
+               <img data-sly-attribute.data-src="${image.lazyEnabled ? image.src : ''}"
+                    data-sly-attribute.src="${image.lazyEnabled ? '' : image.src}" srcset="${image.srcset}"
+                    loading="${extendedImage.disableLazyLoading ? '' : 'lazy'}"
+                    class="${extendedImage.disableLazyLoading ? '' : 'lazy'} normal cmp-image__image"
+                    itemprop="contentUrl" width="${extendedImage.width @ context='html'}"
+                    height="${extendedImage.height  @ context='html'}" sizes="${image.sizes}" alt="${extendedImage.alt || true}"
+                    title="${extendedImage.displayPopupTitle && extendedImage['jcr:title']}" />
+
+               <img data-sly-attribute.data-src="${image.lazyEnabled ? extendedImage.darkFileReference : ''}"
+                    data-sly-attribute.src="${image.lazyEnabled ? '' :  extendedImage.darkFileReference}"
+                    srcset="${extendedImage.darkFileReference}" data-sly-test="${extendedImage.darkFileReference}"
+                    loading="${extendedImage.disableLazyLoadingForDark ? '' : 'lazy' @ context='html'}"
+                    class="${extendedImage.disableLazyLoading ? '' : 'lazy'} cmp-image__image dark" itemprop="contentUrl"
+                    width="${extendedImage.width  @ context='html'}" height="${extendedImage.height  @ context='html'}"
+                    sizes="${image.sizes}" alt="${extendedImage.altForDark || true  @ context='html'}"
+                    title="${image.displayPopupTitle && extendedImage['jcr:title']}" />
+
+          </a>
+          <span class="cmp-image__title" itemprop="caption"
+               data-sly-test="${!image.displayPopupTitle && extendedImage['jcr:title']}">${extendedImage['jcr:title']}</span>
+          <meta itemprop="caption" content="${extendedImage['jcr:title']}" data-sly-test="${image.displayPopupTitle && extendedImage['jcr:title']}">
+     </div>
+     <sly data-sly-call="${templates.placeholder @ isEmpty = !image.src, classAppend = 'cmp-image cq-dd-image'}"></sly>
+</sly>

@@ -1,0 +1,66 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.quickLinks="${caConfig.getCAProperties}">
+
+  <div class="bd-quicklinks-wrapp bd-links-wrapp ${quickLinks.dynamicRendering == 'enabled' ? 'bd-overview-wrapp' : ''}"
+    style='background-color : ${quickLinks.bgColor @ context="styleString"};' jsname="aosInit"
+    data-aos="${dialogData.aosEffect}" data-aos-duration="${dialogData.aosDuration}"
+    data-aos-delay="${dialogData.aosDelay}" data-aos-offset="${dialogData.aosOffset}"
+    data-aos-anchor="${dialogData.aosAnchor}" data-aos-anchor-placement="${dialogData.aosAnchorPlacement}"
+    data-delaystep="${dialogData.aosDelayStep}" data-onparent="${dialogData.listApplyParent}"
+    data-durationstep="${dialogData.aosDurationStep}">
+
+    <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+      <sly data-sly-test="${caData.name == 'childAosField'}">
+        <sly data-sly-list.childAosItems="${caData.children}">
+          <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+            data-multiple="${childAosItems.applyOnMultiple}" />
+        </sly>
+      </sly>
+    </sly>
+
+    <div class="cmp-teaser__content">
+      <h3 class="cmp-qllist__title">${quickLinks.mainText}</h3>
+
+      <ul class="cmp-list">
+
+        <sly data-sly-test="${quickLinks.dynamicRendering == 'enabled'}">
+          <sly data-sly-use.blogModelData="com.hdfcbank.pws.core.models.BlogsModel">
+            <sly data-sly-list.blogData="${blogModelData.getBlogsResponse}">
+              <sly data-sly-list.innerData="${blogData.innerData}">
+
+                <li data-sly-test="${!innerData.hideInTableOfContent}" class="cmp-list__item">
+
+                  <a href="#redirectContent${innerDataList.index}" title="${innerData.title}"
+                    aria-label="${innerData.title}" class="cmp-link__anchor">${innerData.title}
+                  </a>
+
+                </li>
+
+              </sly>
+            </sly>
+          </sly>
+        </sly>
+
+        <sly data-sly-test="${quickLinks.dynamicRendering == 'disabled'}"
+          data-sly-list.caData="${caConfig.getCAResource.children}">
+          <sly data-sly-test="${caData.name == 'quickLinks'}">
+            <sly data-sly-list.linkItems="${caData.children}">
+
+              <li class="cmp-list__item">
+
+                <a href="${linkItems.link}" rel="${linkItems.enableNofollow}" target="${linkItems.linkTarget}"
+                  title="${linkItems.linkTitle}" aria-label="${linkItems.text}"
+                  class="cmp-link__anchor">${linkItems.text}</a>
+
+              </li>
+
+            </sly>
+          </sly>
+        </sly>
+
+
+      </ul>
+
+    </div>
+  </div>
+</sly>

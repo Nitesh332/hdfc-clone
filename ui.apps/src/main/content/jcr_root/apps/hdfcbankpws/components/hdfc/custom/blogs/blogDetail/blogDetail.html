@@ -1,0 +1,148 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.dialogData="${caConfig.getCAProperties}">
+  <sly data-sly-use.blogModelData="com.hdfcbank.pws.core.models.BlogsModel">
+    <sly data-sly-list.blogData="${blogModelData.getBlogsResponse}">
+      <sly data-sly-list.innerData="${blogData.innerData}">
+
+        <div id="redirectContent${innerDataList.index}" jsname="aosInit"
+          data-sly-test="${innerData.parentClass != 'summary-wrapper lines'}" data-aos="${dialogData.aosEffect}"
+          data-aos-duration="${dialogData.aosDuration}" data-aos-delay="${dialogData.aosDelay}"
+          data-aos-offset="${dialogData.aosOffset}" data-aos-anchor="${dialogData.aosAnchor}"
+          data-aos-anchor-placement="${dialogData.aosAnchorPlacement}" data-delaystep="${dialogData.aosDelayStep}"
+          data-onparent="${dialogData.listApplyParent}" data-durationstep="${dialogData.aosDurationStep}"
+          style="background-color : ${!innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? innerData.backgroundColor : '' @context='styleString'}"
+          class="${innerData.parentClass} ${innerData.parentClass == 'summary-wrapper lines' ? '' : 'bd-wrapper' } ${!innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? 'bg-color' : ''}">
+
+          <sly data-sly-list.caData="${caConfig.getCAResource.children}">
+            <sly data-sly-test="${caData.name == 'childAosField'}">
+              <sly data-sly-list.childAosItems="${caData.children}">
+                <input type="hidden" data-aoselements="${childAosItems.aosChildElementName}"
+                  data-multiple="${childAosItems.applyOnMultiple}" />
+              </sly>
+            </sly>
+          </sly>
+
+
+          <div class="title bd-content">
+            <div class="cmp-title">
+              <h2 aria-label="Overview"
+                data-sly-element="${innerData.parentClass == 'summary-wrapper lines' ? 'h3' : 'h2'}"
+                class="${innerData.parentClass == 'summary-wrapper lines' ? 'summary-title' : 'bd-title'}">
+                ${innerData.title}</h2>
+            </div>
+
+          </div>
+
+          <div
+            data-sly-test="${innerData.layout == '' || innerData.layout == 'withImage' || innerData.layout == 'contentOnly' || innerData.layout == 'withInfographic' || innerData.layout == 'withImageDescription' }"
+            style="background-color : ${innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? innerData.backgroundColor : '' @context='styleString'}"
+            class="wrapper ${innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? 'bg-color' : ''}">
+
+            ${innerData.detailRte @context='html'}
+
+          </div>
+
+          <div data-sly-test="${innerData.layout == 'table'}"
+            style="background-color : ${innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? innerData.backgroundColor : '' @context='styleString'}"
+            class="bd-table-wrap ${innerData.backgroundColorOnlyOnContent && innerData.backgroundColor ? 'bg-color' : ''}">
+
+            ${innerData.detailRte @context='html'}
+
+          </div>
+
+          <sly data-sly-list.image="${innerData.image}">
+            <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+          </sly>
+
+          <div class="bd-img-wrap provision-img mt-5"
+            data-sly-test="${indexOfImage != -1 && innerData.layout == '' || innerData.layout == 'withImage' || innerData.layout == 'imageOnly'}">
+
+            <sly data-sly-list.image="${innerData.image}">
+              <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+            </sly>
+
+            <picture data-sly-unwrap="${indexOfImage == 0}">
+              <sly data-sly-list.image="${innerData.image}">
+                <sly data-sly-list.data="${image[0]}">
+                  <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                </sly>
+              </sly>
+              <sly data-sly-list.image="${innerData.image}">
+                <sly data-sly-list.data="${image[0]}">
+                  <img data-sly-test="${imageList.index == 0}" loading="lazy" data-src="${data[0]}" src
+                    class="cmp-image__image bd-img lazy" alt="img">
+                </sly>
+              </sly>
+            </picture>
+
+          </div>
+
+          <div class="bd-img-wrap provision-img mt-5"
+            data-sly-test="${!innerData.infographicImage && innerData.layout == '' || innerData.layout == 'withInfographic' || innerData.layout == 'infographicOnly'}">
+            <img data-src="${innerData.infographicImage}" src title="infographic-provision" alt="infographic-provision"
+              srcset="" loading="lazy" class="bd-img lazy">
+            <div class="social-share-wrapper"> <a href="javascript:void(0);" aria-label="share button"
+                class="social-share"><span class="icon-share"> </span></a>
+              <div class="share-dropdown">
+                <ul class="list-share">
+
+                  <li>
+                    <a href="javascript:void(0);" class="shareWhatsApp" aria-label="whatapp button">
+                      <span class="icon icon-whatsapp-filled"></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0);" class="shareLinkedIn" aria-label="instagram button">
+                      <span class="icon icon-instagram"> </span>
+                    </a>
+                  </li>
+                  <li> <a href="javascript:void(0);" class="shareTwitter" rel="noopener" aria-label="twitter X button">
+                      <span class="icon icon-twitter-square"></span>
+                    </a>
+                  </li>
+                  <li> <a href="javascript:void(0);" aria-label="print button" class="printcmd">
+                      <span class="icon icon-print"></span>
+                    </a>
+                  </li>
+                  <li> <a href="javascript:void(0);" class="download-pdf" aria-label="download button">
+                      <span class="icon icon-download"> </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+
+          </div>
+
+          <div class="bd-img-wrap" data-sly-test="${innerData.layout == 'withImageDescription'}">
+
+            <sly data-sly-list.image="${innerData.image}">
+              <sly data-sly-set.indexOfImage="${image[0] ? imageList.index : -1}" />
+            </sly>
+
+            <picture data-sly-unwrap="${indexOfImage == 0}">
+              <sly data-sly-list.image="${innerData.image}">
+                <sly data-sly-list.data="${image[0]}">
+                  <source data-sly-test="${imageList.index != 0}" media="${image[1]}" srcset="${data[0]}">
+                </sly>
+              </sly>
+              <sly data-sly-list.image="${innerData.image}">
+                <sly data-sly-list.data="${image[0]}">
+                  <img data-sly-test="${imageList.index == 0}" loading="lazy" data-src="${data[0]}" src
+                    class="cmp-image__image bd-img lazy" alt="img">
+                </sly>
+              </sly>
+            </picture>
+
+            ${innerData.cardImageDescription @context='html'}
+
+          </div>
+        </div>
+      </sly>
+    </sly>
+    <sly data-sly-test="${!pageProperties.blogschema}">
+      ${blogModelData.getSchema @context='scriptComment'}
+    </sly>
+  </sly>
+</sly>

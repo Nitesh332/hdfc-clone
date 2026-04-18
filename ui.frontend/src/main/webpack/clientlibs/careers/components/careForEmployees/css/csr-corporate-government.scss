@@ -1,0 +1,416 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+// Careers Life HDFC - We care for our employees - Start
+.careers-lifeHDFC.csr-corporate-government-wrapp {
+    .section-title {
+        padding-bottom: 1.5rem;
+        margin: 0;
+        @include respond-to(medium){
+            font-size: 1.5rem;
+            // margin-bottom: 1.625rem;
+        }
+        @include respond-to(small){
+            font-size: 1.5rem;
+        }
+    }
+    .text.text-center{
+        @include respond-to(large)
+        {
+            text-align: left;
+        }
+    }
+    >.cmp-container{
+       @media screen and (max-width:580px) {
+            padding-right:0;
+            padding-left: 0;
+       }
+       @include respond-to(xssmall){
+        padding-right: 1rem;
+        padding-left: 1rem;
+       }
+    }
+    .carreers-our-employees {
+        .teaser-title {
+            font-size: 1.125rem;
+            line-height: 1.375rem;
+            font-family: $font-openbold;
+            padding-bottom: 0.75rem;
+            display: block;
+            padding-top: 1rem;
+
+            @include respond-to(laptop) {
+                font-size: 1rem;
+                line-height: 1.25rem;
+            }
+        }
+
+        .pd-loveoffer-title {
+            height: 80px;
+            overflow: hidden;
+            display: block;
+            transition: all 0.3s ease;
+            padding-bottom: 1rem;
+
+            &::-webkit-scrollbar {
+                width: 6px;
+            }
+
+            &.active {
+                height: 200px;
+
+                .slide-card-title.text-hidden {
+                    opacity: 1;
+                }
+            }
+        }
+
+        .slide-card-title {
+            &.text-hidden {
+                opacity: 0;
+            }
+        }
+
+        .card-subtitle,
+        .slide-card-title {
+            font-size: 0.875rem;
+            font-family: $font-openregular;
+            line-height: 1.25rem;
+            margin-bottom: 1rem;
+            transition: max-height 0.2s ease-in-out;
+            display: block;
+        }
+
+        .swiper-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            padding-bottom: 1.875rem;
+            justify-content: space-between;
+            @include respond-to(mdlaptop)
+            {
+                justify-content: center;
+                gap: 15px;
+            }
+            @include respond-to(large) {
+                flex-wrap: nowrap;
+                justify-content: flex-start;
+                padding-bottom: 3rem;
+                
+            }
+            .swiper-slide {
+                flex: 0 0 calc(26% - 53px);
+                max-width: calc(26% - 53px);
+                margin-bottom: 46px;
+
+                &:nth-child(n + 5) {
+                    margin-bottom: 0;
+                }
+
+                @include respond-to(mdlaptop) {
+                    flex: 0 0 calc(33% - 53px);
+                    max-width: calc(33% - 53px);
+                    margin-bottom: 15px;
+                }
+
+                @include respond-to(large) {
+                    margin-bottom: 0;
+                    flex:none;
+                    height: 325px;
+                    max-width: 100%;
+
+                    .cmp-teaser__content {
+                        margin-top: 0;
+
+                        .cmp-teaser__description {
+                            min-height: 0;
+                        }
+                    }
+                }
+            }
+        }
+
+
+    }
+    .carreers-our-employees-pagination{
+        bottom: 16px;
+        @include respond-to(large)
+        {
+            display: block;
+        }
+    }
+    .csr-ourvalues-item {
+        // position: relative;
+        >.cmp-teaser{
+            height: 325px;
+            border-radius: 8px;
+            overflow: hidden;
+            border-radius: 8px;
+            min-height: 305px;
+    
+            @include respond-to(large) {
+                height: 325px;
+                max-width: 100%;
+    
+                .cmp-teaser__content {
+                    margin-top: 0;
+    
+                    .pd-loveoffer-title {
+                        min-height: 0;
+                    }
+                }
+            }
+    
+            @media only screen and (max-width: 1365px) {
+                height: 320px;
+            }
+        }
+
+        &.bg-color1 {
+           >.cmp-teaser{
+            background: #def6ec;
+           }
+
+            .vigil-subtitle {
+                &::before {
+                    background: #cef3e3;
+                }
+
+                .icon {
+                    color: #31c48d;
+                }
+            }
+        }
+
+        &.bg-color2 {
+          >.cmp-teaser{
+            background: #fcd9bd;
+          }
+
+            .vigil-subtitle {
+                &::before {
+                    background: #ffd2ae;
+                }
+
+                .icon {
+                    color: #ff913a;
+                }
+            }
+        }
+
+        &.bg-color3 {
+           >.cmp-teaser{
+            background: #e1eefa;
+           }
+
+            .vigil-subtitle {
+                &::before {
+                    background: #cae6ff;
+                }
+
+                .icon {
+                    color: #54adff;
+                }
+            }
+        }
+
+        &.bg-color4 {
+           >.cmp-teaser{
+            background: #fbd5d5;
+           }
+
+            .vigil-subtitle {
+                &::before {
+                    background: #ffc9c9;
+                }
+
+                .icon {
+                    color: #ff7777;
+                }
+            }
+        }
+
+        >.cmp-teaser {
+            .cmp-teaser__description {
+                p {
+                    padding-left: 1rem;
+                    padding-right: 1rem;
+
+                    &:first-child {
+                        overflow: hidden;
+                        border-radius: 8px;
+                        margin-bottom: 0.3rem;
+                        height: auto;
+                        visibility: visible;
+                        transition: height 0.3s ease;
+                        opacity: 1;
+                        transition: opacity 0.5s ease-in-out, margin-top 0.2s ease-in-out;
+                        margin-top: 0;
+                        padding: 0;
+
+                        &.image-hidden {
+                            opacity: 0;
+                            transition: opacity 0.5s ease-in-out,
+                                margin-top 0.2s ease-in-out;
+                            // max-height: 0;
+                            margin-top: -118px;
+                            overflow: hidden;
+                        }
+
+                        &.image-visible {
+                            opacity: 1;
+                            transition: opacity 0.5s ease-in-out,
+                                margin-top 0.2s ease-in-out;
+                            // max-height: 118px; /* Adjust based on image height */
+                            margin-top: 0;
+                        }
+
+                        .vigil-subtitle {
+                            height: 118px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            width: 118px;
+                            position: relative;
+                            z-index: 1;
+
+                            @include respond-to(large) {
+                                width: 126px;
+                                height: 126px;
+                            }
+
+                            &:before {
+                                position: absolute;
+                                height: 118px;
+                                width: 118px;
+                                border-radius: 0 50% 50%;
+                                display: flex;
+                                align-items: center;
+                                justify-content: space-around;
+                                content: "";
+                                z-index: -1;
+                                border-top-left-radius: 8px;
+                                
+                            }
+                            &::before{
+                                background-color: var(--iconbgcolor);
+                            }
+                            .icon {
+                                font-size: 3.75rem;
+                                z-index: 3;
+                                // color: #31c48d;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .cmp-teaser__action-container {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+          
+            @include respond-to(medium)
+            {
+              padding-left: 1rem;
+            }
+
+            @include respond-to(mdlaptop) {
+                width: calc(100% - 3rem);
+                width: 100%;
+            }
+
+            @include respond-to(medium) {
+                position: relative;
+                bottom: 0;
+                left: 0;
+            }
+
+            .cmp-teaser__action-link {
+                color: $colorPrimary;
+                font-size: 1rem;
+                font-family: $font-opensemibold;
+                margin-top: auto;
+                display: flex;
+                align-items: baseline;
+                cursor: pointer;
+                @include respond-to(extralarge)
+                {
+                    font-size: 0.875rem;
+                }
+                @include respond-to(large) {
+                    font-size: 0.875rem;
+                }
+
+                &:hover {
+                    .icon {
+                        margin-left: 5px;
+                    }
+                }
+
+                .icon {
+                    color: #f33737;
+                    font-size: 13px;
+                    padding-left: 4px;
+                    transition: all 0.3s ease-in;
+                    display: inline-flex;
+                    margin-left: 0.25rem;
+                    @include respond-to(extralarge)
+                    {
+                        padding-left: 0;
+                    }
+                }
+
+                &:hover {
+                    .icon {
+                        transform: translateX(0.375rem);
+                    }
+                }
+            }
+        }
+    }
+}
+
+body.darkscreen{
+    .csr-corporate-government-wrapp{
+        background: #161616 !important;
+        .csr-ourvalues-item{
+           >.cmp-teaser{
+            background: #2d2d2d !important;
+           }
+            >.cmp-teaser .cmp-teaser__description p:first-child .vigil-subtitle:before
+            {
+                background: rgba(255, 255, 255, .1) 
+            }
+            .card-subtitle,.slide-card-title,.teaser-title 
+            {
+                color:#fff;
+            }
+            .cmp-teaser__action-container .cmp-teaser__action-link{
+                color: #a3baf9;
+            }
+        }
+    }
+}
+
+
+
+// FOR ZOOM 
+
+@media screen and (min-width: 991px) and (max-width: 1920px) and (max-resolution: 126dpi) {
+    @media screen and (device-width: 1280px) {
+        .careers-lifeHDFC.csr-corporate-government-wrapp .csr-ourvalues-item .cmp-teaser__action-container .cmp-teaser__action-link
+        {
+            align-items: center;
+        }
+    }
+    //1366 - 768 - 125%
+    @media screen and (min-width: 1080px) and (max-width: 1094px) {
+
+        .careers-lifeHDFC.csr-corporate-government-wrapp .csr-ourvalues-item .cmp-teaser__action-container .cmp-teaser__action-link
+        {
+            font-size: 13px;
+        }
+    }
+
+}
+// Careers Life HDFC - We care for our employees - End

@@ -1,0 +1,20 @@
+@import "../../../../global/css/variables", "../../../../global/css/mixins";
+
+
+body.darkscreen {
+    .agri-what-new {
+        background: #161616;
+    }
+
+    .cmp-teaser__content {
+        .badge {
+            color: $white;
+            background: #494949;
+        }
+
+        .section-title,
+        .whatsNew-desc {
+            color: white;
+        }
+    }
+}

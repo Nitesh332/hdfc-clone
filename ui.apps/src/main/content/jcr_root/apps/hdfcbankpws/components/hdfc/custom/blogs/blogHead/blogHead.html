@@ -1,0 +1,22 @@
+<sly data-sly-use.blogModelData="com.hdfcbank.pws.core.models.BlogsModel">
+  <sly data-sly-list.blogData="${blogModelData.getBlogsResponse}">
+    <div class="blog-details-head"><span class="badge">${blogData.category} </span>
+      <div class="social-share-wrapper"> <a href="javascript:void(0);" aria-label="share button"
+          class="social-share"><span class="icon-share"> </span><span>Share </span></a>
+        <div class="share-dropdown">
+          <ul class="list-share">
+            <sly data-sly-list.socialMultifield="${resource.children}">
+              <sly data-sly-test="${socialMultifield.name == 'socialMultifield'}">
+                <sly data-sly-list.socialItem="${socialMultifield.children}">
+                  <li> <a href="javaScript:void(0)"  aria-label="${socialItem.socialLabel} button" class="${socialItem.classNameOfShare}"><span class="icon ${socialItem.socialIcon}"></span></a></li>
+                </sly>
+              </sly>
+            </sly>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <h2 class="bd-heading">${blogData.title}</h2>
+    <p class="bd-desc">${blogData.description}</p>
+  </sly>
+</sly>

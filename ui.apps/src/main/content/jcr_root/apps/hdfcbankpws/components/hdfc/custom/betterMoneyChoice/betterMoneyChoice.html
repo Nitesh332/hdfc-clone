@@ -1,0 +1,194 @@
+<sly data-sly-use.swiperModel="com.hdfcbank.pws.core.models.SwiperModel">
+  
+  <section id="moneyChoices" class="money-choices type2">
+    <div class="box-container money-container">
+      <div class="cmp-container">
+        <div class="title">
+          <div id="title-betterchoice-mc" aria-label="${properties.title}" tabindex="0" class="cmp-title">
+            <h2 class="cmp-title__text section-title default">${properties.title}<sup class="super-tag">R</sup></h2>
+          </div>
+        </div>
+        <div class="text">
+          <div id="text-mchoicemc" aria-label="${properties.subTitle}" tabindex="0" class="cmp-text">
+            <p class="sub-title">${properties.subTitle}</p>
+          </div>
+        </div>
+        <div class="tabs panelcontainer">
+          <div id="tabs-763e4cccf7" class="cmp-tabs moneychoice-tab">
+            <ol role="tablist" class="cmp-tabs__tablist moneychoice-tablist hoverUnderline">
+              <sly data-sly-list.tabMultifield="${resource.children}">
+                <sly data-sly-test="${tabMultifield.name == 'betterTabMultifield'}">
+                  <sly data-sly-list.tabMultifieldItem="${tabMultifield.children}">
+                    <li id="tabs-choice-item-c2ef7f1373-tab" data-tabs=".${tabMultifieldItem.tabName}" role="tab"
+                      aria-selected="false" tabindex="0"
+                      class="cmp-tabs__tab ${tabMultifieldItemList.first ? 'cmp-tabs__tab--active' : '' } moneychoice-tabs">
+                      ${tabMultifieldItem.tabName}</li>
+                  </sly>
+                </sly>
+              </sly>
+            </ol>
+            <sly data-sly-list.tabMultifield="${resource.children}">
+              <sly data-sly-test="${tabMultifield.name == 'betterTabMultifield'}">
+                <sly data-sly-list.tabMultifieldItem="${tabMultifield.children}">
+                  <div id="" role="tabpanel" tabindex="0"
+                    class="cmp-tabs__tabpanel ${tabMultifieldItemList.first ? 'cmp-tabs__tabpanel--active' : '' } moneychoice-panel ${tabMultifieldItem.tabName} swiper">
+
+                    <div class="swiper-container" data-swiperContainerClass="${properties.swiperContainerClass}">
+                      <div class="input_get_div" data-adaptiveheight="${swiperModel.getIsdaptiveHeight @context='html'}"
+                        data-indicatorShapes="${swiperModel.getIndicatorShapes @context='html'}"
+                        data-infinite="${swiperModel.getInfinite @context='html'}"
+                        data-autoplay="${swiperModel.getIsautoPlay @context='html'}"
+                        data-disableOnInteraction="${swiperModel.getIsdisableOnInteraction @context='html'}"
+                        data-pauseOnMouseEnter="${swiperModel.getIspauseOnMouseEnter @context='html'}"
+                        data-reverseDirection="${swiperModel.getIsreverseDirection @context='html'}"
+                        data-stopOnLastSlide="${swiperModel.getIsstopOnLastSlide @context='html'}"
+                        data-waitForTransition="${swiperModel.getIswaitForTransition @context='html'}"
+                        data-delay="${swiperModel.getIsdelay @context='html'}"
+                        data-speed="${swiperModel.getIsSpeed @context='html'}"
+                        data-direction="${swiperModel.getDirection @context='html'}"
+                        data-mousewheelcontrol="${swiperModel.getIndicatorShapes == 'mousewheelControl' ? 'true' : 'false' @context='html'}"
+                        data-hashnavigation="${swiperModel.getIndicatorShapes == 'hashNavigation' ? 'true' : 'false' @context='html'}"
+                        data-historynavigation="${swiperModel.getIndicatorShapes == 'historyNavigation' ? 'true' : 'false' @context='html'}"
+                        data-controller="${swiperModel.getIndicatorShapes == 'Controller' ? 'true' : 'false' @context='html'}"
+                        data-forceToAxis="${swiperModel.getForceToAxis @context='html'}"
+                        data-slideShadowsMouse="${swiperModel.getSlideShadowsMouse @context='html'}"
+                        data-slideShadowsCube="${swiperModel.getSlideShadowsCubeShadow @context='html'}"
+                        data-slideShadowsCard="${swiperModel.getSlideShadowsCard @context='html'}"
+                        data-slideShadowsFlip="${swiperModel.getSlideShadowsFlip @context='html'}"
+                        data-slideShadowsCover="${swiperModel.getSlideShadowsCover @context='html'}"
+                        data-shadowOffsetMouse="${swiperModel.getShadowOffsetMouse @context='html'}"
+                        data-shadowOffsetController="${swiperModel.getShadowOffsetController @context='html'}"
+                        data-shadowOffsetCube="${swiperModel.getShadowOffsetCube @context='html'}"
+                        data-shadowScaleMouse="${swiperModel.getShadowScaleMouse @context='html'}"
+                        data-shadowScaleCover="${swiperModel.getScale @context='html'}"
+                        data-replaceStateHas="${swiperModel.getReplaceStateHas @context='html'}"
+                        data-replaceStateHistory="${swiperModel.replaceStateHistory @context='html'}"
+                        data-watchState="${swiperModel.getWatchState @context='html'}"
+                        data-enabled="${swiperModel.getEnabled @context='html'}"
+                        data-keepQuery="${swiperModel.getKeepQuery @context='html'}"
+                        data-key="${swiperModel.getKey @context='html'}" data-control="${swiperModel.getControl}"
+                        data-inverse="${swiperModel.inverse}"
+                        data-navigation="${swiperModel.getSliderNavigation  @context='html'}"
+                        data-SlidePrev="${swiperModel.getIsSlidePrev @context='html'}"
+                        data-effect="${swiperModel.getIndicatoreffects @context='html'}"
+                        data-effectmobile="${properties.indicatoreffectsMobile}"
+                        data-shadow="${swiperModel.getShadow @context='html'}"
+                        data-rotateCard="${swiperModel.getRotateCard @context='html'}"
+                        data-rotateCover="${swiperModel.getRotateCover @context='html'}"
+                        data-perSlideOffset="${swiperModel.getPerSlideOffset @context='html'}"
+                        data-perSlideRotate="${swiperModel.perSlideRotate  @context='html'}"
+                        data-next="${swiperModel.getNext @context='html'}"
+                        data-prev="${swiperModel.getPrev @context='html'}"
+                        data-perspective="${swiperModel.getPerspective  @context='html'}"
+                        data-shadowPerProgress="${swiperModel.getShadowPerProgress @context='html'}"
+                        data-limitProgress="${swiperModel.getLimitProgress @context='html'}"
+                        data-progressMultiplier="${swiperModel.getProgressMultiplier @context='html'}"
+                        data-limitRotation="${swiperModel.getLimitRotation @context='html'}"
+                        data-crossFade="${swiperModel.getCrossFade @context='html'}"
+                        data-depth="${swiperModel.getDepth  @context='html'}"
+                        data-modifier="${swiperModel.getModifier  @context='html'}"
+                        data-pagination="${swiperModel.getEnablePagination  @context='html'}"
+                        data-stretch="${swiperModel.getStretch @context='html'}"
+                        data-scale="${swiperModel.getScale @context='html'}"
+                        data-accessibility="${swiperModel.accessibility}"
+                        data-accessibilityLabel="${swiperModel.getAccessibilityLabel @context='html'}"
+                        data-accessibilityPrevious="${swiperModel.getAccessibilityPrevious @context='html'}"
+                        data-accessibilityNext="${swiperModel.getAccessibilityNext @context='html'}"
+                        data-accessibilityPlay="${swiperModel.getAccessibilityPlay @context='html'}"
+                        data-accessibilityPause="${swiperModel.getAccessibilityPause @context='html'}"
+                        data-accessibilityTablist="${swiperModel.getAccessibilityTablist @context='html'}"
+                        data-accessibilityAutoItemTitles="${swiperModel.accessibilityAutoItemTitles  @context='html'}"
+                        data-root="${swiperModel.getRoot  @context='html'}"
+                        data-spaceBetween="${swiperModel.getSpaceBetween @context='html'}"
+                        data-slidesPerView="${swiperModel.getSlidesPerView @context='html'}"
+                        data-centeredSlides="${swiperModel.getCenteredSlides @context='html'}"
+                        data-shadowMobile="${swiperModel.getShadowMobile @context='html'}"
+                        data-rotateCardMobile="${swiperModel.getRotateCardMobile @context='html'}"
+                        data-rotateCoverMobile="${swiperModel.getRotateCoverMobile @context='html'}"
+                        data-perSlideOffsetMobile="${swiperModel.getPerSlideOffsetMobile @context='html'}"
+                        data-perSlideRotateMobile="${swiperModel.perSlideRotateMobile @context='html'}"
+                        data-nextMobile="${swiperModel.getNextMobile @context='html'}"
+                        data-prevMobile="${swiperModel.getPrevMobile @context='html'}"
+                        data-perspectiveMobile="${swiperModel.getPerspectiveMobile @context='html'}"
+                        data-shadowPerProgressMobile="${swiperModel.getShadowPerProgressMobile @context='html'}"
+                        data-limitProgressMobile="${swiperModel.getLimitProgressMobile @context='html'}"
+                        data-progressMultiplierMobile="${swiperModel.getProgressMultiplierMobile @context='html'}"
+                        data-limitRotationMobile="${swiperModel.getLimitRotationMobilee @context='html'}"
+                        data-crossFadeMobile="${swiperModel.getcrossFadeMobile @context='html'}"
+                        data-depthMobile="${swiperModel.getDepthMobile @context='html'}"
+                        data-modifierMobile="${swiperModel.getModifierMobile @context='html'}"
+                        data-stretchMobile="${swiperModel.getStretchMobile @context='html'}"
+                        data-scaleMobile="${swiperModel.getScaleMobile @context='html'}"
+                        data-ismobilecheck="${properties.isMobile}" data-isdesktop="${properties.isDesktop}"
+                        data-breakpointmobile="${properties.breakpointMobile}"
+                        data-enablePreLoad="${properties.enablePreLoad}"
+                        data-slidesPerViewCardMobile="${swiperModel.slidesPerViewCardMobile}">
+                      </div>
+                      <sly data-sly-list.responsiveList="${swiperModel.getResponsiveGrid}">
+                        <div class="multiResponsive" data-breakpoints="${responsiveList.breakpoints}"
+                          data-sliderperview="${responsiveList.sliderperview}"
+                          data-spaceBetween="${responsiveList.spaceBetween}"
+                          data-isArrowMulti="${responsiveList.isArrowMulti}"
+                          data-IsdotsMulti="${responsiveList.isDotMulti}"
+                          data-direction="${responsiveList.directionResponsive}">
+                        </div>
+                      </sly>
+                      <div class="responsivegrid mc-tab-content-block type-left swiper-wrapper">
+                        <sly data-sly-list.categoryWiseData="${betterMoneyData[tabMultifieldItem.tabName]}">
+                          <div data-sly-test="${categoryWiseDataList.index < 3}" class="teaser mc-card swiper-slide">
+                            <div id="teaser-3a8e3acfdb" class="cmp-teaser card-choice">
+                              <div class="cmp-teaser__image">
+                                <div id="teaser-3a8e3acfdb-image" class="cmp-image mc-card-img-wrap">
+                                  <a href="${categoryWiseData.imageHref}">
+                                    <img data-src="${categoryWiseData.image}" src="${categoryWiseData.image}"
+                                      alt="money-choice" loading="lazy" itemprop="contentUrl" width="384" height="192"
+                                      class="cmp-image__image card-img card-img lazy">
+                                    <meta itemprop="caption" content="money-choice">
+                                  </a>
+                                </div>
+                                <a data-sly-test="${categoryWiseData.isVideo}" href="javascript:void(0);" title="Icon play" class="icon-play playManual"></a>
+                              </div>
+                              <div class="cmp-teaser__content mc-card-content">
+                                <div class="mainbadge-area">
+                                  <sly data-sly-list.badge="${categoryWiseData.tags}">
+                                    <a href="javascript:void(0);" class="mcbadge">${badge}</a>
+                                  </sly>
+                                </div>
+                                <a href="javascript:void(0);" aria-label="Benefits of credit card" tabindex="0"
+                                  class="cmp-teaser__title mc-card-title">${categoryWiseData.title}</a>
+                                <div class="cmp-teaser__description">
+                                  <p aria-label="${categoryWiseData.description}" tabindex="0" class="mc-card-desc">
+                                    ${categoryWiseData.description}</p>
+                                </div>
+                                <div class="bottom-info">
+                                  <div class="card-wrap"><span class="icon-clock manual"> </span>
+                                    <p aria-label="Posted on ${categoryWiseData.date}" tabindex="0" class="card-date">
+                                      ${categoryWiseData.date}</p>
+                                    <p aria-label="Read time ${categoryWiseData.timeToRead}" tabindex="0"
+                                      class="card-time">${categoryWiseData.timeToRead}</p>
+                                  </div>
+                                  <div aria-label="Total views 1.20k" tabindex="0" class="card-view"><span
+                                      class="icon-view viewIcon"></span><span>1.20K</span></div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </sly>
+                      </div>
+                      <div class="swiper-pagination ${properties.swiperContainerClass}-pagination" data-sly-test="${swiperModel.getEnablePagination  @context='html'}"></div>
+                    </div>
+                  </div>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+          <div class="button btn-wrapper">
+            <button data-cmp-clickable="" href="${properties.ctaLink}" type="button"
+              class="cmp-button btn btn-primary"><span class="cmp-button__text">${properties.cta}</span><span
+                class="icon btn-icon icon-arrow-right-bold icon-right"></span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</sly>

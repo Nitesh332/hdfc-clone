@@ -1,0 +1,41 @@
+@import "../../../../global/css/_mixins", "../../../../global/css/_variables";
+
+body.darkscreen {
+  .bmc-signup-newsletter {
+    >.cmp-container {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 2rem;
+
+        @include respond-to(small) {
+          border: none;
+        }
+    }
+
+    .subscribe {
+      .form-desc a {
+        color: $colorgray;
+      }
+
+    }
+
+    .teaser-Wrap {
+      .cmp-teaser {
+
+        padding: 1.25rem 3.75rem;
+        // border-radius: 1rem;
+        background: $black700;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @include respond-to(large) {
+          flex-direction: column;
+          padding: 1rem 1.5rem;
+          align-items: flex-start;
+        }
+      }
+    }
+
+  
+  }
+}

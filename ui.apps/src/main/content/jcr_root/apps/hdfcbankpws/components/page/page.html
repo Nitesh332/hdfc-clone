@@ -1,0 +1,103 @@
+<!DOCTYPE HTML>
+<html data-sly-use.page="com.adobe.cq.wcm.core.components.models.Page" lang="${page.language}"
+    data-sly-use.pwa="com.adobe.cq.wcm.core.components.models.PWA" data-sly-use.head="head.html"
+    data-sly-use.footer="footer.html" data-sly-use.redirect="redirect.html">
+
+<style async>
+    #overlay-body {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 9999;
+        opacity: 1;
+        transition: opacity 0.3s ease;
+        backdrop-filter: blur(8px);
+        /* Add transition for smooth opacity change */
+    }
+
+    #overlay-body.show {
+        display: block;
+    }
+
+    #overlay-body.hidden {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    #loading-bar-spinner.spinner {
+        left: 50%;
+        margin-left: -20px;
+        top: 50%;
+        margin-top: -20px;
+        position: absolute;
+        z-index: 19 !important;
+        /* // animation: loading-bar-spinner 1000ms linear infinite;#overlay-body */
+    }
+
+    #loading-bar-spinner.spinner .spinner-icon {
+        width: 40px;
+        height: 40px;
+        border: solid 4px transparent;
+        border-top-color: #00c8b1 !important;
+        border-left-color: #00c8b1 !important;
+        border-radius: 50%;
+    }
+</style>
+
+<head data-sly-call="${head.head @ page = page, pwa = pwa}"></head>
+<style type="text/css">
+    body:not(.normalscreen) * {
+        /*visibility: visible;*/
+        opacity: 1;
+    }
+
+    body:not(.normalscreen) [data-aos^=fade] {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+
+    body:not(.normalscreen) #overlay-body {
+        display: none;
+    }
+
+    body:not(.normalscreen) #overlay-body.show {
+        display: block;
+    }
+</style>
+
+<body class="${page.cssClassNames}" id="${page.id}" data-cmp-link-accessibility-enabled
+    data-cmp-link-accessibility-text="${'opens in a new tab' @ i18n}"
+    data-cmp-data-layer-enabled="${page.data ? true : false}">
+
+    <sly data-sly-test="${!properties.disableeva}">
+        ${inheritedPageProperties.evascript @ context='scriptComment'}
+    </sly>
+
+    <!--/* Start loader */-->
+    <div id="overlay-body"
+        style="display: block;position: fixed;top: 0;left: 0;width: 100%;height: 100%;background-color: rgba(0, 0, 0, 0.6);z-index: 9999;transition: opacity 0.3s ease;backdrop-filter: blur(8px);">
+        <div id="loading-bar-spinner" class="spinner"><img src="/content/dam/hdfcbankpws/in/en/loader_logo.png"
+                title="Loading Image" alt="hdfc logo">
+        </div>
+    </div>
+    <!--/* End loader */-->
+
+    <sly data-sly-test.isRedirectPage="${page.redirectTarget && (wcmmode.edit || wcmmode.preview)}"
+        data-sly-call="${redirect.redirect @ redirectTarget = page.redirectTarget}"></sly>
+    <sly data-sly-test="${!isRedirectPage}">
+        <sly data-sly-include="body.skiptomaincontent.html"></sly>
+        <sly data-sly-include="body.html"></sly>
+        <!--/* Back To Top */-->
+        <button type="button" aria-label="scroll to top window" class="scroll-top" style="display: flex;"><span
+                class="icon-arrow-down"></span></button>
+        <!--/* Back To Top */-->
+        <sly data-sly-call="${footer.footer @ page = page, pwa = pwa}"></sly>
+    </sly>
+
+</body>
+
+</html>

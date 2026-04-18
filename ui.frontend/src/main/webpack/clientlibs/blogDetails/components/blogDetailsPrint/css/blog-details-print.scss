@@ -1,0 +1,63 @@
+@media print {
+  @import "../../blogHead/css/bd-head.scss";
+  @import "../../blogDetail/css/bd-overview.scss";
+  @import "../../summary/css/bd-summary.scss";
+  @import "../../blogDetail/css/bd-joining-fees.scss";
+  @import "../../../../global/css/global.scss";
+
+  body * {}
+
+  .container {
+    max-width: 100%;
+  }
+
+  .blog-details-head,
+  .bd-right,
+  .meta-right .btn,
+  .bd-bestThingSlider,
+  .social-share-wrapper {
+    display: none;
+  }
+
+  .bd-left {
+    max-width: 100%;
+  }
+
+  .bd-right {
+    max-width: none;
+    flex: 0;
+  }
+
+  .card-time {
+    margin-right: 5px;
+  }
+
+  .bd-img-wrap {
+    margin: 0;
+
+    .bd-img {
+      object-fit: none;
+      height: auto;
+    }
+  }
+
+  .bd-wrapper {
+    margin: 0;
+
+    .mt-5 {
+      margin: 0;
+    }
+  }
+
+}
+
+// @media print {
+//     /* Hide all elements except the content */
+
+
+
+//     /* Ensure content is visible */
+//     #downloadWrap{
+//       display: block !important;
+//     }
+//   }

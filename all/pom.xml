@@ -14,27 +14,27 @@
  |  limitations under the License.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <!-- ====================================================================== -->
     <!-- P A R E N T  P R O J E C T  D E S C R I P T I O N                      -->
     <!-- ====================================================================== -->
     <parent>
-        <groupId>com.housingdevelopmentfinancecorp</groupId>
-        <artifactId>aem-housingdevelopmentfinancecorp-project</artifactId>
-        <version>0.0.1-SNAPSHOT</version>
+        <groupId>com.hdfcbank.pws</groupId>
+        <artifactId>hdfcbankpws</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
     <!-- ====================================================================== -->
     <!-- P R O J E C T  D E S C R I P T I O N                                   -->
     <!-- ====================================================================== -->
-    <artifactId>aem-housingdevelopmentfinancecorp-project.all</artifactId>
+    <artifactId>hdfcbankpws.all</artifactId>
     <packaging>content-package</packaging>
-    <name>HDFC Home Loan - All</name>
-    <description>All content package for HDFC Home Loan</description>
+    <name>HDFC Bank - PWS - All</name>
+    <description>All content package for HDFC Bank - PWS</description>
 
     <!-- ====================================================================== -->
     <!-- B U I L D   D E F I N I T I O N                                        -->
@@ -49,64 +49,63 @@
                 <artifactId>filevault-package-maven-plugin</artifactId>
                 <extensions>true</extensions>
                 <configuration>
-                    <group>com.housingdevelopmentfinancecorp</group>
+                    <group>com.hdfcbank.pws</group>
                     <packageType>container</packageType>
                     <!-- skip sub package validation for now as some vendor packages like CIF apps will not pass -->
                     <skipSubPackageValidation>true</skipSubPackageValidation>
                     <embeddeds>
                         <embedded>
-                            <groupId>com.housingdevelopmentfinancecorp</groupId>
-                            <artifactId>aem-housingdevelopmentfinancecorp-project.ui.apps</artifactId>
+                            <groupId>com.hdfcbank.pws</groupId>
+                            <artifactId>hdfcbankpws.ui.apps</artifactId>
                             <type>zip</type>
-                            <target>/apps/housingdevelopmentfinancecorp-packages/application/install</target>
+                            <target>/apps/hdfcbankpws-packages/application/install</target>
                         </embedded>
                         <embedded>
-                            <groupId>com.housingdevelopmentfinancecorp</groupId>
-                            <artifactId>aem-housingdevelopmentfinancecorp-project.core</artifactId>
-                            <target>/apps/housingdevelopmentfinancecorp-packages/application/install</target>
+                            <groupId>com.hdfcbank.pws</groupId>
+                            <artifactId>hdfcbankpws.core</artifactId>
+                            <target>/apps/hdfcbankpws-packages/application/install</target>
                         </embedded>
-                        <embedded>
-                            <groupId>com.housingdevelopmentfinancecorp</groupId>
-                            <artifactId>aem-housingdevelopmentfinancecorp-project.ui.content</artifactId>
+                        <!-- <embedded>
+                            <groupId>com.hdfcbank.pws</groupId>
+                            <artifactId>hdfcbankpws.ui.content</artifactId>
                             <type>zip</type>
-                            <target>/apps/housingdevelopmentfinancecorp-packages/content/install</target>
-                        </embedded>
+                            <target>/apps/hdfcbankpws-packages/content/install</target>
+                        </embedded> -->
                         <embedded>
-                            <groupId>com.housingdevelopmentfinancecorp</groupId>
-                            <artifactId>aem-housingdevelopmentfinancecorp-project.ui.config</artifactId>
+                            <groupId>com.hdfcbank.pws</groupId>
+                            <artifactId>hdfcbankpws.ui.config</artifactId>
                             <type>zip</type>
-                            <target>/apps/housingdevelopmentfinancecorp-packages/application/install</target>
+                            <target>/apps/hdfcbankpws-packages/application/install</target>
                         </embedded>
                         <embedded>
                             <groupId>com.adobe.cq</groupId>
                             <artifactId>core.wcm.components.content</artifactId>
                             <type>zip</type>
-                            <target>/apps/housingdevelopmentfinancecorp-vendor-packages/application/install</target>
+                            <target>/apps/hdfcbankpws-vendor-packages/application/install</target>
                         </embedded>
                         <embedded>
                             <groupId>com.adobe.cq</groupId>
                             <artifactId>core.wcm.components.core</artifactId>
-                            <target>/apps/housingdevelopmentfinancecorp-vendor-packages/application/install</target>
+                            <target>/apps/hdfcbankpws-vendor-packages/application/install</target>
                         </embedded>
                         <embedded>
                             <groupId>com.adobe.cq</groupId>
                             <artifactId>core.wcm.components.config</artifactId>
                             <type>zip</type>
-                            <target>/apps/housingdevelopmentfinancecorp-vendor-packages/application/install</target>
+                            <target>/apps/hdfcbankpws-vendor-packages/application/install</target>
                         </embedded>
                         <embedded>
-                            <groupId>io.wcm</groupId>
-                            <artifactId>io.wcm.caconfig.extensions</artifactId>
-                            <target>/apps/housingdevelopmentfinancecorp-packages/application/install</target>
+                            <groupId>com.adobe.cq</groupId>
+                            <artifactId>core.wcm.components.extensions.amp.content</artifactId>
+                            <type>zip</type>
+                            <target>/apps/hdfcbankpws-vendor-packages/application/install</target>
+                        </embedded>
+                        <embedded>
+                            <groupId>com.adobe.cq</groupId>
+                            <artifactId>core.wcm.components.extensions.amp</artifactId>
+                            <target>/apps/hdfcbankpws-vendor-packages/application/install</target>
                         </embedded>
                     </embeddeds>
-                    <subPackages>
-                        <subPackage>
-                            <groupId>io.wcm</groupId>
-                            <artifactId>io.wcm.caconfig.editor.package</artifactId>
-                            <filter>true</filter>
-                        </subPackage>
-                    </subPackages>
                 </configuration>
             </plugin>
             <plugin>
@@ -188,7 +187,7 @@
                     </plugin>
                 </plugins>
             </build>
-        </profile>
+    </profile>
     </profiles>
 
     <!-- ====================================================================== -->
@@ -196,23 +195,24 @@
     <!-- ====================================================================== -->
     <dependencies>
         <dependency>
-            <groupId>com.housingdevelopmentfinancecorp</groupId>
-            <artifactId>aem-housingdevelopmentfinancecorp-project.ui.apps</artifactId>
+            <groupId>com.hdfcbank.pws</groupId>
+            <artifactId>hdfcbankpws.ui.apps</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
+        <!-- <dependency>
+            <groupId>com.hdfcbank.pws</groupId>
+            <artifactId>hdfcbankpws.ui.content</artifactId>
+            <version>${project.version}</version>
+            <type>zip</type>
+        </dependency> -->
         <dependency>
-            <groupId>com.housingdevelopmentfinancecorp</groupId>
-            <artifactId>aem-housingdevelopmentfinancecorp-project.ui.content</artifactId>
+            <groupId>com.hdfcbank.pws</groupId>
+            <artifactId>hdfcbankpws.ui.config</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
-        <dependency>
-            <groupId>com.housingdevelopmentfinancecorp</groupId>
-            <artifactId>aem-housingdevelopmentfinancecorp-project.ui.config</artifactId>
-            <version>${project.version}</version>
-            <type>zip</type>
-        </dependency>
+
         <dependency>
             <groupId>com.adobe.cq</groupId>
             <artifactId>core.wcm.components.content</artifactId>
@@ -222,6 +222,15 @@
             <groupId>com.adobe.cq</groupId>
             <artifactId>core.wcm.components.config</artifactId>
             <type>zip</type>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.cq</groupId>
+            <artifactId>core.wcm.components.extensions.amp.content</artifactId>
+            <type>zip</type>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.cq</groupId>
+            <artifactId>core.wcm.components.extensions.amp</artifactId>
         </dependency>
     </dependencies>
 </project>

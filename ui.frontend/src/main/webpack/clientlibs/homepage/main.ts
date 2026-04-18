@@ -1,5 +1,2 @@
-// Stylesheets
-import "./css/*.scss";
-
-// Javascript or Typescript
-import "./js/*.js";
+import './css/*.scss';
+import './js/*.js';

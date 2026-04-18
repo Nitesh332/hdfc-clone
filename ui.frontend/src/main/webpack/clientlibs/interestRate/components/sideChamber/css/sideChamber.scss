@@ -1,0 +1,93 @@
+@import "../../../../global/css/_variables", "../../../../global/css/_mixins";
+
+.sidebarchamber{
+  #sidebarChamber{
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+    box-shadow: 0 .4375rem 1.3125rem 0 rgba(0, 0, 0, .1);
+    border-radius: 1rem 0 0 1rem;
+    padding: 1rem .5rem;
+    background-color: #fff;
+    z-index: 8;
+    @include respond-to(medium){
+      bottom: 0;
+      left: 0;
+      top: auto;
+      transform: translateY(0);
+      border-radius: 1rem 1rem 0 0;
+      padding: .5rem 0;
+    }
+    .sidebar-list{
+      display: flex;
+      flex-direction: column;
+      @include respond-to(medium){
+        flex-direction: row;
+        justify-content: space-between;
+      }
+      li{
+        &:not(:last-child){
+          margin-bottom: 1.125rem;        
+            @include respond-to(medium){
+              margin-bottom: 0;
+            }
+        }
+        &:hover{
+          h3,span{
+            color: #004c8f
+          }
+        }
+        a{
+          font-size: .6875rem;
+          line-height: .875rem;
+          text-align: center;
+          display: block;
+          transition: all .2s ease-in-out;
+          text-decoration: none;
+          @include respond-to(medium){
+            padding: 0 0.5rem;
+          }
+          span{
+            color: inherit;
+            line-height: 1.5625rem;
+            color:rgb(0, 0, 0);
+            font-size: 1.25rem;
+          }
+        h3{
+          font-size: 11px;
+          font-weight: 400;
+          color:rgb(0, 0, 0);
+          @include respond-to(medium){
+            font-size: 11px;
+          }
+        }
+        }
+      }
+    }
+  }
+}
+
+body.darkscreen {
+  .sidebarchamber{
+    #sidebarChamber{
+      background-color: #292929;
+      .sidebar-list{
+        li{
+          &:hover{
+            a{
+              h3,span{
+                color: #a3baf9;
+              }
+            }
+          }
+          a{
+            h3,span{
+              color: #fff;
+            }
+          }
+        }
+      }
+    }
+  }
+}

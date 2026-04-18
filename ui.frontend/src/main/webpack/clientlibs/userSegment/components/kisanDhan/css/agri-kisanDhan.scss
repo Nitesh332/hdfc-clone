@@ -1,0 +1,286 @@
+@import "../../../../global/css/_mixins";
+@import "../../../../global/css/_variables";
+
+.agri-kisanDhan {
+    >.cmp-container
+    {
+        // @include respond-to(small) {
+        //     padding-left: 16px;
+        //     padding-right: 16px;
+        // }
+    }
+    .section-title {
+        margin-bottom: 0.75rem;
+        text-align: center;
+
+        @include respond-to(medium) {
+            margin-bottom: 0.75rem;
+        }
+
+    }
+    .sub-title {
+        margin-bottom: 34px;
+    }
+
+    .agri-tabs-wrap {
+        // max-width: 60rem;
+        // // padding: 0 22px;
+        // margin: 0 auto;
+        // position: relative;
+
+        .cmp-tabs_swiper {
+            max-width: 60rem;
+            margin: 0 auto;
+            position: relative;
+            padding: 0 22px;
+            // padding: 0 0 0 22px;
+        }
+
+        .swiper-container {
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            overflow: hidden;
+            list-style: none;
+            z-index: 1;
+            display: block;
+            margin-bottom: 2rem;
+
+            .swiper-wrapper {
+                flex-wrap: nowrap;
+            }
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            -webkit-border-radius: 0;
+            border-radius: 0;
+            background: none;
+            width: 1rem;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            padding: 0 0.375rem;
+
+            // @include respond-to(medium) {
+            //     background: #fff;
+            // }
+        }
+
+        .swiper-button-prev {
+            left: 0;
+            // left: -4px;
+            // background: #fff;
+            // padding: 0px 12px;
+        }
+
+        .swiper-button-next {
+            right: 0;
+            // right: -3px;
+            // background: #fff;
+            // padding: 0px 12px;
+        }
+
+        .swiper-button-next::after,
+        .swiper-button-prev::after {
+            font-size: 9.828px;
+            color: rgba(0, 76, 143, 1);
+            font-weight: 700;
+        }
+
+        .swiper-button-next.swiper-button-disabled::after,
+        .swiper-button-prev.swiper-button-disabled::after {
+            color: rgba(29, 29, 29, 0.3);
+            background: transparent;
+        }
+    }
+
+    // .kisan-dhan-btns {
+        .cmp-tabs__tablist {
+
+        .swiper-slide {
+            width: auto;
+        }
+
+        // .kd-tab-link {
+        .cmp-tabs__tab {
+            border-radius: 0.75rem;
+            border: 0.0938rem solid #ecedef;
+            background: #f9f9f9;
+            padding: 1rem 0.2rem;
+            text-align: center;
+            line-height: 1.5rem;
+            // width: 100%;
+            font-size: inherit;
+            cursor: pointer;
+            font-family: $font-openregular;
+            font-size: 1rem;
+            @media (max-width: 767px) {
+                padding: 0.5rem;
+                // width: auto;
+                font-size: 0.875rem;
+                border-radius: 0.25rem;
+                background: $white;
+                width: auto !important;
+
+                // &.swiper-slide-active {
+                //     margin-left: 17px;
+                // }
+
+                &:first-child{
+                    margin-left: 0;
+                }
+            }
+
+            &.cmp-tabs__tab--active {
+                background-color: $colorPrimary;
+                border-color: $colorPrimary;
+                color: $white;
+                font-family: $font-opensemibold;
+            }
+        }
+    }
+
+    .section-wrap {
+        >.cmp-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 24px;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: -1px 13px 80px 0px rgba(41, 41, 41, 0.08);
+            margin-bottom: 2rem;
+    
+            @include respond-to(large) {
+                flex-direction: column;
+                padding: 1.25rem 0.75rem;
+            }
+        }
+    }
+
+    .viewmorebtn {
+        font-family: "OpenSans_Semibold";
+        font-size: 0.875rem;
+        line-height: normal;
+        background: #004083;
+        position: static;
+        padding: 8px 12px;
+        border-radius: 8px;
+        color: #fff;
+    }
+
+    .pic-area {
+        @include respond-to(laptop) {
+            max-width: 48%;
+            // width: 100%;
+        }
+
+        @include respond-to(large) {
+            max-width: 100%;
+            
+        }
+
+        @include respond-to(medium) {
+            margin-bottom: 0.4rem;
+            width: 100%;
+        }
+
+        .cmp-image {
+            display: flex;
+            .cmp-image__image {
+                border-radius: 9px;
+                width: 100%;
+            }
+        }
+    }
+
+    .grid-left {
+        text-align: center;
+
+        .text {
+            margin-bottom: 34px;
+            p{
+                line-height: 0;
+            }
+        }
+    }
+
+    .section-cont {
+        max-width: 626px;
+
+        @include respond-to(laptop) {
+            max-width: 51%;
+        }
+
+        @include respond-to(mdlaptop) {
+            max-width: 48%;
+        }
+
+        @include respond-to(large) {
+            max-width: 100%;
+        }
+
+        // .sec-title {
+        .cmp-teaser__title {
+            color: #292929;
+            font-family: $font-opensemibold;
+            font-size: 18px;
+            line-height: normal;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #29292933;
+            margin-bottom: 1rem;
+
+            @include respond-to(medium) {
+                font-size: 0.875rem;
+            }
+        }
+
+        .btn-primary {
+            padding: 0.5rem 0.75rem;
+            margin-top: 1.3125rem;
+            font-size: 14px;
+            line-height: 150%;
+        }
+
+        li {
+            color: #000;
+            font-family: $font-openregular;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 1.5rem;
+            margin-bottom: 1.5rem;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+
+            @include respond-to(mdlaptop) {
+                margin-bottom: 0.6rem;
+            }
+
+            @include respond-to(medium) {
+                margin-bottom: 1rem;
+                font-size: 0.875rem;
+            }
+        }
+    }
+
+    // .sec-description,
+    .cmp-teaser__description ul {
+        max-height: 16.625rem;
+        overflow: auto;
+        padding-right: 1.1rem;
+    }
+
+    // .sec-description
+    .cmp-teaser__description ul::-webkit-scrollbar {
+        width: 0.25rem;
+    }
+
+    .btn-wrap {
+        text-align: center;
+    }
+}
+
+@import "./agri-kisanDhan-darkmode.scss";

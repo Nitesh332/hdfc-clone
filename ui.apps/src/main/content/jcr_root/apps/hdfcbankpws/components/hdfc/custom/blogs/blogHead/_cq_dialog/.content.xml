@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Blog Head"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.teaser.v2.editor,core.wcm.components.image.v3.editor,hdfcbankpws.unicodeToggle]"
+    helpPath="/mnt/overlay/wcm/core/content/sites/components/details.html/apps/hdfcbankpws/components/hdfc/custom/bestMoneyChoice">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <socialtab
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Social Share"
+                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                        <items jcr:primaryType="nt:unstructured">
+                           <socialmultifield
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                composite="true"
+                                fieldLabel="Social Mutifield">
+                                <field
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                    name="./socialMultifield">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <column
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <socialIcon
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                    fieldDescription="Choose Diifrent Social Icons"
+                                                    fieldLabel="Social Icon"
+                                                    name="./socialIcon"
+                                                    text="Open Link in new Tab">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <whatsapp
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Whatsapp"
+                                                            value="icon-whatsapp-filled"/>
+                                                        <instagram
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Instagram"
+                                                            value="icon-instagram"/>
+                                                        <twitter
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Twitter"
+                                                            value="icon-twitter-square"/>
+                                                        <print
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Print"
+                                                            value="icon-print"/>
+                                                        <download
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Download"
+                                                            value="icon-download"/>
+                                                    </items>
+                                                </socialIcon>
+                                                <socialLabel
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                                    fieldLabel="Label"
+                                                    name="./socialLabel"/>
+                                                <className
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                    fieldDescription="Choose Diifrent Class Name"
+                                                    fieldLabel="ClassName"
+                                                    name="./classNameOfShare"
+                                                    text="Open Link in new Tab">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <whatsapp
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Whatsapp"
+                                                            value="shareWhatsApp"/>
+                                                        <instagram
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Instagram"
+                                                            value="shareLinkedIn"/>
+                                                        <twitter
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Twitter"
+                                                            value="shareTwitter"/>
+                                                        <print
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Print"
+                                                            value="printcmd"/>
+                                                        <download
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Download"
+                                                            value="download-pdf"/>
+                                                    </items>
+                                                </className>
+                                            </items>
+                                        </column>
+                                    </items>
+                                </field>
+                            </socialmultifield>
+                        </items>
+                    </socialtab>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

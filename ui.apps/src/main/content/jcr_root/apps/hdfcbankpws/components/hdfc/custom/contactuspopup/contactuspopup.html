@@ -1,0 +1,22 @@
+<sly data-sly-use.caConfig="${'com.hdfcbank.pws.core.models.CAConfigModel'}" />
+<sly data-sly-list.teaserObj="${caConfig.getCAProperties}">
+
+  <div id="${properties.contactUsID}" class="contactus-popup">
+  <div class="sp-inner-wrap">
+    <button type="button" aria-label="close button" tabindex="0" class="popup-close"> <span class="icon-close">
+      </span></button>
+    <ul class="menu-list">
+      <sly data-sly-list.menuListMultifield="${resource.children}">
+        <sly data-sly-test="${menuListMultifield.name == 'menuListMultifield'}">
+          <sly data-sly-list.menuListMultifield="${menuListMultifield.children}">
+            <li class="menu-list-item"> <a href="${menuListMultifield.menuLink}" class="menu-link" target='${menuListMultifield.linkTarget}'
+                rel="${menuListMultifield.enableNofollow}">${menuListMultifield.linkText} </a></li>
+            <!--/* <li class="menu-list-item"> <a href="#" class="menu-link">NRI Customers</a></li>
+      <li class="menu-list-item"> <a href="#" class="menu-link">Merchants </a></li> */-->
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+  </div>
+</div>
+</sly>
