@@ -1,0 +1,8 @@
+<input type="hidden" id="page-name" value="${pageProperties.dataLayer}" />
+<input type="hidden" id="page-category" value="${pageProperties.dataLayerCategory}" />
+<input type="hidden" id="page-subcategory" value="${pageProperties.dataLayerSubCategory}" />
+<input type="hidden" id="lang-enabled" value="${pageProperties.langDropdown}" data-sly-test="${pageProperties.langDropdown}" />
+
+<sly data-sly-use.templatedContainer="com.day.cq.wcm.foundation.TemplatedContainer"
+  data-sly-repeat.child="${templatedContainer.structureResources}"
+  data-sly-resource="${child.path @ resourceType=child.resourceType, decorationTagName='div'}"></sly>

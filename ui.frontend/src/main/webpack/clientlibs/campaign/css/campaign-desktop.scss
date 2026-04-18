@@ -1,0 +1,571 @@
+.campaign-box-title {
+    h3 {
+        background-color: #004c8f;
+        padding: 15px 20px;
+        color: #fff;
+        margin-bottom: 0;
+        font-size: 18px;
+        line-height: 20px;
+        font-weight: 900;
+
+        @media only screen and (max-width: 768px){
+            font-size: 18px;
+        }
+    }
+
+    h2 {
+        background-color: #3370a5;
+        padding: 15px 20px;
+        color: #fff;
+        margin-bottom: 0;
+        font-family: "Titillium Web";
+        font-weight: 700;
+
+        @media only screen and (max-width: 768px){
+            font-size: 18px;
+        }
+    }
+
+    h4 {
+        padding: 15px 20px;
+        padding-bottom: 5px;
+        font-size: 18px;
+        line-height: 20px;
+        font-weight: 500;
+        margin: 0 0 8px;
+    }
+}
+
+#container-6f958d3fdd {
+    display: flex;
+    gap: 20px;
+    margin: 20px 15px 0px;
+
+    @media screen and (max-width: 768px) {
+        flex-direction: column-reverse;
+    }
+}
+
+.campaign-box {
+    form {
+        overflow: hidden;
+        background: #eceaea;
+        background: -moz-linear-gradient(top, #eceaea 1%, #ffffff 26%, #ffffff 76%, #eceaea 100%);
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(1%, #eceaea), color-stop(26%, #ffffff), color-stop(76%, #ffffff), color-stop(100%, #eceaea));
+        background: -webkit-linear-gradient(top, #eceaea 1%, #ffffff 26%, #ffffff 76%, #eceaea 100%);
+        background: linear-gradient(to bottom, #eceaea 1%, #ffffff 26%, #ffffff 76%, #eceaea 100%);
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#eceaea', endColorstr='#eceaea', GradientType=0);
+        border: 2px solid #cfcfcf;
+        padding: 20px;
+
+
+        .form-text-extended {
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 0 15px;
+
+            .cmp-form-text {
+                .cmp-form-text__label {
+                    display: inline-block;
+                    width: 25%;
+                    vertical-align: middle;
+                    margin: 0 20px 0 0;
+                    padding: 0 0px 0 0;
+                    font-size: 15px;
+                    font-weight: 700;
+
+                    @media screen and (max-width: 768px) {
+                        font-size: 16px;
+                        width: 100%;
+                        margin-bottom: 5px;
+                    }
+                }
+
+                .cmp-form-text__text {
+                    height: 34px;
+                    padding: 6px 12px;
+                    font-size: 14px;
+                    line-height: 1.42857;
+                    color: #555555;
+                    background-color: #fff;
+                    background-image: none;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+                    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+                    display: inline-block;
+                    width: 65%;
+                    vertical-align: top;
+                    max-width: inherit;
+
+                    @media screen and (max-width: 768px) {
+                        width: 85%;
+                    }
+                }
+            }
+        }
+
+        .form-options-extended {
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 0 15px;
+
+            .cmp-form-options {
+
+                .cmp-form-options__label,
+                .cmp-form-options__legend {
+                    display: inline-block;
+                    width: 25%;
+                    vertical-align: middle;
+                    margin: 0 20px 0 0;
+                    padding: 0 0px 0 0;
+                    font-weight: 700;
+
+                    @media screen and (max-width: 768px) {
+                        font-size: 14px;
+                        width: 100%;
+                        margin-bottom: 5px;
+                    }
+                }
+
+                .cmp-form-options__field.cmp-form-options__field--drop-down {
+                    height: 34px;
+                    padding: 6px 12px;
+                    font-size: 14px;
+                    line-height: 1.42857;
+                    color: #555555;
+                    background-color: #fff;
+                    background-image: none;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+                    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+                    display: inline-block;
+                    width: 180px;
+                    vertical-align: top;
+                    max-width: inherit;
+
+                    @media screen and (max-width: 768px) {
+                        width: 85%;
+
+                    }
+                }
+
+                .cmp-form-options__field-label {
+                    display: inline-block;
+                    vertical-align: top;
+                    padding-left: 32px;
+                    padding-right: 3px;
+
+                    .cmp-form-options__field--radio {
+                        appearance: none;
+
+                        &:checked {
+                            &+.cmp-form-options__field-description::after {
+                                background: #004c8f;
+                                content: "";
+                                display: block;
+                                position: absolute;
+                                top: 6px;
+                                left: -26px;
+                                height: 14px;
+                                width: 14px;
+                                border: none;
+                                border-radius: 50%;
+
+                                @media only screen and (max-width: 768px){
+                                    top: 5px;
+                                }
+                            }
+                        }
+                    }
+
+                    .cmp-form-options__field-description {
+                        position: relative;
+
+                        &::before {
+                            content: "";
+                            display: block;
+                            position: absolute;
+                            top: 2px;
+                            left: -30px;
+                            height: 22px;
+                            width: 22px;
+                            background: #fff;
+                            border: none;
+                            box-shadow: 1px 1px 2px 0 rgb(0 0 0 / 60%) inset;
+                            margin-top: 0;
+                            border-radius: 50%;
+
+                            @media only screen and (max-width: 768px){
+                                top: 1px;
+                            }
+                        }
+
+                        @media only screen and (max-width: 768px){
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .btn-cnt-width {
+            .anchor-btn-wrap {
+                display: block;
+                margin: 0 auto;
+                text-align: center;
+                width: fit-content;
+
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+
+                }
+            }
+        }
+    }
+}
+
+.xf-container {
+    display: inline-block;
+    width: 100%;
+
+    .generic-rates-table {
+        .tableHeading {
+            font-weight: 600;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        .table-rte {
+            margin: 15px 0px;
+
+            table {
+                width: 100%;
+
+                thead {
+                    tr {
+                        th {
+
+                            border: 0;
+                            border-right: 1px solid #ddd;
+                            background-color: #eee;
+                            color: #000;
+                            font-weight: 700;
+                            font-size: 15px;
+                            padding: 8px;
+                            color: #000;
+                            border: 1px solid #004c8f;
+                            font-family: "Titillium Web";
+                        }
+                    }
+                }
+
+                tbody {
+                    tr {
+                        td {
+                            border: 1px solid #ddd;
+                            color: #000;
+                            font-weight: normal;
+                            padding: 8px;
+                            font-size: 15px;
+
+                            &:first-child {
+                                border-left: 0;
+                                border-bottom: 0;
+                            }
+
+                            &:last-child {
+                                border-right: 0;
+                                border-bottom: 0;
+                            }
+                        }
+
+                    }
+                    border: 1px solid #004c8f;
+                }
+            }
+        }
+    }
+}
+
+a.anchor-btn-link.next-arrow-btn{
+    width: fit-content;
+
+    @media only screen and (max-width: 768px){
+        font-size: 14px;
+    }
+}
+
+.xf-container.hdfc-campaign-table-grey-border {
+    .generic-rates-table {
+        .table-rte {
+            table {
+                thead {
+                    tr {
+                        th {
+                            border: 1px solid #004c8f;
+                        }
+                    }
+                }
+
+                tbody {
+                    border: 1px solid #004c8f;
+                }
+            }
+        }
+    }
+}
+
+
+.tableDisclaimer,
+.get-custom-quote {
+    display: none;
+}
+
+
+.campaign-qna-text-container {
+    .cmp-text {
+        b {
+            font-size: 20px;
+            text-transform: capitalize;
+        }
+
+        ul {
+            margin: 7.5px 0 15px;
+            padding: 0 0 0 15px;
+            list-style: disc;
+
+            li {
+                padding: 0 0 5px;
+                font-size: 15px;
+
+                @media screen and (max-width: 768px) {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        p {
+            @media screen and (max-width: 768px) {
+                font-size: 14px;
+            }
+
+            a {
+                text-decoration: none;
+                color: #004c8f;
+            }
+        }
+    }
+}
+
+.campaign-footer {
+    padding: 20px 5px;
+    margin-top: 20px;
+    background-color: #004c8f;
+    border: 0;
+
+    @media only screen and (max-width: 768px){
+        padding: 20px 15px;
+    }
+
+    .cmp-text {
+        text-align: center;
+
+        p {
+            color: white;
+            font-size: 15px;
+
+            @media screen and (max-width: 992px) {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+//###############################################Feature Benefits###################################//
+#container-71416f8cfe{// Main Container
+    display: flex;
+    justify-content: space-around;
+    #container-ba7e63e156{//Text Container
+        .key-feature-text{
+            .cmp-text{
+            h2{
+                font-size: 26px;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    line-height: 35px;
+    padding-top: 2px;
+
+                &::after{
+                    content: "";
+                    width: 90px;
+                    height: 5px;
+                    border-radius: 10px;
+                    background-color: #004c8f;
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                }
+
+            }
+            p{
+                font-family: "roboto Rg";
+                font-size: 17px;
+                margin-bottom: 20px;
+                max-width: 300px;
+                line-height: 24px;
+            }
+        }
+        }
+    }
+    #container-84bf089389 {
+        //key feature benefits cards Container
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    
+        @media screen and (max-width: 768px) {
+            
+            display: block;
+        }
+    
+        .key-feature-benefit-teaser {
+            width: 200px;
+            padding: 20px 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+            margin: 0 20px 20px 15px;
+            min-height: 200px;
+            background-color: #fff;
+            box-shadow: 0 4px 17px #c1b8b8;
+    
+            @media screen and (max-width: 768px) {
+                width: 100%;
+                max-width: 300px;
+                float: none;
+                min-height: inherit;
+                padding: 10px 5px;
+                display: flex;
+                align-items: center;
+                box-shadow: none;
+                margin:11px auto 0px;
+            }
+    
+            .cmp-teaser {
+                @media screen and (max-width: 768px) {
+                    display: flex;
+                }
+    
+                .cmp-teaser__image {
+                    width: 56%;
+                    margin: auto;
+                    .cmp-image{
+                        @media screen and (max-width: 768px) {
+                            .cmp-image__image{
+                                width: 75%;
+                            }
+                        }
+                       
+                    }
+                }
+    
+                .cmp-teaser__description {
+                    p {
+                        font-size: 17px;
+                        color: #004c8f;
+                        font-weight: 700;
+                        margin-top: 15px;
+    
+                        @media screen and (max-width: 768px) {
+                            font-size: 14px;
+                            color: #004c8f;
+                            font-weight: 700;
+                            margin-top: 15px;
+                            width: 160px;
+                            text-align: start;
+                        }    
+                    }
+                }
+            }    
+        }
+    }
+}
+
+
+//Campaign Quote Component
+.campaign-quote-container {
+    width: 84%;
+    padding: 60px 90px;
+    box-shadow: -1px 1px 9px #74686880;
+    border-radius: 4px;
+    text-align: center;
+    margin: 0 auto 55px;
+    background-color: #fff;
+    @media screen and (max-width: 992px) {
+        margin: 0 auto;
+        padding: 50px 25px;
+    }
+    
+    .cmp-text {
+        p {
+            font-size: 23px;
+            line-height: 1.3;
+            width: 90%;
+            margin: 0 auto 30px;
+            position: relative;
+            font-weight: 700;
+            @media screen and (max-width: 992px) {
+                font-size: 18px;
+            }
+
+            &::before {
+                content: "";
+                background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/testimonial-quotes.png');
+                background-repeat: no-repeat;
+                background-position: top;
+                background-size: contain;
+                position: absolute;
+                top: -17px;
+                left: -47px;
+                width: 55px;
+                height: 35px;
+            }
+
+            &::after {
+                content: "";
+                background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/testimonial-quotes-left.png');
+                background-repeat: no-repeat;
+                background-position: top;
+                background-size: contain;
+                position: absolute;
+                width: 55px;
+                height: 35px;
+            }
+        }
+
+        h3{
+            font-size: 23px;
+            line-height: 1.3;
+            margin-bottom: 5px;
+            font-weight: 700;
+            @media screen and (max-width: 992px) {
+                font-size: 18px;
+            }
+        
+        }
+        h4{
+            font-size: 23px;
+            line-height: 20px;
+            @media screen and (max-width: 992px) {
+                font-size: 18px;
+            }
+            
+        }
+        h3,h4,p{
+            color: #004c8f;
+        }
+    }
+}

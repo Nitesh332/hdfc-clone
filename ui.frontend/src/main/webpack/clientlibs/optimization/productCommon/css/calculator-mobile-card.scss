@@ -1,0 +1,143 @@
+.container.responsivegrid.calculator-card-container>.cmp-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    @media screen and (max-width:992px) {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .calc-box-desk {
+        background: #fff;
+        border-top: 2px solid #004C8F;
+        box-shadow: 0 2px 40px 0 rgba(0, 0, 0, 0.15);
+        padding: 40px 25px 25px;
+        width: 264px;
+        height: 100%;
+
+        .box-data {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .calculator-name {
+            color: #000;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: normal;
+            margin: 0;
+            opacity: 0.5;
+        }
+
+        .calculator-description {
+            font-size: 19px;
+            color: #000;
+            margin: 3px 0 32px;
+
+            h3 {
+                font-weight: 600;
+                line-height: 24px;
+                text-transform: capitalize;
+            }
+        }
+
+        .box-link {
+            color: #004C8F;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.78;
+            letter-spacing: normal;
+            text-transform: capitalize;
+            position: relative;
+
+            &::after {
+                content: "\e931";
+                display: inline-block;
+                text-rendering: auto;
+                margin-left: 10px;
+                font-family: 'icomoon';
+                font-weight: 600;
+                font-size: 12px;
+                transition: all 0.5s linear 0.1s;
+            }
+
+            &:hover::after {
+                transform: translateX(8px);
+            }
+        }
+    }
+
+    .calc-box {
+        display: none;
+    }
+
+    @media only screen and (max-width: 992px) {
+        .calc-box-desk {
+            display: none;
+        }
+
+        .calc-box {
+            display: block;
+            background: #fff;
+            border: solid 1px #ccc;
+            border-left: 2px solid #004C8F;
+            box-shadow: 0 0 12px 0 rgb(0 0 0 / 12%);
+            margin: 0 0 8px;
+            padding: 0;
+            position: relative;
+            min-height:114px;
+
+            .box-link {
+                display: block;
+                padding: 20px 30px;
+                max-width: 90%;
+
+                &::before {
+                    color: #000;
+                    content: "\e90b";
+                    display: inline-block;
+                    font-family: icomoon;
+                    font-size: 10px;
+                    height: fit-content;
+                    margin: auto 0;
+                    position: absolute;
+                    right: 30px;
+                    top: 50%;
+                }
+
+                .calculator-name {
+                    font-size: 11px;
+                    color: #000;
+                    font-weight: 700;
+                    letter-spacing: 1px;
+                    line-height: normal;
+                    opacity: 0.5;
+                    text-transform: uppercase;
+                }
+
+                .calculator-description {
+                    font-size: 19px;
+                    color: #000;
+                    margin: 0;
+
+                    h3 {
+                        font-weight: 600;
+                        line-height: 24px;
+                        text-transform: capitalize;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .calc-box .box-link .calculator-description h3 {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "allSaleforceApiAuthUrl": "${env.SALESFORCE_DEV_AUTH_URL}",
+  "allSaleforceApiUrl": "https://hdfclimited--hdfcfull.sandbox.my.salesforce.com/services/data/v55.0/sobjects/Lead",
+  "allSaleforceApiKey": "",
+  "allSaleforceApiAuthKey": ""
+}

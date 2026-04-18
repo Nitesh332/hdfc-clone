@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Checklist Filter component"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <filterTitle
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Title for Filter menu"
+                        name="./filterTitle"/>
+                    <aTitle
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter button title"
+                        name="./aTitle"/>
+                    <aText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter button text"
+                        name="./aText"/>
+                    <aLink
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                        fieldLabel="Button link"
+                        name="./aLink"/>
+                    <filterTabs
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <residentNriTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Resident/NRI Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <filterLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Filter menu"
+                                        name="./filterLabel"/>
+                                    <filterTabsMultifield
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter list for redirections">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./filterList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <checkForActiveTab
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for active tab"
+                                                    name="./checkForActiveTab"
+                                                    text="Check for active tab"
+                                                    value="{Boolean}true"/>
+                                                <tabTarget
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter target tab"
+                                                    name="./tabTarget"/>
+                                                <tabName
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter tab name"
+                                                    name="./tabName"/>
+                                            </items>
+                                        </field>
+                                    </filterTabsMultifield>
+                                </items>
+                            </residentNriTab>
+                            <countryDropdownTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Country Dropdown Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <countryDropdownLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter country dropdown label"
+                                        name="./countryDropdownLabel"/>
+                                    <dropdownListMf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter dropdown country list">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./dropdownList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <dropdownOptionValue
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter option value"
+                                                    name="./dropdownOptionValue"/>
+                                                <dropdownOptions
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter options"
+                                                    name="./dropdownOptions"/>
+                                                <checkForSelected
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for selected dropdown value"
+                                                    name="./checkForSelected"
+                                                    text="Check for selected dropdown value"
+                                                    value="{Boolean}true"/>
+                                            </items>
+                                        </field>
+                                    </dropdownListMf>
+                                </items>
+                            </countryDropdownTab>
+                            <salariedSelfEmployed
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Salaried/Self Employed Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <employeeLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Filter menu"
+                                        name="./employeeLabel"/>
+                                    <filterTabsMultifield
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter tabs list">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./filterSalariedList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <checkForActiveTab
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for active tab"
+                                                    name="./checkForActiveTab"
+                                                    text="Check for active tab"
+                                                    value="{Boolean}true"/>
+                                                <employeeTabTarget
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter target tab"
+                                                    name="./employeeTabTarget"/>
+                                                <employeeTabName
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter tab name"
+                                                    name="./employeeTabName"/>
+                                            </items>
+                                        </field>
+                                    </filterTabsMultifield>
+                                </items>
+                            </salariedSelfEmployed>
+                            <productDropdownTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Product Dropdown Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <productDropdownLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter dropdown product label"
+                                        name="./productDropdownLabel"/>
+                                    <productDropdownMf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter dropdown product list">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./productDropdownList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <dropdownProductValue
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter option value"
+                                                    name="./dropdownProductValue"/>
+                                                <dropdownProductOptions
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter options"
+                                                    name="./dropdownProductOptions"/>
+                                                <checkForSelected
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for selected dropdown value"
+                                                    name="./checkForSelected"
+                                                    text="Check for selected dropdown value"
+                                                    value="{Boolean}true"/>
+                                                <genericXf
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                    fieldLabel="Enter generic experience fragment path with no salaried or self-employed separation"
+                                                    name="./genericXf"
+                                                    rootPath="/content/experience-fragments/housingdevelopmentfinancecorp/en/"/>
+                                            </items>
+                                        </field>
+                                    </productDropdownMf>
+                                </items>
+                            </productDropdownTab>
+                            <productResidentDropdownTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Product Resident Dropdown Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <productResidentDropdownMf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter dropdown product list">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./productResidentDropdownList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <dropdownResidentProductValue
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter option value"
+                                                    name="./dropdownResidentProductValue"/>
+                                                <dropdownResidentProductOptions
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter options"
+                                                    name="./dropdownResidentProductOptions"/>
+                                                <checkForSelected
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for selected dropdown value"
+                                                    name="./checkForSelected"
+                                                    text="Check for selected dropdown value"
+                                                    value="{Boolean}true"/>
+                                                <genericXf
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                    fieldLabel="Enter generic experience fragment path with no salaried or self-employed separation"
+                                                    name="./genericXf"
+                                                    rootPath="/content/experience-fragments/housingdevelopmentfinancecorp/en/"/>
+                                            </items>
+                                        </field>
+                                    </productResidentDropdownMf>
+                                </items>
+                            </productResidentDropdownTab>
+                        </items>
+                    </filterTabs>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

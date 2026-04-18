@@ -1,0 +1,8 @@
+<link rel="canonical" href="${page.canonicalLink}" data-sly-use.page="com.adobe.cq.wcm.core.components.models.Page"
+      data-sly-test="${page.canonicalLink}">
+
+<link rel="amphtml" href="${ampPage.canonicalLink}/amp"
+      data-sly-use.ampPage="com.adobe.cq.wcm.core.components.models.Page" 
+      data-sly-test="${properties.isAmpVersion == 'true'}">
+
+<link rel="alternate" hreflang="${listLang.key.toLanguageTag}" href="${listLang.value}" data-sly-test="${page.alternateLanguageLinks}" data-sly-repeat.listLang="${page.alternateLanguageLinks.entrySet}">

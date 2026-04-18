@@ -1,0 +1,71 @@
+.why-hdfc-title {
+    .cmp-title__text {
+        font-size: 40px;
+        line-height: 1.27;
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: 700;
+
+        @media screen and (max-width:992px) {
+            font-size: 28px;
+        }
+    }
+}
+
+.why-hdfc-container {
+    .cmp-container {
+        display: flex;
+        margin: 0 auto;
+        justify-content: space-between;
+        width: 100%;
+
+        @media screen and (max-width:992px) {
+            flex-direction: column;
+        }
+    }
+
+    .why-hdfc-items {
+        width: 25%;
+        padding: 0 1%;
+
+        @media screen and (max-width:992px) {
+            width: 100%;
+            padding: 0;
+            margin: 0 0 40px;
+        }
+
+        .cmp-teaser__image {
+            img {
+                width: 63px;
+                height: 63px;
+                margin: 0 auto 25px;
+            }
+        }
+
+        .cmp-teaser__title {
+            display: none;
+        }
+
+        .cmp-teaser__action-container {
+            display: none;
+        }
+
+        .cmp-teaser__description {
+            p {
+                text-align: center;
+                font-size: 18px;
+                word-wrap: break-word;
+                padding: 0 15px;
+
+                @media screen and (max-width:992px) {
+                    font-size: 17px;
+                    padding: 0;
+                }
+            }
+        }
+
+        .cmp-teaser__pretitle {
+            display: none;
+        }
+    }
+}

@@ -1,0 +1,145 @@
+    /* the below code is for footer fixed component   */
+    .a-ftr {
+        display: flex;
+        padding: 8px 0px 6px;
+        align-items: center;
+        background-color: #fff;
+        border: 1px solid #e2e2e2;
+        box-shadow: -3px 3px 6px 0 rgba(0, 0, 0, .16);
+        position: fixed;
+        z-index: 9;
+        bottom: 0;
+        width: 100%;    	
+
+    }
+
+    .a-ftrc {
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+
+    .a-ftrc li .float-icon {
+        display: inline-block;
+        display: flex;
+    }
+
+    .a-ftrc li {
+        width: 32.5%;
+    }
+
+    .a-ftrc li a {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        color: #000;
+        font-family: Titillium Web, sans-serif;
+        font-weight: 600;
+        padding: 0;
+        text-decoration: none;
+        align-items: center;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .a-ftrc li a span:nth-child(2), .a-ftrc li span:nth-child(2) {
+        color: #333;
+        font-size: 11px;
+        font-weight: 600;
+        margin-top: 2px;
+    }
+
+   /* .a-ftrc li:nth-child(2) a span:nth-child(1) {
+        height: auto;
+    }*/
+
+    .a-ftrc li#missed-call {
+        order: 3;
+    }
+    /* .a-ftrc li#merger-faqs{
+        order: 4;
+    } */
+    .a-ftrc li.order-four {
+        -webkit-box-ordinal-group: 5;
+        -ms-flex-order: 4;
+        order: 4;
+    }
+    .container.responsivegrid.loan-modal-wrapper {
+        display: none
+    }
+    #merger-faqs {
+        -webkit-box-ordinal-group: 5;
+        -ms-flex-order: 4;
+        display: block;
+    }
+
+    #merger-faqs amp-img {
+        -webkit-animation-direction: alternate;
+        animation-direction: alternate;
+        -webkit-animation-duration: .7s;
+        animation-duration: .7s;
+        -webkit-animation-iteration-count: infinite;
+        animation-iteration-count: infinite;
+        -webkit-animation-name: blink-img;
+        animation-name: blink-img
+    }
+    @-webkit-keyframes blink-img {
+        0% {
+            -webkit-filter: hue-rotate(1deg);
+            filter: hue-rotate(1deg)
+        }
+
+        to {
+            -webkit-filter: hue-rotate(148deg) brightness(1) saturate(1.9);
+            filter: hue-rotate(148deg) brightness(1) saturate(1.9)
+        }
+    }
+
+    @keyframes blink-img {
+        0% {
+            -webkit-filter: hue-rotate(1deg);
+            filter: hue-rotate(1deg)
+        }
+
+        to {
+            -webkit-filter: hue-rotate(148deg) brightness(1) saturate(1.9);
+            filter: hue-rotate(148deg) brightness(1) saturate(1.9)
+        }
+    }
+
+    #missed-call a span amp-img{
+        -webkit-animation: pulseImg 1.5s ease-out 55;
+        animation: pulseImg 1.5s ease-out 55;
+        -webkit-animation-iteration-count: infinite;
+        animation-iteration-count: infinite;
+        -webkit-animation-timing-function: ease;
+        animation-timing-function: ease;
+        border-radius: 50%;
+    }
+
+    @-webkit-keyframes pulseImg {
+        1% {
+            -webkit-box-shadow: 0 0 0 0 rgba(233,0,0,.4);
+            box-shadow: 0 0 0 0 rgba(233,0,0,.4);
+        }
+        70% {
+            -webkit-box-shadow: 0 0 0 15px rgba(233,0,0,0);
+            box-shadow: 0 0 0 15px rgba(233,0,0,0);
+        }
+        100% {
+            -webkit-box-shadow: 0 0 0 0 rgba(233,0,0,0);
+            box-shadow: 0 0 0 0 rgba(233,0,0,0);
+        }
+    }
+
+ @media screen and (min-width: 768px){
+     .a-ftr{
+    	max-width: 425px;
+      }
+}
+@media screen and (min-width: 375px){
+.a-ftrc li a span:nth-child(2), .a-ftrc li span:nth-child(2){
+    font-size: 12px;
+    margin-top: 7px;
+                            }
+}

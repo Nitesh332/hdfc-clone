@@ -1,0 +1,147 @@
+.bd-aside-reach-us-section {
+  margin-bottom: 40px;
+}
+
+.bd-aside-reach-us-panel {
+  display: flex;
+  justify-content: center;
+  min-width: 230px;
+  background-color: #e83f3f;
+  padding: 15px;
+  border-radius: 50px;
+  box-shadow: 0 0 5px #999;
+  align-items: center;
+  margin: auto;
+}
+
+.reach-us {
+  border-left: 1px solid #eb7e7f;
+}
+
+.bd-aside-reach-us-panel li:first-child {
+  border: none;
+}
+
+.fa-solid.fa-phone-volume {
+  transform: rotate(-45deg);
+}
+
+.bd-aside-reach-us-panel .reach-us a {
+  min-height: 33px;
+  padding: 0px 10px;
+  display: block;
+  margin: 0;
+}
+
+.bd-aside-reach-us-panel .reach-us i:hover {
+  color: #fbb836;
+}
+
+@media screen and (max-width: 992px) {
+
+  .bd-aside-reach-us-section {
+    position: fixed;
+    z-index: 99;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 10px;
+  }
+
+  .bd-aside-reach-us-panel {
+    margin: auto;
+    padding: 10px;
+    .reach-us{
+      img{
+        max-width: 33px;
+      }
+    }
+  }
+}
+
+// Call Us popup
+.call-us-popup{
+  transition: all .35s ease-in-out;
+  display: none;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  right: 0;
+  opacity: 0;
+  margin: 30px auto;
+  transform: translateY(-30px);
+  width: 100%;
+  height: 100%;
+
+  @media only screen and (max-width: 768px){
+      width: 95%;
+  }
+
+  &.modal-open{
+      opacity: 1;
+      transform: translateY(0);
+  }
+
+  .generic-fixed-div{
+      .generic-content-modal-wrap{
+          width: 600px;
+          border-radius: 6px;
+          border: 1px solid rgba(0,0,0,0.2);
+          box-shadow: 0 5px 15px rgb(0 0 0 / 50%);
+          padding: unset;
+          margin: unset;
+          max-width: 100%;
+
+          .modal-header{
+              padding: 15px;
+              border-bottom: 1px solid #e5e5e5;
+              align-items: flex-start;
+
+              a{
+                  font-size: 21px;
+                  font-weight: bold;
+                  line-height: 0.5px;
+                  color: #000;
+                  text-shadow: 0 1px 0 #fff;
+                  opacity: 0.2;
+                  margin-top: 8px;
+              }
+          }
+
+          .modal-body{
+              padding: 15px;
+              border-bottom: 1px solid #e5e5e5;
+
+              p{
+                  color: #737373;
+                  letter-spacing: 0.2px;
+                  padding-bottom: 15px;
+                  margin-bottom: unset;
+              }
+
+              ul{
+                  list-style: disc;
+                  list-style-position: inside;
+                  margin: 0 0 1em;
+
+                  li{
+                      color: #737373;
+                      letter-spacing: 0.2px;   
+
+                      &::marker{
+                          color: #737373;
+                          font-size: 14px;
+                      }
+                  }
+              }
+          }
+
+          .modal-footer{
+              padding: 10px;
+          }
+      }
+  }
+}

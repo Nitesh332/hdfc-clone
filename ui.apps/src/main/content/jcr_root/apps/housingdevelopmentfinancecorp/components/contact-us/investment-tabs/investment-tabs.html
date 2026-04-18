@@ -1,0 +1,11 @@
+  <ul class="investment-tabList">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'investmentTabsField'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="investment-tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.tabId @ context='text'}">
+            <a href="${listItem.tabLink}" class="slider-tab-link">${listItem.tabTitle}</a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>

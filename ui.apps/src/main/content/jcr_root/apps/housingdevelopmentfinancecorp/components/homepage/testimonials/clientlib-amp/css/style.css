@@ -1,0 +1,159 @@
+.a-testiCaro amp-carousel{
+	width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+
+.a-testiTitle {
+    color: #004c8f;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.a-testiTitle amp-img{
+    left: 0;
+    position: absolute;
+    top: -30px;
+    width: 80px;
+    z-index: -1;
+}
+
+.a-testiWrap {
+    background-color: #f7f7f7;
+    border-radius: 4px;
+    max-width: 75%;
+    padding: 38px 26px;
+    width: 100%;
+    /*margin: 0 10px;*/
+}
+
+
+.a-testiDesc p {
+    color: #666;
+    display: inline;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 22px;
+}
+
+.arrow-cta {
+    background-color: #fff;
+    border: 1px solid #004c8f;
+    border-radius: 4px;
+    color: #004c8f;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 8px 14px;
+    transition: all .3s ease-in-out;
+}
+
+.arrow-cta-wrap {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.a-testiCaro .amp-carousel-button{
+    background: none;
+   	background-color: #fff;
+    border: 1px solid #0048cf;
+    border-radius: 50px;
+    font-size: 0;
+    height: 30px;
+    position: absolute;
+    top: 37%;
+    width: 30px;
+    z-index: 1;
+}
+
+.a-testiCaro .amp-carousel-button-prev{
+   	left: -16px
+}
+
+.a-testiCaro .amp-carousel-button-prev::after{
+	color: #0048cf;
+    content: "\f104";
+    font-family: 'Font Awesome\ 6 Free', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    margin: 3px 0 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.a-testiCaro .amp-carousel-button-next::after{
+	color: #0048cf;
+    content: "\f105";
+    font-family: 'Font Awesome\ 6 Free', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    margin: 3px 0 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+
+.a-testiCaro .amp-carousel-button-next{
+    right: -16px
+}
+
+.a-testiCaro .amp-carousel-button.amp-disabled{
+	clip: unset;
+    clip-path: unset;
+    opacity: .5;
+}
+
+@media screen and (max-width: 320px){
+	.a-testiDesc{
+		height: 190px;
+        overflow-y: scroll;
+    }
+}
+
+.testimonials-section.testimonials-data-layer>div{
+    margin-bottom: 50px;
+}
+
+
+/* // For Rating */
+.a-tstBxRt {
+  margin-bottom:10px;
+}
+.a-strOut {
+  display: inline-block;
+  position: relative;
+  font-family: "Font Awesome 6 Free";
+  color: #f8ce0b;
+  font-size: 18px;
+  font-weight: 500;
+}
+.a-strOut::before {
+  content: "\f006\f006\f006\f006\f006";
+  letter-spacing: 6px;
+
+}
+.a-strIn {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+  overflow: hidden; 
+  width: 0;
+  font-size: 18px;
+  font-family: "Font Awesome 6 Free";
+  font-weight: 600;
+}
+.a-strIn::before {
+  content: "\f005\f005\f005\f005\f005";
+  letter-spacing: 6px;
+  color: #f8ce0b;
+}

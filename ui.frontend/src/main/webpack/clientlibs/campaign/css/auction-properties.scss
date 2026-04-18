@@ -1,0 +1,828 @@
+.teaser.auction-header {
+  height: 86px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 5.5px 0 rgb(0 0 0 / 25%);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 49px;
+
+  @media only screen and (max-width: 992px) {
+    height: 60px;
+  }
+  
+  @media only screen and (max-width: 768px) {
+    padding: 0 18px;
+  }
+
+  .cmp-teaser {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    .cmp-image {
+      max-width: 150px;
+      width: 100%;
+
+      .cmp-image__image {
+        width: 100%;
+      }
+    }
+
+    .cmp-teaser__content  {
+      width: 100%;
+      .cmp-teaser__pretitle {
+        text-align: center;
+        font-weight: 700;
+        font-size: 30px;
+
+        @media screen and (max-width: 768px) {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+}
+
+.container.responsivegrid.auction-banner {
+
+  & > .cmp-container {
+    display: flex;
+
+    @media screen and (max-width: 768px) {
+      flex-direction: column;
+      margin-bottom: 30px;
+    }
+    
+    & > .container.responsivegrid {
+
+      &.auction-banner-img {
+        max-width: 62%;
+
+        @media screen and (max-width: 768px) {
+          max-width: 100%;
+        }
+      }
+
+      &.auction-banner-content {
+        display: flex;
+        max-width: 43%;
+        align-items: flex-start;
+        position: relative;
+
+        .error-txt {
+          position: absolute;
+          bottom: -22px;
+        }
+
+        .cmp-form-options.cmp-form-options--checkbox {
+          position: relative;
+        }
+
+        &.form-filled {
+          align-items: center;
+
+          .cmp-form {
+            display: none;
+          }
+        }
+
+        @media screen and (max-width: 768px) {
+          max-width: 100%;
+          margin: -75px auto 0;
+        }
+        
+        & > .cmp-container {
+          max-width: 93%;
+          width: 100%;
+          padding: 20px 45px;
+          border-radius: 5px;
+          box-shadow: 0 0 10px 0 rgb(0 0 0 / 15%);
+          background-color: #fff;
+          min-height: auto;
+          height: auto;
+          margin: 40px 0 0 -30px;
+
+          @media screen and (max-width: 768px) {
+            position: relative;
+            max-width: 93%;
+            padding: 15px 15px;
+            margin: 0px auto 0;
+          }
+        }
+      }
+    }
+
+    .teaser {
+
+      .cmp-teaser {
+        position: relative;
+  
+        .cmp-teaser__content {
+          position: absolute;
+          left: 0;
+          top: 50px;
+
+          @media screen and (max-width: 768px) {
+            top: 20px;
+          }
+  
+          .cmp-teaser__description {
+            width: 325px;
+            padding: 22px 35px 22px 50px;
+            background-color: rgba(255,255,255,0.8);
+            border-radius: 0 100px 100px 0;
+  
+            @media screen and (max-width: 768px) {
+              width: 200px;
+              padding: 10px 30px 10px 20px;
+            }
+  
+            p {
+              font-size: 21px;
+              line-height: 1.59;
+              font-weight: 600;
+  
+              @media screen and (max-width: 768px) {
+                font-size: 12px;
+              }
+    
+              b {
+                font-size: 41px;
+                color: #004c8f;
+                font-weight: 600;
+  
+                @media screen and (max-width: 768px) {
+                  font-size: 12px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  
+    .text {
+
+      .cmp-text {
+
+        font-size: 17px;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: 1.7;
+        letter-spacing: normal;
+        text-align: center;
+        font-weight: 600;
+    
+        @media screen and (max-width: 768px) {
+          font-size: 15px;
+          line-height: 1.5;
+        }
+        
+        b {
+          font-weight: 700;
+        }
+      }
+    }
+
+    .cmp-form {
+      display: inline-block;
+      margin-top: 25px;
+
+      .form-text-extended {
+        
+        .cmp-form-text {
+          margin-bottom: 30px;
+          position: relative;
+
+          .cmp-form-text__label {
+            display: none;
+          }
+
+          .cmp-input__field.cmp-form-text__text {
+            width: 100%;
+            padding: 6px 15px;
+            box-shadow: 0 0 5.5px 0 rgb(0 0 0 / 8%);
+            background-color: #fff;
+            color: rgba(0, 51, 78, 0.8);
+            border: none;
+            margin-bottom: 0;
+            font-size: 13px;
+            border-radius: 0;
+            display: inline-block;
+            line-height: 1.9;
+            vertical-align: top;
+          }
+        }
+      }
+
+      .form-options-extended {
+        
+        .cmp-form-options.cmp-form-options--drop-down {
+          position: relative;
+          margin-bottom: 30px;
+
+          &::after {
+            content: '\f078';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            font-size: 12px;
+            right: 5px;
+            color: #004C8F;
+            position: absolute;
+            bottom: 6px;
+            pointer-events: none;
+          }
+
+          .cmp-form-options__label {
+            display: none;
+          }
+
+          .cmp-input__field.cmp-form-options__field.cmp-form-options__field--drop-down {
+            appearance: none;
+            width: 100%;
+            padding: 6px 30px 6px 15px;
+            box-shadow: 0 0 5.5px 0 rgb(0 0 0 / 8%);
+            background-color: #fff;
+            color: rgba(0,51,78,0.8);
+            border: none;
+            margin-bottom: 0;
+            font-size: 13px;
+            border-radius: 0;
+            display: inline-block;
+            line-height: 1.9;
+            vertical-align: top;
+          }
+        }
+
+        .cmp-form-options.cmp-form-options--checkbox {
+
+          .cmp-form-options__legend {
+            display: none;
+          }
+    
+          .cmp-form-options__field-label {
+            position: relative;
+            padding-left: 25px;
+            font-size: 15px;
+            display: flex;
+            text-transform: unset;
+            cursor: pointer;
+
+            @media screen and (max-width: 768px) {
+              font-size: 14px;
+            }
+      
+            .cmp-form-options__field--checkbox {
+              width: fit-content;
+              appearance: none;
+              visibility: hidden;
+            }
+      
+            .cmp-form-options__field--checkbox:checked + .cmp-form-options__field-description::after {
+              background: none;
+              border: solid #004C8F;
+              border-width: 0 0.15em 0.21em 0;
+              content: "";
+              display: inline-block;
+              height: 20px;
+              left: 10px;
+              margin-left: 0;
+              position: absolute;
+              top: -5px;
+              transform: rotate(45deg);
+              width: 6px;
+            }
+      
+            .cmp-form-options__field-description::before {
+              appearance: none;
+              background: #e7e7e7;
+              border: 1px solid rgba(0,0,0,0.1);
+              border-radius: 3px;
+              box-shadow: inset 0 0 0 2.4em #fefefe, 0 0 0 0.1em #a9aaa9;
+              content: "";
+              cursor: pointer;
+              display: inline-block;
+              height: 15px;
+              left: 0;
+              margin: 0;
+              padding: 0;
+              position: absolute;
+              top: 2px;
+              transition: 0.2s;
+              width: 15px;
+            }
+          }
+        }
+      }
+
+      .button {
+        text-align: center;
+
+        .cmp-form-button {
+          background: #004C8F;
+          border: 0 none;
+          box-shadow: none;
+          color: #fff;
+          display: inline-block;
+          font-size: 15px;
+          font-weight: 600;
+          border-radius: 6px;
+          min-width: 140px;
+          letter-spacing: 1px;
+          padding: 7px 15px;
+          position: relative;
+          text-align: center;
+          text-decoration: none;
+          transition: all 0.5s linear 0.1s;
+          margin-top: 20px;
+
+          &:hover {
+            background-color: #004C8F;
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+}
+
+.title.auction-title {
+
+  .cmp-title {
+    margin-bottom: 20px;
+
+    .cmp-title__text {
+      font-size: 30px;
+      color: #00334e;
+      font-weight: 900;
+      line-height: 1;
+      padding: 15px 0 5px;
+      margin: 0;
+      text-align: center;
+      position: relative;
+
+      &::before {
+        position: absolute;
+        content: "";
+        left: 0;
+        right: 0;
+        top: 0;
+        height: 4px;
+        width: 40px;
+        background: #004C8F;
+        border-radius: 10px;
+        margin: 0 auto;
+      }
+
+      @media screen and (max-width: 768px) {
+        font-size: 17px;
+        line-height: 1.5;
+      }
+    }
+  }
+}
+
+.text.auction-content {
+
+  .cmp-text {
+    width: 90%;
+    margin: auto;
+
+    @media screen and (max-width: 768px) {
+      width: 100%;
+    }
+
+    p {
+      font-size: 15px;
+      margin-bottom: 20px;
+      
+      @media screen and (max-width: 768px) {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+
+      a {
+        color: #004C8F;
+      }
+    }
+  }
+}
+
+.container.responsivegrid.auction-features {
+
+  & > .cmp-container {
+    display: flex;
+    align-items: center;
+    padding-bottom: 60px;
+    
+    @media screen and (max-width: 768px) {
+      align-items: flex-start;
+      flex-direction: column-reverse;
+      padding-bottom: 15px;
+    }
+
+    & > .container.responsivegrid {
+      padding-left: 75px;
+      width: 50%;
+
+      @media screen and (max-width: 1366px) {
+        padding-left: 65px;
+      }
+    
+      @media screen and (max-width: 1200px) {
+        padding-left: 60px;
+      }
+    
+      @media only screen and (max-width: 992px) {
+        padding: 15px 30px;
+        width: 100%;
+      }
+
+      & > .cmp-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        @media screen and (max-width: 768px) {
+          justify-content: space-between;
+        }
+      }
+
+      .teaser {
+        width: 33%;
+        padding: 15px 0 20px;
+
+        @media screen and (max-width: 768px) {
+          width: 48%;
+        }
+  
+        .cmp-teaser {
+  
+          .cmp-teaser__image {
+            padding-bottom: 15px;
+            position: relative;
+  
+            &::after {
+              position: absolute;
+              content: "";
+              left: 0;
+              right: 0;
+              bottom: 0;
+              height: 4px;
+              width: 50px;
+              background: #004c8f;
+              border-radius: 10px;
+              margin: 0;
+            }
+  
+            .cmp-image__image {
+              width: fit-content;
+              max-width: 100%;
+            }
+  
+          }
+  
+          .cmp-teaser__content {
+            
+            .cmp-teaser__description {
+              
+              p {
+                margin: 15px 0;
+                font-weight: 600;
+                text-transform: capitalize;
+                font-size: 15px;
+
+                @media screen and (max-width: 768px) {
+                  font-size: 14px;
+                  line-height: 18px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .image {
+      margin-top: -255px;
+
+      @media screen and (max-width: 768px) {
+        margin-top: unset;
+      }
+    }
+  }
+}
+
+.container.responsivegrid.buy-homes {
+
+   & > .cmp-container {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    list-style-type: none;
+    counter-reset: css-counter 0;
+    gap: 30px;
+    margin-bottom: 60px;
+    margin-top: 50px;
+    
+    @media screen and (max-width: 768px) {
+      justify-content: center;
+      margin-top: 50px;
+      margin-bottom: 30px;
+    }
+
+    .teaser {
+      padding: 30px 15px 30px;
+      position: relative;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 7.5px 0 rgb(0 0 0 / 10%);
+      counter-increment: css-counter 1;
+      width: 23%;
+      
+      @media screen and (max-width: 768px) {
+        width: 41%;
+        padding: 30px 15px 20px;
+      }
+      
+      &::after {
+        content: counter(css-counter);
+        cursor: text;
+        background-color: #e9f2fc;
+        width: 30px;
+        height: 30px;
+        display: inline-block;
+        text-align: center;
+        vertical-align: middle;
+        line-height: 30px;
+        border-radius: 50%;
+        position: absolute;
+        font-size: 12px;
+        font-weight: 700;
+        top: -15px;
+        right: -10px;
+      }
+
+      .cmp-teaser {
+        position: relative;
+        overflow: hidden;
+
+        &:hover {
+
+          .cmp-teaser__description p {
+            transform: translateY(0);
+          }
+        }
+
+        .cmp-teaser__image {
+          display: block;
+          margin-bottom: 15px;
+          width: 51px;
+          height: 54px;
+        }
+
+        .cmp-teaser__description {
+          font-size: 15px;
+
+          @media screen and (max-width: 768px) {
+            font-size: 14px;
+          }
+          
+          h4 {
+            margin-bottom: 19px;
+            font-weight: 600;
+
+            @media screen and (max-width: 768px) {
+              margin-bottom: 15px;
+            }
+          }
+          
+          p {
+            position: absolute;
+            font-weight: 600;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            padding: 25px 10px;
+            color: #000;
+            background-color: #e9f2fc;
+            transform: translateY(100%);
+            transition: transform 0.5s;
+            overflow: auto;
+
+            &::-webkit-scrollbar {
+
+              @media screen and (min-width: 768px) {
+                appearance: none;
+              }
+            }
+          }
+        }
+      }
+    }
+   }
+}
+
+.accordion.auction-accordion {
+  margin-bottom: 50px;
+
+  @media screen and (max-width: 768px) {
+    margin-bottom: 20px;
+  }
+
+    & > .cmp-accordion {
+  
+      & > .cmp-accordion__item {
+        border-bottom: 1px solid #004c8f55;
+  
+        .cmp-accordion__header {
+  
+          .cmp-accordion__button {
+            color: #000;
+            background: transparent;
+            cursor: pointer;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.1;
+            padding: 15px;
+            text-align: left;
+            text-decoration: none;
+            width: 100%;
+            margin: 0;
+            border: none;
+            outline: none;
+            display: flex;
+            justify-content: space-between;
+  
+            @media only screen and (max-width: 992px) {
+              font-size: 14px;
+              .cmp-accordion__title {
+                width: 93%;
+              }
+            }
+          }
+  
+          .cmp-accordion__icon::after {
+            content: '\e908';
+            font-size: 15px;
+            font-family: 'icomoon';
+            font-weight: 400;
+            color: #004C8F;
+          }
+  
+          .cmp-accordion__button.cmp-accordion__active {
+  
+            .cmp-accordion__icon::after {
+              content: "";
+            }
+          }
+        }
+      }
+  
+      .cmp-accordion__panel {
+  
+        &>.container>.cmp-container {
+          display: inline-block;
+          color: #000;
+          padding: 0px 15px 15px 15px;
+          text-align: left;
+          width: 100%;
+
+          p {
+            font-size: 15px;
+            
+            @media screen and (max-width: 768px) {
+              font-size: 14px;
+            }
+          }
+
+          ol {
+            list-style: decimal;
+            padding-left: 22px;
+
+            li {
+              font-size: 15px;
+              margin-bottom: 15px;
+
+              @media screen and (ma-width: 768px) {
+                font-size: 14px;
+              }
+
+              &::marker {
+                color: #004C8F;
+                font-weight: 700;
+              }
+            }
+          }
+        }
+      }
+  
+      .cmp-accordion__panel--expanded {
+        display: block;
+      }
+  
+      .cmp-accordion__panel--hidden {
+        display: block;
+      }
+    }
+}
+
+.rte {
+
+  .rte-wrap {
+
+    span.disclaimer-text {
+      font-size: 12px;
+      position: relative;
+      line-height: 18px;
+
+      &::before {
+        color: #004C8F;
+        content: "\f069";
+        font-size: 6px;
+        display: inline-block;
+        font-family: FontAwesome;
+        font-weight: normal;
+        text-rendering: auto;
+        top: 2px;
+        left: -5px;
+        position: absolute;
+        line-height: normal;
+      }
+
+    }
+  }
+}
+
+.container.responsivegrid.auction-footer {
+  background-color: #f2f2f2;
+  padding-top: 40px;
+  width: 100%;
+  margin-top: 50px;
+
+  @media screen and (max-width: 768px) {
+    margin-top: -20px;
+  }
+
+  .cmp-container {
+
+    @media screen and (max-width: 768px) {
+      display: block;
+      background-color: #004C8F;
+      border-radius: 20px 20px 0 0;
+      padding: 15px;
+    } 
+  }
+}
+
+.container.responsivegrid.auction-banner>.cmp-container .cmp-form .multi-select-dropdown .form-text-extended .cmp-form-text {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.multi-select-dropdown {
+  margin-bottom: 30px;
+}
+.multi-select-dropdown.mb-30{
+  margin-bottom: 30px;
+}
+.mb-30{
+  margin-bottom: 30px;
+}
+.multi-select-dropdown .form-text-extended.text .chosen-container-multi .chosen-choices {
+  max-height: 100px;
+  overflow-y: auto;
+  width: 100%;
+  padding: 6px 15px;
+  box-shadow: 0 0 5.5px 0 rgb(0 0 0 / 8%);
+  background-color: #fff;
+  color: #00334ecc;
+  border: none;
+  margin-bottom: 0;
+  font-size: 12px;
+  border-radius: 0;
+  display: inline-block;
+  line-height: 1.9;
+  vertical-align: top;
+  background-image: unset;
+}
+
+.chosen-container-multi .chosen-choices li.search-choice .search-choice-close {
+  transition: all 0.5s ease-in-out;
+}
+
+.multi-select-dropdown .chosen-container-multi .chosen-choices li.search-field input[type=text]{
+  font-size: 103%;
+  color: rgba(0,51,78,.8);
+}
+.container.responsivegrid.auction-banner > .cmp-container .mtr .cmp-form{
+  margin-top: 0;
+
+}
+.mt-25{
+  margin-top: 25px;
+}

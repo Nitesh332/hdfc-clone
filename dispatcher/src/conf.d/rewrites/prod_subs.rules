@@ -1,0 +1,8 @@
+<Location />
+AddOutputFilterByType SUBSTITUTE text/html
+SetOutputFilter SUBSTITUTE
+
+Substitute s|https://homeloans.hdfc.bank.in/content/housingdevelopmentfinancecorp/in/en/(.*).amp.html|https://homeloans.hdfc.bank.in/$1/amp|i
+Substitute s|https://homeloans.hdfc.bank.in/content/housingdevelopmentfinancecorp/in/en.amp.html|https://homeloans.hdfc.bank.in/amp|i
+
+</Location>

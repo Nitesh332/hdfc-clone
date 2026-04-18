@@ -1,0 +1,78 @@
+<amp-state id="goalTabk1${properties.tabIdAmp}">
+  <script type="application/json">
+      0
+  </script>
+</amp-state>
+
+<div class="a-fac">
+  <div class="a-ddb">
+      <div role="" tabindex="" class="a-goal-head a-ddav" [text]="myTextState${properties.tabIdAmp @context='html'}.myText"
+          on="tap:AMP.setState({ goalTab1${properties.tabIdAmp @context='html'}: !goalTab1${properties.tabIdAmp @context='html'} })">
+          <div>
+              <sly data-sly-list.item=${resource.children}>
+                  <sly data-sly-test="${item.name == 'tabsFieldset'}">
+                      <sly data-sly-list.listItem=${item.children}>
+                          <sly data-sly-test="${listItemList.first}">
+                              <p class="tab-title" data-sly-test="${listItem.tabTitle}">${listItem.tabTitle}</p>
+                               <amp-state id="myTextState${properties.tabIdAmp}">
+                                    <script type="application/json">
+                                        {"myText" : "${listItem.tabTitle @context='unsafe'}"}
+                                    </script>
+                                </amp-state>
+                          </sly>
+                      </sly>
+                  </sly>
+              </sly>
+          </div>
+      </div>
+
+      <div class="a-hy" [class]="goalTab1${properties.tabIdAmp @context='html'} ? 'show a-gaol-drp1' : 'a-hy a-gaol-drp1'">
+          <amp-selector class="a-tabs a-optn" role="tablist"
+              on="select:myTabPanel3${properties.tabIdAmp @context='html'}.toggle(index=event.targetOption, value=true),AMP.setState({ tabvalueInvest: event.targetOption })">
+              <sly data-sly-list.item=${resource.children}>
+                  <sly data-sly-test="${item.name == 'tabsFieldset'}">
+                      <sly data-sly-list.listItem=${item.children}>
+                          <div class="a-gaol-drp1 a-hyi" role="" tabindex="0"
+                              on="tap:AMP.setState({ goalTabk1${properties.tabIdAmp @context='html'}: ${listItemList.index @context='html'}, goalTab1${properties.tabIdAmp @context='html'}: !goalTab1${properties.tabIdAmp @context='html'}, myTextState${properties.tabIdAmp @context='html'}: {myText: '${listItem.tabTitle @context='html'}'}})"
+                              [class]="goalTabk1${properties.tabIdAmp @context='html'} == ${listItemList.index @context='html'} ? 'a-gaol-drp1 a-hyi' : 'a-gaol-drp1'"
+                              option="${listItemList.index}">
+                              <p class="tab-title" data-sly-test="${listItem.tabTitle}">${listItem.tabTitle}</p>
+                              <p class="tab-desc" data-sly-test="${listItem.tabDesc}">${listItem.tabDesc}</p>
+                          </div>
+                      </sly>
+                  </sly>
+              </sly>
+
+          </amp-selector>
+      </div>
+
+      <amp-selector id="myTabPanel3${properties.tabIdAmp}" class="tabpanels a-tbp3">
+          <sly data-sly-list.item=${resource.children}>
+              <sly data-sly-test="${item.name == 'tabsFieldset'}">
+                  <sly data-sly-list.listItem=${item.children}>
+                      <sly data-sly-test="${listItemList.first}">
+                          <div option="${listItemList.index}" selected>
+                              <div class="${listItem.isActive ? ' panel-active' : ''}">
+                                  <sly
+                                      data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}">
+                                  </sly>
+                              </div>
+                          </div>
+                      </sly>
+                      <sly data-sly-test="${!listItemList.first}">
+                          <div option="${listItemList.index}">
+                              <div class="${listItem.isActive ? ' panel-active' : ''}">
+                                  <sly
+                                      data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}">
+                                  </sly>
+                              </div>
+                          </div>
+                      </sly>
+
+                  </sly>
+              </sly>
+          </sly>
+      </amp-selector>
+
+  </div>
+</div>

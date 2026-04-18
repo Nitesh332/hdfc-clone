@@ -1,0 +1,10 @@
+<!--/* Page level clientlibs */-->
+<sly data-sly-list.categoriesList="${resource.children}">
+    <sly data-sly-test="${categoriesList.name == 'clientlibField'}">
+        <sly data-sly-list.item="${categoriesList.children}">
+            <sly data-sly-test.categories="${item.clientlibName}" />
+            <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientlib.css @ categories=categories}" />
+        </sly>
+    </sly>
+</sly>
+<!--/* End of Page level clientlibs */-->

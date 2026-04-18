@@ -1,0 +1,210 @@
+<div class="primary-menu">
+  <ul class="primary-menu-list">
+
+    <sly data-sly-list.pmMenuMf=${resource.children}>
+      <sly data-sly-test="${pmMenuMf.name == 'pmMenuFieldset'}">
+        <sly data-sly-list.pmMenuItems=${pmMenuMf.children}>
+
+          <li data-sly-test="${pmMenuItems.hasSubMenu}">
+            <a title="${pmMenuItems.pmMenuLinkTitle}" href="${pmMenuItems.pmMenuLinkAddress @extension='html'}"
+              class="primary-menu-link dd" id="${pmMenuItems.pmMenuLinkId}"
+              target="${pmMenuItems.checkNewTab ? '_blank' :'' }">${pmMenuItems.pmMenuLinkTitle}</a>
+
+            <div class="hover-wrap ${!wcmmode.edit ? 'hidden' : ''}" id="${pmMenuItems.pmMenuLinkId}-panel">
+              <div class="boxContainer">
+                <div class="adjust-wrap">
+
+                  <sly data-sly-test.searchPath="${pmMenuItems.cfRef}"></sly>
+                  <sly
+                    data-sly-use.menuModel="${'com.housingdevelopmentfinancecorp.core.models.HeaderMenuDetailsModel' @searchpath=searchPath }" />
+
+                  <sly data-sly-test="${pmMenuItems.hasListMenu}">
+                    <div class="list-cf-wrap grid-layout-col-${pmMenuItems.gridLayout}"
+                      style="width: ${pmMenuItems.listWidth @ context = 'styleToken'};">
+                      <sly data-sly-list.child="${menuModel.HeaderMenuModel}">
+                        <ul class="hover-nav-list frag-order-${child.fragOrder} ${child.listColumns}"
+                          data-sly-test="${child.cfType == 'listFrag'}">
+                          <li class="hover-nav-item">
+                            <a class="hover-nav-link" target="${child.targetTab}"
+                              href="${child.listTitleLink @extension='html'}"
+                              title="${child.listTitle @ context = 'html'}">
+                              <sly
+                                data-sly-use.headIcon="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=child.iconPath}" />
+                              <img data-src="${child.iconPath @ context='uri'}" width="${headIcon.imageWidth}"
+                                height="${headIcon.imageLength}" alt="${child.iconAltText}"
+                                class="hover-nav-icon lozad">
+                              <span>${child.listTitle @ context = 'html'}</span>
+                            </a>
+
+                            <ul class="hover-nav-sub-list">
+                              <sly data-sly-list.item=${child.listItems}>
+                                <li class="hover-sub-item">${item @ context = 'html'}</li>
+                              </sly>
+                            </ul>
+                          </li>
+                        </ul>
+                      </sly>
+                    </div>
+                  </sly>
+
+                  <div class="teaser-cf-wrap${pmMenuItems.hasListMenu ? '' : ' no-list-menu'}"
+                    data-sly-test="${pmMenuItems.hasSideMenu}">
+                    <sly data-sly-list.childTeaserDt="${menuModel.HeaderMenuModel}">
+                      <sly data-sly-test="${childTeaserDt.cfType == 'teaserFrag'}">
+                        <sly data-sly-list.item=${childTeaserDt.listItems}>
+                        
+                          <div class="nav-teaser-wrap">
+                            <div class="teaser-img-wrap">
+                              <sly
+                                data-sly-use.teaserImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=childTeaserDt.iconPath}" />
+                              <a href="${childTeaserDt.linkForTheImage}" target="${childTeaserDt.target}"
+                                data-sly-unwrap="${!childTeaserDt.linkForTheImage}">
+                                <img data-src="${childTeaserDt.iconPath @ context='uri'}"
+                                  width="${teaserImg.imageWidth}" height="${teaserImg.imageLength}"
+                                  alt="${childTeaserDt.iconAltText}">
+                              </a>
+                            </div>
+                            <div class="teaser-content-wrap">
+                              <p>
+                                ${item @ context = 'html'}
+                              </p>
+                            </div>
+                          </div>
+                        </sly>
+                      </sly>
+                    </sly>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li data-sly-test="${!pmMenuItems.hasSubMenu}"><a title="${pmMenuItems.pmMenuLinkTitle}"
+              target="${pmMenuItems.checkNewTab ? '_blank' :'' }" href="${pmMenuItems.pmMenuLinkAddress}"
+              class="primary-menu-link">${pmMenuItems.pmMenuLinkTitle}</a>
+          </li>
+
+        </sly>
+      </sly>
+    </sly>
+
+  </ul>
+</div>
+
+<div id="mn-menu">
+  <div class="mn-menu-wrap">
+    <ul class="mn-primary-menu">
+      <sly data-sly-list.pmMenuMfMobile=${resource.children}>
+        <sly data-sly-test="${pmMenuMfMobile.name == 'pmMenuFieldset'}">
+          <sly data-sly-list.pmMenuItemsMn=${pmMenuMfMobile.children}>
+            <sly data-sly-test="${pmMenuItemsMn.hasSubMenu}">
+              <li class="mn-primary-menu-item dd">
+                <a target="${pmMenuItemsMn.checkNewTab ? '_blank' :'' }" href="${pmMenuItemsMn.pmMenuLinkAddress}"
+                  class="mn-primary-menu-link dd">
+                  ${pmMenuItemsMn.pmMenuLinkTitle}
+                </a>
+                <ul class="mn-sub-menu">
+                  <li class="mn-back-btn"><a href="#mm-1">${pmMenuItemsMn.pmMenuLinkTitle}</a></li>
+                  <sly data-sly-test.searchPath="${pmMenuItemsMn.cfRef}"></sly>
+                  <sly
+                    data-sly-use.menuModel="${'com.housingdevelopmentfinancecorp.core.models.HeaderMenuDetailsModel' @searchpath=searchPath }" />
+                  <sly data-sly-test="${pmMenuItemsMn.hasListMenu}">
+                    <sly data-sly-list.listChild="${menuModel.HeaderMenuModel}">
+                      <sly data-sly-test="${listChild.cfType == 'listFrag'}">
+                        <li class="mn-sub-menu-item">
+                          <a href="${listChild.listTitleLink}" target="${listChild.targetTab}"
+                            class="mn-sub-menu-link mn-heading">${listChild.listTitle}</a>
+                        </li>
+                        <sly data-sly-list.item=${listChild.listItems}>
+                          <li class="mn-sub-menu-item">
+                            ${item @ context = 'html'}
+                          </li>
+                        </sly>
+                      </sly>
+                    </sly>
+                  </sly>
+
+                  <div class="teaser-cf-wrap" data-sly-test="${pmMenuItemsMn.hasSideMenu && pmMenuItemsMn.showMobile}">
+                    <sly data-sly-list.teaserChild="${menuModel.HeaderMenuModel}">
+                      <sly data-sly-test="${teaserChild.cfType == 'teaserFrag'}">
+                        <sly data-sly-list.item=${teaserChild.listItems}>
+                          <div class="nav-teaser-wrap">
+                            <div class="teaser-img-wrap">
+
+                              <sly
+                                data-sly-use.teaserIcon="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=teaserChild.iconPath}" />
+                              <a href="${teaserChild.linkForTheImage}" target="${teaserChild.target}"
+                                data-sly-unwrap="${teaserChild.linkForTheImage}">
+                                <img data-src="${teaserChild.iconPath @ context='uri'}" width="${teaserIcon.imageWidth}"
+                                  height="${teaserIcon.imageLength}" alt="${teaserChild.iconAltText}">
+                              </a>
+                            </div>
+                            <div class="teaser-content-wrap">
+                              <p>
+                                ${item @ context = 'html'}
+                              </p>
+                            </div>
+                          </div>
+                        </sly>
+                      </sly>
+                    </sly>
+                  </div>
+                </ul>
+              </li>
+            </sly>
+
+            <li class="mn-primary-menu-item" data-sly-test="${!pmMenuItemsMn.hasSubMenu}">
+              <a target="${pmMenuItemsMn.checkNewTab ? '_blank' :'' }" href="${pmMenuItemsMn.pmMenuLinkAddress}"
+                class="mn-primary-menu-link">
+                ${pmMenuItemsMn.pmMenuLinkTitle}
+              </a>
+            </li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+
+    <div class="mn-ec-menu">
+      <a href="javascript: void(0)" role="link" aria-label="${properties.ecBtnTitle}" class="mn-ec-menu-open">
+        ${properties.ecBtnTitle}
+      </a>
+    </div>
+
+    <ul class="mn-secondary-menu">
+      <sly data-sly-test.sdSearchPath="${properties.sdMenuCfRef}"></sly>
+      <sly
+        data-sly-use.sdModel="${'com.housingdevelopmentfinancecorp.core.models.HeaderMenuDetailsModel' @searchpath=sdSearchPath }" />
+      <sly data-sly-list.sdItem="${sdModel.HeaderMenuModel}">
+        <sly data-sly-list.item=${sdItem.secondaryMenuItem}>
+          <li class="mn-secondary-menu-item">
+            ${item @ context = 'html'}
+          </li>
+        </sly>
+      </sly>
+    </ul>
+
+    <div class="mn-main-footer">
+      <h6 class="mn-main-footer-heading">${properties.mnFooterHeading}</h6>
+      <sly data-sly-list.contactInfoMf=${resource.children}>
+        <sly data-sly-test="${contactInfoMf.name == 'mnCiFieldset'}">
+          <sly data-sly-list.contactInfoItems=${contactInfoMf.children}>
+            <div class="mn enquiry-info-div">
+              <p>${contactInfoItems.ciTitle}</p>
+              <span>
+                <a title="${contactInfoItems.hoverTitle}"
+                  target="${contactInfoItems.checkNewTabContact ? '_blank' :'' }" href="${contactInfoItems.ciLink}">
+                  <sly
+                    data-sly-use.contactIcon="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=contactInfoItems.ciIconPath}" />
+                  <img class="lozad" data-src="${contactInfoItems.ciIconPath @ context='uri'}"
+                    width="${contactIcon.imageWidth}" height="${contactIcon.imageLength}"
+                    alt="${contactInfoItems.ciAltText}">
+                  ${contactInfoItems.ciText @ context = 'html'}
+                </a>
+              </span>
+            </div>
+          </sly>
+        </sly>
+      </sly>
+    </div>
+  </div>
+</div>

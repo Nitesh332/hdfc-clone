@@ -1,0 +1,56 @@
+.youtube-container
+{
+    >.cmp-container{
+        margin-top:50px;
+    }
+    .youtube{
+        @media screen and (max-width:992px) {
+            overflow-x: auto;
+        }
+    }
+    table{
+
+        border-collapse: collapse;
+        
+        td,th{
+            border: 1px solid #ccc;
+            padding: 10px;
+            vertical-align: middle;
+        }
+        th{
+            background-color: #003D72;
+            color: #fff;
+            padding: 17px 25px;
+            font-size: 16px;
+            line-height: 18px;
+            font-weight: 600;
+            &:nth-child(1)
+            {
+                width: 25%;
+            }
+            &:nth-child(2)
+            {
+                width: 15%;
+            }
+            &:nth-child(3)
+            {
+                width: 45%;
+            }
+            &:nth-child(4)
+            {
+                width: 15%;
+            }
+        }
+        tbody{
+            tr:nth-child(even) {
+                background: #efefef;
+            }
+            tr{
+                a{
+                    text-decoration: underline;
+                    color:#003D72;
+                }
+            }
+        }
+    }
+}

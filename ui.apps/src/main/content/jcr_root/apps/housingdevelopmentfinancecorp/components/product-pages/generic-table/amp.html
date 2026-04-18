@@ -1,0 +1,13 @@
+<div class="a-rteTable">
+  <p class="a-tHead" data-sly-test="${properties.tableHeading}" data-sly-element="${properties.type}">${properties.tableHeading @context = "html"}</p>
+  <div class="a-trte" id="${properties.tableId}">
+    ${properties.tableRte @context = "html"}
+  </div>
+  <div class="a-tDisc" data-sly-test="${properties.tableDisclaimer}">
+    ${properties.tableDisclaimer @context = "html"}
+  </div>
+  <div class="action a-quote" data-sly-test="${properties.customQuoteBtn}">
+    <a title="${properties.customQuoteBtn}" href="/content/housingdevelopmentfinancecorp/in/en.html#getPopup" class="a-qotBtn" data-sly-test="${properties.getQuoteBtnUrl == 'javascript:void(0);'}">${properties.customQuoteBtn}</a>
+    <a title="${properties.customQuoteBtn}" href="${properties.getQuoteBtnUrl}" class="a-qotBtn" data-sly-test="${properties.getQuoteBtnUrl != 'javascript:void(0);'}">${properties.customQuoteBtn}</a>
+  </div>
+</div>

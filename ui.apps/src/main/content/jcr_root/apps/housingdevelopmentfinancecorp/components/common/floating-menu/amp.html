@@ -1,0 +1,28 @@
+<div class="a-ftr">
+    <ul class="a-ftrc">
+        <sly data-sly-list.floatMf=${resource.children}>
+            <sly data-sly-test="${floatMf.name == 'floatIcons'}">
+                <sly data-sly-list.floatItem=${floatMf.children}>
+                    <li id="${floatItem.floatId}" class="float-mobile ${floatItem.floatClass}" title="${floatItem.floatText}" data-sly-test.testMobile="${floatItem.showMobile}">
+                        <a title="${floatItem.floatText}" target="${floatItem.linkTarget}" href="${floatItem.floatLink}" data-sly-test="${floatItem.floatLink != 'javascript:void(0);'}">
+                            <span class="float-icon">
+                                <amp-img src="${floatItem.floatIconPath}" width="25" height="25" layout="intrinsic"
+                                    alt="${floatItem.floatIconAltText}">
+                                </amp-img>
+                            </span>
+                            <span>${floatItem.floatText}</span>
+                        </a>
+                        <a title="${floatItem.floatText}" target="${floatItem.linkTarget}" href="/content/housingdevelopmentfinancecorp/in/en/call-for-new-home-loan.html" data-sly-test="${floatItem.floatLink == 'javascript:void(0);'}">
+                            <span class="float-icon">
+                                <amp-img src="${floatItem.floatIconPath}" width="25" height="25" layout="intrinsic"
+                                    alt="${floatItem.floatIconAltText}">
+                                </amp-img>
+                            </span>
+                            <span>${floatItem.floatText}</span>
+                        </a>
+                    </li>
+                </sly>
+            </sly>
+        </sly>
+    </ul>
+</div>

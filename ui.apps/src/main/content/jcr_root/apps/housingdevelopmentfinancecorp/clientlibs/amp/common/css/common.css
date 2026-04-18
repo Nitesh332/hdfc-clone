@@ -1,0 +1,403 @@
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Bold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Light.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Bold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Light.woff2") format("woff2");
+}
+
+/* ------------ RALEWAY ------------- */
+
+@font-face {
+    font-family: 'Raleway';
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/Raleway-Light.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Raleway';
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/Raleway-Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Raleway';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/Raleway-Medium.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Raleway';
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/Raleway-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Raleway';
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/Raleway-Bold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Font Awesome 6 Free';
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-solid-900.woff2') format('woff2');
+    font-weight: 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Font Awesome 6 Free';
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-regular-400.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Font Awesome 6 Free';
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-brands-400.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "icomoon";
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.ttf");
+    font-weight: normal;
+    font-display: swap;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Glyphicons Halflings";
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/glyphicons-halflings-regular.woff2");
+    font-weight: 400;
+    font-display: swap;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "FontAwesome";
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/fontawesome-webfont.woff2");
+    font-weight: 400;
+    font-display: swap;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-light.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-medium.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-semibold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-bold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-extrabold.woff2') format('woff2');
+}
+
+/*@font-face {
+    font-family: "icomoon";
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.eot");
+    src: url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.eot?#iefix'") format("embedded-opentype"),
+        url("/content/housingdevelopmentfinancecorp/resources/fonts/fonts/icomoon.ttf") format("truetype"),
+        url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.woff?6t37sc") format("woff"),
+        url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.svg") format("svg");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}*/
+
+
+/* hdfc common css  */
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    color: #000;
+    vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1.5;
+    scroll-behavior: smooth;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: "";
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+* {
+    font-family: Titillium Web, sans-serif;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+
+.a-cnt {
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+a,
+button {
+    cursor: pointer;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+sub,
+sup {
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+.homepage-common-title .cmp-title__text {
+  font-size: 24px;
+  line-height: 32px;
+  padding: 0 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px){
+	.a-ampCnt{
+     width: 100%;
+    max-width: 425px;
+    margin: 0 auto;
+}
+}
+
+
+/* hdfc common css  */
+.amp-sidebar-mask{
+display: none
+}
+
+amp-selector [option][selected]{
+outline: none;
+    border: none;
+}
+
+/* header search icon*/
+.image-text.image-text-flex.search-icon{
+  display: none
+}

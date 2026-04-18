@@ -1,0 +1,9 @@
+<div class="form-text-extended text">
+  <div class="cmp-form-text">
+    <label class="cmp-form-text__label ${properties.isRequired ? 'field-required' : '' @ context='text'}" for="${properties.inputId @ context='text'}">${properties.title @ context='text'}</label>
+    <select data-placeholder="${properties.placeholder @ context='text'}" title="${properties.inputTitleAttr @ context='text'}" multiple class="cmp-input__field cmp-form-text__text chosen-input ${properties.isRequired ? 'validate-required-cls' : '' @ context='text'}" id="${properties.inputId @ context='text'}" name="${properties.inputName @ context='text'}" data-validation="${properties.isRequired ? 'required' : '' @ context='text'}" data-error-msg="${properties.dataValidationErrorMsg @ context='text'}">
+      <option value="">${properties.placeholder @ context='text'}</option>
+    </select>
+    <span class="error-txt"></span>
+  </div>
+</div>

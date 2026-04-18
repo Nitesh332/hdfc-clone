@@ -1,0 +1,12 @@
+<div class="must-watch-content">
+  <sly data-sly-list.item=${resource.children}>
+    <sly data-sly-test="${item.name == 'videoField'}">
+      <sly data-sly-list.listItem=${item.children}>
+        <div class="video_content">
+          <iframe data-src="${listItem.videoiframe @ context='text'}" class="lozad" title="Youtube Video"> </iframe>
+          <h2 class="postTitle"><a href="${listItem.linkRedirection @ context='text'}">${listItem.videoDesc @ context='text'}</a></h2>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>

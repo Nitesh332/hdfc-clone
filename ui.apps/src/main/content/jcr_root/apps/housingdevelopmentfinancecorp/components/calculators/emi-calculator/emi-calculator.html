@@ -1,0 +1,132 @@
+<div class="calculator-div${properties.pieChart ? ' calc-with-chart' : ''} ">
+  <div class="calculator-range-inputs-div">
+    <div class="calculator-title" data-sly-test="${properties.calculatorTitle}">
+      ${properties.calculatorTitle @context='html'}
+    </div>
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="loan-amt-range" class="calculator-inp-label">${properties.loanAmountLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="loan-amt-inp" value="${properties.loanAmountValue @ context='text'}"
+            maxlength="12" />
+        </div>
+      </span>
+      <input type="range"  class="range-input" id="loan-amt-range" min="${properties.minHiddenLoanValue @ context='text'}"
+        max="${properties.maxHiddenLoanValue @ context='text'}" step="1" value="${properties.loanAmountValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minLoanSliderAmt @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxLoanSliderAmt @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="tenure-range" class="calculator-inp-label">${properties.tenureLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="tenure-inp" value="${properties.tenureValue @ context='text'}"
+            maxlength="2" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="tenure-range" min="${properties.minHiddenTenureValue @ context='text'}"
+        max="${properties.maxHiddenTenureValue @ context='text'}" step="1" value="${properties.tenureValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minTenureSliderAmt @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxTenureSliderAmt @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="rate-range" class="calculator-inp-label">${properties.roiLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="rate-inp" value="${properties.roiValue @ context='text'}" maxlength="6" />
+          <span class="input-suffix">%</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="rate-range" min="${properties.minHiddenRoiValue @ context='text'}" max="${properties.maxHiddenRoiValue @ context='text'}"
+        step="0.01" value="${properties.roiValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minRoiSliderAmt @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxRoiSliderAmt @ context='text'}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="result-div">
+  
+    <div class="emi calculator-result-div">
+      <div class="result-wrapper-div ${!properties.pieChart ? 'no-division' : ''}">
+        <div class="result-wrap">
+          <label class="result-label">${properties.monthlyEmiLabel @ context='text'}
+          </label>
+          <span>
+            <div class="result-output main-output" id="monthly-emi">
+              <span>₹</span>198341
+            </div>
+            <a href="${properties.viewDetailsUrl}" class="emi result-details-link"
+              data-sly-test="${properties.viewDetails @ context='text'}">${properties.viewDetails @ context='text'}</a>
+          </span>
+        </div>
+  
+        <div>
+          <div class="result-wrap">
+            <label class="result-label">${properties.principalAmtLabel @ context='text'}
+              <div class="pie-arrow pa"></div>
+            </label>
+            <span>
+              <div class="result-output" id="principal-amt">
+                <span>₹</span>198341
+              </div>
+            </span>
+          </div>
+    
+          <div class="result-wrap">
+            <label class="result-label">${properties.interestAmountLabel @ context='text'}
+              <div class="pie-arrow ia"></div>
+            </label>
+            <span>
+              <div class="result-output" id="interest-amt">
+                <span>₹</span>198341
+              </div>
+            </span>
+          </div>
+    
+          <div class="result-wrap">
+            <label class="result-label">${properties.totalAmountLabel @ context='text'}</label>
+            <span>
+              <div class="result-output" id="total-amt">
+                <span>₹</span>198341
+              </div>
+            </span>
+          </div>
+  
+          <div class="need-info-wrap">
+            <a class="need-info" href="${properties.needInfoUrl}">${properties.needInfo @ context='text'}</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="calculator-chart-div" id="emi-chart-calculator" data-sly-test="${properties.pieChart @ context='text'}"></div>
+    </div>
+    <div class="result-redirections" data-sly-test="${!properties.forProduct}">
+      <a href="${properties.applyOnlineUrl}" class="calc-apply-online ss ${properties.classForForm @ context='text'}" 
+      title="${properties.applyOnline @ context='text'}" target="${properties.checkNewTabApply ? '_blank' :'' }"  data-sly-test="${properties.applyOnline}">${properties.applyOnline @ context='text'}</a>
+      <a href="${properties.letUsContactYouUrl}"
+        class="calc-contact-you" title="${properties.letUsContactYou @ context='text'}" target="${properties.checkNewTabContact ? '_blank' :'' }"
+        data-sly-test="${properties.letUsContactYou}">${properties.letUsContactYou @ context='text'}</a>
+    </div>
+  </div>
+</div>
+
+<div class="result-redirections product-page-ctas" data-sly-test.pdpTest="${properties.forProduct}">
+  <a href="${properties.applyOnlineUrl}" class="calc-apply-online ss ${properties.classForForm @ context='text'}" 
+  title="${properties.applyOnline @ context='text'}" target="${properties.checkNewTabApply ? '_blank' :'' }"  data-sly-test="${properties.applyOnline}">${properties.applyOnline @ context='text'}</a>
+  <a href="${properties.letUsContactYouUrl}"
+    class="calc-contact-you" title="${properties.letUsContactYou @ context='text'}" target="${properties.checkNewTabContact ? '_blank' :'' }"
+    data-sly-test.contactBtnTest="${properties.letUsContactYou}">${properties.letUsContactYou @ context='text'}</a>
+</div>
+
+
+<input type="hidden" value="${properties.datalayerBannerFormName @ context='text'}" name="calFormName">
+<input type="hidden" value="${properties.datalayerBannerFormId @ context='text'}" name="calFormId">

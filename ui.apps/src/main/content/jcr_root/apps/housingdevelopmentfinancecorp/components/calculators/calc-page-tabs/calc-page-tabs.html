@@ -1,0 +1,15 @@
+<div class="calc-page-tabs-wrap">
+  <ul class="calc-page-tabs-list">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'calcTabLinkFieldset'}">
+        <sly data-sly-list.cal=${item.children}>
+          <li>
+            <span class="calc-page-tab${cal.defaultActive ? ' active-tab' : '' }">
+              <a title="${cal.tabText}" href="${cal.tabLink}" class="calc-page-tab-link" target="${cal.checkNewTab ? '_blank' : '' }">${cal.tabText}</a>
+            </span>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>

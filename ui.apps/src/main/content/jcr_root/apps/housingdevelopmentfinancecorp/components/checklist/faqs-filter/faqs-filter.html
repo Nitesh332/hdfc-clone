@@ -1,0 +1,26 @@
+<div class="white-wrapper">
+  <div class="filter-text">
+    <h3>${properties.filterTitle}</h3>
+  </div>
+  <div class="loanRequirements">
+    <div class="residentNriTab">
+      <div class="labelFilter">
+        <p>${properties.filterLabel}</p>
+      </div>
+      <div class="tabsForFilter">
+        <sly data-sly-list.filterTabsList="${resource.children}">
+          <sly data-sly-test="${filterTabsList.name == 'filterList'}">
+            <sly data-sly-list.filterTabsListItem="${filterTabsList.children}">
+              <a href="#" class="filterTabs ${filterTabsListItem.checkForActiveTab ? 'active' : '' }"
+                data-target="${filterTabsListItem.tabTarget @ context='text'}">${filterTabsListItem.tabName}</a>
+            </sly>
+          </sly>
+        </sly>
+      </div>
+    </div>
+  </div>
+  <div class="filterButton">
+    <a href="${properties.aLink}" class="filter-btn-link white-arrow-btn"
+      title="${properties.aTitle}">${properties.aText}</a>
+  </div>
+</div>

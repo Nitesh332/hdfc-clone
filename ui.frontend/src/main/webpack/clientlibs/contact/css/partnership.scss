@@ -1,0 +1,444 @@
+// Partnership scss styles
+
+.container.responsivegrid.form-page-wrap {
+
+  .container.responsivegrid.grievance-title {
+    margin: 0;
+    padding: 6px 0 0 35px;
+    max-width: 760px;
+
+    @media screen and (max-width: 991px) {
+      padding: 0;
+      margin: 0 20px;
+    }
+  }
+
+  .container.responsivegrid.img-container {
+    left: unset;
+    width: 41%;
+    position: relative;
+    margin: 0;
+    max-width: 100%;
+    background-position: unset;
+    background-repeat: unset;
+    background-size: unset;
+    
+    @media only screen and (max-width: 1940px){
+      max-width: 705px;
+    }
+    @media only screen and (max-width: 1680px){
+      max-width: 585px;
+    }
+    @media only screen and (max-width: 1600px){
+      max-width: 545px;
+    }
+    @media only screen and (max-width: 1440px){
+      max-width: 460px;
+    }
+  }
+}
+
+.container.responsivegrid.img-container {
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    left: 0;
+    position: fixed;
+    width: 30%;
+
+    @media only screen and (max-width: 991px){
+        display: none;
+    }
+
+    .cmp-container {
+        position: relative;
+    }
+
+    .image {
+        .cmp-img {
+            .cmp-image__image {
+                position: absolute;
+            }
+        }
+    }
+
+    &.img-wrapper {
+        position: relative;
+
+        .image {
+            .cmp-image {
+                height: 600px;
+
+                .cmp-image__image {
+                    object-fit: cover;
+                    height: 90%;
+                    object-position: left top;
+                }
+            }
+        }
+    }
+}
+
+.container.responsivegrid.form-container {
+    .cmp-form {
+        display: flex;
+        flex-wrap: wrap;
+
+        .form-text-extended {
+            display: inline-block;
+            margin: 0 50px 19px 0;
+            width: 260px;
+
+            @media only screen and (max-width: 768px) {
+                width: 100%;
+                max-width: unset;
+                margin: unset;
+                margin-bottom: 37px;
+            }
+
+            .cmp-form-text {
+                label {
+                    &.field-required::after {
+                        color: #004C8F;
+                        content: "*";
+                        font-size: 14px;
+                        display: inline-block;
+                        -webkit-font-smoothing: antialiased;
+                        font-style: normal;
+                        font-weight: 700;
+                        -moz-osx-font-smoothing: grayscale;
+                        top: -2px;
+                        position: absolute;
+                        line-height: normal;
+                        margin-left: 3px;
+                    }
+                }
+            }
+
+            .cmp-form-text__text {
+                background: transparent;
+                border: none;
+                border-bottom: 1px solid #e5e5e5;
+                box-shadow: none;
+                color: #000;
+                font-size: 17px;
+                font-weight: 400;
+                line-height: 1.8;
+                width: 100%;
+                transition: .25s all ease-in;
+                padding: 7px 0px 3px 0px;
+
+                &:focus {
+                    border-bottom: 1px solid #000;
+                    transition: .25s all ease-in;
+                }
+
+                &::placeholder {
+                    color: #b2b2b2;
+                }
+            }
+
+            .cmp-form-text__textarea {
+                border-radius: 0px;
+                box-shadow: none;
+                border-top: none;
+                border-right: none;
+                border-left: none;
+                border-image: initial;
+                border-bottom: 1px solid #e5e5e5;
+                float: none;
+                opacity: 1;
+                width: 100%;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 1.8;
+                transition: .25s all ease-in;
+                padding: 7px 0px 1px 0px;
+
+                &:focus {
+                    border-bottom: 1px solid #000;
+                    -webkit-transition: 0.25s all ease-in;
+                    transition: 0.25s all ease-in;
+                }
+
+                &::placeholder {
+                    color: #B2B2B2;
+                }
+            }
+
+            &.text.otp-container {
+                margin: 0 65px 5px 0;
+
+                @media only screen and (max-width: 768px) {
+                    margin: 0 0px 5px 0;
+                }
+            }
+        }
+
+        .patnership-option {
+            display: inline-block;
+            margin: 0 50px 25px 0;
+            width: 260px;
+            position: relative;
+
+            &::after {
+                content: "\f078";
+                font-family: "Font Awesome 6 Free";
+                font-size: 11.2px;
+                font-weight: 900;
+                right: 2px;
+                pointer-events: none;
+                position: absolute;
+                bottom: 9px;
+                color: #000;
+                top: 32px;
+
+            }
+
+            @media only screen and (max-width: 768px) {
+                width: 100%;
+                max-width: unset;
+                margin: 0 0px 37px 0;
+            }
+
+            .cmp-form-options {
+                display: flex;
+                flex-wrap: wrap;
+                flex-direction: column;
+            }
+
+            .cmp-form-options__label {
+
+                &.field-required:after {
+                    color: #004C8F;
+                    content: "*";
+                    font-size: 14px;
+                    display: inline-block;
+                    -webkit-font-smoothing: antialiased;
+                    font-style: normal;
+                    font-weight: 700;
+                    -moz-osx-font-smoothing: grayscale;
+                    top: -2px;
+                    position: absolute;
+                    line-height: normal;
+                    margin-left: 3px;
+                }
+            }
+
+            .cmp-form-options--drop-down {
+                .cmp-form-options__field {
+                    border-bottom: 1px solid #878787;
+                    color: #000;
+                    opacity: 0.3;
+                }
+            }
+
+            .cmp-form-options--drop-down.valid {
+                .cmp-form-options__field {
+                    color: #333;
+                }
+            }
+
+            .cmp-form-options__field {
+                width: 100%;
+                background: transparent;
+                border: none;
+                border-bottom: 1px solid #e5e5e5;
+                font-size: 18px;
+                font-weight: 400;
+                border-radius: 0;
+                line-height: 1.8;
+                padding: 7.9px 0px 0px;
+                appearance: none;
+                transition: all .25s ease-in;
+
+                &.cmp-form-options__field--drop-down {
+                    padding-right: 30px;
+                }
+
+                &:focus {
+                    border-bottom: 1px solid #000;
+                    -webkit-transition: 0.25s all ease-in;
+                    transition: 0.25s all ease-in;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    padding: 7px 0 5px;
+                }
+            }
+
+            &.dropdown-no-asterisk {
+                .cmp-form-options__label.field-required:after {
+                    content: "";
+                }
+            }
+        }
+
+        .partnership-checkbox {
+            margin-bottom: 32px;
+
+            @media only screen and (max-width: 768px) {
+                margin-bottom: 29px;
+            }
+
+            .cmp-form-options {
+                .cmp-form-options__field {
+                    display: none;
+                }
+
+                .cmp-form-options__legend {
+                    display: none;
+                }
+
+                .cmp-form-options__field-label {
+                    position: relative;
+                    padding-left: 24px;
+                    display: flex;
+                    cursor: pointer;
+
+                    &::before {
+                        appearance: none;
+                        background: #e7e7e7;
+                        border-radius: 2px;
+                        box-shadow: inset 0 0 0 2.4em #fefefe, 0 0 0 0.1em #a9aaa9;
+                        content: "";
+                        cursor: pointer;
+                        display: inline-block;
+                        height: 14px;
+                        left: 0;
+                        margin: 0;
+                        padding: 0;
+                        position: absolute;
+                        top: 7px;
+                        transition: 0.2s;
+                        width: 14px;
+                    }
+
+                    .cmp-form-options__field--checkbox:checked+.cmp-form-options__field-description::before {
+                        content: '';
+                        background: none;
+                        border: 1px solid #004C8F;
+                        border-width: 0 0.15em 0.21em 0;
+                        display: inline-block;
+                        height: 20px;
+                        left: 8px;
+                        margin-left: 0;
+                        position: absolute;
+                        top: -1px;
+                        transform: rotate(45deg);
+                        width: 6px;
+                        font-family: "Font Awesome 6 Free";
+                        font-size: 0.45em;
+                    }
+
+                    .cmp-form-options__field-description {
+                        font-size: 12px;
+                        font-weight: 400;
+                        cursor: pointer;
+                        color: #808080;
+                        margin: 5px 0px 0px 0px;
+                        line-height: 18px;
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 14px;
+                            color: #4c4c4c;
+                        }
+
+                        &::after {
+                            color: #004C8F;
+                            content: "*";
+                            font-size: 12px;
+                            display: inline-block;
+                            font-style: normal;
+                            font-weight: bolder;
+                            position: absolute;
+                            line-height: normal;
+                            margin-left: 4px;
+                            margin-top: -3px;
+                        }
+                    }
+
+                    .cmp-form-options__field--checkbox {
+                        width: fit-content;
+                        appearance: none;
+                        visibility: hidden;
+                    }
+                }
+            }
+
+            &.checkbox-no-asterisk {
+                .cmp-form-options .cmp-form-options__field-label .cmp-form-options__field-description::after {
+                    content: "";
+                }
+            }
+        }
+
+        .partnership-radiobtn {
+
+            .cmp-form-options {
+                display: flex;
+
+                .cmp-form-options__legend {
+                    color: #000;
+                    font-size: 20px;
+                    font-weight: 400;
+                }
+            }
+        }
+
+        .button {
+            @media only screen and (max-width: 768px) {
+                display: flex;
+            }
+
+            .cmp-form-button {
+                font-size: 1pc;
+                font-weight: 700;
+                letter-spacing: normal;
+                margin: 0 0 10px;
+                outline: none;
+                position: relative;
+                border: 1px solid #004C8F;
+                padding: 4px 30px;
+                position: relative;
+                text-align: left;
+                min-width: auto;
+                background: #004C8F;
+                color: #fff;
+                border-radius: 4px;
+                line-height: 24px;
+                transition: all 0.5s linear 0.1s;
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 16px;
+                    padding: 8px 39px;
+                    line-height: 20px;
+                    margin: 0px 0px 0px;
+                }
+
+                &:hover {
+                    color: #004C8F;
+                    background: #fff;
+                }
+            }
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: 400;
+            position: relative;
+            line-height: 16px;
+            color: #333;
+            display:block;
+        }
+    }
+
+    .container.responsivegrid.otp-wrapper {
+        min-height: 600px;
+        display: none;
+
+        @media only screen and (max-width:991px) {
+            min-height: unset;
+        }
+    }
+}

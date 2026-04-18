@@ -1,0 +1,18 @@
+
+
+<!-- <h4 class="section-heading">Check Eligibility</h4> -->
+<h4 data-sly-test="${properties.quicklinksheading}" class="section-heading">${properties.quicklinksheading}</h4>
+<div class="link-wraper">
+    <ul class="brand-links list-unstyled">
+        <sly data-sly-list.quicklinksMultifield=${resource.children}>
+            <sly data-sly-test="${quicklinksMultifield.name == 'quicklinkCardsFieldset'}">
+              <sly data-sly-list.quicklinksMultifieldItems=${quicklinksMultifield.children}>
+                <li class="${quicklinksMultifieldItems.fileIcon}">
+                  <a href="${quicklinksMultifieldItems.urlLink}" target="${quicklinksMultifieldItems.checkNewTab ? '_blank' :'' }">${quicklinksMultifieldItems.quicklinkstitle}</a>
+                </li>
+              </sly>
+            </sly>
+          </sly> 
+    </ul>
+</div>
+

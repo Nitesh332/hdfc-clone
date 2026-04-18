@@ -1,0 +1,31 @@
+RewriteRule ^/amp$ /content/housingdevelopmentfinancecorp/in/en.amp.html [PT,L]
+RewriteRule ^/(.*)/amp$ /content/housingdevelopmentfinancecorp/in/en/$1.amp.html [PT,L]
+
+RewriteRule ^/$ /content/housingdevelopmentfinancecorp/in/en.html [PT,L]
+RewriteRule ^/content/housingdevelopmentfinancecorp/in/en$ / [R=301,L]
+
+RewriteRule ^(.*)/$ $1 [R=301,L]
+
+ErrorDocument 404 /content/housingdevelopmentfinancecorp/in/en/page-not-found.html
+
+###Extension less Redirection ###
+
+    RewriteRule ^/calculator/(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+    RewriteRule ^/calculators$ https://%{HTTP_HOST}/calculators/home-loan-emi-calculator [R=301,L]
+    RewriteCond %{REQUEST_URI} !^/content/experience-fragments/
+    RewriteRule ^/(.*).html$ /$1 [R=301,L]
+    RewriteCond %{REQUEST_URI} !^.*\.(js|tff|woff|css|jpg|gif|svg|png|jpeg|pdf|ico|mp4)
+    RewriteRule ^/content/housingdevelopmentfinancecorp/in/en/(.*)$ /$1 [R=301,L]
+    RewriteCond %{REQUEST_URI} !^/(apps|content|etc|libs|system|tmp|var|services|images)
+    RewriteCond %{REQUEST_URI} !^.*\.(js|tff|woff|css|jpg|gif|svg|png|jpeg|pdf|ico|xml)
+    RewriteCond %{REQUEST_URI} !^/robots.txt
+    RewriteRule ^/(.*)$ /content/housingdevelopmentfinancecorp/in/en/$1.html [PT,L]
+
+####Rule for sitemap####
+RewriteRule ^/en.sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en.sitemap.xml [PT,L]
+
+###rule for robots.txt###
+
+RewriteRule ^/robots.txt$ /content/housingdevelopmentfinancecorp/in/robots.txt [PT,L]
+
+

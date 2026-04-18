@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workspaceFilter version="1.0">
-    <filter root="/apps/hdfcbankpws/clientlibs"/>
-    <filter root="/apps/hdfcbankpws/components"/>
-    <filter root="/apps/hdfcbankpws/i18n"/>
-    <filter root="/apps/sling" />
+    <filter root="/apps/housingdevelopmentfinancecorp/clientlibs"/>
+    <filter root="/apps/housingdevelopmentfinancecorp/components"/>
+    <filter root="/apps/housingdevelopmentfinancecorp/i18n"/>
 </workspaceFilter>

@@ -1,0 +1,14 @@
+<div class="investor-tabs-wrap">
+  <div class="dropdown-active-item"></div>
+  <ul class="investor-tab-list ${properties.lineStyle}">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'tabsFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="slider-tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.tabId @ context='text'}">
+            <a href="${listItem.tabLink}" class="slider-tab-link">${listItem.tabText}</a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>

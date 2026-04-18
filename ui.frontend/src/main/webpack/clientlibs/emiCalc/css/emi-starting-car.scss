@@ -1,0 +1,139 @@
+.emi-starting-card-teaser{
+    position: fixed;
+    bottom: 0;
+    margin: auto;
+    width: 100%;
+    z-index: 1;
+    pointer-events: none;
+
+  @media screen and (max-width: 992px) {
+    position: unset;
+    margin: 30px 0 0px;
+    display: inline-block;
+  }
+  
+    .cmp-teaser{
+        .cmp-teaser__content{
+            display: flex;
+            justify-content: space-around;
+            max-width: 1012px;
+            min-height: 82px;
+            margin: 0 auto;
+            // margin-top: 0;
+            background-color: #99b7d2;
+            padding: 20px 42px 18px 40px;
+            border-radius:7px;
+            align-items: center;
+            pointer-events: all;
+
+            @media only screen and (max-width: 992px) {
+                flex-direction: column;
+                margin: 0px 20px;
+                padding: 20px 42px 20px 40px;
+              }
+            .cmp-teaser__pretitle{
+                font-weight: 700;
+                font-size: 16px;
+                color: #333333;
+                @media only screen and (max-width: 992px) {
+                    font-size: 24px;
+                    line-height: 38px;
+                    text-align: center;
+                    max-width: 200px;
+                }
+            }
+            .cmp-teaser__title
+            {
+                font-weight: 700;
+                font-size: 16px;
+                .cmp-teaser__title-link
+                {
+                    color: #333333;
+                }
+                @media only screen and (max-width: 992px) {
+                    font-size: 24px;
+                    line-height: 38px;
+                    text-align: center;
+                    max-width: 200px;
+                }
+  
+            }
+            .cmp-teaser__description{
+                font-size: 16px;
+                text-align: center;
+                font-weight: 600;
+                @media only screen and (max-width: 992px) {
+                    margin-top: 8px;
+                }
+                
+                p{ 
+                    color: #333333;
+                }
+                
+            }
+
+            .cmp-teaser__action-container{
+                display: flex;
+                gap: 23px;
+                align-items: center;
+                @media only screen and (max-width: 992px) {
+                    flex-direction: column;
+                    margin-top: 19px;
+                  }
+
+                .cmp-teaser__action-link{
+                    background-color: #004c8f;
+                    border: 1px solid #004c8f;
+                    border-radius: 4px;
+                    color: #fff;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 18px;
+                    margin-top: 0;
+                    outline: none;
+                    padding: 13px 33px;
+                    text-align: center;
+                    text-decoration: none;
+                    text-transform: capitalize;
+
+                    &:hover {
+                        background-color: #fff;
+                        color: #004C8F;
+                    }
+
+                    @media only screen and (max-width: 992px) {
+                      gap: 23px;
+                    }
+                }   
+            }
+        }
+    }
+}
+
+.anchor-btn{
+    .anchor-btn-wrap{
+        .blue-static-btn{
+            background-color: #004c8f;
+            border: 1px solid #004c8f;
+            border-radius: 4px;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 28px;
+            margin-top: 0;
+            outline: none;
+            padding: 10px 22px;
+            text-align: center;
+            text-decoration: none;
+            text-transform: capitalize;
+            width: 100%;
+        }
+    }   
+}
+
+.emi-start-text{
+    .cmp-text{
+        text-align: center;
+        font-weight: 600;
+    }
+}

@@ -1,0 +1,293 @@
+// title style guide
+.home-loan-article {
+  margin: 40px 0px 0;
+  padding: 25px 0 20px;
+
+  .cmp-title__text {
+    font-size: 40px;
+    font-weight: 700;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.15;
+    letter-spacing: normal;
+    text-align: center;
+    color: #000;
+
+    @media screen and (max-width: 992px) {
+      font-size: 30px;
+    }
+
+    @media screen and (max-width: 768px) {
+      font-size: 28px;
+      margin: 20px 0px;
+    }
+  }
+}
+
+// HOMEPAGE ARTICLES TEASER STYLE GUIDE
+.articles>.cmp-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 15px;
+  margin-bottom: 65px;
+}
+
+.articles {
+  width: 25%;
+}
+
+.container.responsivegrid.video-gallery>.cmp-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.related-videos {
+  max-width: 243px;
+  min-width: 243px;
+  min-height: 100%;
+
+  @media only screen and (max-width: 768px) {
+    // max-width: 243px;
+    min-width: 140px;
+  }
+}
+
+.videos-teaser {
+  background-color: #fff;
+  border: solid 1px rgba(229, 229, 229, 0.8);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+  height: 100%;
+  width: 100%;
+  transition: all 0.5s linear 0.1s;
+
+  @media only screen and (max-width: 768px) {
+    border: none;
+    border-radius: 3px;
+  }
+
+  &:hover {
+    box-shadow: 0 4px 27px 0 rgb(0 0 0 / 25%);
+    cursor: pointer;
+  }
+
+  .cmp-image {
+    height: 133px;
+
+
+    @media only screen and (max-width: 992px) {
+      width: auto;
+      height: auto;
+    }
+  }
+
+  .cmp-image__image {
+    width: 100%;
+    height: 100%;
+    display: block !important;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .cmp-teaser__content {
+    padding: 20px;
+    text-align: left;
+
+    @media only screen and (max-width: 768px) {
+      padding: 16px 0;
+    }
+
+    .cmp-teaser__title {
+      font-weight: 600;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: 1.5;
+      letter-spacing: normal;
+      text-transform: capitalize;
+      padding: 8px 14px;
+      display: inline-block;
+      border-radius: 6px;
+      background-color: #CCDBE9;
+      margin-bottom: 15px;
+      font-size: 12px;
+      color: #000;
+    }
+
+    .cmp-teaser__description {
+      a {
+        font-size: 13px;
+        line-height: 1.1;
+        font-weight: 600;
+        font-stretch: normal;
+        font-style: normal;
+        letter-spacing: normal;
+        color: #18475f;
+        margin-bottom: 10px;
+
+        &:hover {
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .articles>.cmp-container {
+    display: grid;
+    gap: 15px;
+    justify-content: center;
+    grid-template-columns: auto auto;
+    padding: 0;
+    margin-bottom: 85px;
+
+    .articles-teaser {
+      width: unset;
+      border: none;
+      border-radius: 0;
+
+      .cmp-teaser__content {
+        padding: 20px 1px;
+
+        .cmp-teaser__title {
+          display: none;
+        }
+
+        .cmp-teaser__description>p {
+          font-size: 15px;
+
+          @media screen and (max-width: 768px) {
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .articles>.cmp-container {
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+.container.responsivegrid.video-gallery.landing-video-popup {
+  .cmp-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 0;
+
+    @media screen and (max-width:768px) {
+      justify-content: unset;
+      overflow-x: scroll;
+      overflow-y: hidden;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+    }
+
+    .related-videos {
+      margin-top: 28px;
+      vertical-align: top;
+      width: 30%;
+      max-width: unset;
+      min-width: unset;
+
+      @media only screen and (max-width: 991px) {
+        margin-top: 15px;
+        margin-right: 15px;
+      }
+
+      @media only screen and (max-width: 768px) {
+        margin-right: 15px;
+        width: 60%;
+      }
+
+      @media only screen and (max-width: 540px) {
+        width: 90%;
+      }
+
+      &:last-child{
+        margin-right: 0;
+      }
+      .videos-teaser {
+        background-color: transparent;
+        border: 0;
+        border-radius: unset;
+        cursor: pointer;
+
+        &:hover {
+          box-shadow: unset;
+        }
+
+        .cmp-image {
+          height: 335px;
+          @media screen and (max-width:992px) {
+            height: auto;
+          }
+        }
+
+        .cmp-image__image {
+          border-top-left-radius: 0px;
+          border-top-right-radius: 0px;
+        }
+
+        .cmp-teaser__content {
+          padding: 0px;
+          margin: 0 auto 9px;
+          max-width: 255px;
+          text-align: center;
+
+          @media screen and (max-width:768px) {
+            overflow: hidden;
+            white-space: nowrap;
+          }
+
+          .cmp-teaser__title {
+            font-weight: 600;
+            font-stretch: normal;
+            font-style: normal;
+            line-height: 1.5;
+            letter-spacing: normal;
+            text-transform: capitalize;
+            padding: 8px 14px;
+            display: inline-block;
+            border-radius: 6px;
+            background-color: #CCDBE9;
+            margin-bottom: 15px;
+            font-size: 12px;
+            color: #000;
+          }
+
+          .cmp-teaser__description {
+            a {
+              margin-bottom: 10px;
+              font-size: 17px;
+              line-height: 34px;
+              color: #727272;
+              font-weight: 600;
+              margin-bottom: unset;
+
+              @media only screen and (max-width:991px) {
+                margin-bottom: 15px;
+                display: inline-block;
+                font-size: 18px;
+              }
+
+              &:hover {
+                color: #004C8F;
+                transition: all 0.5s linear 0.1s;
+                cursor: pointer;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

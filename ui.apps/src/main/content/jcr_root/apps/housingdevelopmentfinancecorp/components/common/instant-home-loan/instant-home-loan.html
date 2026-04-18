@@ -1,0 +1,24 @@
+<p class="instant-home-loan-title">${properties.hlTitle}</p>
+
+<div class="product-tabs-wrap product-category-wrap">
+  <div class="dropdown-active-item product-category-active">Select Product Type</div>
+  <ul class="product-tab-list product-category-list" id="productType" data-cf-path="${properties.cfPath @ context='uri'}">
+    <li class="slider-tab" data-target="NA">Select Product Type</li>
+    <li class="slider-tab">Housing Loans</li>
+    <li class="slider-tab">Non Housing Loans</li>
+    <li class="slider-tab">Refinance</li>
+  </ul>
+</div>
+
+<div class="product-tabs-wrap product-name-wrap">
+  <div class="dropdown-active-item product-name-active">Select Product</div>
+  <ul class="product-tab-list product-name-list" id="productName">
+    <li class="slider-tab" data-target="NA">Select Product</li>
+  </ul>
+</div>
+
+<a class="${properties.ctaClass}" href="${properties.ctaLink}" id="${properties.ctaId}" title="${properties.ctaTitle}"
+  target="${properties.checkNewTab ? '_blank' :'' }">${properties.ctaTitle}</a>
+
+<a class="${properties.ctaClassTwo}" href="${properties.ctaLinkTwo}" id="${properties.ctaIdTwo}" title="${properties.ctaTitleTwo}"
+  target="${properties.checkNewTabTwo ? '_blank' :'' }">${properties.ctaTitleTwo}</a>

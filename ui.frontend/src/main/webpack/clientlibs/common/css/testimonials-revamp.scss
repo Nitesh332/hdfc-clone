@@ -1,0 +1,236 @@
+.testimonials-page {
+  .testimonials-carousel {
+    flex-wrap: wrap;
+    .testimonial-box-wrapper{
+      max-width: 382px;
+    }
+  }
+}
+
+.testimonials-carousel {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+  justify-content: space-between;
+
+  @media screen and (max-width: 992px) {
+    justify-content: center;
+  }
+
+  .testimonial-box-wrapper {
+    max-width: 405px;
+    width: 100%;
+    background-color: #F7F7F7;
+    border-radius: 4px;
+    padding: 38px 26px;
+
+    &:hover{
+      border: 1px solid #E5E5E5;
+      box-shadow: 0px 9px 20px rgba(0, 0, 0, 0.05);
+    }
+    @media screen and (max-width: 992px) {
+      max-width: 100%;
+      margin-right: 25px;
+      width: 300px;
+      &:hover{
+        border: unset;
+        box-shadow: unset;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      margin-right: 15px;
+    }
+
+    @media screen and (max-width: 480px) {
+      margin: 0 10px;
+    }
+
+    .testimonial-box-title {
+      position: relative;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      z-index: 1;
+      line-height: 24px;
+      color: #004C8F;
+
+      @media screen and (max-width: 992px) {
+        font-size: 16px;
+      }
+
+      img {
+        width: 80px;
+        position: absolute;
+        top: -30px;
+        z-index: -1;
+        left: 0;
+      }
+    }
+
+    .testimonial-box-desc {
+
+      & > span {
+        color: #666666;
+
+        &.left-quote {
+          margin-right: -2px;
+        }
+
+        &.right-quote {
+          margin-left: -2px;
+        }
+      }
+
+      p {
+        display: inline;
+        font-size: 16px;
+        line-height: 20px;
+        color: #666666;
+        font-weight: 600;
+
+        @media screen and (max-width: 992px) {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+
+  .slick-list {
+    width: 92%;
+    margin: 0 auto;
+
+    @media screen and (max-width: 480px) {
+      width: 85%;
+    }
+
+    .testimonial-box-wrapper.slick-active:last-child {
+      margin-right: 0;
+    }
+  }
+
+  .slick-prev {
+    position: absolute;
+    left: -25px;
+    top: 45%;
+    font-size: 0;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+    z-index: 1;
+    border: solid 1px #004C8F;
+    background-color: #fff;
+
+    @media screen and (max-width: 992px) {
+      top: 50%;
+      left: -7px;
+    }
+
+    &:after {
+      content: "\f104";
+      z-index: 2;
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      font-size: 17px;
+      color: #0048cf;
+      margin: 4px 0 0 0;
+
+      @media screen and (max-width: 480px) {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .slick-next {
+    position: absolute;
+    right: -25px;
+    top: 45%;
+    font-size: 0;
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+    z-index: 1;
+    border: solid 1px #0048cf;
+    background-color: #fff;
+
+    @media screen and (max-width: 992px) {
+      top: 50%;
+      right: -7px;
+    }
+
+    &:after {
+      content: "\f105";
+      z-index: 2;
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      font-size: 17px;
+      color: #0048cf;
+      margin: 4px 0 0 0;
+
+      @media screen and (max-width: 480px) {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .slick-disabled {
+    opacity: 0.5;
+  }
+}
+
+.testimonials {
+  margin-bottom: 54px;
+
+  @media screen and (max-width: 480px) {
+    margin-bottom: 24px;
+  }
+}
+
+.testimonials-section.testimonials-data-layer {
+  .cmp-container {
+    margin-bottom: 94px;
+    @media screen and (max-width:992px) {
+      margin-bottom: 48px;        
+    }
+  }
+}
+// For Rating
+.empty-stars
+{
+  height:20px;
+  width:20px;
+}
+.filled-stars
+{
+  height:20px;
+  width: 20px;
+}
+.testimonial-box-rating
+{
+  margin-bottom:10px;
+  display: inline-block;
+  .rating{
+  .stars-outer-target  {
+    position: relative;
+    display: flex;
+    gap:5px;
+    flex-wrap: nowrap;
+    .empty-stars{ 
+    display: inline-block;
+    }
+    .stars-inner  {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      gap:5px;
+      flex-wrap: nowrap;
+      overflow: hidden; 
+      width: 0;
+    }
+  }
+}
+}
+
+
+

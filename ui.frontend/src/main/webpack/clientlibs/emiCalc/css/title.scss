@@ -1,0 +1,57 @@
+.calculator-bold-title .cmp-title__text {
+
+  @media screen and (max-width: 992px) {
+    max-width: 155px;
+    margin: 0 auto 10px auto;
+  }
+}
+
+
+.product-calc .text {
+  .cmp-text {
+    h2 {
+      color: #000;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 42px;
+      margin-bottom: 18px;
+
+      @media only screen and (max-width: 768px) {
+        text-align: center;
+    }
+
+      b{
+        color: #004c8f;
+
+        @media only screen and (max-width: 768px) {
+          display: block;
+      }
+      }
+    }
+  }
+}
+
+.container.responsivegrid.product-calc>.cmp-container .result-redirections.product-page-ctas{
+  display: grid;
+  max-width: 385px;
+  margin: auto;
+
+  @media only screen and (max-width: 992px) {
+    display: grid;
+    justify-content: normal;
+    margin-top: 20px;
+  }
+
+  .calc-apply-online{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 14px;
+
+    @media only screen and (max-width: 992px) {
+      font-size: 15px;
+      font-weight: 400;
+      padding: 7px 14px;
+    }
+  }
+}

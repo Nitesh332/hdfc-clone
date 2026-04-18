@@ -1,0 +1,276 @@
+.bd-highlight-blue {
+  color: #3eaada;
+  font-weight: 600;
+}
+
+.bd-highlight-red {
+  color: #e83f3f;
+  font-weight: 600;
+}
+
+.bd-highlight-orange {
+  color: #e67201;
+  font-weight: 600;
+}
+
+.bd-highlight-green {
+  color: #9ec443;
+  font-weight: 600;
+}
+
+.bd-link {
+  color: #e83f3f;
+  text-decoration: none;
+  transition: all 0.4s ease-in-out;
+}
+
+.bd-link:hover {
+  color: black;
+  cursor: pointer;
+}
+
+.blogCommonContainer, .container.responsivegrid.blogCommonContainer {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.blogBoxContainer {
+  margin-bottom: 70px;
+}
+
+.blogBoxContainer form {
+  margin-bottom: 30px;
+}
+
+.blogBoxContainer>div {
+  max-width: 1095px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+
+  @media screen and (max-width: 768px) {
+    padding: 0 30px;
+  }
+
+  @media screen and (max-width: 768px) {
+    padding: 0 20px;
+  }
+}
+
+.ymal-blogs {
+  background-color: #f7f7f7;
+  margin-bottom: 45px;
+}
+
+.ymal-blogs .cmp-title__text {
+  text-align: center;
+  color: #000000;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 60px 0;
+  font-size: 24px;
+}
+
+.contact-section-title {
+  font-size: 25px;
+  margin: 20px 0px 15px;
+  .cmp-title__text{
+    font-size: 25px;
+    line-height: 30px;
+    font-weight: 600;
+    color: #252525;
+    padding: 60px 0 10px;
+    @media screen and (max-width:992px) {
+      padding: 30px 0 0;
+    }
+  }
+}
+
+.bd-inp-wrap {
+  margin-bottom: 15px;
+}
+.bd-inp-wrap .cmp-form-text{
+  width: 96%;
+  @media screen and (max-width:992px) {
+    width: 100%;
+  }
+}
+
+.bd-inp-wrap .cmp-form-options{
+  width: 96%; 
+  @media screen and (max-width:992px) {
+    width: 100%;
+  }
+}
+
+.bd-inp-wrap fieldset{
+  position: relative;
+}
+
+.bd-inp-wrap fieldset::after{
+  color: #337ab7;
+  font-weight: 900;
+  line-height: 1;
+  margin-top: -.5em;
+  padding-right: .5em;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: 73%;
+  z-index: 10;
+  content: "";
+  font-family: Font Awesome\ 6 Free;
+  font-size: 13px;
+}
+
+.bd-inp-wrap label {
+  font-size: 14px;
+  color: #737373;
+  font-weight: 500;
+}
+
+.bd-inp-wrap label::after {
+  content: '';
+  background-image: url("/content/dam/housingdevelopmentfinancecorp/blog-header/images/required.png");
+  background-repeat: no-repeat;
+  display: inline-block;
+  line-height: 1;
+  margin-left: 2px;
+  background-size: 10px 7px;
+  height: 7px;
+  width: 10px;
+}
+
+.bd-inp-wrap input,
+.bd-inp-wrap select {
+  display: block;
+  width: 100%;
+  height: 34px;
+  padding: 6px 12px;
+  font-size: 14px;
+  line-height: 1.42857;
+  background-color: #fff;
+  border-radius: 4px;
+  color: #555555;
+  border: 1px solid #ccc;
+  box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+  margin-top: 5px;
+  transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  appearance: none;
+}
+
+.bd-inp-wrap input:focus,
+.bd-inp-wrap select:focus {
+  outline: 0;
+  border-color: #66afe9;
+  box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%), 0 0 8px rgb(102 175 233 / 60%);
+}
+
+.bd-form-btn button {
+  background: none repeat scroll 0 0 #20639b;
+  border: 0 none;
+  border-radius: 0;
+  box-shadow: 10px 7px 19px #d9d9d9;
+  color: #fff;
+  padding: 15px 25px;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  cursor: pointer;
+  margin: 20px 40px;
+}
+
+.bd-form-btn button::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  right: 50%;
+  bottom: 0;
+  background: #2098D1;
+  height: 4px;
+  transition-property: left, right;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-out;
+}
+
+.bd-form-btn button:hover::before {
+  left: 0;
+  right: 0;
+}
+@media screen and (max-width:768px){
+  .bd-form-btn{
+    display: flex !important;
+    justify-content: flex-end;
+  }
+  .bd-form-btn button{
+    margin: 10px 0 30px;
+  }
+}
+
+@media screen and (max-width:768px) {
+  .gallery-title{
+    padding-left: 15px;
+  }
+}
+
+.container.responsivegrid.blogFeed-wrap {
+  .cmp-container {
+      display: flex;
+      width: 100%;
+      max-width: 1200px;
+      padding: 0;
+      justify-content: space-between;
+
+      @media only screen and (max-width:768px) {
+          flex-wrap: wrap;
+      }
+
+      .blog-feed {
+        //   width: 50%;
+
+          @media only screen and (max-width:768px) {
+              width: 100%;
+          }
+
+          .main-iframe-div {
+              .iframe-div {
+                  iframe {
+                      // border-top-left-radius:12px;
+                      // border-top-right-radius: 12px;
+                      border-radius: 12px;
+                      width: 500px;
+
+                      @media only screen and (max-width:1070px) {
+                          width: 450px;
+                      }
+
+                      @media only screen and (max-width:991px) {
+                          width: 400px;
+                      }
+
+                      @media only screen and (max-width:875px) {
+                          width: 350px;
+                      }
+
+                      @media only screen and (max-width:768px) {
+                          width: 320px;
+                      }
+
+                      body .css-1dbjc4n .css-1dbjc4n.r-14lw9ot.r-1ets6dv.r-1q9bdsx.r-rs99b7.r-1udh08x {
+                          border-radius: 0;
+                      }
+                  }
+              }
+          }
+      }
+  }
+}
+
+.navbar-section {
+  p {
+    letter-spacing: 0;
+  }
+}

@@ -1,0 +1,85 @@
+.cmp-tabs__tab {
+  border-bottom: 0;
+}
+.pop-blogs-title .cmp-title__text {
+    color: #004C8F;
+    font-weight: 500;
+    font-size: 45px;
+    line-height: 35px;
+    text-align: center;
+    margin: 41px 0px;
+    @media screen and (max-width:768px) {
+      font-size: 35px;
+    }
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tablist {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #BFBFBF;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab {
+    display: grid;
+    text-align: center;
+    width: 25%;
+    padding: 20px 0px;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab p {
+    margin: 0;
+    padding: 0;
+    letter-spacing: unset;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab:last-child {
+    border: none;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab>p {
+    position: relative;
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #6694BC;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab>p::before {
+    content: "";
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    right: 50%;
+    bottom: -22px;
+    height: 5px;
+    transition-property: left, right;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out;
+    background-color: #004C8F;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab--active>p:hover {
+    font-weight: 600;
+    color: #004C8F;
+  }
+  .pop-blogs-tabs .cmp-tabs__tab:hover{
+    &>p{
+      font-weight: 600;
+      color: #004C8F;
+    }
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab--active>p {
+    font-weight: 600;
+    color: #004C8F;
+  }
+  
+  .pop-blogs-tabs .cmp-tabs__tab--active>p::before {
+    left: 0;
+    right: 0;
+  }
+  
+  @media screen and (max-width: 992px) {
+    .mobile-hide {
+      display: none;
+    }
+  }

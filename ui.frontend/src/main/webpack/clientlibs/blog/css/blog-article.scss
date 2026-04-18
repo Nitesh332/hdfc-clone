@@ -1,0 +1,5062 @@
+@import '../partials/hdfcblog-mixins';
+@import '../partials/hdfcblog-variables';
+
+p {
+  margin-bottom: 20px;
+}
+
+.page-node-type-blog-article .col-sm-9 {
+  @media screen and (max-width: 640px) {
+    padding: 0;
+  }
+}
+
+.article_content .margin-bottom-high {
+  margin-bottom: 40px;
+
+  @media screen and (max-width: 960px) {
+    margin-bottom: 35px;
+  }
+}
+
+.blog-article {
+  margin-top: 30px;
+  font-size: 17px;
+  line-height: 20px;
+
+  @media screen and (max-width: 960px) {
+    margin-top: 30px;
+  }
+
+  @media screen and (max-width: 400px) {
+    margin-top: 10px;
+  }
+
+  .content {
+    .addtoany_list {
+      >a {
+        @include base-fa;
+
+        background-color: $lightblue-color;
+        border-radius: 50%;
+        font-size: 18px;
+        padding: 0;
+        width: 35px;
+        height: 35px;
+        text-align: center;
+        line-height: 36px;
+        margin: 20px 5px 20px 0;
+
+        span {
+          background-color: transparent !important;
+
+          svg {
+            display: none;
+          }
+        }
+      }
+
+      .a2a_button_facebook {
+        &:before {
+          content: "\f09a";
+          color: #3d5a98;
+        }
+      }
+
+      .a2a_button_twitter {
+        &:before {
+          content: "\f099";
+          color: #3CF;
+        }
+      }
+
+      .a2a_button_linkedin {
+        &:before {
+          content: "\f0e1";
+          color: #0077b5;
+        }
+      }
+
+      .a2a_button_google_plus {
+        &:before {
+          content: "\f0d5";
+          color: $red2-color;
+        }
+      }
+
+      .a2a_button_whatsapp,
+      .fa-whatsapp {
+        &:before {
+          content: "\f232";
+          color: #29b200;
+          font-size: 20px;
+          font-weight: 700;
+        }
+      }
+
+      .a2a_button_instagram {
+        &:before {
+          content: "\f16d";
+          color: #405DE6;
+          font-size: 20px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}
+
+/*  blog archives*/
+#block-views-block-archive-block-1 {
+  .view-content {
+    display: inline-block;
+  }
+
+  .view-content ul {
+    padding: 0;
+  }
+
+  .view-content li {
+    list-style-type: none;
+    color: #a1a2a6;
+    padding: 8px 0;
+    border-bottom: 1px dashed $border-color;
+    text-align: left;
+
+    a {
+      color: #a1a2a6;
+      font-weight: 600;
+    }
+  }
+
+  .view-content li:before {
+    content: '';
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 5px solid #a1a2a6;
+    width: 0;
+    height: 0;
+    display: inline-block;
+    line-height: 36px;
+    vertical-align: top;
+    margin: 7px 7px 0 0;
+  }
+}
+/* End blog archives*/
+
+/* Reach us in sidebar*/
+.region-sidebar-second,
+.path-taxonomy .region-breadcrum,
+.path-category .region-breadcrum,
+.path-trending .region-breadcrum,
+.path-featured .region-breadcrum,
+.path-archive .region-breadcrum,
+.path-search .region-breadcrum,
+.path-infographics-detail .region-breadcrum {
+  .block {
+
+    .reach-us-section {
+      position: static;
+      margin: 20px 0;
+
+      @media screen and (max-width: 960px) {
+        position: fixed;
+        margin: 0 -135px 0 0;
+      }
+    }
+
+    .reach-us {
+      ul {
+        padding: 15px;
+
+        @media screen and (max-width: 1024px) {
+          padding: 8px;
+        }
+
+        @media screen and (max-width: 960px) {
+          padding: 10px;
+        }
+
+        li {
+
+          &.call-center,
+          &.touch,
+          &.location {
+            a {
+              padding: 0 8px;
+
+              @media screen and (max-width: 960px) {
+                padding: 0 15px;
+              }
+
+              &:before {
+                font-size: 22px;
+
+                @media screen and (max-width: 960px) {
+                  font-size: 27px;
+                }
+              }
+            }
+          }
+
+          &.call-us {
+            a {
+              @media screen and (max-width: 1100px) {
+                padding: 0 8px;
+              }
+
+              @media screen and (max-width: 960px) {
+                padding: 0 4px;
+              }
+
+              &:before {
+                font-size: 40px;
+                top: 0;
+
+                @media screen and (max-width: 960px) {
+                  font-size: 32px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.path-taxonomy .region-breadcrum,
+.path-category .region-breadcrum,
+.path-trending .region-breadcrum,
+.path-featured .region-breadcrum,
+.path-archive .region-breadcrum,
+.path-search .region-breadcrum,
+.path-infographics-detail .region-breadcrum {
+  max-width: 1095px;
+  margin: 0 auto;
+  position: relative;
+
+  .block {
+    .reach-us-section {
+      position: absolute;
+      bottom: -32px;
+      right: 0;
+
+      @media screen and (max-width: 960px) {
+        position: fixed;
+        bottom: 10px;
+        right: 50%;
+      }
+    }
+
+    .reach-us {
+      ul {
+        padding: 8px;
+      }
+    }
+  }
+}
+/* End Reach us */
+
+/* related posts */
+.block-related-post {
+  .block-title {
+    padding-bottom: 9px;
+    border-bottom: 1px dashed $border-color;
+    margin: 0 0 10px;
+  }
+
+  .related-post {
+    display: inline-block;
+    width: 100%;
+    border-bottom: 1px dashed $border-color;
+    padding: 20px 0;
+  }
+
+  .article-image {
+    float: left;
+    width: 32%;
+  }
+
+  .article-wrap {
+    float: right;
+    width: 65%;
+  }
+
+  .article-title {
+    text-overflow: ellipsis;
+    max-height: 38px;
+    overflow: hidden;
+
+    a {
+      font-size: 16px;
+      line-height: 18px;
+      margin-bottom: 20px;
+      color: #a1a2a6;
+      font-weight: 700;
+    }
+  }
+
+  .article-date {
+    font-size: 14px;
+    line-height: 18px;
+    color: $border-color;
+  }
+}
+
+/* you may also like block*/
+.region {
+  .block-also-like#block-youmayalsolike {
+    background-color: $bg-color;
+
+    .block-title {
+      text-align: center;
+      color: #252525;
+      text-transform: uppercase;
+      margin: 60px 0;
+      font-size: 25px;
+
+      @media screen and (max-width: 960px) {
+        font-size: 20px;
+        margin: 25px 0;
+      }
+    }
+
+    .allPost {
+      width: 100%;
+      text-align: center;
+      float: none;
+
+      .latest-post {
+        margin: 0 50px 50px 0;
+
+        @media screen and (min-width: 1080px) {
+          &:nth-child(3n) {
+            margin-right: 0;
+          }
+        }
+
+        @media screen and (max-width: 1079px) {
+          margin: 0 20px 30px 0;
+        }
+
+        @media screen and (max-width: 960px) {
+          &:last-child {
+            margin-right: 0;
+          }
+        }
+
+        @media screen and (max-width: 700px) {
+          width: 268px;
+          max-width: 46%;
+          margin-right: 2%;
+
+          &:nth-child(2n) {
+            text-align: right;
+            margin-right: 0px;
+          }
+        }
+
+        @media screen and (max-width: 420px) {
+          width: 80%;
+          max-width: 100%;
+          padding: 0 2%;
+        }
+
+        &.big {
+          width: 357px;
+
+          @media screen and (max-width: 1105px) {
+            width: 327px;
+          }
+
+          .postImg {
+            img {
+              @media screen and (max-width: 1105px) {
+                width: 327px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+#block-youmayalsolike {
+  .allPost {
+    .latest-post {
+      .postData {
+        text-align: left;
+      }
+    }
+  }
+}
+
+/* trending page*/
+.view-category-listing-page,
+.path-category,
+.path-taxonomy {
+  .view-header {
+    margin: 5px 0;
+
+    a {
+      color: $black-color;
+      font-size: 16px;
+      line-height: 26px;
+      padding: 10px 0;
+      margin: 0 20px;
+      position: relative;
+      font-weight: bold;
+
+      &:hover,
+      &.active {
+        color: $link-color;
+
+        &:before {
+          left: 0;
+          right: 0;
+        }
+      }
+
+      &:before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        left: 50%;
+        right: 50%;
+        bottom: 0;
+        height: 2px;
+        -webkit-transition-property: left, right;
+        transition-property: left, right;
+        -webkit-transition-duration: 0.5s;
+        transition-duration: 0.5s;
+        -webkit-transition-timing-function: ease-out;
+        transition-timing-function: ease-out;
+        background-color: $link-color;
+      }
+    }
+  }
+
+  .view-content {
+    padding-top: 50px;
+  }
+}
+
+.border-bottom-dashed-red {
+  border-bottom: 4px dashed $red2-color;
+}
+
+.border-bottom-dashed-green {
+  border-bottom: 4px dashed $green-color;
+}
+
+.border-bottom-dashed-blue {
+  border-bottom: 4px dashed $blue-color;
+}
+
+.border-bottom-dashed-orange {
+  border-bottom: 4px dashed $orange;
+}
+
+.border-top-dashed-orange {
+  border-top: 4px dashed $orange;
+}
+
+.border-top-dashed-blue {
+  border-top: 4px dashed $blue-color;
+}
+
+.border-top-dashed-red {
+  border-top: 4px dashed $red2-color;
+}
+
+.border-top-dashed-green {
+  border-top: 4px dashed $green-color;
+}
+
+
+.block-article-banner {
+  @include flex-verticle-center;
+
+  img {
+    width: 100%;
+  }
+
+  .banner-text {
+    position: absolute;
+    text-transform: uppercase;
+    font-size: 52px;
+    font-family: $conv-montserrat-bold;
+    display: block;
+    line-height: 100%;
+    letter-spacing: -1px;
+    color: $white-color;
+    width: 100%;
+    top: 39%;
+
+    @media screen and (max-width: 960px) {
+      font-size: 22px;
+    }
+
+    @media screen and (max-width: 480px) {
+      font-size: 18px;
+      left: 0;
+      top: 42%;
+    }
+
+    .inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      width: 80%;
+
+      @media screen and (max-width: 767px) {
+        width: 95%;
+      }
+
+      @media screen and (max-width: 460px) {
+        width: 100%;
+      }
+
+      .center {
+        text-align: center;
+      }
+
+      .right {
+        text-align: right;
+      }
+
+      p,
+      h1 {
+        text-shadow: 0 0px 8px $light-gray;
+        letter-spacing: 1px;
+        font-size: 51px;
+        line-height: 100%;
+
+        @media screen and (max-width: 960px) {
+          font-size: 22px;
+        }
+
+        @media screen and (max-width: 480px) {
+          font-size: 18px;
+        }
+
+        @media screen and (max-width: 340px) {
+          font-size: 15px;
+        }
+
+        &.banner-left-center {
+          width: 70%;
+          text-align: center;
+          background-color: #ffffff80;
+          padding: 10px 20px;
+          position: relative;
+          top: -140px;
+          margin: auto;
+
+          @media screen and (max-width: 991px) {
+            top: -20px;
+            margin: auto;
+            font-size: 14px;
+          }
+        }
+      }
+
+      h1 {
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+.field--type-text-with-summary,
+.article_content {
+  img {
+    max-width: 840px;
+    width: 100%;
+
+    @media screen and (max-width: 640px) {
+      max-width: 100% !important;
+    }
+
+    @media screen and (max-width: 540px) {
+      margin-bottom: 0;
+      margin-top: 0;
+    }
+  }
+}
+
+/* popular post*/
+.block-popular-post#block-popularpost,
+.block-video-post {
+  padding-bottom: 60px;
+
+  .block-title {
+    margin: 0;
+  }
+
+  .container {
+    margin-top: 40px !important;
+  }
+
+  #myTab,
+  #myTab-accordion {
+    margin: 0;
+    padding: 0;
+    border-bottom: 2px solid #bfbfbf;
+    margin-bottom: 0 !important;
+
+    li,
+    .panel {
+      list-style-type: none;
+      padding: 0;
+      width: 25%;
+      text-align: center;
+
+      @media screen and (max-width: 960px) {
+        width: 100%;
+      }
+
+      a {
+        border: 0;
+        border-right: 2px solid #bfbfbf;
+        font-size: 17px;
+        width: 100%;
+        padding: 20px 0;
+        border-radius: 0;
+
+        @media screen and (max-width: 960px) {
+          border: 0;
+        }
+
+        &:before {
+          content: "";
+          position: absolute;
+          z-index: 10;
+          left: 50%;
+          right: 50%;
+          bottom: 0;
+          height: 5px;
+          -webkit-transition-property: left, right;
+          transition-property: left, right;
+          -webkit-transition-duration: 0.5s;
+          transition-duration: 0.5s;
+          -webkit-transition-timing-function: ease-out;
+          transition-timing-function: ease-out;
+
+          @media screen and (max-width: 960px) {
+            display: none;
+          }
+        }
+
+        &:hover:before,
+        &.active:before {
+          left: 0;
+          right: 0;
+        }
+      }
+
+      &:nth-child(1) {
+        a {
+          color: $red2-color;
+
+          &:before {
+            background-color: rgb(204, 0, 0);
+          }
+        }
+      }
+
+      &:nth-child(2) {
+        a {
+          color: $yellow-color;
+
+          &:before {
+            background-color: #c38a1c;
+          }
+        }
+      }
+
+      &:nth-child(3) {
+        a {
+          color: $blue-color;
+
+          &:before {
+            background-color: #2098D1;
+          }
+        }
+      }
+
+      &:nth-child(4) {
+        a {
+          color: $green-color;
+          border-right: 0;
+
+          &:before {
+            background-color: #6f9a14;
+          }
+        }
+
+        &.active,
+        &:hover {
+          a {
+            border-right: 0;
+          }
+        }
+      }
+
+      &.active,
+      &:hover {
+        font-weight: bold;
+
+        @media screen and (max-width: 960px) {
+          font-weight: normal;
+
+          .panel-title {
+            font-weight: bold;
+          }
+        }
+
+        a {
+          border: 0;
+          border-right: 2px solid #bfbfbf;
+
+          &:before {
+            left: 0;
+            right: 0;
+          }
+
+          @media screen and (max-width: 960px) {
+            border: 0;
+          }
+        }
+      }
+    }
+  }
+
+  #myTabContent,
+  #myTab-accordion {
+
+    .view-content,
+    .must_watch_content {
+      @media screen and (max-width: 768px) {
+        overflow-x: scroll;
+        overflow-y: hidden;
+        white-space: nowrap;
+      }
+    }
+
+    .views-row,
+    .video_content {
+      width: 31.5%;
+      margin-right: 20px;
+      margin-top: 30px;
+      display: inline-block;
+      vertical-align: top;
+
+      @media screen and (max-width: 960px) {
+        margin-right: 15px;
+        margin-top: 15px;
+      }
+
+      @media screen and (max-width: 768px) {
+        margin-right: 10px;
+        width: 60%;
+      }
+
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+
+    .postImg {
+      img {
+        width: 100%;
+      }
+    }
+
+    .postData {
+      text-align: center;
+    }
+
+    .postTitle {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+
+      a {
+        font-size: 24px;
+        line-height: 34px;
+        color: $gray-color;
+
+        @media screen and (max-width: 960px) {
+          font-size: 20px;
+          line-height: 28px;
+
+          &:nth-child(1) {
+            color: $gray-color;
+          }
+        }
+
+        &:hover {
+          color: $link-color;
+        }
+      }
+    }
+
+    .postDescription {
+      font-size: 17px;
+      line-height: 22px;
+      color: $gray-color;
+      min-height: 60px;
+      overflow: hidden;
+
+      @media screen and (max-width: 960px) {
+        font-size: 15px;
+        line-height: 26px;
+      }
+    }
+  }
+}
+
+/*must watch theming*/
+
+.block-hdfc-blocks.block-video-post {
+  background-color: $bg-color;
+  padding: 0 0 50px;
+
+  .block-title {
+    margin-top: 20px;
+    margin-bottom: 0;
+  }
+
+  .container {
+    margin-top: 10px !important;
+  }
+
+  #myTabContent {
+    .video_content {
+      .postTitle {
+        a {
+          font-size: 17px;
+        }
+      }
+    }
+  }
+
+  #myTab {
+    li {
+      width: 50%;
+
+      a {
+        font-size: 23px;
+        font-weight: bold;
+        padding: 15px 0;
+      }
+
+      &:nth-child(2) {
+        a {
+          border-right: 0;
+          background-color: $bg-color;
+        }
+      }
+    }
+  }
+
+  .nav-tabs>li.active>a {
+    background-color: $bg-color;
+  }
+
+  .must_watch_content {
+    text-align: center;
+  }
+
+  iframe {
+    width: 100%;
+    height: 335px;
+
+    @media screen and (max-width: 540px) {
+      height: auto;
+    }
+  }
+
+  .ytp-title-link {
+    font-size: 13px;
+  }
+
+  #myTab-accordion,
+  #myTabContent {
+    .video_content {
+      @media screen and (max-width: 540px) {
+        width: 90%;
+      }
+    }
+
+    .panel {
+      a {
+        font-size: 18px;
+      }
+    }
+  }
+}
+
+.must_watch_btn {
+  text-align: center;
+}
+
+.block-video-post #myTab-accordion {
+  .must_watch_btn {
+    a {
+      padding: 15px 25px;
+      color: $white-color !important;
+      border-right: 0;
+      width: auto;
+    }
+  }
+}
+
+#infographics {
+  .button {
+    margin: 0;
+  }
+}
+
+#myTabContent #infographics .views-row {
+  width: 48%;
+
+  .postImg {
+    img {
+      max-width: 335px;
+      margin: 0 auto;
+    }
+  }
+}
+/* must watch ends*/
+
+/* social share icons*/
+.a2a_kit {
+  a {
+    margin: 20px 0;
+  }
+}
+/* End social share icons*/
+
+/* comment form*/
+[id^='comment-form'] {
+
+  .control-label,
+  .form-text,
+  .form-textarea-wrapper {
+    width: 100% !important;
+  }
+
+  .control-label {
+    float: none !important;
+  }
+
+  .form-actions {
+    text-align: right;
+    margin-left: 0 !important;
+  }
+
+  .form-submit {
+    padding: 12px 20px !important;
+
+    &:hover {
+      background-color: $blue-color !important;
+    }
+  }
+}
+
+ul.list-inline.inline {
+  padding: 0;
+  margin: 0;
+  margin-top: 10px;
+
+  li {
+    padding-left: 0;
+  }
+}
+
+.margin-top-forteen {
+  margin-top: 14px;
+}
+
+.margin-top-forteen-mobile {
+  @media screen and (max-width: 640px) {
+    margin-top: 14px;
+  }
+}
+
+.vintage-woves {
+  .content-small-table-right-para {
+    width: 63%;
+
+    @media screen and (max-width: 640px) {
+      width: 100%;
+    }
+  }
+
+  .content-small-table-left-img-width {
+    width: 32%;
+
+    @media screen and (max-width: 640px) {
+      width: 100%;
+    }
+  }
+
+  .article_content {
+    img {
+      margin-top: 6px;
+    }
+  }
+}
+
+.remove-padding#extra-left,
+.remove-padding {
+  padding: 0;
+}
+
+ul.list-inline:nth-child(1),
+.form-type-url,
+.field--name-subject {
+  display: none;
+}
+
+.blog_article_colorful {
+  background-color: $coffee-white;
+  padding: 10px;
+}
+
+.image_overlap_content {
+  position: relative;
+
+  .fix_it_overlap {
+    position: absolute;
+    top: 20%;
+    right: 20px;
+    width: 55%;
+    background-color: $coffee-white;
+    padding: 20px;
+
+    @media screen and (max-width: 768px) {
+      position: static;
+      width: 100%;
+      background-color: $coffee-white;
+    }
+  }
+}
+/* End comment form*/
+
+/* article page theming */
+.page_title {
+  font-size: 24px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  color: $black-color;
+  line-height: 30px;
+
+  @media screen and (max-width: 767px) {
+    line-height: 22px;
+  }
+}
+
+.fourGrid-vertical-height .fourcolorDivider span.small {
+  width: 6px;
+  height: 25%;
+  border-right: 0;
+  display: block;
+}
+
+.fourGrid-vertical .fourcolorDivider span.small {
+  width: 20px;
+  height: 19px;
+  border-right: 0;
+  display: block;
+
+  @media screen and (max-width: 620px) {
+    height: 24px;
+  }
+
+  @media screen and (max-width: 450px) {
+    height: 30px;
+  }
+
+  @media screen and (max-width: 360px) {
+    height: 35px;
+  }
+}
+
+.fourGrid .fourcolorDivider span.small {
+  height: 7px;
+  width: 4%;
+  border-right: 0;
+}
+
+.row-title {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  // font-family: $conv_raleway-extrabold;
+  margin: 15px 0;
+  line-height: 30px;
+  display: flex;
+  -webkit-align-items: center;
+  -o-align-items: center;
+  -ms-align-items: center;
+  -moz-align-items: center;
+  align-items: center;
+  text-align: left;
+
+  &>span{
+    display: flex;
+    align-items: center;
+    text-align: left;
+  }
+}
+
+.sub-title {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 17px;
+  line-height: 24px;
+  margin: 0;
+}
+
+.page-node-type-blog-article {
+
+  .fourGrid-vertical,
+  .fourGrid-vertical-height {
+    display: inline-block;
+  }
+}
+
+.page-node-type-blog-article .fourGrid {
+  margin: 20px 0;
+}
+
+.data-row .row_divider {
+  margin: 15px 0 0;
+}
+
+.data-row .fourGrid {
+  margin: 40px 0 0;
+}
+
+.article-pages {
+  font-size: 17px;
+  line-height: 24px;
+  color: $black-color;
+  letter-spacing: 1px;
+  text-align: justify;
+  padding: 5px 10px;
+
+  .fourGrid {
+    .fourcolorDivider {
+      span {
+        border-right: 0;
+        height: 7px;
+      }
+    }
+  }
+}
+
+.tab {
+  width: 100%;
+  font-size: 16px;
+  line-height: 18px;
+  margin-bottom: 25px;
+
+  @media screen and (max-width: 767px) {
+    margin-bottom: 16px;
+  }
+
+  @media screen and (max-width: 500px) {
+    display: inline-block;
+    overflow-x: scroll;
+  }
+
+
+  th {
+    width: 50%;
+    padding: 10px;
+    letter-spacing: 2px;
+    border: 0;
+    font-size: 17px;
+    line-height: 24px;
+    text-align: center;
+  }
+
+  tr {
+    th {
+      color: $white-color;
+    }
+
+    &.orange {
+      th {
+        background-color: $orange;
+      }
+    }
+
+    &.green {
+      th {
+        background-color: $green;
+      }
+    }
+
+    &.blue {
+      th {
+        background-color: $blue;
+      }
+    }
+
+    &.red {
+      th {
+        background-color: $red2-color;
+      }
+    }
+
+    &.light-orange {
+      background-color: $light-orange;
+    }
+
+    &.dark-orange {
+      background-color: $dark-orange;
+    }
+
+    &.light-green {
+      background-color: $mild-green;
+    }
+
+    &.dark-green {
+      background-color: $dark-green;
+    }
+
+    &.light-blue {
+      background-color: $light-blue;
+    }
+
+    &.dark-blue {
+      background-color: $dark-blue;
+    }
+  }
+
+  td {
+    padding: 15px 15px;
+    border: 0;
+  }
+}
+
+.three-colums {
+  th {
+    width: 33%;
+  }
+}
+
+.five-column-table {
+  th {
+    width: 20%;
+  }
+}
+
+.table-wrap {
+  @media screen and (max-width: 768px) {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: nowrap;
+  }
+}
+
+.full-width {
+  text-align: center;
+}
+
+.italic-lines {
+  font-style: italic;
+}
+
+.list-of-subtitle,
+.note {
+  margin-right: 20px;
+
+  @media screen and (max-width: 400px) {
+    margin-right: 10px;
+  }
+}
+
+// .article-semibold-content {
+//   font-family: $conv_raleway-semibold;
+// }
+
+.bold {
+  font-weight: bold;
+}
+
+.capitalize {
+  text-transform: uppercase;
+}
+
+.article-list {
+  padding: 0;
+  margin-bottom: 10px;
+
+  li {
+    list-style-type: none;
+    line-height: 24px;
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+}
+
+.article-pages {
+  .black-bullets {
+    li {
+      margin: 0;
+      padding: 0;
+      padding-left: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .article_content {
+    .data-row {
+      width: 100% !important;
+    }
+  }
+}
+
+.article_content {
+
+  .blue-bullets,
+  .red-bullets,
+  .green-bullets,
+  .orange-bullets {
+    li {
+      margin: 0;
+      padding: 0;
+      padding-left: 20px;
+    }
+  }
+
+  .data-row {
+    margin-bottom: 28px;
+    display: inline-block;
+
+    @media screen and (max-width: 767px) {
+      margin-bottom: 25px;
+      display: block;
+    }
+
+    @media screen and (max-width: 380px) {
+      margin-bottom: 25px;
+    }
+  }
+}
+
+.red {
+  color: $red2-color;
+}
+
+.orange {
+  color: $orange;
+}
+
+.blue {
+  color: $blue;
+}
+
+.yellow {
+  color: $yellow-color;
+}
+
+.green {
+  color: #000;
+}
+
+.offwhite-bg {
+  background-color: $bg-color;
+}
+
+.green-bg {
+  background-color: $green;
+}
+
+.light-maroon-bg {
+  background-color: $red2-color;
+}
+
+.light-maroon {
+  color: $red2-color;
+}
+
+.light-yellow {
+  color: $orange;
+}
+
+.light-yellow-bg {
+  background-color: $orange;
+}
+
+.red-bg {
+  background-color: $red2-color;
+}
+
+.orange-bg {
+  background-color: $orange;
+}
+
+.light-orange {
+  background-color: $light-orange;
+}
+
+.light-red {
+  background-color: $light-red;
+}
+
+.light-green {
+  background-color: $light-green;
+}
+
+.dark-red {
+  background-color: $dark-red;
+}
+
+.blue-bg {
+  background-color: $blue;
+}
+
+.text-blue {
+  color: $blue;
+}
+
+.line-container {
+  width: 100%;
+}
+
+.img-div {
+  float: right;
+
+  @media screen and (max-width: 640px) {
+    margin-bottom: 30px;
+  }
+
+  img {
+    width: 520px;
+    max-width: 100%;
+  }
+}
+
+.img-para-overlap {
+  overflow: hidden;
+  position: relative;
+
+  @media screen and (max-width: 640px) {
+    overflow: visible;
+  }
+}
+
+.left-para {
+  position: absolute;
+  background-color: $white-color;
+  width: 330px;
+  padding: 25px 20px;
+  bottom: 40px;
+
+  @media screen and (max-width: 640px) {
+    position: inherit;
+    bottom: inherit;
+    overflow: inherit;
+    width: 100%;
+    margin-bottom: 30px;
+  }
+}
+
+.top-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 7px;
+  display: flex;
+
+  span.light-maroon-bg,
+  span.orange-bg,
+  span.blue-bg,
+  span.bg-green {
+    display: inline-block;
+    width: 25%;
+    height: 4px;
+    overflow: hidden;
+    padding: 0;
+  }
+}
+
+.right-line {
+  position: absolute;
+  right: 0;
+  width: 5px !important;
+  height: 100%;
+  top: 0;
+  display: flex;
+
+  .bg-green {
+    height: 100%;
+    display: inline-block;
+  }
+}
+
+.bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 0;
+  display: flex;
+
+  span.light-maroon-bg,
+  span.orange-bg,
+  span.blue-bg,
+  span.bg-green {
+    display: inline-block;
+    width: 25%;
+    height: 4px;
+    overflow: hidden;
+    padding: 0;
+  }
+}
+
+.left-line {
+  position: absolute;
+  left: 0;
+  width: 2% !important;
+  height: 100%;
+  top: 0;
+
+  .light-maroon-bg {
+    height: 100%;
+    display: inline-block;
+  }
+}
+
+.keep-your-summer-garden .data-row.overlap_content {
+  @media screen and (max-width: 767px) {
+    margin-bottom: 25px;
+  }
+}
+
+.padding-top-bottom {
+  padding: 20px 0;
+  margin: 0;
+
+  @media screen and (max-width: 640px) {
+    padding: 15px 0;
+  }
+}
+
+.green-text {
+  color: $green;
+}
+
+.dark-blue {
+  background-color: $dark-blue;
+}
+
+.light-blue {
+  background-color: $light-blue;
+}
+
+.red-bg {
+  background-color: $red2-color;
+}
+
+.bottom-border-blue {
+  border-bottom: 2px solid $blue;
+  position: relative;
+}
+
+.bottom-border-blue:after {
+  content: '';
+  width: 100%;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  border-bottom: 2px solid $blue;
+}
+
+.white-title-margin {
+  margin: 0;
+}
+
+.white-title {
+  color: $white-color;
+}
+
+.inner-light-content {
+  padding: 5px 20px 20px;
+
+  @media screen and (max-width: 640px) {
+    padding: 5px 10px 15px;
+  }
+}
+
+.small-border-bottom {
+  position: relative;
+  margin-bottom: 40px;
+
+  @media screen and (max-width: 640px) {
+    margin-bottom: 30px;
+  }
+
+  &:before {
+    content: '';
+    height: 7px;
+    display: inline-block;
+    width: 7%;
+    bottom: 0;
+    position: absolute;
+    bottom: -20px;
+
+    @media screen and (max-width: 640px) {
+      width: 15%;
+      bottom: -15px;
+    }
+  }
+}
+
+.green_bottom {
+  &:before {
+    background-color: $green;
+  }
+}
+
+.orange_bottom {
+  &:before {
+    background-color: $orange;
+  }
+}
+
+.red_bottom {
+  &:after {
+    background-color: $red2-color;
+  }
+}
+
+.dash-list li {
+  list-style: none;
+  padding: 0;
+}
+
+.bullet-list li,
+.circle-list li {
+  padding: 0 20px;
+  margin-left: 50px;
+
+  @media screen and (max-width: 640px) {
+    padding: 0 10px;
+    margin-left: 30px;
+  }
+}
+@media screen and (max-width:768px) {
+  .bullet-list ol{
+    margin-top: 16px;
+  }
+}
+.bullet-list li {
+  margin-left: 0;
+  margin-bottom: 24px;
+
+  li {
+    padding-left: 0;
+    margin-bottom: 14px;
+    font-weight: 400;
+  }
+  
+  @media screen and (max-width: 640px) {
+    margin-left: 0;
+    padding: 0;
+    
+    li {
+      padding-left: 0;
+    }
+  }
+}
+
+.circle-list li {
+  list-style-type: circle;
+}
+
+.blue-bullets,
+.red-bullets,
+.green-bullets,
+.orange-bullets,
+.black-bullets {
+  li {
+    position: relative;
+    margin: 0 20px;
+    padding: 0 20px;
+  }
+}
+
+.blue-bullets li:before,
+.red-bullets li:before,
+.green-bullets li:before,
+.orange-bullets li:before,
+.black-bullets li:before {
+  content: '';
+  height: 4px;
+  width: 4px;
+  position: absolute;
+  left: 0;
+  top: 10px;
+  border-radius: 50%;
+}
+
+.blue-bullets.li-dashed li:before,
+.red-bullets.li-dashed li:before,
+.green-bullets.li-dashed li:before,
+.orange-bullets.li-dashed li:before,
+.black-bullets.li-dashed li:before {
+  content: '';
+  height: 3px;
+  width: 7px;
+  position: absolute;
+  left: 0;
+  top: 10px;
+}
+
+.blue-bullets.li-dashed li,
+.red-bullets.li-dashed li,
+.green-bullets.li-dashed li,
+.orange-bullets.li-dashed li,
+.black-bullets.li-dashed li {
+  list-style: none;
+  margin-left: 20px;
+}
+
+.right-content-left-img,
+.left-content-right-img {
+  margin: 15px 0;
+  display: flex;
+  display: -moz-flex;
+  display: -webkit-flex;
+  display: -o-flex;
+  display: -ms-flex;
+
+  @media screen and (max-width: 640px) {
+    display: block;
+    margin: 15px 0;
+  }
+
+  .equal-height-div {
+    flex: 1;
+    -moz-flex: 1;
+    -webkit-flex: 1;
+    -o-flex: 1;
+    -ms-flex: 1;
+    height: auto !important;
+  }
+}
+
+.left-content-right-img {
+  .blog-intern-content {
+    margin-right: 10px;
+    margin-left: 0;
+  }
+
+  .blog-content-img-25-area {
+    @media screen and (max-width: 640px) {
+      text-align: center;
+    }
+  }
+}
+
+.rera .extra-bottom-padding-bullets li:last-child {
+  padding-bottom: 0 !important;
+}
+
+.extra-bottom-padding-bullets li {
+  padding-bottom: 20px !important;
+
+  @media screen and (max-width: 640px) {
+    padding-bottom: 10px !important;
+  }
+}
+
+#extra-left:last-child {
+  padding-bottom: 0;
+}
+
+#extra-left {
+  margin-left: 30px;
+  padding-left: 30px;
+  padding-bottom: 15px;
+
+  @media screen and (max-width: 640px) {
+    margin-left: 0;
+    padding-left: 10px;
+  }
+}
+
+.blooming-beauties .custom-padding {
+  padding: 15px 0 10px;
+
+  @media screen and (max-width: 767px) {
+    padding-bottom: 5px;
+  }
+}
+
+.blooming-beauties .custom-padding-bottom-half {
+  padding-bottom: 40px;
+
+  @media screen and (max-width: 767px) {
+    padding-bottom: 20px;
+  }
+}
+
+.blooming-beauties .custom-padding-top-bottom {
+  padding-top: 30px;
+
+  @media screen and (max-width: 767px) {
+    padding-top: 20px;
+  }
+}
+
+.blooming-beauties .custum-text-below-img {
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+.blooming-beauties .data-row .custom-header#remove-bottom {
+  display: inline-block;
+  padding: 10px 40px;
+  color: $white-color;
+  background-color: $blue;
+
+  @media screen and (max-width: 767px) {
+    margin-bottom: -1px;
+  }
+}
+
+.remove-bottom#extra-left {
+  padding-bottom: 0;
+}
+
+.blog-content-img {
+  width: 40%;
+  display: inline-block;
+  vertical-align: top;
+  min-width: 280px;
+
+  img {
+    width: 100%;
+    vertical-align: bottom;
+  }
+}
+
+.blog-intern-content-right.note {
+  position: relative;
+  width: 100%;
+  margin-right: 40px;
+
+  @media screen and (max-width: 640px) {
+    margin-right: 0;
+  }
+
+  .data-row {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    left: 50%;
+    width: 100%;
+
+    @media screen and (max-width: 640px) {
+      position: static;
+      transform: none;
+      -webkit-transform: none;
+    }
+  }
+}
+
+.article_content.living-lifestyle-articles.love-innovation {
+  .data-row.right-content-left-img {
+    .blog-intern-content.equal-height-div {
+      @media screen and (max-width: 640px) {
+        padding-top: 0;
+
+        .data-row.double-extra-padding.float-right-content.light-red.border-red {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.home-diy-ideaso {
+
+  .border-bottom-dashed-orange.padding-bottom,
+  .border-bottom-dashed-blue.padding-bottom {
+    min-height: 135px;
+
+    @media screen and (max-width: 767px) {
+      min-height: auto;
+    }
+  }
+}
+
+.cultivating-lotuses {
+  .data-row.meet-the {
+    @media screen and (max-width: 767px) {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.floral-rules {
+  .right-content-left-img .blog-intern-content {
+    padding-left: 0;
+
+    @media screen and (max-width: 640px) {
+      padding-top: 0;
+    }
+  }
+}
+
+.blog-intern-content-right {
+  margin-left: 40px !important;
+
+  @media screen and (max-width: 640px) {
+    margin-left: 0 !important;
+    padding-bottom: 20px;
+  }
+}
+
+.padding-right {
+  padding-right: 15px !important;
+
+  @media screen and (max-width: 640px) {
+    padding-right: 0 !important;
+  }
+}
+
+.padding-bottom-none {
+  padding-bottom: 5px !important;
+}
+
+.left-content-right-img .blog-intern-content .data-row {
+  @media screen and (max-width: 768px) {
+    margin-bottom: 0;
+  }
+}
+
+.data-row.left-content-right-img .blog-intern-content {
+  @media screen and (max-width: 768px) {
+    padding-bottom: 0;
+  }
+}
+
+.data-row.right-content-left-img .blog-intern-content.equal-height-div {
+  @media screen and (max-width: 768px) {
+    padding-top: 7px;
+  }
+}
+
+.margin-top-none {
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.blog-intern-content {
+  width: 50%;
+  display: inline-block;
+  min-width: 280px;
+
+  .data-row {
+    &:first-child {
+      .row-title {
+        margin-top: 0;
+
+        @media screen and (max-width: 640px) {
+          margin-top: 10px;
+        }
+      }
+    }
+  }
+}
+
+.left-content-right-img .blog-intern-content {
+  padding-right: 20px;
+
+  @media screen and (max-width: 768px) {
+    padding-right: 0;
+    padding-bottom: 10px;
+  }
+
+  @media screen and (max-width: 380px) {
+    padding-bottom: 0;
+  }
+}
+
+.no-padding {
+  padding: 0;
+  margin: 50px 0;
+
+  @media screen and (max-width: 640px) {
+    margin: 30px 0;
+  }
+}
+
+.no-padding .fourGrid-vertical {
+  margin: 0;
+}
+
+.vertical-grid {
+  display: inline-block;
+  width: 89%;
+  padding: 10px;
+  vertical-align: top;
+}
+
+.two-row-height {
+  min-height: 60px;
+
+  @media screen and (max-width: 540px) {
+    min-height: auto;
+  }
+}
+
+.right-content-left-img .blog-intern-content {
+  padding-left: 20px;
+
+  @media screen and (max-width: 768px) {
+    padding-left: 0;
+    padding-top: 10px;
+  }
+
+  @media screen and (max-width: 380px) {
+    padding-top: 0;
+  }
+}
+
+.data-row left-content-right-img .blog-intern-content {
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+.blog-content-img,
+.blog-intern-content {
+  @media screen and (max-width: 768px) {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+.row_divider {
+  height: 7px;
+  margin: 15px 0 0;
+}
+
+.bg-red,
+.red-bullets li:before {
+  background-color: $red2-color;
+}
+
+.black-bullets li:before {
+  background-color: $black-color;
+}
+
+.bg-red,
+.red-bullets.moroon-bullet li:before {
+  background-color: $red2-color;
+}
+
+.bg-yellow,
+.red-bullets.yellow-bullet li:before {
+  background-color: $orange;
+}
+
+.bg-orange,
+.orange-bullets li:before {
+  background-color: $orange;
+}
+
+.bg-blue,
+.blue-bullets li:before {
+  background-color: $blue;
+}
+
+.bg-green,
+.green-bullets li:before {
+  background-color: $green;
+}
+
+.article_content .title-icon {
+  margin-right: 10px;
+  width: auto !important;
+}
+
+.tab th.less-width {
+  width: 40%;
+}
+
+.tab th.more-width {
+  width: 60%;
+}
+
+.article-list li.no-bottom {
+  margin-bottom: 0;
+}
+
+.data-row.overlap_content {
+  margin-bottom: 30px;
+
+  @media screen and (max-width: 768px) {
+    margin-bottom: 0;
+  }
+}
+
+/*small list box in content*/
+.content-small-table {
+  float: right;
+  width: 40%;
+  margin-left: 30px;
+  box-sizing: border-box;
+
+  @media screen and (max-width: 540px) {
+    width: 100%;
+    margin-bottom: 20px;
+    margin-left: 0;
+  }
+}
+
+.data-row.bottom-border-blue-2 {
+  h2.row-title.blue.double-extra-padding {
+    padding-left: 0;
+    padding-top: 0;
+    padding-bottom: 20px;
+
+    @media screen and (max-width: 640px) {
+      padding-top: 15px;
+    }
+  }
+}
+
+.custom-edit {
+  .article_content {
+    .data-row.custom-bottom {
+      @media screen and (max-width: 640px) {
+        margin-bottom: 0;
+      }
+    }
+
+    .data-row {
+      @media screen and (max-width: 640px) {
+        margin-bottom: 30px;
+        margin-top: 10px;
+      }
+    }
+
+    .data-row.margin-bottom-none {
+      @media screen and (max-width: 640px) {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+.content-small-table-right-para {
+  width: 62%;
+  display: inline-block;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+
+  h2.row-title.double-extra-padding {
+    padding-left: 0;
+    padding-top: 0;
+    padding-bottom: 20px;
+
+    @media screen and (max-width: 640px) {
+      padding-top: 15px;
+    }
+  }
+}
+
+.content-small-table-right-img-width {
+  float: right;
+  margin-left: 30px;
+  box-sizing: border-box;
+  width: 27%;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.content-small-table-left-img-width {
+  float: left;
+  margin-right: 30px;
+  box-sizing: border-box;
+  width: 32%;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.content-small-table-left-img {
+  float: left;
+  width: 40%;
+  margin-right: 30px;
+  box-sizing: border-box;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+.header-small {
+  text-transform: uppercase;
+  padding: 8px 20px 0;
+  color: $white-color;
+  font-weight: bold;
+  margin: 0;
+  text-align: left;
+}
+
+.table-header {
+  background-color: $white-color;
+  margin: 8px;
+  padding: 8px;
+  text-align: left;
+}
+
+.article-list li.check-list {
+  padding-left: 30px;
+  // line-height: 20px;
+}
+
+.green-check {
+  background: url("/content/dam/housingdevelopmentfinancecorp/blogImage/green-check.png") no-repeat left top;
+}
+
+.maroon-check {
+  background: url("/content/dam/housingdevelopmentfinancecorp/blogImage/marron-check.png") no-repeat left top;
+}
+
+.light-yellow-check {
+  background: url("/content/dam/housingdevelopmentfinancecorp/blogImage/orange-check.png") no-repeat left top;
+}
+
+#remove-margin {
+  margin-left: 20px;
+}
+
+/* when upshot is in left*/
+.left-align-upshot {
+  display: inline-block;
+}
+
+.left-align-title {
+  width: 24.50%;
+  float: left;
+  text-align: center;
+  box-sizing: border-box;
+  margin: 0;
+  display: block;
+  padding-bottom: 10px;
+
+  img {
+    margin: 0 auto;
+    padding: 10px 0;
+
+    @media screen and (max-width: 640px) {
+      padding: 5px 0;
+    }
+  }
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    text-align: left;
+    padding: 0 20px;
+  }
+}
+
+.left-align-content {
+  width: 75%;
+  float: left;
+  padding-top: 10px;
+  text-align: left;
+  box-sizing: border-box;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.big-border-bottom {
+  position: relative;
+  margin-bottom: 10px;
+
+  &:after {
+    content: '';
+    height: 5px;
+    display: inline-block;
+    width: 100%;
+    bottom: -10px;
+    position: absolute;
+  }
+}
+
+.left-content-border-green {
+  border-left: 5px solid $green;
+}
+
+.right-align-content {
+  width: 88%;
+  display: inline-block;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+.left-align-icon.title-icon {
+  vertical-align: top;
+  width: 10% !important;
+
+  @media screen and (max-width: 640px) {
+    width: auto;
+  }
+}
+
+.left-align-img {
+  margin-bottom: 20px;
+  box-sizing: border-box;
+
+  @media screen and (max-width: 640px) {
+    text-align: center;
+  }
+}
+
+.no-right-padding {
+  padding: 0 0 0 20px !important;
+}
+
+.half-width-full-info {
+  width: 49.3%;
+  padding: 0 20px 0 0;
+  display: inline-block;
+  vertical-align: top;
+
+  @media screen and (max-width: 736px) {
+    width: 100%;
+    padding: 0 !important;
+  }
+}
+
+.half-width {
+  width: 50%;
+  margin: 0;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+td.border-red-right {
+  border-right: 1px solid $border-red-right;
+}
+
+/* article page theming end*/
+
+/* Property and real estate article 2 specific theming*/
+
+.icons-inside-content {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.content-pf2-first {
+  padding-right: 80px;
+
+  @media screen and (max-width: 720px) {
+    padding-right: 0px;
+  }
+}
+
+.padding {
+  padding: 25px;
+
+  @media screen and (max-width: 720px) {
+    padding: 15px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .half-width.padding-left {
+    padding-left: 0;
+    padding-top: 15px;
+  }
+}
+
+.padding-left {
+  padding-left: 30px;
+
+  @media screen and (max-width: 720px) {
+    padding-left: 10px;
+  }
+}
+
+.content-pf2-second {
+  padding-left: 80px;
+
+  @media screen and (max-width: 720px) {
+    padding-left: 0px;
+  }
+}
+
+.icon-with-title {
+  width: 20%;
+  display: inline-block;
+  text-align: center;
+  vertical-align: top;
+  margin: 0 10px;
+
+  @media screen and (max-width: 540px) {
+    width: 45%;
+    margin: 0;
+    margin-bottom: 5px;
+  }
+
+  span {
+    display: block;
+    text-align: center;
+    font-size: 13px;
+    text-transform: uppercase;
+  }
+}
+
+.icon-with-title {
+  img.title-icon {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/*floating conclusion*/
+.floating-conclusion {
+  width: 40%;
+  position: absolute;
+  top: -45px;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    position: static;
+  }
+}
+
+.margin-top-bottom {
+  margin-bottom: 40px;
+  margin-top: 40px;
+
+  @media screen and (max-width: 640px) {
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+}
+
+.floating-conclusion-inner {
+  margin-top: 20px;
+  padding-top: 40px;
+
+  @media screen and (max-width: 640px) {
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+.left-top-border-red {
+  border-right: 3px solid $red2-color;
+  border-top: 3px solid $red2-color;
+
+  .floating-conclusion {
+    width: 65%;
+
+    @media screen and (max-width: 640px) {
+      width: 100%;
+      margin: 0;
+    }
+  }
+
+  .floating-conclusion-inner {
+    margin-top: 0;
+    padding-top: 50px;
+
+    @media screen and (max-width: 640px) {
+      padding-top: 10px;
+    }
+  }
+}
+
+.left-top-border-green {
+  border-left: 3px solid $green;
+  border-top: 3px solid $green;
+}
+
+.left-top-border-blue {
+  border-left: 3px solid $blue;
+  border-top: 3px solid $blue;
+}
+
+.floating-title-content {
+  position: relative;
+}
+
+.light-red,
+.dark-red {
+  .border-red-right {
+    border-right: 2px solid $red2-color;
+  }
+}
+
+.left-right-border-red {
+  border-right: 3px solid $red2-color;
+  border-left: 3px solid $red2-color;
+}
+
+.border-blue-right,
+td.border-blue-right {
+  border-right: 2px solid $blue;
+}
+
+.border-orange-left {
+  border-left: 2px solid $orange;
+}
+
+.big-border-orange-left {
+  border-left: 10px solid $orange;
+}
+
+.top-bottom-blue2-border {
+  border-right: 5px solid $blue;
+  border-left: 5px solid $blue;
+}
+
+.border-orange-right {
+  border-right: 5px solid $orange;
+}
+
+.border-orange-top {
+  border-top: 5px solid $orange;
+}
+
+.tab .border-green-right,
+.border-green-right {
+  border-right: 2px solid $green;
+}
+
+.bottom-border-orange {
+  border-bottom: 5px solid $orange;
+  padding-bottom: 25px;
+}
+
+.bottom-border-red {
+  border-bottom: 5px solid $red2-color;
+  padding-bottom: 25px;
+}
+
+.left-content-border-red {
+  border-left: 5px solid $red2-color;
+}
+
+.bottom-border-blue-2 {
+  border-bottom: 5px solid $blue;
+  padding-bottom: 25px;
+}
+
+.right-border-blue-2 {
+  border-right: 5px solid $blue;
+}
+
+.left-border-blue-2 {
+  border-left: 5px solid $blue;
+}
+
+.border-blue {
+  border: 5px solid $blue;
+}
+
+.border-orange {
+  border: 5px solid $orange;
+}
+
+.border-green {
+  border: 5px solid $green;
+}
+
+.border-red {
+  border: 5px solid $red2-color;
+}
+
+.bottom-border-green {
+  border-bottom: 5px solid $green;
+  padding-bottom: 25px;
+}
+
+.top-border-green {
+  border-top: 5px solid $green;
+}
+
+.right-border-green {
+  border-right: 5px solid $green;
+}
+
+.left-border-green {
+  border-left: 5px solid $green;
+}
+
+.left-border-red {
+  border-left: 5px solid $red2-color;
+}
+
+.right-border-orange {
+  border-right: 5px solid $red2-color;
+}
+
+.left-border-orange {
+  border-left: 5px solid $orange;
+}
+
+.top-border-orange {
+  border-top: 5px solid $orange;
+}
+
+.top-bottom-red-border {
+  border-bottom: 5px solid $red2-color;
+  border-top: 5px solid $red2-color;
+  padding-bottom: 25px;
+}
+
+.top-bottom-green {
+  border-top: 5px solid $green;
+  border-bottom: 5px solid $green;
+  padding-bottom: 25px;
+}
+
+.table-like-content {
+  display: flex;
+  display: -moz-flex;
+  display: -webkit-flex;
+  display: -o-flex;
+  display: -ms-flex;
+
+  @media screen and (max-width: 540px) {
+    display: block;
+  }
+
+  .equal-height-div {
+    flex: 1;
+    -moz-flex: 1;
+    -webkit-flex: 1;
+    -o-flex: 1;
+    -ms-flex: 1;
+    height: auto !important;
+  }
+}
+
+.number-bgcolor {
+  color: $white-color;
+  height: 34px;
+  width: 32px;
+  display: inline-block;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.number-bgcolor-blue {
+  background-color: $blue;
+}
+
+.number-bgcolor-red {
+  background-color: $red2-color;
+}
+
+.number-bgcolor-green {
+  background-color: $green;
+}
+
+.number-bgcolor-orange {
+  background-color: $orange;
+}
+
+.tab .white-right-border {
+  border-right: 2px solid $white-color;
+}
+
+@media screen and (max-width: 767px) {
+  .synopsis {
+    .data-row .no-padding-margin-bottom {
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+  }
+}
+
+.padding-bottom {
+  padding-bottom: 20px;
+  box-sizing: border-box;
+
+  @media screen and (max-width: 540px) {
+    width: 100%;
+    padding-bottom: 15px;
+  }
+}
+
+.floating-div {
+  width: 48%;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+
+  @media screen and (max-width: 540px) {
+    width: 100%;
+    padding-bottom: 10px;
+  }
+}
+
+.float-left-content {
+  float: left;
+  clear: both;
+  margin-right: 15px;
+
+  @media screen and (max-width: 540px) {
+    float: none;
+    margin-right: 0;
+  }
+}
+
+.float-right-content-2 {
+  float: right;
+
+  @media screen and (max-width: 540px) {
+    float: none;
+  }
+}
+
+.flex-property {
+  display: inline-flex;
+  width: 100%;
+}
+
+.fourGrid-inner-para {
+  width: 100%;
+  padding: 15px 15px 15px 20px;
+}
+
+.sixteen-ideas {
+  p.bold.italic-lines {
+    margin-bottom: 0;
+  }
+
+  .half-width-full-info {
+    &:nth-child(odd) {
+      padding-right: 40px;
+
+      @media screen and (max-width: 640px) {
+        padding-right: 0;
+      }
+    }
+  }
+
+  .right-content-left-img,
+  .left-content-right-img {
+    margin: 0;
+  }
+
+  .margin-bottom-high.blog-intern-content {
+    position: relative;
+    width: 48%;
+    margin-left: 25px;
+
+    @media screen and (max-width: 640px) {
+      width: 100%;
+      margin-left: 0;
+    }
+
+    .four-grid-para {
+      position: absolute;
+      top: 60px;
+      display: inline-block;
+      width: 100%;
+
+      @media screen and (max-width: 640px) {
+        width: 100%;
+        margin-left: 0;
+        position: static;
+        margin-top: 20px;
+      }
+    }
+
+    .row-title {
+      @media screen and (max-width: 640px) {
+        margin-top: 0;
+      }
+    }
+  }
+
+  .number-bgcolor {
+    padding: 6px 10px 0 8px;
+    width: 45px;
+    height: 45px;
+    flex: none;
+  }
+
+  .double-extra-padding {
+    @media screen and (max-width: 568px) {
+      padding: 20px 20px;
+    }
+  }
+
+  .data-row.block-related-post.padding-top-bottom {
+    .margin-bottom-high {
+      &:nth-child(2) {
+        @media screen and (max-width: 568px) {
+          margin-bottom: 0;
+
+        }
+      }
+    }
+  }
+}
+
+.synopsis .padidng-right-none {
+  padding-right: 0;
+}
+
+.float-right-content {
+  float: right;
+  padding-right: 0;
+
+  @media screen and (max-width: 540px) {
+    float: none;
+  }
+}
+
+/*Home finance 10th article*/
+.table-second,
+.table-first {
+  width: 48%;
+  display: inline-block;
+  vertical-align: top;
+  text-align: left;
+  margin-bottom: 0;
+
+  tr {
+    height: 80px;
+  }
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.three-forth-with {
+  width: 44%;
+  display: inline-block;
+  vertical-align: top;
+
+  @media screen and (max-width: 460px) {
+    width: 100%;
+  }
+}
+
+.table-first {
+  margin-right: 20px;
+}
+
+td#white-bg {
+  padding: 15px 0;
+}
+
+.dark-green-bg {
+  background-color: $dark-green-bg;
+}
+
+.dark-orange-bg {
+  background-color: $dark-orange-bg;
+}
+
+.vertical-lines-new {
+  position: relative;
+}
+
+.red-lins {
+  border-right: 4px solid $red2-color;
+  display: inline-block;
+  position: absolute;
+  left: -4px;
+  top: 0;
+  bottom: 0;
+}
+
+.orange-lins {
+  border-right: 4px solid $orange;
+  display: inline-block;
+  position: absolute;
+  left: 2px;
+  top: 0;
+  bottom: 0;
+}
+
+.blue-lins {
+  border-right: 4px solid $blue;
+  width: 40px;
+  display: inline-block;
+  position: absolute;
+  right: 4px;
+  top: 0;
+  bottom: 0;
+}
+
+.green-lins {
+  border-right: 4px solid $green;
+  width: 40px;
+  display: inline-block;
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: 0;
+}
+
+.good-tip .title-right-duk {
+  width: 20%;
+  font-size: 20px;
+  text-align: center;
+
+  @media screen and (max-width: 540px) {
+    width: 100%;
+    font-size: 18px;
+  }
+}
+
+.good-tip .content-left-duk {
+  width: 80%;
+
+  @media screen and (max-width: 540px) {
+    width: 100%;
+  }
+}
+
+/*did you know block*/
+
+.title-right-duk {
+  float: left;
+  width: 30%;
+  display: block;
+  margin: 0;
+
+  @media screen and (max-width: 524px) {
+    width: 100%;
+    float: none;
+  }
+}
+
+.content-left-duk {
+  float: right;
+  width: 70%;
+
+  @media screen and (max-width: 524px) {
+    width: 100%;
+    float: none;
+  }
+}
+
+.duk-row {
+  display: flex;
+
+  @media screen and (max-width: 524px) {
+    display: block;
+  }
+}
+
+.duk-inner {
+  text-align: center;
+
+  @media screen and (max-width: 524px) {
+    margin-top: 0;
+  }
+}
+
+.bulb-img {
+  margin-bottom: 40px;
+  margin-top: 40%;
+
+  @media screen and (max-width: 524px) {
+    display: inline-block;
+    margin-bottom: 0;
+    margin: 10px;
+  }
+}
+
+.dyk-text {
+  width: 50%;
+  text-align: center;
+  margin: 0 auto;
+  font-size: 32px;
+
+  @media screen and (max-width: 676px) {
+    font-size: 20px;
+    display: inline-block;
+  }
+}
+
+.extra-padding {
+  padding: 10px;
+}
+
+ul.inside-list {
+  margin: 6px 0;
+}
+
+.margin-left {
+  margin-left: 15px;
+
+  @media screen and (max-width: 540px) {
+    margin-left: 0;
+  }
+}
+
+.heading-title {
+  margin-left: 20px;
+}
+
+.remove-margin {
+  margin: 0;
+}
+
+.extra-td {
+  display: block;
+}
+
+/*article with three column content*/
+
+.first-width-content,
+.second-width-content,
+.third-width-content {
+  width: 31%;
+  float: left;
+  margin-right: 20px;
+
+  @media screen and (max-width: 700px) {
+    margin-right: 10px;
+  }
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    float: none;
+    margin-right: 0;
+  }
+}
+
+.garden-summer .first-width-content,
+.garden-summer .second-width-content {
+  @media screen and (max-width: 540px) {
+    border: 0;
+  }
+}
+
+.synopsis .third-width-content {
+  margin-right: 0;
+}
+
+.three-column-content {
+  display: flex;
+  display: -moz-flex;
+  display: -webkit-flex;
+  display: -o-flex;
+  display: -ms-flex;
+
+  @media screen and (max-width: 640px) {
+    display: block;
+  }
+
+  .equal-height-div {
+    flex: 1;
+    -moz-flex: 1;
+    -webkit-flex: 1;
+    -o-flex: 1;
+    -ms-flex: 1;
+    height: auto !important;
+  }
+}
+
+.next-line-title {
+  display: block;
+
+  @media screen and (max-width: 540px) {
+    display: inline-block;
+  }
+}
+
+.living-lifestyle-articles {
+  .data-row {
+    margin-bottom: 20px;
+  }
+
+  .white-title {
+    padding: 15px 20px;
+  }
+
+  .good-tip .title-right-duk {
+    text-align: left;
+
+    @media screen and (max-width: 640px) {
+      width: 100%;
+    }
+  }
+}
+
+.on-floor .data-row {
+  width: 47%;
+
+  @media screen and (max-width: 540px) {
+    width: 100%;
+  }
+}
+
+.dark-grey {
+  background-color: $dark-grey;
+}
+
+.grey-content.data-row {
+  width: 100%;
+  height: auto;
+
+  .content-left-duk {
+    width: 50%;
+    padding: 6%;
+
+    @media screen and (max-width: 768px) {
+      padding: 3%;
+    }
+
+    @media screen and (max-width: 640px) {
+      width: 100%;
+    }
+  }
+}
+
+.grey-content .half-width {
+  @media screen and (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+/* for extra bottom padding*/
+
+.extra-bottom-padding .data-row,
+.extra-bottom-padding.black-bullets li {
+  padding-bottom: 20px;
+
+  @media screen and (max-width: 640px) {
+    padding-bottom: 10px;
+    width: 100%;
+    display: block;
+  }
+}
+
+.extra-bottom-padding .list-of-subtitle {
+  margin-right: 10px;
+}
+
+.number-content {
+  padding: 15px 0;
+  text-align: center;
+
+  h2 {
+    margin: 0 auto;
+  }
+
+  @media screen and (max-width: 640px) {
+    padding: 10px 0;
+  }
+}
+
+.text-align-left {
+  text-align: left;
+}
+
+.text-align-center {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.paragraph-title {
+  display: inline;
+  padding: 6px 23px;
+  font-size: 14px;
+  margin-right: 31px;
+}
+
+.remove-bottom li,
+.article_content .remove-bottom,
+#remove-bottom {
+  margin-bottom: 0;
+}
+
+#remove-bottom{
+  display: inline-block;
+}
+
+.page-node-type-blog-article .remove-margin {
+  margin: 0;
+}
+
+.double-extra-padding {
+  padding: 15px 20px;
+  margin: 0;
+
+  @media screen and (max-width: 568px) {
+    padding: 10px 5px;
+  }
+}
+
+/*floating box in floral rules*/
+.floating-box {
+  margin: 7% 0;
+
+  @media screen and (max-width: 768px) {
+    margin: 3% 0;
+  }
+}
+
+.love-innovation .data-row {
+  p {
+    margin: 0;
+  }
+}
+
+/*popup logo*/
+.modal-dialog .logo img {
+  width: auto;
+}
+
+/*popup logo ends*/
+.border-color-red {
+  border: 12px solid $red2-color;
+  border-top: none;
+
+  .bg-color-red {
+    background-color: $red2-color;
+    color: $white-color;
+    padding: 10px 20px;
+
+    @media screen and (max-width: 460px) {
+      padding: 5px;
+    }
+  }
+
+  p {
+    padding: 20px 30px;
+
+    @media screen and (max-width: 460px) {
+      padding: 10px 12px;
+    }
+  }
+}
+
+.blog-intern-content-70-area {
+  width: 90%;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    padding-bottom: 20px;
+  }
+}
+
+.equal-width-table {
+  th {
+    width: 33.33%;
+    text-align: left;
+
+    @media screen and (max-width: 520px) {
+      width: 100%;
+    }
+  }
+
+  td {
+    text-align: left;
+  }
+}
+
+.top-border-red {
+  border-top: 2px solid $red2-color;
+
+  &:after {
+    content: '';
+    width: 100%;
+    position: absolute;
+    top: 3px;
+    left: 0;
+    border-bottom: 2px solid $red2-color;
+  }
+}
+
+.dark-orange {
+  background-color: $off-white-orange;
+}
+
+.mild-orange {
+  background-color: $mild-orange;
+}
+
+.short-width-title {
+  width: 30%;
+
+  @media screen and (max-width: 600px) {
+    width: 100%;
+  }
+}
+
+.extra-bottom-margin {
+  margin-bottom: 10px;
+}
+
+.mild-green {
+  background-color: $mild-green;
+}
+
+/* square bracket border*/
+.top-small-border-left,
+.top-small-border-right,
+.bottom-small-border-left,
+.bottom-small-border-right {
+  background: $blue;
+  width: 40px;
+  height: 5px;
+}
+
+.top-small-border-left,
+.bottom-small-border-left {
+  float: left;
+}
+
+.top-small-border-right,
+.bottom-small-border-right {
+  float: right;
+}
+
+.top-border,
+.bottom-border {
+  height: 5px;
+}
+
+.banner-left-text {
+  width: 75%;
+
+  @media screen and (max-width: 460px) {
+    width: 100%;
+  }
+}
+
+.banner-text-center {
+  width: 100%;
+  text-align: center;
+  color: #325c1d;
+}
+
+.banner-text-small {
+  font-weight: lighter !important;
+  font-family: sans-serif;
+  text-transform: none;
+  font-style: italic;
+}
+
+.right-img-divid {
+  float: left;
+  width: 32%;
+  vertical-align: top;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    float: none;
+  }
+}
+
+.left-para-divid {
+  width: 68%;
+  float: left;
+  vertical-align: top;
+
+  @media screen and (max-width: 640px) {
+    width: 100%;
+    float: none;
+  }
+}
+
+.top-border-red-2 {
+  border-top: 5px solid $red2-color;
+}
+
+.padding-bottom-half {
+  padding-bottom: 25px;
+
+  @media screen and (max-width: 640px) {
+    padding-bottom: 15px;
+  }
+}
+
+.top-border-blue-3 {
+  border-top: 5px solid $blue;
+}
+
+.para-img-container {
+  overflow: auto;
+}
+
+.footer-custom-links {
+  a {
+    font-size: 14px;
+    color: #000;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+// At home with HDFC - New blog css
+.italic-left-side-line {
+  font-size: 15px;
+  padding-top: 5px;
+  font-style: italic;
+}
+
+.at-home-with-hdfc {
+  .italic-lines {
+    margin-top: 5px;
+  }
+
+  .float-left-content {
+    margin-right: 0;
+  }
+
+  .border-bottom-dashed-red,
+  .border-bottom-dashed-green,
+  .border-bottom-dashed-blue {
+    margin-bottom: 5px;
+    padding-bottom: 20px;
+  }
+
+  .athome-img-margin-top-none.table-like-content {
+    .data-row {
+      img {
+        margin-top: 0;
+      }
+    }
+  }
+
+  .footer-styling {
+    .footer-styling-head {
+      font-weight: bold;
+    }
+
+    .footer-styling-container {
+      padding: 10px 30px;
+      background-color: #ebebeb;
+
+      @media screen and (max-width: 540px) {
+        padding: 10px 15px;
+      }
+    }
+  }
+
+  .footer-signature {
+    text-align: right;
+    font-size: 15px;
+    font-style: italic;
+    margin: 30px 0;
+    font-weight: 600;
+  }
+}
+
+.middle-blog-title {
+  padding-bottom: 20px;
+  text-transform: none;
+  margin-bottom: 5px;
+}
+
+.padding-rtl {
+  padding: 0 15px;
+}
+
+.baroda {
+  .footer-styling {
+    .footer-styling-container {
+      padding: 15px;
+    }
+  }
+
+  .padding-right {
+    padding-right: 15px !important;
+
+    @media screen and (max-width: 540px) {
+      padding-right: 0 !important;
+    }
+  }
+}
+
+.baroda,
+.ajmer,
+.kolkata {
+  .padding-right {
+    padding-right: 15px !important;
+
+    @media screen and (max-width: 540px) {
+      padding-right: 0 !important;
+    }
+  }
+}
+
+.small-italic-lines {
+  font-size: 13px;
+  line-height: 18px;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+.medium-italic-lines {
+  font-size: 15px;
+  line-height: 21px;
+}
+
+// At home category page css
+.path-at-home {
+  .main-container {
+    max-width: none;
+    padding: 0;
+
+    .region {
+      .views-element-container {
+        >div {
+          margin-bottom: 100px;
+
+          @media screen and (max-width: 700px) {
+            margin-bottom: 40px;
+          }
+        }
+      }
+    }
+
+    .at-home-wrapper {
+      @media screen and (max-width: 715px) {
+        width: 100%;
+      }
+
+      @media screen and (max-width: 420px) {
+        width: 100%;
+      }
+
+      .banner-wrapper {
+        position: relative;
+        text-align: center;
+
+        img {
+          width: 100%;
+        }
+
+        .at-home-banner-text {
+          position: absolute;
+          text-transform: uppercase;
+          font-size: 52px;
+          font-family: $conv-montserrat-bold;
+          display: block;
+          line-height: 100%;
+          letter-spacing: -1px;
+          color: $white-color;
+          width: 100%;
+          top: 39%;
+          text-shadow: 0 0px 8px #646464;
+          letter-spacing: 1px;
+
+          @media screen and (max-width: 960px) {
+            font-size: 22px;
+          }
+
+          @media screen and (max-width: 480px) {
+            font-size: 18px;
+            left: 0;
+            top: 45%;
+          }
+
+          .inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 80%;
+
+            @media screen and (max-width: 767px) {
+              width: 95%;
+            }
+
+            .center {
+              text-align: center;
+            }
+
+            .right {
+              text-align: right;
+            }
+
+            p {
+              text-shadow: 0 0px 8px $light-gray;
+              letter-spacing: 1px;
+            }
+          }
+        }
+      }
+
+      .at-home-main-container {
+        max-width: 1095px;
+        width: 100%;
+        margin: 60px auto 0;
+
+        @media screen and (max-width: 767px) {
+          margin: 30px auto 0;
+        }
+
+        .at-home-main-content {
+          color: #000;
+          font-size: 15px;
+          line-height: 18px;
+          max-width: 1095px;
+
+          @media screen and (max-width: 1170px) {
+            text-align: left;
+            padding: 0 15px;
+            font-size: 16px;
+            line-height: 20px;
+          }
+
+          @media screen and (max-width: 767px) {
+            font-size: 14px;
+            line-height: 20px;
+          }
+
+          .at-home-logo {
+            img {
+              max-width: 80px;
+              max-height: 35px;
+
+              @media screen and (max-width: 767px) {
+                max-width: 70px;
+                max-height: 30px;
+              }
+            }
+          }
+
+          .at-home-disc {
+            p {
+              margin-top: 20px;
+            }
+          }
+
+          .at-home-heading {
+            color: #e83f3f;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 30px 0 15px;
+            // font-family: $conv_raleway-bold;
+            text-transform: uppercase;
+
+            @media screen and (max-width: 767px) {
+              font-size: 20px;
+              margin: 20px 0 15px;
+            }
+          }
+
+          .at-home-para {
+            margin-bottom: 35px;
+
+            @media screen and (max-width: 767px) {
+              margin-bottom: 25px;
+            }
+          }
+        }
+      }
+    }
+
+    .at-home-latest-post-wrapper {
+      margin: auto;
+      display: table !important; // Overides existing css
+      max-width: 1095px;
+      width: 100%;
+
+      @media screen and (max-width: 767px) {
+        padding: 0 30px;
+      }
+
+      @media screen and (max-width: 360px) {
+        padding: 0 15px;
+      }
+
+      &:nth-child(3n) {
+        .latest-post {
+          margin: 0 50px 50px 0;
+
+          @media screen and (max-width: 715px) {
+            margin: 0 0 30px 0;
+          }
+        }
+      }
+
+      .latest-post {
+        &:nth-child(3n) {
+          margin-right: 0;
+        }
+      }
+    }
+  }
+}
+
+// Home page & at home category page logo
+.path-frontpage {
+  [id^='block-athomelogoblocknew'] {
+    @media screen and (max-width: 767px) {
+      position: absolute;
+      right: 0;
+    }
+  }
+}
+
+.at_home_5_grid_color {
+  width: 100%;
+  .five_grid_color_inner {
+    .fivecolorDivider {
+      line-height: 10px;
+      height: 100%;
+      display: flex;
+
+      span {
+        height: 10px;
+        width: 21%;
+        display: inline-block;
+        border-right: 1px solid $white-color;
+        font-size: 0;
+        margin: 0 0 0 -3.9px;
+
+        &.green {
+          background-color: $green-color;
+        }
+
+        &.blue {
+          background-color: $blue-color;
+        }
+
+        &.orange {
+          background-color: $yellow-color;
+        }
+
+        &.maroon {
+          background-color: $red2-color;
+        }
+
+        &.dark-orange {
+          background-color: $at-home-orange;
+          border-right: 0;
+          width: 20.2%
+        }
+      }
+    }
+  }
+}
+
+// garden companions blog custom css
+.garden-companions {
+  &.sixteen-ideas {
+    .margin-bottom-high.blog-intern-content {
+      .four-grid-para {
+        top: 10px;
+      }
+    }
+
+    p.bold.italic-lines {
+      margin: 0 0 20px;
+    }
+
+    .margin-top-bottom {
+      margin-bottom: 25px;
+      margin-top: 30px;
+    }
+
+    .content-small-table-left-img-width {
+      width: 42%;
+
+      @media screen and (max-width: 640px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+// hl affordable housing blog custum css
+.hl-affordable-housing,
+.home-ownership-more-affordable {
+  .capitalize {
+    text-transform: capitalize;
+  }
+
+  .inline-btn {
+    display: inline-block;
+  }
+
+  .links {
+    li {
+      list-style-type: decimal !important;
+      color: #e8251d;
+      word-wrap: break-word;
+    }
+
+  }
+}
+
+// hl Difference between home loan and land loan blog custum css
+.diff-between-homeloan-and-landloan {
+  .capitalize {
+    text-transform: capitalize;
+  }
+
+  .uppercase {
+    text-transform: uppercase;
+  }
+
+  .row-title-coloured-bg {
+    // font-family: "Conv_Raleway-Regular";
+    padding: 5px 5px;
+    font-size: 20px;
+  }
+
+  .inline-btn {
+    display: inline-block;
+  }
+
+  .links {
+    li {
+      list-style-type: decimal !important;
+      color: #0148a9;
+      word-wrap: break-word;
+
+      a {
+        color: #0148a9;
+      }
+    }
+
+  }
+}
+
+.tab-with-black-border {
+  border: 2px solid $black-color;
+
+  .border-black {
+    border-bottom: 2px solid #000;
+
+    .border-black-right {
+      border-right: 2px solid $black-color;
+    }
+  }
+
+  tr {
+    td {
+      vertical-align: middle;
+    }
+  }
+}
+
+
+.banner-text-right {
+  width: 48%;
+  float: right;
+}
+
+.how-apply-home-loan-online-banner-text {
+  width: 50%;
+}
+
+#remove-text-shadow {
+  text-shadow: none;
+}
+
+.banner-text-top-position {
+  position: absolute;
+  right: 10px;
+
+  @media screen and (max-width: 1200px) {
+    top: -80px;
+    right: 10px;
+  }
+
+  @media screen and (max-width: 960px) {
+    top: 0px;
+    right: 0px;
+  }
+}
+
+.block-article-banner {
+  .banner-text {
+    .inner {
+      h1 {
+        &.banner-text-top-position-property-tax {
+          width: 40%;
+          font-size: 40px;
+          right: 5px;
+
+          @media screen and (max-width: 1200px) {
+            top: 0;
+          }
+
+          @media screen and (max-width: 1024px) {
+            top: -45px;
+          }
+
+          @media screen and (max-width: 960px) {
+            font-size: 20px;
+            top: 0;
+          }
+
+          @media screen and (max-width: 550px) {
+            top: -15px;
+          }
+
+          @media screen and (max-width: 480px) {
+            font-size: 16px;
+            top: 15px;
+          }
+
+          @media screen and (max-width: 340px) {
+            font-size: 14px;
+          }
+        }
+
+        &.banner-text-top-position-diff-homeloan-landloan {
+          @media screen and (max-width: 1300px) {
+            font-size: 40px;
+          }
+
+          @media screen and (max-width: 1200px) {
+            top: -20px;
+          }
+
+          @media screen and (max-width: 1024px) {
+            font-size: 30px;
+            top: 0;
+          }
+
+          @media screen and (max-width: 960px) {
+            top: 0;
+          }
+
+          @media screen and (max-width: 779px) {
+            font-size: 25px;
+          }
+
+          @media screen and (max-width: 668px) {
+            font-size: 20px;
+          }
+
+          @media screen and (max-width: 550px) {
+            top: -15px;
+          }
+
+          @media screen and (max-width: 480px) {
+            font-size: 16px;
+            top: 15px;
+          }
+
+          @media screen and (max-width: 340px) {
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+.title-with-box {
+  // font-family: "Conv_Raleway-ExtraBold", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  $self: &;
+
+  &__box {
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+
+    img {
+      width: 35px;
+      height: auto;
+      margin-right: 5px;
+
+      @media screen and (max-width: 960px) {
+        width: 25px;
+      }
+    }
+  }
+
+  &__box-name {
+    color: #fff;
+    font-size: 25px;
+
+    @media screen and (max-width: 960px) {
+      font-size: 25px;
+    }
+  }
+
+  &__title {
+    padding-left: 45px;
+    margin-top: 5px;
+    margin-bottom: 0;
+
+    @media screen and (max-width: 960px) {
+      padding-left: 35px;
+    }
+  }
+
+  &--red {
+    #{$self}__box {
+      background-color: $red2-color;
+    }
+
+    #{$self}__title {
+      color: $red2-color;
+    }
+  }
+
+  &--orange {
+    #{$self}__box {
+      background-color: $orange;
+    }
+
+    #{$self}__title {
+      color: $orange;
+    }
+  }
+
+  &--blue {
+    #{$self}__box {
+      background-color: $blue;
+    }
+
+    #{$self}__title {
+      color: $blue;
+    }
+  }
+
+  &--green {
+    #{$self}__box {
+      background-color: $green;
+    }
+
+    #{$self}__title {
+      color: $green;
+    }
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .home-loan-tax-benefits {
+    .article_content {
+      h2 {
+        span {
+          br {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+.blog-living-room-stories {
+  .left-content-right-img {
+    .blog-intern-content-70-area {
+      margin: 0;
+
+      .padding-top-bottom {
+        padding: 0;
+
+        .blog-content-img-25-area {
+          margin: 0 !important;
+
+          @media screen and (max-width: 767px) {
+            padding: 0 !important;
+          }
+        }
+      }
+    }
+
+    .blog-content-img-25-area {
+      margin: 0 0 0 30px !important;
+
+      @media screen and (max-width: 767px) {
+        margin: 0 !important;
+      }
+    }
+  }
+
+  .athome-img-margin-top-none {
+    .data-row.float-left-content.floating-div.equal-height-div.padding-right.padding-bottom-none {
+      @media screen and (max-width: 767px) {
+        margin: 0;
+      }
+    }
+  }
+}
+
+.blog-content-img-25-area {
+  margin: 0 0 0 30px !important;
+
+  @media screen and (max-width: 767px) {
+    margin: 0 !important;
+  }
+}
+
+.at-home-with-hdfc.blog-happy-place-v2 {
+  .table-like-content.athome-img-margin-top-none.data-row {
+    .data-row.float-right-content.floating-div.equal-height-div.padding-bottom-none.border-top-dashed-orange.padding-top-bottom {
+      @media screen and (max-width: 767px) {
+        margin: 0;
+      }
+    }
+  }
+
+  .table-like-content.athome-img-margin-top-none {
+    margin-bottom: 0;
+
+    .data-row.float-left-content.floating-div.equal-height-div.padding-right.padding-bottom-none {
+      @media screen and (max-width: 767px) {
+        margin: 0;
+        padding: 0;
+      }
+
+      img.margin-top-forteen.padding-top-bottom.border-top-dashed-orange {
+        @media screen and (max-width: 767px) {
+          padding-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.five-common-mistakes-lap {
+  li {
+    ul {
+      li {
+        margin: 0;
+        list-style-type: decimal;
+      }
+    }
+  }
+}
+
+.mahaera-ul {
+  li {
+    padding: 0 0 0 8px;
+    list-style-type: decimal;
+
+    ul {
+      li {
+        list-style-type: lower-alpha;
+      }
+    }
+  }
+}
+
+.the-ultimate-guide-to-maharera {
+  .data-row.links {
+    ol {
+      li {
+        font-size: 0.86em;
+        line-height: 1;
+      }
+    }
+  }
+
+  .small-title {
+    display: inline-block;
+  }
+
+  .links {
+    li {
+      list-style-type: decimal !important;
+      color: #e8251d;
+      word-wrap: break-word;
+    }
+  }
+
+  h2 {
+    span {
+      span {
+        text-transform: capitalize;
+      }
+    }
+  }
+
+  .mahaera-ul {
+    li {
+      ul {
+        li {
+          list-style-type: lower-alpha;
+        }
+      }
+    }
+  }
+}
+
+// Diy multi purpose storage unit blog css
+.diy-multi-purpose-storage-unit {
+  ul {
+    &.bullet-list {
+      padding: 0;
+    }
+
+    li {
+      margin-left: 20px;
+      margin-bottom: 10px;
+      padding-left: 0;
+    }
+  }
+
+  ol {
+    li {
+      list-style-type: decimal;
+    }
+  }
+
+  .block-related-post {
+    margin: 0 -15px;
+    padding: 0;
+  }
+
+  .data-row {
+    padding-top: 20px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    display: block;
+
+    .row-title {
+      margin-bottom: 20px;
+    }
+
+    img {
+      &.title-icon {
+        width: 100% !important;
+        max-width: 100%;
+        margin: 0;
+      }
+    }
+  }
+
+  span.data-row {
+    margin: 0 -30px;
+    padding: 20px 0 15px;
+
+    @media screen and (max-width: 767px) {
+      margin: 0;
+    }
+  }
+
+  .block-related-post1 {
+    margin: 0 -15px;
+    padding: 0 0 20px;
+
+    @media screen and (max-width: 767px) {
+      margin: 0;
+    }
+  }
+
+  .block-related-post2 {
+    margin: 0 -15px;
+    padding: 0;
+
+    @media screen and (max-width: 767px) {
+      margin: 0;
+    }
+
+    img {
+      max-width: 100%;
+      width: 100%;
+      height: 300px;
+
+      @media screen and (max-width: 767px) {
+        height: 250px;
+      }
+
+      @media screen and (max-width: 568px) {
+        height: auto;
+      }
+    }
+  }
+
+  .block-related-post3 {
+    margin: 0 -15px;
+
+    @media screen and (max-width: 767px) {
+      margin: 0;
+    }
+  }
+
+  .border-top-solid-red {
+    border-top: 4px solid $red2-color;
+  }
+
+  .border-top-solid-orange {
+    border-top: 4px solid $orange;
+  }
+}
+// End diy multi purpose storage unit blog css
+
+// Dining room blog css
+.block-article-banner {
+  h1.banner-text-right.dinind-room-title {
+    color: #4e5250;
+    text-shadow: none;
+    width: 61%;
+  }
+
+  h1.banner-text-right.dinind-room-title.staircases-fall-love {
+    width: 44%;
+    text-shadow: 0 0px 8px #fff;
+    color: #352d20;
+    position: relative;
+    right: -10%;
+
+    @media (min-width: 992px) and (max-width: 1200px) {
+      width: 48%;
+      top: -50px;
+      position: relative;
+      font-size: 40px;
+    }
+
+    @media screen and (max-width: 460px) {
+      font-size: 13px;
+      right: 0;
+      width: 35%;
+    }
+  }
+
+  h1.banner-text-right.dinind-room-title.staircases-fall-love.staircases-fall-love-title {
+    color: #d94f47;
+    width: 49%;
+    top: -100px;
+    position: relative;
+
+    @media (min-width: 992px) and (max-width: 1100px) {
+      top: -50px;
+      position: relative;
+      right: -120px;
+      font-size: 40px;
+    }
+
+    @media screen and (max-width: 991px) {
+      position: static;
+    }
+  }
+}
+
+.chick-chalk-tricks.dining-room {
+  p.bold.italic-lines.custom-padding {
+    padding-top: 10px;
+
+    @media screen and (max-width: 767px) {
+      padding-top: 10px;
+    }
+  }
+
+  .data-row.floating-div-img {
+    flex: 1.5;
+  }
+}
+
+.diy-multi-purpose-storage-unit.diy-coasters {
+  .data-row {
+    margin: 0;
+    padding-top: 0;
+
+    &.block-related-post {
+      padding-bottom: 40px;
+
+      @media screen and (max-width: 767px) {
+        padding-bottom: 20px;
+      }
+
+      span {
+        padding-left: 0;
+
+        &:last-child {
+          padding-right: 0;
+
+          @media screen and (max-width: 767px) {
+            padding-right: 13px;
+          }
+        }
+      }
+    }
+
+    .diy-coasters-steps {
+      padding-bottom: 25px;
+
+      p {
+        margin-bottom: 5px;
+      }
+    }
+
+    img.title-icon {
+      height: 236px;
+
+      @media screen and (max-width: 767px) {
+        height: auto;
+      }
+    }
+  }
+}
+
+.interior-designer {
+  .equal-height-div.padding-right.padding-bottom-none.title-top-margin {
+    margin-top: 20px;
+  }
+
+  .article_content {
+    .margin-bottom-high {
+      margin-bottom: 25px;
+    }
+  }
+
+  h2.row-title.blue.equal-title.margin-top-none.text-justify {
+    text-align: justify;
+    letter-spacing: 4px;
+  }
+}
+
+// End dining room blog css
+.data-row>p {
+  font-size: 17px;
+  line-height: 24px;
+  color: #000;
+  letter-spacing: 1px;
+  text-align: justify;
+
+  &:last-child {
+    margin: 0;
+  }
+}
+
+.middle-blog-title {
+  font-weight: 700;
+  padding-bottom: 20px;
+}
+
+.article_content {
+  .bold.italic-lines {
+    font-size: 17px;
+    line-height: 24px;
+    color: #000;
+    letter-spacing: 1px;
+    text-align: justify;
+    font-weight: 600;
+    margin-top: 5px;
+  }
+}
+
+.fourcolorDivider {
+  width: 100%;
+  line-height: 10px;
+  height: 7px;
+}
+
+.fourcolorDivider span {
+  border: none;
+  height: 7px;
+  width: 25%;
+  display: inline-block;
+}
+
+.fourcolorDivider .green{
+  background-color: #9ec443;
+}
+.fourcolorDivider .blue{
+  background-color: #20639b;
+}
+.fourcolorDivider .orange{
+  background-color: #fbb836;
+}
+.fourcolorDivider .maroon{
+  background-color: #e83f3f;
+}
+
+.bold-font{
+  font-weight: 700;
+}
+
+.letter-spacing-1{
+  letter-spacing: 1px;
+}
+
+.footer-styling {
+  .footer-styling-head {
+    font-weight: bold;
+  }
+
+  .footer-styling-container {
+    padding: 10px 30px;
+    margin: 0 0 15px;
+    background-color: #ebebeb;
+
+    @media screen and (max-width: 540px) {
+      padding: 10px 15px;
+    }
+  }
+}
+
+.footer-signature {
+  text-align: right;
+  font-size: 15px;
+  font-style: italic;
+  margin: 30px 0;
+  font-weight: 600;
+}
+
+
+.grey-text-title{
+  color: #737373;
+  margin: 0 0 15px;
+}
+
+.white-title{
+  color: #fff;
+}
+
+.dis-flex{
+  display: flex;
+}
+
+.text-right{
+  text-align: right ;
+}
+.text-left{
+  text-align: left;
+}
+
+.margi-btm-15{
+  margin-bottom: 15px;
+}
+.margin-btm-15{
+  margin-bottom: 15px;
+}
+.margin-top-10{
+  margin-top: 10px;
+}
+.margin-auto{
+  margin: auto;
+}
+.text-align-center{
+  text-align: center;
+}
+.text-align-justify{
+  text-align: justify;
+}
+.padding-bottom-none{
+  padding-bottom: 0;
+}
+.margin-bottom-none{
+  margin-bottom: 0;
+}
+
+.no-margin .fourcolorDivider{
+  margin: 0;
+}
+.padding-white-image{
+  padding: 5px 20px;
+}
+.dis-inline-block{
+  display: inline-block;
+}
+.font-size-22{
+  font-size: 22px;
+}
+.dis-inline-block{
+  display: inline-block;
+}
+.font-size-22{
+  font-size: 22px;
+}
+
+sup{
+  font-size: 75%;
+}
+sub{
+  font-size: 75%;
+}
+.align-item-flex-start{
+  align-items: flex-start;
+}
+.justify-content-space-between{
+  justify-content: space-between;
+}
+
+
+// table external file css
+table {
+  border: 0;
+}
+
+table tbody {
+  border: 0;
+}
+
+table tbody tr th {
+  border: 0;
+  border-right: 1px solid #ddd;
+  background-color: #eee;
+  color: #000;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px;
+  vertical-align: top;
+}
+
+table tbody tr th:last-child {
+  border-right: 0;
+}
+
+table tbody tr td {
+  border: 1px solid #ddd;
+  color: #000;
+  font-weight: normal;
+  padding: 8px;
+  vertical-align: top;
+}
+
+table tbody tr td:first-child {
+  border-left: 0;
+}
+
+table tbody tr td:last-child {
+  border-right: 0;
+}
+
+table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+// Image flow styles
+.ie .blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li .data-row,
+.ie .blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .data-row {
+    display: block;
+}
+
+.blog-apply-for-home-loan .article-list li {
+    margin-left: 20px;
+}
+
+.blog-apply-for-home-loan .article-list li a {
+    text-decoration: underline;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile {
+    overflow: hidden;
+    padding: 10px 0 50px;
+    margin: 0;
+}
+
+@media screen and (max-width:991px) {
+
+    .blog-apply-for-home-loan .blog-apply-for-home-loan-desktop,
+    .blog-apply-for-home-loan .blog-apply-for-home-loan-mobile {
+        display: none;
+    }
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li {
+    width: 46.2%;
+    list-style: none;
+    padding: 0 20px 0 25px;
+    border-radius: 10px;
+    min-height: 100px;
+    position: relative;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li .data-row,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .data-row {
+    margin-bottom: 0;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li .data-row .row-title,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .data-row .row-title {
+    position: relative;
+    line-height: 25px;
+    // font-family: "Conv_Raleway-Regular";
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: 16px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li .data-row .row-title img.title-icon,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .data-row .row-title img.title-icon {
+    width: 25px !important;
+    position: absolute;
+    top: 0;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li .data-row .row-title span,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .data-row .row-title span {
+    padding-left: 40px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li .data-row .row-title span a,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .data-row .row-title span a {
+    text-decoration: underline;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-one,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-one {
+    float: left;
+    border: 2px solid #e93f40;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-one:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-one:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/red-arrow.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    position: absolute;
+    right: -44px;
+    top: 40%;
+    width: 50px;
+    height: 17px;
+    background-size: 44px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-two,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-two {
+    float: right;
+    border: 2px solid #e67201;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-two:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-two:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/orange-arrow.png");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    position: absolute;
+    right: 46%;
+    bottom: -46px;
+    width: 22px;
+    height: 61px;
+    background-size: 15px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-three,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-three {
+    float: right;
+    border: 2px solid #3ea9da;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-three:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-three:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/blue-arrow.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    position: absolute;
+    left: -62px;
+    top: 40%;
+    width: 60px;
+    height: 17px;
+    background-size: 44px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-four,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-four {
+    float: left;
+    border: 2px solid #9ec442;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-four:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-four:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/green-arrow.png");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    position: absolute;
+    right: 46%;
+    bottom: -46px;
+    width: 22px;
+    height: 61px;
+    background-size: 15px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-five,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-five {
+    float: left;
+    border: 2px solid #e93f40;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-five:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-five:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/red-arrow.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    position: absolute;
+    right: -44px;
+    top: 40%;
+    width: 50px;
+    height: 17px;
+    background-size: 44px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-six,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-six {
+    float: right;
+    border: 2px solid #e67201;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-six:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-six:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/orange-arrow.png");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    position: absolute;
+    right: 46%;
+    bottom: -46px;
+    width: 22px;
+    height: 61px;
+    background-size: 15px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-seven,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-seven {
+    display: inline-block;
+    border: 2px solid #3ea9da;
+    vertical-align: top;
+    float: right;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-seven:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-seven:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/blue-arrow.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    position: absolute;
+    left: -62px;
+    top: 40%;
+    width: 60px;
+    height: 17px;
+    background-size: 44px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-eight,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-eight {
+    display: inline-block;
+    border: 2px solid #9ec442;
+    vertical-align: top;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-eight:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-eight:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/green-arrow.png");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    position: absolute;
+    right: 46%;
+    bottom: -46px;
+    width: 22px;
+    height: 61px;
+    background-size: 15px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-nine,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-nine {
+    float: left;
+    border: 2px solid #e93f40;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-nine:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-nine:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/red-arrow.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    position: absolute;
+    right: -44px;
+    top: 40%;
+    width: 50px;
+    height: 17px;
+    background-size: 44px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-ten,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-ten {
+    float: right;
+    border: 2px solid #e67201;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-desktop li.blog-apply-for-home-loan-steps-ten:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-ten:before {
+    content: "";
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/red-arrow.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    position: absolute;
+    right: -44px;
+    top: 40%;
+    width: 50px;
+    height: 17px;
+    background-size: 44px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile {
+    display: none;
+}
+
+@media screen and (max-width:991px) {
+    .blog-apply-for-home-loan .blog-apply-for-home-loan-mobile {
+        display: block;
+        padding-bottom: 30px;
+    }
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li {
+    width: 100%;
+    margin: 0 0 30px;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-one:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-two:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-three:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-four:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-five:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-six:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-seven:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-eight:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-nine:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-ten:before {
+    background-repeat: no-repeat;
+    background-position: bottom;
+    position: absolute;
+    right: 46%;
+    bottom: -23px;
+    width: 22px;
+    height: 61px;
+    background-size: 17px;
+    top: inherit;
+    left: inherit;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-one:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-five:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-nine:before {
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/red-down-arrow.png");
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-three:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-seven:before {
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/blue-down-arrow.png");
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-two:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-six:before {
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/orange-down-arrow.png");
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-four:before,
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-eight:before {
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/green-down-arrow.png");
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-ten {
+    margin-bottom: 0;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li.blog-apply-for-home-loan-steps-ten:before {
+    display: none;
+}
+
+.blog-apply-for-home-loan .blog-apply-for-home-loan-mobile li .row-title {
+    font-size: 18px;
+}
+
+.dis-block{
+  display: block;
+}
+
+.row-title > span.dis-block{
+  display: block;
+}
+
+.dis-inline-block{
+  display: inline-block;
+}
+.font-size-22{
+  font-size: 22px;
+}
+
+sup{
+  font-size: 75%;
+}
+sub{
+  font-size: 75%;
+}
+
+// online vs offline style
+.applying-for-a-home-loan table.tab.tab-with-border.blue-table tr th {
+  border-right: 1px solid #fff;
+}
+
+.applying-for-a-home-loan table.tab.tab-with-border.blue-table tr td {
+  border-left: 1px solid #e4f7ff;
+  border-right: 1px solid #e4f7ff;
+  padding: 30px 15px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.applying-for-a-home-loan table.tab.tab-with-border.blue-table tr.bg-blue-gradiant {
+  background-image: url("/content/dam/housingdevelopmentfinancecorp/blogImage/arrows/gradiant-effect-bg-image.png");
+  background-repeat: repeat;
+  background-position: 0 0;
+}
+
+.applying-for-a-home-loan table.tab.tab-with-border.blue-table tr:last-child {
+  border-bottom: 1px solid #e4f7ff;
+}
+
+
+.fourGrid .fourcolorDivider,.fourGrid-vertical .fourcolorDivider,.fourGrid-vertical-height .fourcolorDivider {
+    line-height: 10px;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+}
+
+.fourGrid .fourcolorDivider span,.fourGrid-vertical .fourcolorDivider span,.fourGrid-vertical-height .fourcolorDivider span {
+    height: 10px;
+    width: 40%;
+    display: inline-block;
+    border-right: 1px solid #fff;
+}

@@ -1,0 +1,9 @@
+  <sly data-sly-list.item=${resource.children}>
+    <sly data-sly-test="${item.name == 'btnFieldset'}">
+      <sly data-sly-list.anchor=${item.children}>
+        <div class="show-btn">
+          <a class="${anchor.aClass}" href="${anchor.aLink}" target="${anchor.checkNewTab ? '_blank' :'' }" title="${anchor.titleAttribute}">${anchor.aTitle}</a>
+        </div>
+      </sly>
+    </sly>
+  </sly>

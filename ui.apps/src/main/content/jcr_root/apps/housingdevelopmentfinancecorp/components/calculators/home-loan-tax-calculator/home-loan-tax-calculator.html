@@ -1,0 +1,139 @@
+<div class="calculator-div">
+  <div class="calculator-wrap">
+    <div class="calculator-range-inputs-div">
+      <div class="calculator-inp-wrap">
+        <span>
+          <label for="taxbenefit-principal-payment-range" class="calculator-inp-label">${properties.principalAmountLabel @ context='text'}</label>
+          <div class="num-inp-wrap">
+            <span class="input-prefix">₹</span>
+            <input type="text" class="calculator-num-inp" id="taxbenefit-principal-payment-inp"
+              value="${properties.principalAmountValue @ context='text'}" maxlength="11" />
+          </div>
+        </span>
+        <input type="range" class="range-input" id="taxbenefit-principal-payment-range" min="${properties.minHiddenPrincipalAmountValue @ context='text'}"
+          max="${properties.maxHiddenPrincipalAmountValue @ context='text'}" step="1" value="${properties.principalAmountValue @ context='text'}" />
+        <div class="min-max-wrap">
+          <span class="min-inp-amt">${properties.minPrincipalAmountSlider @ context='text'}</span>
+          <span class="max-inp-amt">${properties.maxPrincipalAmountSlider @ context='text'}</span>
+        </div>
+      </div>
+  
+      <div class="calculator-inp-wrap">
+        <span>
+          <label for="annual-range" class="calculator-inp-label">${properties.annualIncomeLabel @ context='text'}</label>
+          <div class="num-inp-wrap">
+            <span class="input-prefix">₹</span>
+            <input type="text" class="calculator-num-inp" id="taxbenefit-annual-inp" value="${properties.annualIncomeValue @ context='text'}"
+              maxlength="11" />
+          </div>
+        </span>
+        <input type="range" class="range-input" id="taxbenefit-annual-range" min="${properties.minHiddenAnnualIncomeValue @ context='text'}"
+          max="${properties.maxHiddenAnnualIncomeValue @ context='text'}" step="1" value="${properties.annualIncomeValue @ context='text'}" />
+        <div class="min-max-wrap">
+          <span class="min-inp-amt">${properties.minAnnualIncomeSlider @ context='text'}</span>
+          <span class="max-inp-amt">${properties.maxAnnualIncomeSlider @ context='text'}</span>
+        </div>
+      </div>
+  
+      <div class="calculator-inp-wrap">
+        <span>
+          <label for="tenure-range" class="calculator-inp-label">${properties.tenureLabel @ context='text'}</label>
+          <div class="num-inp-wrap">
+            <input type="text" class="calculator-num-inp" id="taxbenefit-tenure-inp" value="${properties.tenureValue @ context='text'}"
+              maxlength="2" />
+          </div>
+        </span>
+        <input type="range" class="range-input" id="taxbenefit-tenure-range" min="${properties.minHiddenTenureValue @ context='text'}"
+          max="${properties.maxHiddenTenureValue @ context='text'}" step="1" value="${properties.tenureValue @ context='text'}" />
+        <div class="min-max-wrap">
+          <span class="min-inp-amt">${properties.minTenureSliderAmt @ context='text'}</span>
+          <span class="max-inp-amt">${properties.maxTenureSliderAmt @ context='text'}</span>
+        </div>
+      </div>
+    </div>
+    <div class="calculator-range-inputs-div">
+      <div class="calculator-inp-wrap">
+        <span>
+          <label for="rate-range" class="calculator-inp-label">${properties.roiLabel @ context='text'}</label>
+          <div class="num-inp-wrap">
+            <input type="text" class="calculator-num-inp" id="taxbenefit-rate-inp" value="${properties.roiValue @ context='text'}"
+              maxlength="6" />
+            <span class="input-suffix">%</span>
+          </div>
+        </span>
+        <input type="range" class="range-input" id="taxbenefit-rate-range" min="${properties.minHiddenRoiValue @ context='text'}"
+          max="${properties.maxHiddenRoiValue @ context='text'}" step="0.01" value="${properties.roiValue @ context='text'}" />
+        <div class="min-max-wrap">
+          <span class="min-inp-amt">${properties.minRoiSliderAmt @ context='text'}</span>
+          <span class="max-inp-amt">${properties.maxRoiSliderAmt @ context='text'}</span>
+        </div>
+      </div>
+  
+      <div class="calculator-inp-wrap">
+        <span>
+          <label for="emi-range" class="calculator-inp-label">${properties.emiLabel @ context='text'}</label>
+          <div class="num-inp-wrap">
+            <span class="input-prefix">₹</span>
+            <input type="text" class="calculator-num-inp" id="taxbenefit-emi-inp" value="${properties.emiValue @ context='text'}"
+              maxlength="11" />
+          </div>
+        </span>
+        <input type="range" class="range-input" id="taxbenefit-emi-range" min="${properties.minHiddenEmiValue @ context='text'}"
+          max="${properties.maxHiddenEmiValue @ context='text'}" step="1" value="${properties.emiValue @ context='text'}" />
+        <div class="min-max-wrap">
+          <span class="min-inp-amt">${properties.minEmiSliderAmt @ context='text'}</span>
+          <span class="max-inp-amt">${properties.maxEmiSliderAmt @ context='text'}</span>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+  <div class="result-div tax-result-div">
+    <div class="calculator-result-div tax-calculator-result-div">
+      <div class="result-wrap tax-result-wrap">
+        <label class="result-label">${properties.taxBeforeLoanText @ context='text'}
+        </label>
+        <span>
+          <div class="result-output main-output sub-output" id="tax-before-loan">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+      <div class="vertical-line"></div>
+      <div class="result-wrap tax-result-wrap">
+        <label class="result-label">${properties.taxAfterLoanText @ context='text'}
+        </label>
+        <span>
+          <div class="result-output main-output sub-output" id="tax-after-loan">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+
+    </div>
+    <div class="calculator-result-div">
+      <div class="result-wrap tax-result-wrap">
+        <label class="result-label tax-result-label">${properties.savingHomeLoanText @ context='text'}
+        </label>
+        <span>
+          <div class="result-output main-output" id="saving-home-loans">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+    </div>
+    <div class="result-redirections tax-cta" >
+      <a href="${properties.applyOnlineUrl}" class="calc-apply-online ss ${properties.classForForm @ context='text'}" 
+      title="${properties.applyOnline @ context='text'}" target="${properties.checkNewTabApply ? '_blank' :'' }"  data-sly-test="${properties.applyOnline}">${properties.applyOnline @ context='text'}</a>
+      <a href="${properties.applyOnlineUrl}" class="calc-apply-online ss ${properties.classForForm @ context='text'} float-btn" 
+      title="${properties.applyOnline @ context='text'}" target="${properties.checkNewTabApply ? '_blank' :'' }"  data-sly-test="${properties.applyOnline}">${properties.applyOnline @ context='text'}</a>
+
+  <a href="${properties.letUsContactYouUrl}"
+    class="calc-contact-you" title="${properties.letUsContactYou @ context='text'}" target="${properties.checkNewTabContact ? '_blank' :'' }"
+    data-sly-test.contactBtnTest="${properties.letUsContactYou}">${properties.letUsContactYou @ context='text'}</a>    </div>
+  </div>
+
+
+</div>
+<input type="hidden" value="${properties.datalayerBannerFormName @ context='text'}" name="calFormName">
+<input type="hidden" value="${properties.datalayerBannerFormId @ context='text'}" name="calFormId">

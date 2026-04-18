@@ -1,0 +1,68 @@
+/* --------------- LOAN ELIGIBILITY STYLING --------------- */
+.le.result-wrap {
+  color: #fff;
+  background-color: #004c8f;
+  padding: 20px 0 30px;
+  text-align: center;
+  height: 120px;
+  margin-bottom: 40px;
+}
+
+.hl-emi.result-wrap {
+  padding: 20px 0px;
+}
+
+.le.result-wrap h4 {
+  color: #fff;
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0 0 5px;
+  position: relative;
+  text-align: center;
+}
+
+.hl-emi.result-wrap h4 {
+  font-size: 15px;
+  text-align: center;
+}
+
+#eligibility-result>.text-super,#mb-eligibility-result>.text-super,
+#hl-emi-result>.text-super {
+  font-size: 40px;
+  color: #fff;
+}
+
+#hl-emi-result>.text-sub {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+#eligibility-result ,#mb-eligibility-result{
+  font-size: 40px;
+  text-align: center;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+}
+
+#hl-emi-result {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.eligibility-calc {
+  .calculator-inp-wrap {
+    margin-bottom: 35px;
+  }
+}
+
+.le-result-div{
+  width: 69%;
+  margin: auto;
+
+  @media screen and (max-width:768px) {
+    width: 100%;
+  }
+}

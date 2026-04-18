@@ -1,0 +1,353 @@
+// Reset CSS styles
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #000000;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+html, body{
+  background-color: #fff;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+  margin: 0;
+	line-height: normal;
+  overflow-x: hidden;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+
+/* Remove default padding */
+ul,
+ol {
+  padding: 0;
+}
+
+picture {
+  display: inline-flex;
+}
+
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+figure,
+figcaption,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+}
+
+/* Remove list styles on ul, ol elements with a class attribute */
+ul[class],
+ol[class] {
+  list-style: none;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  text-decoration: none;
+}
+
+/* Make images easier to work with */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.dsp-none{
+  display: none;
+}
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  outline: none;
+  resize: none;
+}
+
+a{
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+// Common styles
+
+* {
+  font-family: 'Titillium Web', sans-serif;
+}
+
+.container {
+  max-width: unset;
+  width: 100%;
+  padding: 0;
+  margin: 0 auto;
+}
+
+.boxContainer {
+    max-width: 1600px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 75px;
+
+    .cmp-title__text {
+      padding: 10px 20px 15px;
+      text-align: center;
+      margin: 10px 0px;
+      font-size: 30px;
+    }
+
+    form::before {
+      content : none;
+    }
+}
+  
+  /* Table CSS */
+  
+  .admin-table{
+      border-radius: 5px;
+      border: none;
+    }
+    
+    .admin-table .table-header{
+      padding: 20px 20px 20px 0;
+    }
+    
+    .admin-table .table-header h2{
+      color: #333;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.1;
+      text-align: center;
+    }
+    
+    .table-bordered{
+      box-shadow: 0 3px 20px #00000029;
+      border-radius: 14px;
+      width: 100% !important;
+      margin-bottom: 20px;
+    }
+    
+    .admin-table .table-bordered th, .admin-table .table-bordered td {
+      padding: 15px 20px;
+    }
+    
+    
+    .admin-table .table-bordered thead tr th{
+      color: #fff;
+      font-size: 13px;
+      border-left: 1px solid #e0e0e0;
+      border-right: 1px solid #e0e0e0;
+      background-color: #00406a;
+      text-align: left;
+    }
+    
+    .admin-table .table-bordered thead tr .th-head:nth-child(2){
+      border-top-left-radius: 14px;
+      border: 0;
+    }
+    
+    .admin-table .table-bordered thead tr .th-head:last-child{
+      border-top-right-radius: 14px;
+      border: 0;
+    }
+    
+    .admin-table .table-bordered tbody tr{
+      border:1px solid #e0e0e0;
+    }
+    
+    .admin-table .table-bordered tbody tr td{
+      background-color: #fff;
+      border-left: 1px solid #e0e0e0;
+      border-right: 1px solid #e0e0e0;
+      font-size: 13px;
+      line-height: 24px;
+    }
+
+    .admin-table .table-bordered tbody tr td a{
+      color: #00406a;
+      text-decoration: underline;
+      &:hover{
+        color: #00406a;
+      }
+    }
+    
+    .table>:not(caption)>*>*{
+      padding: 15px 30px;
+    }
+    
+    .admin-pagination{
+      display: flex;
+      justify-content: end;
+    }
+    
+    .page-link{
+      color: #00406a;
+    }
+    
+    .active>.page-link, .page-link.active{
+      background-color: #00406a;
+      border-color: #00406a;
+    }
+    
+    .admin-table .table-block .dataTables_length{
+      margin-bottom: 20px;
+    }
+    
+    .admin-table .table-block .dataTables_length label {
+      display: inline-flex;
+      gap: 10px;
+      font-size: 18px;
+    }
+    
+    .admin-table .table-block .dataTables_length label > select{
+        width: 75px;
+        border: none;
+        border-bottom: 1px solid #ccc;
+        padding: 0 10px;
+    }
+    
+    
+    /* Pagination and Filter Scss */
+    
+    .admin-table .table-block .dataTables_wrapper{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    
+    .admin-table .table-block .dataTables_filter, 
+    .admin-table .table-block .dataTables_info, 
+    .admin-table .table-block .dataTables_paginate{
+      margin-bottom: 20px;
+    }
+    
+    .admin-table .table-block .dataTables_filter label {
+      font-size: 18px;
+      font-weight: 400;
+    }
+    
+    .admin-table .table-block .dataTables_filter label input{
+      border: 1px solid #ccc;
+      font-size: 15px;
+      min-height: 30px;
+      margin-left: 10px;
+    }
+    
+    .admin-table .table-block .dataTables_paginate .paginate_button {
+      line-height: 24px;
+      font-weight: 700;
+      color: #666;
+      margin: 0 3px;
+      min-width: 28px;
+      padding: 3px 8px;
+    }
+    
+    .admin-table .table-block .dataTables_paginate .paginate_button.current{
+      background-color: #00406a;
+      border-radius: 3px;
+      color: #fff;
+    }
+    
+    .admin-table .table-block .dataTables_paginate .paginate_button.disabled{
+      opacity: 0.5;
+      cursor: default;
+    }
+  
+    /* Mobile CSS */
+  
+    @media screen and (max-width: 1366px){
+      .boxContainer{
+          padding: 0 65px;   
+      }
+    }
+  
+    @media screen and (max-width: 1200px) {
+      .boxContainer{
+          padding: 0 60px;
+      }
+    }
+    
+    @media only screen and (max-width: 768px){
+      .admin-table .table-block {
+        overflow-x: scroll;
+      }
+    
+      .admin-table .table-block .dataTables_length, 
+      .admin-table .table-block .dataTables_filter, 
+      .admin-table .table-block .dataTables_info, 
+      .admin-table .table-block .dataTables_paginate{
+          display: flex;
+          width: 100%;
+          justify-content: center;
+      }
+    }
+    
+  
+  
+  
+    

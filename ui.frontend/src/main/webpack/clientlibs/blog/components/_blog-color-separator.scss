@@ -1,0 +1,29 @@
+.bd-color-separator {
+    width: 100%;
+    line-height: 10px;
+    margin: 20px 0;
+}
+
+.bd-color-separator span {
+    display: inline-block;
+    height: 7px;
+    width: 30px;
+    border: none;
+    margin-right: -5px;
+}
+
+.bd-color-separator .dark-blue.small {
+    background-color: #003D72;
+}
+
+.bd-color-separator .blue.small {
+    background-color: #3370A5;
+}
+
+.bd-color-separator .light-blue.small {
+    background-color: #6694BC;
+}
+
+.bd-color-separator .extra-light-blue.small {
+    background-color: #99B7D2;
+}

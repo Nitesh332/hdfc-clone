@@ -1,0 +1,54 @@
+.container.responsivegrid.table-title-center.prepayment-table {
+  margin-left: 10px;
+    .cmp-container {
+        text-align: left;
+
+        .cmp-text {
+            b {
+                font-size: 20px;
+                color: #333333;
+            }
+
+            @media only screen and (max-width: 768px) {
+                margin-bottom: 10px;
+            }
+        }
+
+        .generic-rates-table .table-rte table {
+            td {
+                font-size: 20px;
+                font-weight: 300;
+                vertical-align: top;
+                
+                @media only screen and (max-width: 992px) {
+                  vertical-align: top;
+                    padding: 15px 10px;
+                    font-size: 20px;
+                }
+
+                b {
+                    font-weight: 600;
+                }
+            }
+
+            p {
+                font-size: 20px;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 20px;
+                }
+            }
+
+            tbody tr {
+                td:first-child {
+                    max-width: 200px;
+                    min-width: 260px;
+
+                    @media only screen and (max-width: 768px) {
+                        min-width: 220px;
+                    }
+                }
+            }
+        }
+    }
+}

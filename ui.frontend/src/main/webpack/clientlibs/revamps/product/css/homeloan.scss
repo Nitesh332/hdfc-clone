@@ -1,0 +1,85 @@
+// --------------********** Home Loan Repayment Options ***********----------------------\\
+.hlrb-flex {
+    .cmp-container {
+        display: flex;
+        gap: 38px 31px;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        @media screen and (max-width: 992px) {
+          gap: 24px;
+        }
+    }
+}
+
+//------------------******** this is for the red shadow card *********--------------\\
+.teaser.red-shadow-card {
+    width: 48%;
+    border: 1px solid #D6D6D6;
+    border-radius: 20px;
+    padding: 25px 41px 25px 43px;
+    box-shadow: -7px 0px 0px 0px #004c8f;
+
+    @media screen and (max-width: 768px) {
+        width: 100%;
+        margin-left: 7px;
+    }
+
+    .cmp-teaser {
+        display: flex;
+        gap: 24px;
+
+        .cmp-teaser__title {
+            display: none;
+        }
+
+        .cmp-teaser__image {
+            display: none;
+        }
+
+        .cmp-teaser__content {
+            .cmp-teaser__pretitle {
+                color: #000000;
+                font-size: 20px;
+                position: relative;
+                font-weight: 700;
+                line-height: 30px;
+            }
+
+            p {
+                color: #000000;
+                font-size: 16px;
+                margin-top: 11px;
+                line-height: 24px;
+                font-weight: 400;
+            }
+
+            a {
+                color: #004C8F;
+
+                b {
+                    color: #004C8F;
+                }
+            }
+
+            .cmp-teaser__action-link {
+                color: #004C8F;
+                font-size: 18px;
+                font-weight: 600;
+                margin-top: 9px;
+                display: inline-block;
+            }
+
+            .cmp-teaser__action-link::after {
+                content: "\f061";
+                display: inline-block;
+                text-rendering: auto;
+                margin-left: 5px;
+                font-family: 'Font Awesome 6 Free', sans-serif;
+                font-weight: 900;
+                font-size: 15px;
+                -webkit-font-smoothing: antialiased;
+            }
+        }
+    }
+}

@@ -1,0 +1,358 @@
+<!--/*
+    Copyright 2017 Adobe Systems Incorporated
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+*/-->
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
+	<sly data-sly-call="${clientlib.css @ categories='hdfchomeloan.base'}" />
+</sly>
+
+
+<!--/*============OG Tags Start=============*/-->
+
+<meta property="og:${inheritedPageProperties.ogMetaName}" content="${inheritedPageProperties.ogMetaContent}" />
+<sly data-sly-list.ogTags="${resource.children}">
+    <sly data-sly-test="${ogTags.name=='ogTags'}">
+        <sly data-sly-list.item="${ogTags.children}">
+            <meta property="og:${item.propertyName}" content="${item.ogContent}" />
+        </sly>
+    </sly>
+</sly>
+<!--/*============OG Tags End=============*/-->
+
+<sly>${pageProperties.breadcrumbsschema @ context='scriptComment'}</sly>
+<sly>${properties.productschema @ context='scriptComment'}</sly>
+<sly>${properties.faqschema @ context='scriptComment'}</sly>
+<sly>${properties.blogschema @ context='scriptComment'}</sly>
+
+    <sly>
+        ${properties.organizationschema @ context='scriptComment'}
+    </sly>
+
+    <sly>
+        ${pageProperties.pixelcode @ context='scriptComment'}
+    </sly>
+
+    
+    <sly data-sly-list.videoMultifield="${resource.children}">
+        <sly data-sly-test="${videoMultifield.name=='videoschema'}">
+            <sly data-sly-list.videoschema="${videoMultifield.children}">
+                ${videoschema.video @ context='scriptComment'}
+            </sly>
+        </sly>
+    </sly>  
+
+    <!--/*============Robort Tag Start=============*/-->
+
+    <meta name ="robots" content="noindex" data-sly-test="${properties.noindex}">
+
+    <meta name ="robots" content="nofollow" data-sly-test="${properties.nofollow}">
+    
+    <!--/*============Robort Tag End=============*/-->
+
+
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-light.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-regular.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-medium.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-semibold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-bold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-extrabold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/fontawesome-webfont.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin=""
+	href="/content/housingdevelopmentfinancecorp/resources/fonts/glyphicons-halflings-regular.woff2" rel="preload"
+	type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.ttf" rel="preload"
+	type="font/ttf" />
+<link as='font' crossorigin='' href='/content/housingdevelopmentfinancecorp/resources/fonts/fa-solid-900.woff2'
+	rel='preload' type='font/woff2' />
+<link as='font' crossorigin='' href='/content/housingdevelopmentfinancecorp/resources/fonts/fa-brands-400.woff2'
+	rel='preload' type='font/woff2' />
+<link as='font' crossorigin='' href='/content/housingdevelopmentfinancecorp/resources/fonts/fa-regular-400.woff2'
+	rel='preload' type='font/woff2' />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Light.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Bold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Regular.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-SemiBold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/roboto-light.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/roboto-medium.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/roboto-regular.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/roboto-bold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/rubik-light.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/rubik-regular.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/rubik-medium.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/rubik-semibold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/rubik-bold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/rubik-extrabold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin=""
+	href="/content/housingdevelopmentfinancecorp/resources/fonts/Proxima-Nova-Bold.woff2" rel="preload"
+	type="font/woff2" />
+<link as="font" crossorigin=""
+	href="/content/housingdevelopmentfinancecorp/resources/fonts/Proxima-Nova-Thin.woff2" rel="preload"
+	type="font/woff2" />
+<link as="font" crossorigin=""
+	href="/content/housingdevelopmentfinancecorp/resources/fonts/ProximaNova-Regular.woff2" rel="preload"
+	type="font/woff2" />
+
+<style>
+	@font-face {
+		font-family: "Proxima Nova Lt";
+		font-weight: 300;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/Proxima-Nova-Thin.woff2") format("woff2");
+	}
+	@font-face {
+		font-family: "Proxima Nova Lt";
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/ProximaNova-Regular.woff2") format("woff2");
+	}
+	@font-face {
+		font-family: "Proxima Nova Lt";
+		font-weight: 600;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/Proxima-Nova-Bold.woff2") format("woff2");
+	}
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 700;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Bold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 600;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-SemiBold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Regular.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 300;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Light.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Roboto";
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/roboto-regular.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Roboto";
+		font-weight: 500;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/roboto-medium.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Roboto";
+		font-weight: 300;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/roboto-light.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Roboto";
+		font-weight: 700;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/roboto-bold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Rubik";
+		font-weight: 300;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/rubik-light.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Rubik";
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/rubik-regular.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Rubik";
+		font-weight: 500;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/rubik-medium.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Rubik";
+		font-weight: 600;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/rubik-semibold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Rubik";
+		font-weight: 700;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/rubik-bold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Rubik";
+		font-weight: 800;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/rubik-extrabold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 300;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-light.woff2') format('woff2');
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 400;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-regular.woff2') format('woff2');
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 500;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-medium.woff2') format('woff2');
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 600;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-semibold.woff2') format('woff2');
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 700;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-bold.woff2') format('woff2');
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 800;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-extrabold.woff2') format('woff2');
+	}
+
+	@font-face {
+		font-family: 'Font Awesome 6 Free';
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-solid-900.woff2') format('woff2');
+		font-weight: 900;
+	}
+
+	@font-face {
+		font-family: 'Font Awesome 6 Free';
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-regular-400.woff2') format('woff2');
+		font-weight: 500;
+	}
+
+	@font-face {
+		font-family: 'Font Awesome 6 Free';
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-brands-400.woff2') format('woff2');
+		font-weight: 400;
+	}
+
+	@font-face {
+		font-family: "icomoon";
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.ttf");
+		font-weight: normal;
+		font-style: normal;
+	}
+
+	@font-face {
+		font-family: "Glyphicons Halflings";
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/glyphicons-halflings-regular.woff2");
+		font-weight: 400;
+		font-style: normal;
+	}
+
+	@font-face {
+		font-family: "FontAwesome";
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/fontawesome-webfont.woff2");
+		font-weight: 400;
+		font-style: normal;
+	}
+</style>
+
+<sly data-sly-resource="${'contexthub' @ resourceType='granite/contexthub/components/contexthub'}" />
+
+<sly data-sly-use.encr="com.housingdevelopmentfinancecorp.core.config.EncryptDecryptConfigService" />
+<sly data-sly-use.parse="com.housingdevelopmentfinancecorp.core.services.HdfcConfigService" />
+
+<script>
+  var itemOneFlag = "${parse.enabledAPIResponseType @ context = 'scriptToken'}";
+  var itemTwoFlag = "${encr.isEnableEncDecrypt @ context = 'scriptToken'}";
+  var itemThreeText = "${encr.getSecretKey @ context = 'scriptToken'}";
+</script>

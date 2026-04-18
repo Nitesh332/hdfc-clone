@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    jcr:primaryType="cq:ClientLibraryFolder"
+    allowProxy="{Boolean}true"
+    categories="[hdfchomeloan.mergerCalculatorTabs]"
+    cssProcessor="[default:none,min:none]"
+    dependencies="[]"
+    embed="[hdfchomeloan.emiCalc,hdfchomeloan.eligiCalc,hdfchomeloan.affordCalc,hdfchomeloan.refCalc]"
+    jsProcessor="[default:none,min:none]"/>

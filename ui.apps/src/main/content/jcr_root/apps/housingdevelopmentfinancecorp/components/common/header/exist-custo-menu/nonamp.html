@@ -1,0 +1,75 @@
+<div class="exist-custo-menu-wrap">
+  <div>
+    <a href="javascript: void(0)"  role="link" aria-label="${properties.ecMenuTitle}" class="exist-custo-menu-link" title="${properties.ecMenuTitle}" id="ec-link">${properties.ecMenuTitle}</a>
+  </div>
+  <div id="ec-menu">
+    <div class="ec-pop-up-div">
+      <sly data-sly-list.ecMenuMf=${resource.children}>
+        <sly data-sly-test="${ecMenuMf.name == 'ecMenuFieldset'}">
+          <sly data-sly-list.ecMainMenuItems=${ecMenuMf.children}>
+            <div class="ec-menu-wrap">
+              <p class="ec-menu-heading" title="${ecMainMenuItems.ecMainMenuLinkTitle}">${ecMainMenuItems.ecMainMenuLinkTitle}</p>
+              <div class="ec-menu-btn-wrap" data-sly-test="${ecMainMenuItems.ecCtaText}">
+                <a href="${ecMainMenuItems.ecCtaLink}" target="${ecMainMenuItems.outerLink}" class="ec-menu-btn" title="${ecMainMenuItems.ecCtaText}">${ecMainMenuItems.ecCtaText}</a>
+              </div>
+              <div class="ec-sub-menu">
+                <sly data-sly-list.ecSubMenu=${ecMainMenuItems.children}>
+                  <sly data-sly-test="${ecSubMenu.name == 'ecSubMenuFieldset'}">
+                    <sly data-sly-list.ecSubMenuItems=${ecSubMenu.children}>
+                      <div class="ec-menu-item" title="${ecSubMenuItems.ecSubMenuLinkTitle}">
+                        ${ecSubMenuItems.ecContent @ context = 'html'}
+                      </div>
+                    </sly>
+                  </sly>
+                </sly>
+              </div>
+              <p class="ec-menu-heading extra-heading" title="${ecMainMenuItems.extraTitle}">${ecMainMenuItems.extraTitle}</p>
+              <div class="ec-menu-btn-wrap" data-sly-test="${ecMainMenuItems.extraCtaText}">
+                <a href="${ecMainMenuItems.extraCtaLink}" target="${ecMainMenuItems.extraLink}" class="ec-menu-btn" title="${ecMainMenuItems.extraCtaText}">${ecMainMenuItems.extraCtaText}</a>
+              </div>
+            </div>
+            <span class="ec-hr" data-sly-test="${ecMainMenuItems.addSeparator}"></span>
+          </sly>
+        </sly>
+      </sly>
+    </div>
+  </div>
+</div>
+
+<div class="mn ec-pop-up-div">
+  <div class="mn-ec-nav-wrap">
+    <p class="ec-menu-title">${properties.ecMenuTitle}</p>
+    <a class="mn close-ec-btn" href="javascript: void(0)">
+      <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath='/content/dam/housingdevelopmentfinancecorp/header/icons/close.svg'}" />
+      <img class="mn close-hamburger-icon lozad" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" data-src="/content/dam/housingdevelopmentfinancecorp/header/icons/close.svg" alt="Close Icon">
+    </a>
+  </div>
+  <sly data-sly-list.ecMenuMfMobile=${resource.children}>
+    <sly data-sly-test="${ecMenuMfMobile.name == 'ecMenuFieldset'}">
+      <sly data-sly-list.ecMainMenuItemsMn=${ecMenuMfMobile.children}>
+        <div class="ec-menu-wrap">
+          <p class="ec-menu-heading" title="${ecMainMenuItemsMn.ecMainMenuLinkTitle}">${ecMainMenuItemsMn.ecMainMenuLinkTitle}</p>
+          <div class="ec-menu-btn-wrap" data-sly-test="${ecMainMenuItemsMn.ecCtaText}">
+            <a target="${ecMainMenuItemsMn.outerLink}" href="${ecMainMenuItemsMn.ecCtaLink}" class="ec-menu-btn" title="${ecMainMenuItemsMn.ecCtaText}">${ecMainMenuItemsMn.ecCtaText}</a>
+          </div>
+          <div class="ec-sub-menu">
+            <sly data-sly-list.ecSubMenuMobile=${ecMainMenuItemsMn.children}>
+              <sly data-sly-test="${ecSubMenuMobile.name == 'ecSubMenuFieldset'}">
+                <sly data-sly-list.ecSubMenuItems=${ecSubMenuMobile.children}>
+                  <div class="ec-menu-item">
+                    ${ecSubMenuItems.ecContent @ context = 'html'}
+                  </div>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+          <p class="ec-menu-heading extra-heading" title="${ecMainMenuItemsMn.extraTitle}">${ecMainMenuItemsMn.extraTitle}</p>
+          <div class="ec-menu-btn-wrap" data-sly-test="${ecMainMenuItemsMn.extraCtaText}">
+            <a href="${ecMainMenuItemsMn.extraCtaLink}" target="${ecMainMenuItemsMn.extraLink}" class="ec-menu-btn" title="${ecMainMenuItemsMn.extraCtaText}">${ecMainMenuItemsMn.extraCtaText}</a>
+          </div>
+        </div>
+        <span class="ec-vr" data-sly-test="${ecMainMenuItemsMn.addSeparator}"></span>
+      </sly>
+    </sly>
+  </sly>
+</div>

@@ -1,0 +1,44 @@
+.founder-quote {
+    margin: 85px auto 65px;
+    max-width: 710px;
+    position: relative;
+    text-align: center;
+
+    @media screen and (max-width:992px) {
+        display: none;
+    }
+
+    h5 {
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 1.25;
+        margin: 0 0 30px;
+        word-break: break-word;
+        position: relative;
+
+        &::before{
+            color: #f1f1f1;
+            content: "\f10d";
+            font-family: 'FontAwesome';
+            font-size: 82px;
+            left: 0px;
+            position: absolute;
+            top: -51px;
+            z-index: -1;
+            font-weight: 500;
+        }
+    }
+
+    i {
+        font-size: 17px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 1.38;
+    }
+
+    p {
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 300;
+    }
+}

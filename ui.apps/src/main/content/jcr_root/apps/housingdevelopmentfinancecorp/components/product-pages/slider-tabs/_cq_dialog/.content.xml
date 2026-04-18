@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Slider Tabs"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <tab-functionality
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                        name="./functionalTab"
+                        text="Check to generate Layout Containers for Core Tab Functionality"
+                        value="true"/>
+                    <box-tabs
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                        name="./boxTab"
+                        text="Check to add Box Layout for Tabs"
+                        value="true"/>
+                    <tab-links-mf
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Enter list for redirections">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./tabLinkFieldset">
+                            <items jcr:primaryType="nt:unstructured">
+                                <tabText
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Tab Text"
+                                    name="./tabText"/>
+                                <tabLink
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                    fieldLabel="Enter Tab Link"
+                                    name="./tabLink"/>
+                                <cta-newtab
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    fieldDescription="Check for redirect to new tab"
+                                    name="./checkNewTab"
+                                    text="Check to open link in a New Tab"
+                                    value="{Boolean}true"/>
+                                <observerId
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter ID for respective Component"
+                                    name="./observerId"/>
+                                <notObserverId
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    fieldDescription="Check for not need redirection"
+                                    name="./notObserverId"
+                                    text="Check for redirect disabled"
+                                    value="{Boolean}true"/>
+                                <checkActive
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    name="./checkActive"
+                                    text="Default Active Tab (Should be checked for any one tab only)"
+                                    value="true"/>
+                            </items>
+                        </field>
+                    </tab-links-mf>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

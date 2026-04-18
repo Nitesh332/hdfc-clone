@@ -1,0 +1,40 @@
+<div id="branch_count">
+    <span id="branchCount">0</span> Branches found
+</div>
+<div id="branch-list" data-store-city-state="${properties.storeCityState}">
+    <sly data-sly-test.searchPath="${properties.cfRef}"></sly>
+    <sly
+        data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.BranchLocatorDetailModel' @searchpath=searchPath}" />
+    <sly data-sly-list.child="${testModel.branchLocatorModels}">
+
+        <div class="locate-us-cards ${child.country}-${child.state}-${child.city}"
+            data-branch-title="${child.title @ context='text'}" id="locn-${child.latitude}-${child.longitude}"
+            data-branch-country="${child.country @ context='text'}" data-branch-state="${child.state @ context='text'}"
+            data-branch-city="${child.city @ context='text'}" style="display: none;">
+            <h3 class="branch-name">${child.title}<span class="kms" id="dist-${child.latitude}-${child.longitude}"></span></h3>
+            <div class="branch-address">
+                <p>${child.address @ context = 'html'}, ${child.city} - ${child.pincode}</p>
+            </div>
+            <div class="branch-phone" data-sly-test="${child.telephone}">
+                Tel No.: ${child.telephone}
+            </div>
+            <div class="branch-time">
+                <p>${child.workingHours}</p>
+            </div>
+            <sly data-sly-test.url="http://www.google.com/maps/place/${child.latitude},${child.longitude}"></sly>
+            <sly data-sly-test.newUrl="${child.branchUrl}"></sly>
+            <div class="direction${child.branchDisclaimer ? ' with-disclaimer' : ''}">
+                <a target="_blank" data-lat="${child.latitude @ context='text'}"
+                    data-lng="${child.longitude @ context='text'}" rel="noopener" class="direction-office"
+                    href="${newUrl ? newUrl : url}">Get Direction</a>
+                <span data-sly-test="${child.pagePath}" class="detail-page">
+                    <a target="_blank" class="direction-office" href="${child.pagePath}">${properties.detailCTAtext
+                        @context='text'}</a>
+                </span>
+            </div>
+            <div class="branch-disclaimer" data-sly-test="${child.branchDisclaimer}">
+                ${child.branchDisclaimer @ context = 'html'}
+            </div>
+        </div>
+    </sly>
+</div>

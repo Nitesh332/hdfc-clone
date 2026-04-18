@@ -1,0 +1,64 @@
+<!--/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  ~ Copyright 2016 Adobe
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/-->
+<div data-cmp-is="image"
+     data-cmp-lazy="${image.lazyEnabled @ context='text'}"
+     data-cmp-lazythreshold="${image.lazyThreshold @ context='text'}"
+     data-cmp-src="${image.srcUriTemplate ? image.srcUriTemplate : image.src @ context='text'}"
+     data-cmp-widths="${image.widths @ context='text'}"
+     data-cmp-dmimage="${image.dmImage @ context='safe'}"
+     data-cmp-smartcroprendition="${image.smartCropRendition @ context='text'}"
+     data-asset="${image.fileReference @ context='text'}"
+     data-asset-two="${properties.srcTwo @ context='uri'}"
+     data-asset-three="${properties.srcThree @ context='uri'}"
+     data-asset-four="${properties.srcFour @ context='uri'}"
+     data-asset-id="${image.uuid @ context='text'}"
+     data-title="${image.title || image.alt @ context='text'}"
+     id="${component.id}"
+     data-cmp-data-layer="${image.data.json @ context='text'}"
+     class="cmp-image${!wcmmode.disabled ? ' cq-dd-image' : ''}"
+     itemscope itemtype="http://schema.org/ImageObject"
+     data-sly-use.image="com.adobe.cq.wcm.core.components.models.Image"
+     data-sly-use.component="com.adobe.cq.wcm.core.components.models.Component"
+     data-sly-use.templates="core/wcm/components/commons/v1/templates.html"
+     data-sly-test="${image.src}">
+    <a target="${properties.checkNewTab}"
+       class="cmp-image__link" href="${image.link}"
+       data-cmp-clickable="${image.data ? true : false @ context='text'}"
+       data-cmp-hook-image="link"
+       data-sly-unwrap="${!image.link}" >
+        <noscript data-cmp-hook-image="noscript" data-sly-unwrap="${image.smartCropRendition != 'SmartCrop:Auto' && (!image.lazyEnabled && image.widths.length <= 1 && !image.areas)}">
+            <sly data-sly-test.usemap="${'{0}{1}' @ format=['#', resource.path]}"></sly>
+            <sly data-sly-use.desktopImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=image.fileReference}" />
+            <img data-src="${image.src @ context='uri'}" width="${desktopImg.imageWidth}" height="${desktopImg.imageLength}" class="cmp-image__image ${properties.lazyLoad ? 'lozad' : ''}" itemprop="contentUrl" data-cmp-hook-image="image"
+                 alt="${properties.altText || image.alt}" title="${image.displayPopupTitle && image.title}" fetchpriority="${properties.fetchpriority ? 'high' : ''}" data-sly-attribute.decoding="${properties.fetchpriority ? 'sync' : ''}"
+                 data-sly-attribute.usemap="${image.areas ? usemap : ''}"/>
+            <map name="${resource.path}"
+                 data-cmp-hook-image="map"
+                 data-sly-test="${image.areas}"
+                 data-sly-list.area="${image.areas}">
+                <area shape="${area.shape}" coords="${area.coordinates}" href="${area.href}" target="${area.target}" alt="${area.alt}"
+                      data-cmp-hook-image="area" data-cmp-relcoords="${area.relativeCoordinates @ context='text'}">
+            </map>
+        </noscript>
+    </a>
+    <a href="${image.link}" class="cmp-image__mobile-link" data-sly-test.mobileTest="${properties.mobileImg}">
+      <sly data-sly-use.mobileImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.mobileImg}" />
+      <img src="${properties.mobileImg}" width="${mobileImg.imageWidth}" height="${mobileImg.imageLength}" alt="${image.alt || true}" class="cmp-image__mobile-image">
+    </a>
+    <span class="cmp-image__title" itemprop="caption" data-sly-test="${!image.displayPopupTitle && image.title}">${image.title}</span>
+    <meta itemprop="caption" content="${image.title}" data-sly-test="${image.displayPopupTitle && image.title}">
+</div>
+<sly data-sly-call="${templates.placeholder @ isEmpty = !image.src, classAppend = 'cmp-image cq-dd-image'}"></sly>

@@ -1,0 +1,166 @@
+.common-lap-banner-main-container.festive-form-container {
+    .container.responsivegrid.common-banner-lap-text-container {
+
+        >.cmp-container {
+            @media only screen and (max-width: 992px) {
+                min-height: 203px;
+            }
+        }
+    }
+
+    .container.responsivegrid.common-banner-lap-text-container {
+
+        >.cmp-container .rte.hdfc-campaign-banner-txt {
+            width: auto;
+
+            .rte-wrap {
+                top: 20%;
+                left: 10%;
+
+                @media only screen and (max-width: 992px) {
+                    top: 11%;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                    display: block;
+                    width: fit-content;
+                }
+
+                p,
+                h1,
+                h2,
+                span {
+                    color: #004c8f;
+                }
+            }
+        }
+    }
+
+    .contact-datalayer {
+        @media only screen and (max-width: 992px) {
+            background-image: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/mobile/Background.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+    }
+}
+
+.tabs.panelcontainer.campaign-tab.festive-tab {
+    .cmp-tabs {
+
+        &::before,
+        &::after,
+        .cmp-tabs__tablist .cmp-tabs__tab::after {
+            content: unset;
+        }
+
+        .cmp-tabs__tabpanel.cmp-tabs__tabpanel--active {
+            background-image: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/mobile/Background.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            margin: 0;
+            // padding: 0 0 2px; //Add when toran and lantern are active
+            padding: 50px 0 2px;
+
+            // &::before {
+            //     background: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/Toran-image.png) no-repeat;
+            //     background-position: -1px -54px;
+            //     background-size: cover;
+            //     content: "";
+            //     display: block;
+            //     height: 80px;
+
+            //     @media only screen and (max-width: 768px) {
+            //         content: unset;
+            //     }
+            // }
+
+            .feature-benefit-main-container {
+                >.cmp-container {
+                    margin-top: 15px;
+                    // position: relative;
+                    // z-index: 0;
+
+                    // &::before {
+                    //     content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/Lanttern_left.png);
+                    //     display: block;
+                    //     height: 23px;
+                    //     left: -10%;
+                    //     position: absolute;
+                    //     top: -43px;
+                    //     z-index: -2;
+
+                    //     @media only screen and (max-width: 768px) {
+                    //         content: unset;
+                    //     }
+                    // }
+
+                    // &::after {
+                    //     content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/Lanttern_right.png);
+                    //     display: block;
+                    //     height: 23px;
+                    //     position: absolute;
+                    //     right: -10%;
+                    //     top: -55px;
+                    //     z-index: -2;
+
+                    //     @media only screen and (max-width: 768px) {
+                    //         content: unset;
+                    //     }
+                    // }
+                }
+            }
+        }
+
+        .cmp-tabs__tablist .cmp-tabs__tab.cmp-tabs__tab--active {
+            margin: 4px 0 0 0;
+        }
+
+        .cmp-tabs__tablist .cmp-tabs__tab {
+            margin: 4px 0 0 0;
+
+            &:hover {
+                margin: 4px 0 0 0;
+            }
+        }
+
+        .xf-container .generic-rates-table .table-rte table tbody tr td {
+            background: #fff;
+        }
+    }
+}
+
+.accordion.panelcontainer.campaign-tab-accordion.festive-tab-accordion {
+    >.cmp-accordion .cmp-accordion__item .cmp-accordion__panel {
+        .container.responsivegrid.feature-benefit-main-container {
+            >.cmp-container {
+
+                @media only screen and (max-width: 992px) {
+                    padding-bottom: 60px;
+                    margin: 0;
+                }
+
+                .xf-container .generic-rates-table .table-rte table tbody tr td {
+                    background: #fff;
+                }
+            }
+        }
+    }
+}
+
+.container.responsivegrid.festive-container{
+    .campaign-main-container{
+        >.cmp-container{
+            padding: 20px 15px 20px !important;
+            margin: 0 !important;
+
+            .xf-container .generic-rates-table .table-rte table tbody tr td{
+                background: #fff;
+            }
+        }
+    }
+
+    +.campaign-footer{
+        margin-top: 0;
+    }
+}

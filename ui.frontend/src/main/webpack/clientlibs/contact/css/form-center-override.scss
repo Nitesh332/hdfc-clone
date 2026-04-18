@@ -1,0 +1,38 @@
+@import '../../checklist/css/download-forms';
+
+.pdf-url-link ul li {
+  margin-right: 0;
+  margin-bottom: 0;
+}
+
+.pdf-url-link ul li {
+  width: 48.6%;
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.pdf-url-link ul {
+  gap: 16px 32px;
+
+  @media screen and (max-width:992px) {
+    gap: 16px;
+  }
+}
+
+.home-loan-title .cmp-title__text {
+
+  @media screen and (max-width: 768px) {
+    line-height: 32px;
+    margin-bottom: 30px;
+  }
+}
+
+#deposit-text {
+
+  @media screen and (max-width: 768px) {
+    width: 65%;
+    margin: 0 auto;
+  }
+}

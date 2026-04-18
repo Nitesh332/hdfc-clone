@@ -1,0 +1,486 @@
+.block-region-our-story {
+    
+    .block-hdfc-about-us {
+        overflow: hidden;
+
+        &.block-hdfc-milestone-block {
+            overflow: inherit;
+        }
+
+        &.block-about-ht-parekh-block {
+            margin-bottom: 4em;
+        }
+
+        .block-title {
+            display: none;
+        }
+
+        .slick-dots {
+            display: none;
+        }
+
+        .slider-wrap {
+            margin: 0 auto 3em;
+            max-width: 860px;
+            position: relative;
+            width: 85%;
+            user-select: none;
+
+            @media all and (max-width: 736px) {
+                margin: 0 0 3em 0;
+                width: 100%;
+
+                &:before {
+                    background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, .89) 61%, rgba(255, 255, 255, 0) 100%);
+                    content: "";
+                    display: block;
+                    pointer-events: none;
+                    height: 52px;
+                    left: 0;
+                    position: absolute;
+                    top: 0;
+                    width: 42px;
+                    z-index: 1;
+                }
+
+                &:after {
+                    pointer-events: none;
+                    content: "";
+                    display: block;
+                    height: 52px;
+                    position: absolute;
+                    right: 0;
+                    top: 0;
+                    width: 42px;
+                    z-index: 1;
+                }
+            }
+
+            .prev-btn {
+                cursor: pointer;
+                height: 52px;
+                left: 0;
+                line-height: 50px;
+                position: absolute;
+                text-indent: -999em;
+                top: 0;
+                width: 50px;
+
+                &.active-btn {
+                    &:before {
+                        border-left: 1px solid #00334e;
+                        border-top: 1px solid #00334e;
+                    }
+                }
+
+                &:before {
+                    border-left: 1px solid #9a9a9a;
+                    border-top: 1px solid #9a9a9a;
+                    bottom: -2px;
+                    content: "";
+                    display: inline-block;
+                    height: 10px;
+                    left: 50%;
+                    position: absolute;
+                    transform: translate(-60%, -50%) rotate(-45deg);
+                    width: 10px;
+                }
+            }
+
+            .next-btn {
+                cursor: pointer;
+                height: 52px;
+                line-height: 50px;
+                position: absolute;
+                right: 0;
+                text-indent: -999em;
+                top: 0;
+                width: 50px;
+
+                &.active-btn {
+                    &:after {
+                        border-right: 1px solid #00334e;
+                        border-top: 1px solid #00334e;
+                    }
+                }
+
+                &:after {
+                    border-right: 1px solid #9a9a9a;
+                    border-top: 1px solid #9a9a9a;
+                    bottom: -2px;
+                    content: "";
+                    display: inline-block;
+                    height: 10px;
+                    left: 50%;
+                    position: absolute;
+                    transform: translate(-60%, -50%) rotate(45deg);
+                    width: 10px;
+                }
+            }
+
+            .slide-btn {
+                @media all and (max-width: 736px) {
+                    display: none;
+                }
+            }
+        }
+
+        .timeline-list.draggable {
+            margin: 0 50px;
+            overflow: hidden;
+            padding: 0 0 30px !important;
+            user-select: none;
+            position: relative;
+
+            @media all and (max-width: 736px) {
+                margin: 0 5px 0 0;
+                padding: 0 0px 30px !important;
+            }
+
+            &:after {
+                background: #eee;
+                bottom: 5px;
+                content: "";
+                display: block;
+                height: 3.5px;
+                left: 0;
+                position: absolute;
+                width: 100%;
+
+                @media all and (max-width: 736px) {
+                    background: none;
+                    border-bottom: 2px dotted #a5a5a5;
+                    bottom: 11px;
+                    height: 0;
+                    left: 0;
+                    position: absolute;
+                    width: 100%;
+                }
+            }
+
+            .active-track {
+                border-radius: 4px;
+                bottom: 4px;
+                content: "";
+                display: block;
+                height: 5px;
+                margin-left: 200px;
+                position: absolute;
+                transition: all .5s ease-in-out;
+                width: 33.33%;
+                z-index: 1;
+
+                &:before {
+                    background: #004C8F;
+                    border-radius: 5px;
+                    content: "";
+                    display: block;
+                    height: 5px;
+                    margin: 0 auto;
+                    width: 68%;
+                }
+
+                @media all and (max-width: 736px) {
+                    display: none;
+                }
+            }
+
+            .timeline-track {
+                margin: 0 auto;
+                position: relative;
+                transition: all .5s ease;
+                white-space: nowrap;
+                z-index: 1;
+            }
+        }
+
+        .slick-arrow {
+            display: none !important;
+        }
+
+        .year-number {
+            position: relative;
+            cursor: pointer;
+            display: inline-block;
+            text-align: center;
+            width: 16.66%;
+
+            span {
+                color: #9ba7a8;
+                font-size: 22px;
+                font-weight: 300;
+                letter-spacing: normal;
+                line-height: 1.25;
+            }
+
+
+            &:after {
+                content: "-";
+                position: absolute;
+                right: 0;
+
+                @media all and (max-width: 736px) {
+                    display: none;
+                }
+            }
+
+            &:last-child {
+                &:after {
+                    content: "";
+                    display: none;
+                }
+            }
+
+            .mobile-active {
+                background: #a5a5a5;
+                border-radius: 5px;
+                bottom: -22px;
+                display: none;
+                height: 7px;
+                left: 48%;
+                position: absolute;
+                width: 7px;
+
+                @media all and (max-width: 736px) {
+                    display: block;
+                }
+            }
+
+            &.history-point-current {
+                span {
+                    color: #00334e;
+                    font-weight: 600;
+                }
+
+                &.history-point-hyphen {
+                    &:after {
+                        color: #00334e;
+                        content: "-";
+                        font-weight: 600;
+                        position: absolute;
+                        right: 0;
+                    }
+                }
+
+                .mobile-active {
+                    background: #e32323;
+                    border-radius: 12px;
+                    bottom: -24px;
+                    height: 12px;
+                    left: 48%;
+                    position: absolute;
+                    width: 12px;
+
+                    &:before {
+                        background: #e323234d;
+                        border-radius: 50%;
+                        content: "";
+                        height: 200%;
+                        left: -6px;
+                        position: absolute;
+                        top: -6px;
+                        width: 200%;
+                    }
+                }
+            }
+
+            @media all and (max-width: 736px) {
+                width: 24%;
+            }
+        }
+
+        .timeline-data.parekh {
+            margin: 0 auto;
+            max-width: 1140px;
+
+            .timeline-year {
+                background: #00334e;
+                display: none;
+                float: left;
+                min-height: 37.5em;
+                padding: 1.9em;
+                width: 50%;
+
+                @media all and (max-width: 768px) {
+                    min-height: fit-content;
+                    padding: 28px 28px 42px;
+                    width: 100%;
+                }
+
+                &.animactive {
+                    display: block;
+                }
+
+                &:nth-child(even) {
+                    background: #004C8F;
+                    margin-top: 4em;
+
+                    @media all and (max-width: 736px) {
+                        margin-top: 0;
+                    }
+                }
+
+                .ht-year {
+                    color: #fff;
+                    font-size: 22px;
+                    font-weight: bold;
+                    letter-spacing: normal;
+                    line-height: 1.36;
+                    opacity: .3;
+                    text-align: left;
+                }
+
+                .ht-title {
+                    color: #fff;
+                    font-size: 22px;
+                    font-weight: bold;
+                    letter-spacing: normal;
+                    line-height: 1.36;
+                    margin: 4px 0 28px;
+                    text-align: left;
+                    text-transform: capitalize;
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 21px;
+                    }
+                }
+
+                .history-wrap {
+                    display: flex;
+                    gap: 20px;
+
+                    @media only screen and (max-width: 768px) {
+                        flex-direction: column;
+                        gap: unset;
+                    }
+                }
+
+                .ht-img {
+                    margin-bottom: 2em;
+                    padding: 0;
+                    width: 30%;
+
+
+                    @media only screen and (max-width: 768px) {
+                        width: 100%;
+                    }
+                }
+
+                .ht-content {
+                    font-size: 18px;
+                    height: 410px;
+                    letter-spacing: normal;
+                    line-height: 1.5;
+                    text-align: left;
+                    overflow-x: auto;
+                    width: 70%;
+
+                    &::-webkit-scrollbar {
+                        background: transparent;
+                        width: 4px;
+                    }
+                    
+                    &::-webkit-scrollbar-thumb {
+                        background: #b2b2b2;
+                        border-radius: 20px;
+                    }
+
+                    &::-webkit-scrollbar-track {
+                        background: #00000066;
+                        width: 1px;
+                        border-radius: 5px;
+                    }
+
+                    @media only screen and (max-width: 768px) {
+                        width: 100%;
+                        height: 220px;
+                    }
+
+                    p {
+                        color: #fff;
+                        font-weight: normal;
+                        margin-right: 30px;
+
+                        @media only screen and (max-width: 768px) {
+                            margin-right: 4px;
+                        }
+                    }
+
+                    @media all and (max-width: 1024px) {
+                        background: url("../images/about-us/scroll_w.png") no-repeat top right;
+                        background-size: 30px;
+                        overflow-y: scroll;
+                        padding-right: 10px;
+                    }
+                }
+            }
+        }
+
+        .milestone-wrapper {
+            .slider-wrap {
+                @media all and (max-width: 736px) {
+                    display: none;
+                }
+            }
+
+            .year-list {
+                background: #fff;
+                box-sizing: border-box;
+                display: none;
+                height: 220px;
+                outline: 1px solid #ccc;
+                overflow-y: scroll;
+                position: absolute;
+                top: 2.5em;
+                width: 100%;
+                z-index: 10;
+            }
+
+            .year-title:before {
+                border-bottom: 1px solid #000;
+                border-left: 1px solid #000;
+                content: "";
+                display: inline-block;
+                height: 13px;
+                position: absolute;
+                right: 15px;
+                top: 50%;
+                transform: translate(0, -63%) rotate(-45deg);
+                width: 13px;
+            }
+
+            .year-dropdown {
+                border: 1px solid #d6dde1;
+                box-sizing: border-box;
+                display: none;
+                font-size: 1.5em;
+                font-stretch: normal;
+                font-style: normal;
+                font-weight: 600;
+                letter-spacing: normal;
+                line-height: 1.25;
+                margin: 2em auto 1.5em;
+                max-width: 358px;
+                position: relative;
+                text-align: left;
+                width: 95%;
+                z-index: 1;
+
+                @media all and (max-width: 736px) {
+                    display: block;
+                }
+            }
+
+            .year-number-list {
+                padding: 15px 20px 5px;
+            }
+
+            .year-title {
+                cursor: pointer;
+                display: block;
+                line-height: 2.5em;
+                padding: 0 20px;
+            }
+        }
+    }
+}

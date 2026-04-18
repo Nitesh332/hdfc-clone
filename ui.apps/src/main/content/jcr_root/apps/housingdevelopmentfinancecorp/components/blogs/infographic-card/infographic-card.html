@@ -1,0 +1,14 @@
+<div class="infographic-content">
+  <sly data-sly-list.item=${resource.children}>
+    <sly data-sly-test="${item.name == 'infoCardField'}">
+      <sly data-sly-list.listItem=${item.children}>
+          <div class="postImg">
+            <a href="${listItem.cardLink @extension='html'}">
+              <img src="${listItem.cardImg}" width="315" height="315" alt="${listItem.cardTitle}">
+              <h2 class="postTitle">${listItem.cardTitle}</h2>
+            </a>
+          </div>
+      </sly>
+    </sly>
+  </sly>
+</div>

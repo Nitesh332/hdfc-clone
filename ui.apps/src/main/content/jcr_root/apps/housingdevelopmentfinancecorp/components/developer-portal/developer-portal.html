@@ -1,0 +1,33 @@
+<div class="developer-table-container" id="response-div">
+  <div class="search-result">
+    <p class="search-label">${properties.searchResultLabel} <span id="no-of-result">09</span></p>
+  </div>
+  <div class="content-container ${properties.enablePopup=='false'?'form-one-insta-call-click':''}">
+    <h2 class="table-title">${properties.tableTitle} <span class="city-title"></span></h2>
+    <button class="apply-btn cmp-teaser__action-link" href="${properties.tableLink}"
+      data-sly-element="${properties.tableLink ? 'a' : 'button'}" rel="${properties.enableNofollow ? 'no-follow' : ''}"
+      target="${properties.linkTarget ? '_blank' : '_self'}">${properties.btnText}</button>
+  </div>
+
+  <div class="view-content-developer">
+    <div class="table-responsive">
+      <table class="table" id="developer-info">
+        <thead>
+          <tr>
+            <sly data-sly-list.componentList="${resource.children}">
+              <sly data-sly-test="${componentList.name=='tableHeadingField'}">
+                <sly data-sly-list.headingList="${componentList.children}">
+                  <th id="view-${headingList.heading}-table-column" class="views-field views-field-counter" scope="col">
+                    ${headingList.heading}
+                  </th>
+                </sly>
+              </sly>
+            </sly>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

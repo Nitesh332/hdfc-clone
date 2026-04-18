@@ -1,0 +1,503 @@
+.category-teaser.revamped-banner {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+
+  .cmp-teaser {
+    position: relative;
+    width: 100%;
+
+    .cmp-teaser__image {
+      width: 100%;
+
+      @media screen and (max-width: 768px) {
+        display: none;
+      }
+
+      .cmp-image {
+        width: 100%;
+      }
+    }
+
+    .ctr-banner-extended-mobileimg {
+      display: none;
+      width: 100%;
+      height: 100%;
+
+      @media screen and (max-width: 768px) {
+        display: block;
+      }
+
+      .cmp-image__mobile-image {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    .cmp-teaser__content {
+      position: absolute;
+      max-width: 1200px;
+      margin: auto;
+      width: 100%;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: fit-content;
+
+      @media screen and (max-width: 370px) {
+        top: 37px;
+      }
+
+      @media screen and (max-width: 1200px) {
+        padding: 0 20px;
+      }
+
+      @media screen and (max-width: 992px) {
+        width: 65%;
+        margin: 0;
+        top: 55px;
+      }
+
+      @media screen and (max-width:375px) {
+        width: 70%;
+      }
+
+      .cmp-teaser__pretitle {
+        display: none;
+      }
+
+      .cmp-teaser__title {
+        display: none;
+      }
+
+      .cmp-teaser__description {
+        margin-bottom: 38px;
+
+        @media screen and (max-width: 1100px) {
+          margin-bottom: 12px;
+        }
+
+        @media screen and (max-width: 992px) {
+          margin-bottom: 17px;
+        }
+
+        h1,
+        h2,
+        h3,
+        p,
+        span {
+          font-size: 40px;
+          font-weight: 700;
+          line-height: 54px;
+          color: #004C8F;
+
+          @media screen and (max-width: 1320px) {
+            font-size: 35px;
+            line-height: 41px;
+          }
+
+          @media screen and (max-width: 992px) {
+            font-size: 22px;
+            line-height: 28px;
+          }
+
+          b {
+            font-weight: 700;
+            color: #ED232A;
+          }
+        }
+
+        span.wrap-text-banner {
+          @media screen and (max-width: 768px) {
+            width: 60%;
+          }
+        }
+
+        span.wrap-text-sixtytwo {
+          @media screen and (max-width: 768px) {
+            width: 62%;
+          }
+        }
+
+        span.wrap-text-sixtythree {
+          @media screen and (max-width: 768px) {
+            width: 63%;
+          }
+        }
+
+        span.wrap-text-sixtyfour {
+          @media screen and (max-width: 768px) {
+            width: 64%;
+          }
+        }
+      }
+
+      .cmp-teaser__action-container {
+        display: flex;
+        gap: 10px;
+
+        .cmp-teaser__action-link {
+          display: inline-block;
+          padding: 8px 24px;
+          font-size: 16px;
+          line-height: 20px;
+          font-weight: 600;
+          background-color: #004C8F;
+          border: 1px solid #004C8F;
+          color: #fff;
+          border-radius: 4px;
+          transition: all 0.3s ease-in-out;
+
+          &:hover {
+            background-color: #fff;
+            color: #004C8F;
+          }
+
+          @media screen and (max-width: 992px) {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 18px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.category-teaser.revamped-banner.buyers-guide-var {
+
+  .cmp-teaser {
+
+    .cmp-teaser__content {
+      top: 0px;
+
+      @media screen and (max-width: 992px) {
+        width: 90%;
+        top: 15px;
+      }
+
+
+      @media screen and (min-width: 1600px) {
+        top: 0px;
+      }
+
+      .cmp-teaser__description {
+        margin-bottom: 32px;
+
+        @media screen and (max-width: 992px) {
+          margin-bottom: 10px;
+        }
+
+        h1,
+        h2,
+        h3 {
+          margin-bottom: 10px;
+
+          @media screen and (max-width: 992px) {
+            margin-bottom: 0;
+          }
+        }
+
+        p {
+          font-size: 20px;
+          font-weight: 600;
+          line-height: 32px;
+          color: #000;
+
+          @media screen and (max-width: 992px) {
+            line-height: 32px;
+            font-size: 14px;
+          }
+        }
+      }
+
+      .cmp-teaser__action-container {
+        gap: 15px;
+
+        .cmp-teaser__action-link {
+          display: inline-block;
+          padding: 10px 20px;
+          font-weight: 600;
+          background-color: transparent;
+          border: 1px solid #004C8F;
+          color: #004C8F;
+          border-radius: 4px;
+
+          &:hover {
+            background-color: #004C8F;
+            color: #fff;
+          }
+
+          @media screen and (max-width: 992px) {
+            font-size: 16px;
+            font-weight: 600;
+          }
+
+          &:last-child {
+            padding: 10px 29px;
+            background-color: #004C8F;
+            color: #fff;
+
+            @media screen and (max-width: 768px) {
+              padding: 10px 20px;
+            }
+
+            &:hover {
+              background-color: transparent;
+              color: #004C8F;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.category-teaser.revamped-banner.alternate-var {
+
+  .cmp-teaser {
+
+    .cmp-teaser__content {
+      top: 0px;
+
+      @media screen and (max-width: 992px) {
+        top: 0px;
+      }
+    }
+  }
+}
+
+.category-teaser.revamped-banner.width-variation {
+
+  .cmp-teaser {
+
+    .cmp-teaser__content {
+
+      @media screen and (max-width: 992px) {
+        width: 80%;
+      }
+    }
+  }
+}
+
+.category-teaser.revamped-banner.half-width {
+
+  .cmp-teaser {
+
+    .cmp-teaser__content {
+
+      @media screen and (max-width: 992px) {
+        width: 55%;
+      }
+    }
+  }
+}
+
+.category-teaser.revamped-banner.campaign-banner-red {
+  .cmp-teaser {
+    .cmp-teaser__content {
+      top: 8%;
+
+      @media only screen and (max-width: 992px){
+        top: 28%;
+        width: 55%;
+      }
+
+      @media only screen and (max-width: 375px){
+        width: 55%;
+      }
+
+      .cmp-teaser__pretitle {
+        position: absolute;
+        bottom: -48px;
+        left: 0;
+        display: block;
+        font-size: 15px;
+
+        @media only screen and (max-width: 992px){
+          bottom: -31px;
+          left: unset;
+          font-size: 12px;
+        }
+
+        @media only screen and (max-width: 768px){
+          bottom: -61px;
+        }
+
+        @media only screen and (max-width: 400px){
+          bottom: -48px;
+        }
+
+        @media only screen and (max-width: 380px){
+          bottom: -42px;
+        }
+
+        @media only screen and (max-width: 365px){
+          bottom: -37px;
+        }
+      }
+
+      .cmp-teaser__description {
+
+        h1,
+        h2,
+        h3,
+        h5 {
+          font-size: 52px;
+          line-height: 62px;
+
+          @media only screen and (max-width: 992px){
+            font-size: 38px;
+            line-height: 40px;
+          }
+
+          @media only screen and (max-width: 768px){
+            font-size: 20px;
+            line-height: 21px;
+          }
+        }
+
+        p {
+          line-height: 86px;
+          font-size: 38px;
+
+          @media only screen and (max-width: 992px){
+            font-size: 28px;
+            line-height: 53px;
+          }
+
+          @media only screen and (max-width: 780px){
+            font-size: 14px;
+            line-height: 35px;
+          }
+
+          b {
+            font-size: 52px;
+
+            @media only screen and (max-width: 992px){
+              font-size: 38px;
+            }
+
+            @media only screen and (max-width: 768px){
+              font-size: 20px;
+            }
+          }
+        }
+      }
+    }
+
+  }
+}
+
+.category-teaser.revamped-banner.campaign-banner-red.banner-update
+{
+  .cmp-teaser
+  {
+    .cmp-teaser__content
+    {
+      width: 61%;
+      margin:auto 5%;
+      @media screen and (max-width:992px) {
+        top:20%;
+        margin-left: 2%;
+      }
+      @media screen and (max-width:768px) {
+        top:0%;
+        width:90%;
+      }
+
+      .cmp-teaser__description
+      {
+        h3{
+          @media screen and (max-width:992px) {
+            font-size: 40px;
+            line-height: 50px;
+          }
+          @media screen and (min-width:320px) and (max-width:650px) {
+            font-size: 27px;
+            line-height: 40px;
+          }
+        }
+        p{
+          color:#000;
+          margin-top: 30px;
+          margin-bottom: 30px;
+          b{
+            font-size:80px;
+            @media screen and (max-width:992px) {
+              font-size: 65px;
+              line-height: 50px;    
+            }
+            @media screen and (min-width:360px) and (max-width:650px) {
+              font-size: 45px;
+              line-height: 30px;
+              display: inline-block;
+            }
+
+          }
+          i{
+            font-size:50px;
+            font-style: normal;
+            font-weight: 700;
+            color:#ED232A;
+            @media screen and (max-width:992px) {
+              font-size: 40px;
+              line-height: 50px;    
+            }
+            @media screen and (min-width:360px) and (max-width:650px) {
+              font-size: 25px;
+              line-height: 30px;
+              display: inline-block;
+            }
+            @media screen and (max-width:360px){
+              font-size: 18px;
+            }
+
+          }
+          @media screen and (max-width:992px) {
+            font-size: 40px;
+            line-height: 50px;          
+          }
+          @media screen and (min-width:320px) and (max-width:650px) {
+            font-size: 17px;
+            width: 55%;
+            line-height: 24px;
+            margin-top:10px;
+            margin-bottom:10px;
+          }
+        }
+        h6 {
+          font-weight: 700;
+          font-size: 17px;
+          line-height: 30px;
+          letter-spacing: 0.03em;
+          display: block;
+          color: #292929;
+          max-width: 382px;
+
+          @media screen and (max-width:768px) {
+              font-size: 14px;
+              line-height: 12px;
+              padding-right: 4px;
+              max-width: 100%;
+
+          }
+          @media screen and (min-width:360px) and (max-width:650px) {
+              font-size: 9px;
+          }
+          @media screen and (max-width:360px){
+              line-height: 0;
+          }
+
+
+          a {
+              color: #004C8F;
+              font-weight: 700;
+          }
+      }
+
+      }
+    }
+  }
+}

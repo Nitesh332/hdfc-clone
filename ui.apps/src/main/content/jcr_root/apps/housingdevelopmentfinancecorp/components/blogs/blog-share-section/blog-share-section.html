@@ -1,0 +1,17 @@
+<section class="bd-share-section">
+  <div class="bd-share-social-div">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'shareIconField'}">
+        <sly data-sly-list.listItem=${item.children}>
+
+          <div class="bd-share-social-icon-wrap share_social" data-medium="${listItem.socialMeduim @ context='text'}">
+            <div >
+              <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=listItem.shareIcon}" />
+              <img src="${listItem.shareIcon @ context='text'}" alt="${listItem.altTitle @ context='text'}" class="bd-share-social-icon" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+            </div>
+          </div>
+        </sly>
+      </sly>
+    </sly>
+  </div>
+</section>

@@ -1,0 +1,430 @@
+#mn-menu {
+  display: none;
+  width: 100vw;
+  --mm-color-background: #ffffff;
+  --mm-size: 100%;
+  --mm-color-border: transparent;
+  --mm-color-text: #000000;
+  --mm-color-icon: #000000;
+  --mm-color-text-dimmed: #000000;
+
+  @media screen and (max-width: 992px) {
+    display: block;
+  }
+}
+
+.mm-panels {
+  height: 80vh;
+
+  .mm-panel {
+    padding: 0 20px;
+  }
+}
+
+.mm-navbars {
+  position: relative;
+  z-index: 10;
+  border: none;
+}
+
+.mm-listitem:after {
+  display: none;
+}
+
+.mm-listitem.mn-sub-menu-item:last-child {
+  padding-bottom: 4px;
+  border-bottom: 1px solid #d3d3d3;
+}
+
+.mn-secondary-navbar {
+  display: flex;
+  justify-content: center;
+  background-color: #f2f2f2;
+  padding: 5px 0px;
+  display: none;
+  color: #0F4D8B;
+}
+
+.mn-navbar-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 9px 0 #e4e4e4;
+  padding: 10px 20px;
+}
+
+.mn-btns-wrap {
+  display: none;
+  align-items: center;
+}
+
+.mn-btns-wrap>a {
+  display: inline-flex;
+  margin-left: 15px;
+  position: relative;
+  word-break: unset;
+
+  &::after {
+    content: attr(data-text);
+    font-size: 8px;
+    position: absolute;
+    color: #fff;
+    bottom: -14px;
+    left: -2px;
+  }
+}
+
+.mn-hamburger-btn {
+  display: none;
+  margin-right: 13px;
+  height: 19px;
+  width: 22px;
+
+  @media screen and (max-width: 992px) {
+    display: block;
+  }
+}
+
+.mn-ec-icon {
+  height: 18px;
+}
+
+.mn-icon {
+  height: 18px;
+}
+
+.mn-search-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.logo-wrap,
+.logo-wrap>a,
+.mn-logo-select-wrap>a {
+  display: inline-flex;
+}
+
+.mn-menu-hdfc-logo {
+  max-width: 130px;
+}
+
+.close-hamburger-icon {
+  width: 16px;
+}
+
+.close-hamburger-btn {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  text-align: right;
+}
+
+.mn-menu-header {
+  display: block;
+  background-color: #004C8F;
+}
+
+.mn-header-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  height: 100%;
+}
+
+.mn-logo-select-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.mn-primary-menu {
+  list-style: none;
+  margin-top: 5px;
+}
+
+.mn-primary-menu-item {
+  position: relative;
+  border-bottom: 1px solid #d3d3d3;
+}
+
+.mn-primary-menu-link {
+  padding: 15px 0px;
+  font-size: 16px;
+  font-weight: 600;
+  --mm-color-text: #333333;
+}
+
+.mm-btn--next::after {
+  content: "\e90b";
+  font-family: "icomoon";
+  border: none;
+  transform: inherit;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 600;
+  bottom: 11px;
+  right: 0;
+}
+
+.mn-ec-menu {
+  margin: 30px 0;
+}
+
+a[class].mn-ec-menu-open {
+  display: block;
+  position: relative;
+  color: #004C8F;
+  border-radius: 40px;
+  border: 1px solid #004C8F;
+  padding: 10px 30px 10px 50px;
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+  position: relative;
+}
+
+.mn-ec-menu-open::before {
+  content: '';
+  background-image: url("/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/user-blue.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 16px;
+  height: 23px;
+  position: absolute;
+  top: 13px;
+  left: 22px;
+  transition: all 0.2s ease-in-out;
+}
+
+.mn-ec-menu-open::after {
+  content: "\e90b";
+  font-family: "icomoon";
+  font-weight: 400;
+  font-size: 13px;
+  position: absolute;
+  top: 10px;
+  right: 5%;
+  transition: all 0.2s ease-in-out;
+}
+
+.mn-secondary-menu-item>a {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333333;
+  padding: 0px 20px 20px 0px;
+}
+
+.mn-main-footer {
+  margin: 10px 0px 20px;
+}
+
+.mn-main-footer-heading {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mn.enquiry-info-div {
+  margin: 0px 0px 16px 0;
+}
+
+.mn.enquiry-info-div > p {
+  font-size: 12px;
+  margin-bottom: 12px;
+  color: #333333;
+  line-height: 12px;
+}
+
+.mn.enquiry-info-div > span > a {
+  font-size: 14px;
+  line-height: 12px;
+  color: #333333;
+}
+
+.mn.enquiry-info-div>span>a>b {
+  font-weight: 600;
+  color: #333333;
+}
+
+.mn.enquiry-info-div>span>a>img {
+  display: inline;
+  margin-right: 4px;
+  width: 14px;
+}
+
+.mn-back-btn {
+  position: relative;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 5px 0px 0px;
+  line-height: x24px;
+}
+
+.mn-back-btn::before {
+  color: #333333;
+  content: '\e90b';
+  font-family: 'icomoon';
+  font-size: 14px;
+  position: absolute;
+  top: 14px;
+  transform: rotate(180deg);
+  pointer-events: none;
+}
+
+.mn-sub-menu-item a {
+  font-size: 16px;
+  line-height: 24px;
+  padding: 0px 10px 8px 0px;
+}
+
+.mn-sub-menu-link {
+  font-size: 16px;
+  padding: 0;
+  padding: 0px 20px 20px 20px;
+}
+
+.mn-sub-menu-link.mn-heading {
+  border-top: 1px solid #d3d3d3;
+  position: relative;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 8px;
+  padding: 18px 20px 22px;
+  padding-left: 0px;
+  line-height: 24px;
+}
+
+.mn-sub-menu>li:nth-child(2)>.mn-sub-menu-link.mn-heading {
+  border-top: none;
+  margin-top: 0;
+}
+
+.mn-sub-menu-link.mn-heading::after {
+  content: '\e90b';
+  font-family: 'icomoon';
+  font-weight: 900;
+  font-size: 12px;
+  position: absolute;
+  top: 18.5px;
+  margin-left: 10px;
+}
+
+.mobile-hover-info-div .mn.enquiry-info-div {
+  margin: 0px 0px;
+  padding-top: 25px;
+  border-top: 1px solid #e4e4e4;
+  margin-bottom: 25px;
+}
+.mobile-hover-info-div .mn.follow-social-div {
+  margin: 0px 0px;
+  padding-top: 25px;
+  border-top: 1px solid #e4e4e4;
+  margin-bottom: 25px;
+}
+
+.mobile-hover-info-div .mn.enquiry-info-div {
+  margin-bottom: 20px;
+}
+
+.mobile-hover-info-div .mn.follow-social-div>p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.mobile-hover-info-div .mn.follow-social-div .mn.follow-social-icon {
+  height: 18px;
+}
+
+.mn.enquiry-info-div .query-text {
+  font-size: 14px;
+}
+
+.mn.enquiry-info-div .query-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #004C8F;
+  text-decoration: underline;
+  text-transform: uppercase;
+  letter-spacing: 0px;
+}
+
+.mm-menu a.mn-primary-menu-link, .mn-secondary-menu-item > a {
+  color:#333333 !important;
+}
+
+@media screen and (max-width: 992px) {
+
+  .primary-navbar-wrap {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0px;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .mn-btns-wrap {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+  }
+  
+  .navbar-section {
+    padding: 0;
+  }
+
+  .navbar-sticky-top {
+    border: none;
+  }
+
+  .secondary-navbar-wrap > .cmp-container .container.responsivegrid:first-child {
+    width: 100%;
+  }
+
+  .primary-navbar-wrap > .cmp-container {
+    height: unset;
+  }
+
+  .secondary-navbar-wrap > .cmp-container .container.responsivegrid:last-child {
+    display: none;
+  }
+
+  .options.region-select {
+    display: none;
+  }
+
+  .secondary-menu {
+    display: none;
+  }
+
+  .primary-navbar-wrap .image-text,
+  .primary-navbar-wrap .exist-custo-menu-wrap {
+    display: none;
+  }
+
+  .primary-navbar-wrap {
+    .image-text.header-logo{
+      display: block;
+
+    }
+    @media screen and (max-width: 992px) {
+      .image-text.mn-hamburger-btn{
+        display: block;
+
+      }
+    }
+
+  }
+
+
+  div[class].primary-menu {
+    display: none;
+  }
+}
+
+.mm-panel::after {
+  content: unset;
+}

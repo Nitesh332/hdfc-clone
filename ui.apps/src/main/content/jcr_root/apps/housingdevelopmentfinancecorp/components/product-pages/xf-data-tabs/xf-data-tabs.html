@@ -1,0 +1,17 @@
+<div class="xf-data-tabs">
+  <div class="tabs-title">${properties.tabText}</div>
+  <div class="tabs-wrapper">
+    <sly data-sly-list.itemMf=${resource.children}>
+      <sly data-sly-test="${itemMf.name == 'tabItemsFieldset'}">
+        <sly data-sly-list.tab=${itemMf.children}>
+          <div class="xf-data-tab-wrap">
+            <a class="xf-link${tab.defaultActive ? ' active' : ''}" data-xf-path="${tab.xfPath @ context='uri'}" href="${tab.itemLink}" title="${tab.itemText}" id="${tab.itemId}">
+              <img class="xf-img lozad" data-src="${tab.itemImagePath @ context='uri'}" alt="${tab.itemImageAlt}">
+              <span class="xf-text">${tab.itemText}</span>
+            </a>
+          </div>
+        </sly>
+      </sly>
+    </sly>
+  </div>
+</div>

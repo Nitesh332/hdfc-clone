@@ -1,0 +1,31 @@
+  <style data-sly-test="${wcmmode.edit}">
+    .slider-tabs .slider-tab-panels .cmp-tab__panel {
+      display: block;
+    }
+  </style>
+
+<div class="slider-tabs-wrap${properties.boxTab ? ' boxContainer' : ''}">
+  <ul class="slider-tabs-list">
+    <sly data-sly-list.tabLinks="${resource.children}">
+      <sly data-sly-test="${tabLinks.name == 'tabLinkFieldset'}">
+        <sly data-sly-list.tabLinksItem="${tabLinks.children}">
+          <li class="slider-tab ${tabLinksItem.checkActive == 'true' ? 'active-tab' : ''}" data-observe="${tabLinksItem.observerId @ context='text'}" data-target="${tabLinksItem.observerId @ context='text'}" >
+            <a href="${tabLinksItem.tabLink}" role="link" aria-label="${tabLinksItem.tabText}" target="${tabLinksItem.checkNewTab ? '_blank' :'' }" title="${tabLinksItem.tabText}" class="slider-tab-link">${tabLinksItem.tabText}</a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>
+
+  <div class="slider-tab-panels" data-sly-test="${properties.functionalTab}">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'tabLinkFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <div class="cmp-tab__panel ${tabLinksItem.checkActive == 'true' ? 'tab-items-active' : ''}" data-id="${listItem.observerId @ context='text'}" id="${listItem.notObserverId  ? '' : listItem.observerId}">
+            <sly data-sly-resource="${listItem.observerId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+          </div>
+        </sly>
+      </sly>
+    </sly>
+  </div>

@@ -1,0 +1,29 @@
+<style data-sly-test="${wcmmode.edit}">
+  .generic-content-modal {
+    display: block;
+    position: static;
+    opacity: 1;
+  }
+</style>
+
+<div class="generic-fixed-div">
+  <div class="generic-content-modal-wrap" id="${properties.modalId}">
+    <div class="modal-header">
+      <div class="popup-logo-wrap" data-sly-test="${properties.displayLogo}">
+        <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.logoPath}" />
+        <img class="lozad" alt="Logo" data-src="${properties.logoPath @ context='uri'}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+      </div>
+      <div class="content-wrap">
+        ${properties.text @ context='html'}
+      </div>
+      <div class="btn-wrap" data-sly-test="${properties.displayClose}">
+        <button id="close-${properties.modalId}" class="close-popup-btn">
+          ${properties.closeText}
+        </button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <sly data-sly-resource="${'modalLayout' @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+    </div>
+  </div>
+</div>

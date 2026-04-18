@@ -1,0 +1,15 @@
+<div class="thankyou-popup-wrapper ${properties.thankyouClassName}" id="${properties.thankyouId}">
+    <div class="thankyou-popup-container" >
+        <button type="button" class="close-btn-icon " id="thankyou-close-btn"  data-dismiss="modal">×</button>
+        <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.thankyouimg}" />
+        <img data-src="${properties.thankyouimg @ context='uri'}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" alt="${properties.thankyouIconAlt}" class="thankyou-img lozad" data-sly-test="${properties.thankyouimg}">
+        <h3>${properties.thankyouText}</h3>
+        <p>${properties.thankyouDesc}</p>
+        <div class="anchor-btn apply-now">
+            <div class="anchor-btn-wrap anchor-btn-row">
+                <span class="anchor-btn-link red-arrow-btn close"
+                 title="Apply Now" id="thankyou-btn">${properties.btnText}</span>
+            </div>
+        </div>
+    </div>
+</div>

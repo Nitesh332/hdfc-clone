@@ -1,0 +1,425 @@
+.aboutus-title {
+  .cmp-title__text {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 54px;
+    margin: 0px 0px 24px;
+    text-align: center;
+    padding: 56px 0 0;
+
+    @media screen and (min-width: 320px) and (max-width: 376px) {
+      font-size: 28px;
+      margin-bottom: 24px;
+      line-height: 32px;
+    }
+
+    @media screen and (min-width: 378px) and (max-width: 768px) {
+      font-size: 34.5px;
+      padding: 40px 0 0;
+    }
+  }
+
+  .text p {
+    color: #000;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.5;
+    margin: 0 auto 44px;
+    text-align: center;
+    width: 70%;
+
+    @media screen and (min-width: 320px) and (max-width: 767px) {
+      width: 100%;
+      padding: 0px;
+    }
+
+    @media screen and (min-width: 768px) and (max-width: 992px) {
+      width: 90%;
+    }
+  }
+}
+
+#csr-bg {
+
+  &::after {
+    background-image: url(/content/dam/housingdevelopmentfinancecorp/press-release/press-release-tab-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    content: "";
+    height: 360px;
+    left: -4%;
+    position: absolute;
+    top: 555px;
+    transform: rotate(-33deg);
+    width: 418px;
+    z-index: 0;
+
+    @media screen and (max-width: 768px) {
+      display: none;
+    }
+  }
+}
+
+.about-us-heading {
+  .cmp-teaser__title {
+    color: #000;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.64;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .cmp-teaser__description {
+    display: flex;
+    color: #000;
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.5;
+    margin: 27px auto;
+    padding: 0;
+    text-align: left;
+    width: 68%;
+
+    @media screen and (min-width: 320px) and (max-width: 768px) {
+      flex-direction: column;
+      margin: 15px auto;
+      width: 100%;
+    }
+
+    @media screen and (min-width: 769px) and (max-width: 992px) {
+      flex-direction: column;
+      margin: 15px auto;
+      width: 86%;
+    }
+
+    @media screen and (min-width: 1080px) and (max-width: 1365px) {
+      width: 80%;
+    }
+  }
+
+  .cmp-teaser__description ul {
+    width: 100%;
+
+    @media screen and (min-width: 320px) and (max-width: 768px) {
+      width: 100%;
+    }
+  }
+
+  .cmp-teaser__description ul li {
+    margin-bottom: 36px;
+    padding-left: 37.8px;
+    font-size: 18px;
+    position: relative;
+  }
+
+  .cmp-teaser__description ul li::before {
+    content: "\e935";
+    font-family: "icomoon";
+    font-weight: 500;
+    border-radius: 50px;
+    color: #004c8f;
+    font-size: 24px;
+    text-transform: none;
+    line-height: 1;
+    left: 0;
+    margin-left: 4px;
+    position: absolute;
+    top: 5px;
+  }
+}
+
+.our-core-values-title {
+  .cmp-title__text {
+    color: #000;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.64;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+}
+
+.container.responsivegrid.boxContainer.our-values-itemcontainer {
+  .cmp-container {
+    display: flex;
+    max-width: 75%;
+    margin: 40px auto 90px;
+
+    @media screen and (min-width: 320px) and (max-width: 768px) {
+      flex-wrap: wrap;
+      padding: 0 14px;
+      max-width: 100%;
+    }
+  }
+}
+
+.core-values-items {
+  width: 100%;
+
+  @media screen and (min-width: 320px) and (max-width: 768px) {
+    width: 50%;
+    margin-bottom: 40px;
+  }
+
+  .cmp-teaser__image {
+    .cmp-image {
+      img {
+        display: block;
+        height: 51px;
+        margin: 0 auto 1.66em;
+        width: 51px;
+      }
+    }
+  }
+
+  .cmp-teaser__title {
+    text-align: center;
+    font-size: 18px;
+  }
+
+  @media screen and (min-width: 320px) and (max-width: 767px) {
+    width: 50%;
+    margin-bottom: 32px;
+  }
+
+  .cmp-teaser__image {
+    display: block;
+    height: 51px;
+    margin: 0 auto 1.66em;
+    width: 51px;
+  }
+
+  .cmp-teaser__title {
+    text-align: center;
+    font-size: 18px;
+  }
+}
+
+.container.responsivegrid.our-objective-container {
+  width: 90%;
+  background-color: #eef3f6;
+  padding: 64px 145px;
+  margin: 0 auto;
+
+  @media screen and (min-width: 320px) and (max-width: 768px) {
+    width: 100%;
+    padding: 64px 0.5%;
+  }
+
+  @media screen and (min-width: 769px) and (max-width: 992px) {
+    width: 90%;
+    padding: 64px 2.4%;
+  }
+
+  .our-objective-value-title {
+    .cmp-title__text {
+      color: #000;
+      font-size: 28px;
+      font-weight: bold;
+      line-height: 1.64;
+      margin-bottom: 25px;
+      text-align: center;
+
+      @media screen and (min-width: 320px) and (max-width: 768px) {
+        margin-bottom: 21px;
+        padding: 0px 17px;
+      }
+    }
+  }
+
+  .our-objective-value-title {
+    .cmp-title__text {
+      color: #000;
+      font-size: 28px;
+      font-weight: bold;
+      line-height: 1.64;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+  }
+
+  .our-objective-teaser {
+    .cmp-teaser {
+      display: flex;
+      flex-flow: row-reverse;
+      justify-content: space-between;
+      align-items: center;
+      gap: 50px;
+
+      @media screen and (min-width: 320px) and (max-width: 768px) {
+        flex-direction: column;
+        gap: 0px;
+      }
+
+      .cmp-teaser__image {
+        @media screen and (min-width: 320px) and (max-width: 768px) {
+          width: 66%;
+        }
+
+        @media screen and (min-width: 769px) and (max-width: 992px) {
+          width: 41%;
+        }
+
+        @media screen and (min-width: 993px) {
+          width: 40%;
+        }
+      }
+    }
+
+    .cmp-teaser__content {
+      width: 69%;
+
+      @media screen and (min-width: 769px) and (max-width: 992px) {
+        width: 72%;
+      }
+
+      @media screen and (min-width: 320px) and (max-width: 768px) {
+        text-align: center;
+        width: 100%;
+        margin-top: 30px;
+      }
+    }
+
+    .cmp-image__image {
+      border-radius: 16%;
+      max-width: 310px;
+      width: 100%;
+
+      @media screen and (min-width: 320px) and (max-width: 768px) {
+        max-width: 439px;
+        width: 100%;
+        margin: auto;
+      }
+    }
+
+    .cmp-image__image {
+      border-radius: 16%;
+      width: 310px;
+      max-width: 100%;
+
+      @media screen and (min-width: 320px) and (max-width: 767px) {
+        width: 234px;
+      }
+    }
+
+    .cmp-teaser__description {
+      h4 {
+        line-height: 1.36;
+        margin-bottom: 5px;
+      }
+
+      b {
+        font-size: 22px;
+        margin-bottom: 4px;
+      }
+
+      p {
+        font-size: 18px;
+      }
+    }
+  }
+}
+
+.container.responsivegrid.our-growth-container {
+  background-color: transparent;
+
+  .our-growth-strategies {
+    .cmp-teaser__content {
+      @media screen and (min-width: 320px) and (max-width: 768px) {
+        text-align: start;
+      }
+    }
+  }
+
+  .cmp-teaser__description ul {
+    width: 100%;
+
+    @media screen and (min-width: 320px) and (max-width: 768px) {
+      width: 100%;
+      text-align: start;
+    }
+  }
+
+  .cmp-teaser__description ul li {
+    margin-bottom: 32px;
+    padding-left: 37px;
+    font-size: 18px;
+    position: relative;
+  }
+
+  .cmp-teaser__description ul li::before {
+    content: "\e935";
+    font-family: "icomoon";
+    font-weight: 500;
+    border-radius: 50px;
+    color: #004c8f;
+    font-size: 24px;
+    text-transform: none;
+    line-height: 1;
+    left: 0;
+    margin-left: 4px;
+    position: absolute;
+    top: 5px;
+  }
+}
+
+.container.responsivegrid.leadership-container {
+  background-color: #f7f3f3;
+
+  .cmp-teaser__content {
+    @media screen and (min-width: 320px) and (max-width: 768px) {
+      text-align: start;
+    }
+  }
+}
+
+.our-presence-container {
+  @media screen and (min-width: 320px) and (max-width: 768px) {
+    margin-bottom: 54px;
+  }
+}
+
+.teaser.our-objective-teaser.our-growth-strategies.presence-teaser {
+  @media only screen and (max-width: 768px) {
+    .cmp-teaser__content {
+      text-align: center;
+      padding: 0 2px;
+    }
+  }
+
+  .cmp-teaser__description {
+    p>a {
+      color: #004c8f;
+    }
+
+    p>a:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+body {
+  background-position: center 100px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+
+  @media only screen and (max-width: 768px) {
+    background-position: center -30px;
+  }
+}
+
+.gray-bg {
+  background-color: #f2f2f2;
+  position: relative;
+  z-index: 3;
+
+  @media screen and (max-width: 992px) {
+    position: static;
+    z-index: unset;
+  }
+}

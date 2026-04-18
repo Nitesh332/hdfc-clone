@@ -1,7 +1,0 @@
-{
-  "max.age":"86400",
-  "filter.pattern":[
-    "/content/hdfcbankpws/in/en/(.*)/sitemap.xml",
-    "/content/hdfcbankpws/in/en/(.*)/hindi-sitemap.xml"
-  ]
-}

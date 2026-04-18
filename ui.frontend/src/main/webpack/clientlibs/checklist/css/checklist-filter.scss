@@ -1,0 +1,52 @@
+#country-dropdown-option,
+#product-dropdown-option {
+    display: none;
+}
+
+.loanRequirements {
+
+    .select-wrapper {
+        margin: 15px 0 30px;
+        position: relative;
+
+        select {
+            outline: none;
+            border: none;
+            background: transparent;
+            border-bottom: 1px solid #707070;
+            font-weight: 600;
+            font-size: 17px;
+            border-radius: inherit;
+            appearance: none;
+
+            @media only screen and (max-width: 768px) {
+                width: 85%;
+            }
+
+            &:focus {
+                box-shadow: unset;
+            }
+        }
+
+        &::after {
+            content: "";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            font-size: 15px;
+            position: absolute;
+            top: 8px;
+            right: 13px;
+            pointer-events: none;
+
+            @media only screen and (max-width: 768px) {
+                right: 60px;
+            }
+        }
+    }
+}
+
+label.control-label {
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.1;
+}

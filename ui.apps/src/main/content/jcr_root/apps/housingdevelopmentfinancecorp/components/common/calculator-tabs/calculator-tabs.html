@@ -1,0 +1,34 @@
+<style data-sly-test="${wcmmode.edit}">
+  .calculator-tab-panels .cmp-tab__panel {
+    display: block;
+  }
+</style>
+
+<div class="calculator-tabs-wrap">
+  <ul class="cmp-tabs__tablist">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'tabsFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="cmp-tabs__tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.calId @ context='text'}">
+            <div>
+              <p class="tab-title" data-sly-test="${listItem.calTitle}">${listItem.calTitle}</p>
+              <p class="tab-desc" data-sly-test="${listItem.calDesc}">${listItem.calDesc}</p>
+            </div>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>
+
+<div class="calculator-tab-panels">
+  <sly data-sly-list.panelItem=${resource.children}>
+    <sly data-sly-test="${panelItem.name == 'tabsFieldset'}">
+      <sly data-sly-list.listItem=${panelItem.children}>
+        <div class="cmp-tab__panel panel-active " data-tab-list-name="${panelItem.name @ context='text'}" id="${listItem.calId}">
+          <sly data-sly-resource="${listItem.calId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>

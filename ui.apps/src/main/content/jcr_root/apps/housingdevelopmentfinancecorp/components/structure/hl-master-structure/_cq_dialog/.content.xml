@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    mode="edit">
+    <content jcr:primaryType="nt:unstructured">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                granite:class="cq-siteadmin-admin-properties-tabs"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                overflow="inherit"
+                size="L">
+                <items jcr:primaryType="nt:unstructured">
+                    <seoTag
+                        cq:showOnCreate="{Boolean}true"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="SEO Tags"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                        overflow="inherit">
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <ogsection
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="OG Tags"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                        <items jcr:primaryType="nt:unstructured">
+                                                <ogmetaname
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="OG Meta Tags Name"
+                                                                    name="./ogMetaName"/>
+                                                                <ogmetacontent
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="OG Meta Tags Content"
+                                                                    name="./ogMetaContent"/>
+                                            <ogtags
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Shop Product"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                eaem-show-on-collapse="EAEM.showProductName">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    eaem-nested="NODE_STORE"
+                                                    name="./ogTags">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <column
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <ogtag
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="OG Tags Name"
+                                                                    name="./propertyName"/>
+                                                                <ogcontent
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="OG Tags Content"
+                                                                    name="./ogContent"/>
+                                                            </items>
+                                                        </column>
+                                                    </items>
+                                                </field>
+                                            </ogtags>
+                                        </items>
+                                    </ogsection>
+                                    <seo
+                                        cq:showOnCreate="{Boolean}true"
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="SEO Configuration"
+                                        sling:orderBefore="cloudservices"
+                                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <container
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <canonical
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                        fieldLabel="Canonical url"
+                                                        name="./canonical"/>
+                                                    <pageKeywords
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/foundation/form/textarea"
+                                                        fieldLabel="Enter keywords for SEO"
+                                                        name="./pageKeywords"
+                                                        predicate="hierarchy"/>
+                                                    <faqschema
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="breadcrumbs schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldLabel="FAQ schema"
+                                                        name="./faqschema"
+                                                        text="FAQ schema"/>
+                                                    <blogschema
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="blog schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldLabel="BLOG schema"
+                                                        name="./blogschema"
+                                                        text="blog schema"/>
+                                                    <metatagschema
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="Meta Tag schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldLabel="Meta Tag schema"
+                                                        name="./metatagschema"
+                                                        text="organization schema"/>
+                                                    <organizationschema
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="organization schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldLabel="organization schema"
+                                                        name="./organizationschema"
+                                                        text="organization schema"/>
+                                                    <breadcrumbschema
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="breadcrumbs schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldLabel="breadcrumbs schema"
+                                                        name="./breadcrumbsschema"
+                                                        text="breadscrumb schema"/>
+                                                    <productschema
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="product schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldLabel="product schema"
+                                                        name="./productschema"
+                                                        text="product schema"/>
+                                                    <videoschemaone
+                                                        jcr:primaryType="nt:unstructured"
+                                                        jcr:title="video schema"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <videotags
+                                                                jcr:primaryType="nt:unstructured"
+                                                                jcr:title="video schema"
+                                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                                composite="{Boolean}true"
+                                                                eaem-show-on-collapse="EAEM.showProductName">
+                                                                <field
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                                    eaem-nested="NODE_STORE"
+                                                                    name="./videoschema">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <column
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                                            <items jcr:primaryType="nt:unstructured">
+                                                                                <video
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                                                    fieldLabel="Upload video"
+                                                                                    name="./video"/>
+                                                                            </items>
+                                                                        </column>
+                                                                    </items>
+                                                                </field>
+                                                            </videotags>
+                                                        </items>
+                                                    </videoschemaone>
+                                                    <excludesitemap
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        name="./excludesitemap"
+                                                        text="Exclude Page From Sitemap"
+                                                        value="{Boolean}true"/>
+                                                    <disablelanguagesitemap
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        name="./disablelanguagesitemap"
+                                                        text="Disable Page From Particular language Sitemap"
+                                                        value="{Boolean}true"/>
+                                                    <disableanalytics
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        name="./disableanalytics"
+                                                        text="Disable Analytics"
+                                                        value="{Boolean}true"/>
+                                                </items>
+                                            </container>
+                                        </items>
+                                    </seo>
+                                    <metasection
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Meta Tags"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <metatags
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Shop Product"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                eaem-show-on-collapse="EAEM.showProductName">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    eaem-nested="NODE_STORE"
+                                                    name="./metaTags">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <column
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <metaname
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="Meta Tags Name"
+                                                                    name="./metaName"/>
+                                                                <metacontent
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="Meta Tags Content"
+                                                                    name="./metaContent"/>
+                                                            </items>
+                                                        </column>
+                                                    </items>
+                                                </field>
+                                            </metatags>
+                                        </items>
+                                    </metasection>
+                                    <section
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Robot Tag"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <noindex
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./noindex"
+                                                text="No Index"
+                                                value="{Boolean}true"/>
+                                            <nofollow
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./nofollow"
+                                                text="No Follow"
+                                                value="{Boolean}true"/>
+                                        </items>
+                                    </section>
+                                </items>
+                            </column>
+                        </items>
+                    </seoTag>
+                    <pagedefault
+                        cq:showOnCreate="{Boolean}true"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Page Default"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                        overflow="inherit">
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <section
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Page Details"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <ampversionenabled
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/checkbox"
+                                                name="./isAmpVersion"
+                                                predicate="hierarchy"
+                                                text="Enable AMP Version"
+                                                value="{Boolean}true"/>
+                                            <showLanguageDropdown
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./langDropdown"
+                                                text="Enable Multi Language Support"
+                                                value="{Boolean}true"/>
+                                            <featuredBlog
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./featuredBlog"
+                                                text="Tick the box to make featured blog"
+                                                value="{Boolean}true"/>
+                                            <hideFloatingMenu
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./hideFloatingMenu"
+                                                text="Tick the box to hide Floating Menu"
+                                                value="{Boolean}true"/>
+                                            <relatedBlog
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./relatedBlog"
+                                                text="Tick the box to make related blog"
+                                                value="{Boolean}true"/>
+                                            <isBlogCategoryActive
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Nav Title to Make Active for Blog"
+                                                name="./isBlogCategoryActive"/>
+                                            <dateTime
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/datepicker"
+                                                displayedFormat="MMMM DD, YYYY hh:mm a"
+                                                fieldDescription="Date Test"
+                                                fieldLabel="Date "
+                                                name="./articalPublishDate"
+                                                renderReadOnly="{Boolean}false"
+                                                type="datetime"/>
+                                            <dataLayer
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter page name for Data Layer"
+                                                name="./dataLayer"/>
+                                            <dataLayerCategory
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter page category for Data Layer"
+                                                name="./dataLayerCategory"/>
+                                            <dataLayerSubCategory
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter page sub category for Data Layer"
+                                                name="./dataLayerSubCategory"/>
+                                            <pageBlogTitle
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter page title for Blog"
+                                                name="./pageBlogTitle"/>
+                                            <pageBlogDescription
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter page description for Blog"
+                                                name="./pageBlogDescription"/>
+                                            <pageImage
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Select feature image for page"
+                                                name="./pageImage"/>
+                                            <pageBlogDate
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/datepicker"
+                                                displayedFormat="MMMM DD, YYYY"
+                                                fieldDescription="Blog Date"
+                                                fieldLabel="Blog Date "
+                                                name="./pageBlogDate"
+                                                renderReadOnly="{Boolean}false"
+                                                type="datetime"/>
+                                            <pagePath
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Enter Page Path"
+                                                name="./pagePath"/>
+                                            <orderBy
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter orderBy"
+                                                name="./orderBy"/>
+                                            <count
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter count"
+                                                name="./count"/>
+                                            <featured
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Type Y if sort by featured"
+                                                name="./featured"/>
+                                            <showPopup
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./showPopup"
+                                                text="Check to show Instant Call Back popup onload"
+                                                value="{Boolean}true"/>
+                                            <showGenericPopup
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./showGenericPopup"
+                                                text="Check to show Generic Popup onload"
+                                                value="{Boolean}true"/>
+                                            <related
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Type Y if sort by related"
+                                                name="./related"/>
+                                            <section
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Clientlib Addition Field"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <clientlibList
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                        composite="{Boolean}true"
+                                                        fieldLabel="Enter the clientlib category">
+                                                        <field
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                            name="./clientlibField">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <column
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <clientlibName
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                            fieldLabel="Enter clientlib name"
+                                                                            name="./clientlibName"/>
+                                                                    </items>
+                                                                </column>
+                                                            </items>
+                                                        </field>
+                                                    </clientlibList>
+                                                </items>
+                                            </section>
+                                            <languageList
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                composite="{Boolean}true"
+                                                fieldLabel="Enter the Language List">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                    name="./languageField">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <column
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <hrefPath
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                                    fieldLabel="Enter Language HREF"
+                                                                    name="./hrefPath"/>
+                                                                <hrefLang
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="Enter Hreflang"
+                                                                    name="./hrefLang"/>
+                                                            </items>
+                                                        </column>
+                                                    </items>
+                                                </field>
+                                            </languageList>
+                                        </items>
+                                    </section>
+                                </items>
+                            </column>
+                        </items>
+                    </pagedefault>
+                    <ampproperties
+                        cq:showOnCreate="{Boolean}true"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="AMP Properties"
+                        sling:orderBefore="cloudservices"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+                        <items jcr:primaryType="nt:unstructured">
+                            <container
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <ampcss
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                        fieldLabel="Select Category"
+                                        name="./amppagecss"
+                                        predicate="hierarchy"/>
+                                    <ampenabled
+                                        granite:class="cq-dialog-checkbox-showhide"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                        name="./ampEnabledPage"
+                                        predicate="hierarchy"
+                                        text="Enable AMP"
+                                        value="{Boolean}true">
+                                        <granite:data
+                                            jcr:primaryType="nt:unstructured"
+                                            cq-dialog-checkbox-showhide-target=".togglefield"/>
+                                    </ampenabled>
+                                    <toggleselect
+                                        granite:class="togglefield"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <ampdisable
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/select"
+                                                emptyText="Action on AMP Disable"
+                                                fieldLabel="Action on AMP Disable"
+                                                name="./ampDisableAction"
+                                                predicate="hierarchy"
+                                                selected="{Boolean}true">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <redirect
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Redirect to Non-AMP page"
+                                                        value="Redirect to Non-AMP page"/>
+                                                </items>
+                                            </ampdisable>
+                                        </items>
+                                    </toggleselect>
+                                    <ampscriptenabled
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/foundation/form/checkbox"
+                                        name="./ampScriptEnabled"
+                                        predicate="hierarchy"
+                                        text="Enable AMP Script"
+                                        value="{Boolean}true"/>
+                                    <ampBaseCarouselEnabled
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/foundation/form/checkbox"
+                                        name="./ampBaseCarousel"
+                                        predicate="hierarchy"
+                                        text="Enable AMP Base Carousel"
+                                        value="{Boolean}true"/>
+                                    <section
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="AMP Analytics"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <analyticspagename
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                                fieldLabel="Page Name"
+                                                name="./analyticspagename"
+                                                predicate="hierarchy"/>
+                                            <analyticspageCategory
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                                fieldLabel="Page Analytics Category"
+                                                name="./analyticspageCategory"
+                                                predicate="hierarchy"/>
+                                            <analyticspageSubCategory
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                                fieldLabel="Page Analytics Sub-Category"
+                                                name="./analyticspageSubCategory"
+                                                predicate="hierarchy"/>
+                                        </items>
+                                    </section>
+                                </items>
+                            </container>
+                        </items>
+                    </ampproperties>
+                    <libraryLoad
+                        cq:showOnCreate="{Boolean}true"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Load Library"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+                        <items jcr:primaryType="nt:unstructured">
+                            <container
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <loadFontAwesome
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                        name="./loadFontAwesome"
+                                        predicate="hierarchy"
+                                        text="Load FontAwesome"
+                                        uncheckedValue="{Boolean}false"
+                                        value="{Boolean}true"/>
+                                    <loadFontWebFont
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                        name="./loadFontWebFont"
+                                        predicate="hierarchy"
+                                        text="Load FontAwesome WebFont"
+                                        uncheckedValue="{Boolean}false"
+                                        value="{Boolean}true"/>
+                                    <loadIcomoon
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                        name="./loadIcomoon"
+                                        predicate="hierarchy"
+                                        text="Load Icomoon"
+                                        uncheckedValue="{Boolean}false"
+                                        value="{Boolean}true"/>
+                                </items>
+                            </container>
+                        </items>
+                    </libraryLoad>
+                                        <langaugedropdown
+                        cq:showOnCreate="{Boolean}true"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Languages List"
+                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+                        <items jcr:primaryType="nt:unstructured">
+                            <container
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <langauges
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Shop Product"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                       >
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+
+                                            name="./langaugesList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <label
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Label"
+                                                            name="./label"/>
+                                                        <value
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Values"
+                                                            name="./value"/>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </langauges>
+                                </items>
+                            </container>
+                        </items>
+                    </langaugedropdown>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

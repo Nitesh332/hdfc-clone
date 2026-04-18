@@ -1,0 +1,18 @@
+<sly data-sly-repeat="${properties.bannerHeading}">
+  <div class="a-banNewSec">
+    <div class="col">
+      <div class="a-banrNew ">
+        <div class="a-picture">
+          <amp-img src="${properties.mobileImg}" width="320" height="240" alt="${properties.mobileImg}"
+            layout="intrinsic"></amp-img>
+        </div>
+        <div class="a-detText">
+          ${properties.bannerHeading @ context = 'html'}
+          <a class="a-instCallBkBn ${properties.ctaClass}" href="/content/housingdevelopmentfinancecorp/in/en/call-for-new-home-loan.html" id="${properties.ctaId}" title="${properties.ctaTitle}" data-sly-test="${!properties.ctaLink}" >${properties.ctaTitle} </a>
+          <a class="a-instCallBkBn ${properties.ctaClass}" href="${properties.ctaLink}" id="${properties.ctaId}" title="${properties.ctaTitle}" data-sly-test="${properties.ctaLink}" >${properties.ctaTitle} </a>
+          ${properties.bannerDesc @ context = 'html'}
+        </div>
+      </div>
+    </div>
+  </div>
+</sly>

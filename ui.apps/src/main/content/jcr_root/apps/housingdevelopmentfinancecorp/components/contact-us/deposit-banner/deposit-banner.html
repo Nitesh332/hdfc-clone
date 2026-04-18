@@ -1,0 +1,10 @@
+<div class="deposit-banner">
+    <a href="${properties.imgRedirection}" target="${properties.checkNewTab ? '_blank' :'' }">
+        <picture>
+          <source srcset="${properties.desktopImg}" type="image/jpg" media="(min-width: 992px)">
+          <source srcset="${properties.mobileImg}" type="image/jpg" media="(max-width: 991px)">
+          <img srcset="${properties.desktopImg}" alt="${properties.bannerAlt}" class="img-responsive">
+        </picture>
+        <input type="hidden" value="${properties.depositBannerTitle}">
+    </a>
+</div>

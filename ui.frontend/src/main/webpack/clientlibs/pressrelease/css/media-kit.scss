@@ -1,0 +1,300 @@
+.senior-team {
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    width: 100%;
+    justify-content: space-between;
+
+    .profile-teaser {
+        cursor: pointer;
+        margin: 0 2px 10px;
+        padding: 0 2px;
+        transition: all .5s ease-in-out 0.1s;
+        width: 24%;
+        position: relative;
+        z-index: 5;
+
+        @media screen and (max-width:768px) {
+            width: 48%;
+        }
+
+        .cmp-teaser__image {
+            position: relative;
+
+            .caption {
+                color: #fff;
+                display: flex;
+                height: 100%;
+                font-size: 16px;
+                justify-content: center;
+                left: 0;
+                line-height: 1.25;
+                opacity: 0;
+                padding: 64px 34px;
+                position: absolute;
+                top: 0;
+                transition: all .5s ease-in-out 0.1s;
+                width: 100%;
+                align-items: center;
+            }
+
+            .team-member-profile {
+                color: white;
+            }
+        }
+
+        .cmp-teaser__content {
+            padding: 17px;
+
+            @media screen and (max-width:768px) {
+                padding: 9px;
+            }
+
+            .cmp-teaser__pretitle {
+                font-weight: 700;
+                font-size: 18px;
+                line-height: 24px;
+
+                @media screen and (max-width:768px) {
+                    font-size: 14px;
+                    line-height: 14.26px;
+                }
+            }
+
+            .cmp-teaser__title {
+                font-size: 14px;
+                line-height: 24px;
+                font-weight: 600;
+
+                @media screen and (max-width:768px) {
+                    font-size: 10px;
+                    line-height: 14.26px;
+                }
+            }
+        }
+    }
+
+    .profile-teaser:hover {
+        box-shadow: 0 5px 5px rgb(0 0 0 / 40%);
+
+        .cmp-image__image+.caption {
+            background-color: #004C8F;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+    }
+}
+
+.team-profile-popup {
+    overflow-y: scroll;
+    display: none;
+    position: fixed;
+    border: none;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 100;
+
+    .nested-child {
+        margin: auto;
+        background: white;
+        position: relative;
+        border-radius: 4px;
+        max-width: 1024px;
+        width: 92%;
+
+        .button-close {
+            position: absolute;
+            right: 25px;
+            font-size: 37px;
+            top: 6px;
+            background: none;
+            padding: 5px 10px;
+            border: none;
+
+            span {
+                color: #878787;
+            }
+
+            &:hover {
+              span {
+                color: #004C8F;
+              }
+            }
+
+            @media screen and (max-width: 991px) {
+                top: -15px;
+                right: 0px;
+                font-size: 32px;
+            }
+        }
+
+        .team-profile-content {
+            display: flex;
+            justify-content: center;
+            margin: 30px auto;
+            padding: 60px;
+
+            @media screen and (max-width: 991px) {
+                display: block;
+                margin: 15px auto;
+                padding: 30px;
+            }
+
+            .team-member-image {
+                margin-right: 7%;
+                width: 40%;
+
+
+                @media screen and (min-width:841px) and (max-width: 992px) {
+                    float: left;
+                    width: 35%;
+                    margin: 0 20px 10px 0;
+                    padding: 0;
+                    vertical-align: middle;
+                }
+
+                @media screen and (min-width:554px) and (max-width: 840px) {
+                    float: left;
+                    width: 34%;
+                    margin: 0 20px 10px 0;
+                }
+
+                @media screen and (max-width: 553px) {
+                    float: left;
+                    width: 42%;
+                    margin: 0 20px 10px 0;
+                }
+            }
+
+            .cmp-image__image {
+                margin-top: 38px;
+                width: 95%;
+
+                @media screen and (max-width: 991px) {
+                    margin-top: 0px;
+                    width: 100%;
+                    float: left;
+                }
+            }
+
+            .member-description {
+                word-break: break-word;
+            }
+
+            .team-profile-description-content {
+                width: 100%;
+                text-align: justify;
+                line-height: 1.88;
+
+                h2 {
+                    font-size: 22px;
+                    font-weight: 700;
+                    margin-bottom: 11px;
+                }
+
+                p {
+                    text-align: justify;
+                    margin-bottom: 20px;
+                }
+            }
+        }
+
+        .executive-team-profile-content {
+            padding: 60px;
+            margin-top: 30px;
+        }
+
+        .team-profile-description-content {
+            h2 {
+                margin-bottom: 11px;
+                font-size: 22px;
+                font-weight: 600;
+            }
+
+            p {
+                text-align: justify;
+                font-size: 16px;
+            }
+        }
+    }
+}
+
+.team-profile-popup::-webkit-scrollbar {
+    appearance: none;
+    width: 0;
+}
+
+@media screen and (max-width: 992px) {
+    .team-profile-popup .nested-child {
+        width: 90%;
+    }
+
+    .team-profile-popup .nested-child .button-close {
+        top: -6px;
+        right: 8px;
+        font-size: 30px;
+    }
+
+    .team-profile-popup .nested-child .team-profile-content {
+        margin: 10px auto;
+    }
+}
+
+.team-profile-popup .nested-child .team-profile-content .team-member-image {
+    width: 37%;
+
+    @media screen and (max-width: 992px) {
+        width: 42%;
+    }
+}
+
+.team-profile-popup .nested-child .team-profile-content .cmp-image__image {
+    width: 100%;
+    margin-top: 50px;
+
+    @media screen and (max-width: 992px) {
+        margin-top: 0;
+    }
+}
+
+.team-profile-popup .nested-child .team-profile-content .team-profile-description-content h2 {
+    margin-bottom: 11px;
+    text-align: left;
+    font-size: 22px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1.36;
+}
+
+.team-profile-popup .nested-child .team-profile-content .team-profile-description-content p {
+    line-height: 1.88;
+    margin-bottom: 0;
+}
+
+.red-arrow-btn {
+    margin: 10px 0;
+    font-size: 16px;
+    padding: 4px 24px;
+
+    @media screen and (max-width: 768px) {
+        margin: 20px 0 0;
+    }
+}
+
+.annual-reports-flex {
+  position: relative;
+  z-index: 5;
+}
+
+.our-leadership-container {
+
+  & ~ .container.responsivegrid.annual-reports-flex>.cmp-container {
+    
+    @media screen and (max-width: 992px) {
+      gap: 16px;
+      margin-top: 40px;
+    }
+  }
+}

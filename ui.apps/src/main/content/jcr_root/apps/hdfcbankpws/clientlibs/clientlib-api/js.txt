@@ -1,5 +1,0 @@
-#base=js
-app-config.js
-api-config.js
-api-utility.js
-data.js

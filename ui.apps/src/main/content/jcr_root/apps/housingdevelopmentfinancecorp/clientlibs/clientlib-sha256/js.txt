@@ -1,0 +1,4 @@
+#base=js
+
+sha256.min.js
+sha-func.js

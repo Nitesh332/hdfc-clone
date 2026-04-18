@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Image"
+    sling:resourceType="cq/gui/components/authoring/dialog"
+    extraClientlibs="[core.wcm.components.image.v2.editor]"
+    helpPath="https://www.adobe.com/go/aem_cmp_image_v2"
+    trackingFeature="core-components:image:v2">
+    <content
+        granite:class="cmp-image__editor"
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <asset
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Asset"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <file
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="cq/gui/components/authoring/dialog/fileupload"
+                                                class="cq-droptarget"
+                                                fileNameParameter="./fileName"
+                                                fileReferenceParameter="./fileReference"
+                                                mimeTypes="[image/gif,image/jpeg,image/png,image/tiff,image/svg+xml]"
+                                                name="./file"/>
+                                            <fetchpriority
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./fetchpriority"
+                                                text="Enable Fetch Priority"
+                                                value="{Boolean}true"/>
+                                            <mobile-image
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Mobile Image Path"
+                                                name="./mobileImg"
+                                                rootPath="/content/dam/housingdevelopmentfinancecorp/"/>
+                                            <lazyLoad
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/granite/ui/components/foundation/form/checkbox"
+                                                checked="{Boolean}true"
+                                                fieldDescription="Uncheck if lazyload is not required"
+                                                name="./lazyLoad"
+                                                text="Uncheck if lazyload is not required"
+                                                value="{Boolean}true"/>
+                                            <image-two
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Second Image Path"
+                                                name="./srcTwo"
+                                                rootPath="/content/dam/housingdevelopmentfinancecorp/"/>
+                                            <image-three
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Third Image Path"
+                                                name="./srcThree"
+                                                rootPath="/content/dam/housingdevelopmentfinancecorp/"/>
+                                            <image-four
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Fourth Image Path"
+                                                name="./srcFour"
+                                                rootPath="/content/dam/housingdevelopmentfinancecorp/"/>
+                                            <cta-newtab
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Check for redirect to new tab"
+                                                name="./checkNewTab"
+                                                text="Check for redirect to new tab"
+                                                value="{Boolean}true"/>
+                                            <imageWidth
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter width of the AMP image"
+                                                name="./imgWidth"/>
+                                            <imageHeight
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Height of the AMP Image"
+                                                name="./imgHeight"/>
+                                            <imgLayout
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                fieldDescription="Please provide the layout for image"
+                                                fieldLabel="Layout"
+                                                name="./layout">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="(Default)"
+                                                        value=""/>
+                                                    <responsive
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="responsive"
+                                                        value="responsive"/>
+                                                    <fill
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="fill"
+                                                        value="fill"/>
+                                                    <fixed
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="fixed"
+                                                        value="fixed"/>
+                                                    <fixed-height
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="fixed-height"
+                                                        value="fixed-height"/>
+                                                    <flex-item
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="flex-item"
+                                                        value="flex-item"/>
+                                                    <intrinsic
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="intrinsic"
+                                                        value="intrinsic"/>
+                                                    <container
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="container"
+                                                        value="container"/>
+                                                    <nodisplay
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="nodisplay"
+                                                        value="nodisplay"/>
+                                                </items>
+                                            </imgLayout>
+                                            <enableAmpSidebar
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Check for Enable Header AMP Sidebar"
+                                                name="./enableSidebar"
+                                                text="Check for Enable Header AMP Sidebar"
+                                                value="{Boolean}true"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </asset>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

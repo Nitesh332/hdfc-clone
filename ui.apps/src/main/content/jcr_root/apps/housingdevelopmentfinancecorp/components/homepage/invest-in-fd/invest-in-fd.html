@@ -1,0 +1,28 @@
+<div id="${teaser.id}" class="cmp-teaser${!wcmmode.disabled && teaser.imageResource ? ' cq-dd-image' : ''}"
+  data-cmp-data-layer="${teaser.data.json @ context='text'}"
+  data-sly-use.teaser="com.housingdevelopmentfinancecorp.core.models.InvestInFDTeaserModel"
+  data-sly-use.templates="core/wcm/components/commons/v1/templates.html" data-sly-use.imageTemplate="image.html"
+  data-sly-use.pretitleTemplate="pretitle.html" data-sly-use.titleTemplate="title.html"
+  data-sly-use.descriptionTemplate="description.html" data-sly-use.actionsTemplate="actions.html"
+  data-sly-test.hasContent="${teaser.imageResource || teaser.pretitle || teaser.title || teaser.description || teaser.actions.size > 0}">
+  
+  <div class="teaser-flex-wrap">
+    <div class="cmp-teaser__image" data-sly-resource="${ '.' @ resourceType = 'housingdevelopmentfinancecorp/components/image' }">
+    </div>
+    <div class="cmp-teaser__content">
+      <div class="teaser-title-bullet">
+        <sly data-sly-call="${titleTemplate.title @ teaser=teaser}"></sly>
+        <div>
+          <sly data-sly-call="${pretitleTemplate.pretitle @ teaser=teaser}"></sly>
+    
+          <ul class="bullet-list" data-sly-list.bulletMf=${teaser.bulletList}>
+            <li class="bullet-point" data-sly-test="${bulletMf.bulletText}">${bulletMf.bulletText}</li>
+          </ul>
+          <sly data-sly-call="${actionsTemplate.actions @ teaser=teaser}"></sly>
+        </div>
+      </div>
+      <sly data-sly-call="${descriptionTemplate.description @ teaser=teaser}"></sly>
+    </div>
+  </div>
+</div>
+<sly data-sly-call="${templates.placeholder @ isEmpty=!hasContent, classAppend='cmp-teaser'}"></sly>

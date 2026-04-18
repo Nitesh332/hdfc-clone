@@ -1,0 +1,15 @@
+<div class="download-forms-wrapper">
+  <div class="pdf-url-link">
+    <ul class="pdfs-list">
+      <sly data-sly-list.pdfMultifield=${resource.children}>
+        <sly data-sly-test="${pdfMultifield.name == 'pdfMultifieldList'}">
+          <sly data-sly-list.pdfMultifieldItems=${pdfMultifield.children}>
+            <li>
+              <a href="${pdfMultifieldItems.pdfUrl}" class="pdf-item" target="_blank" rel="noopener">${pdfMultifieldItems.pdfName}</a>
+            </li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+  </div>
+</div>

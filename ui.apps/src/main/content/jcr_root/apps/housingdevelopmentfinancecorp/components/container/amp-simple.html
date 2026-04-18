@@ -1,0 +1,95 @@
+<template data-sly-template.simple="${ @ container}">
+    <sly data-sly-test="${wcmmode.edit}" data-sly-use.allowed="com.day.cq.wcm.foundation.AllowedComponentList"></sly>
+
+    <div class="a-hlpCaro" data-sly-test="${properties.checkAmpCarousel && !properties.checkAmpCarouselSelector}">
+        <amp-carousel id="${container.id}" class="cmp-container${wcmmode.edit ? ' {0}': '' @ format=[allowed.cssClass]}"
+            height="130" width="100" layout="responsive" type="slides" aria-label="${container.accessibilityLabel}"
+            role="${container.roleAttribute}" data-sly-use.templates="core/wcm/components/commons/v1/templates.html"
+            controls>
+
+            <sly data-sly-test.isAllowedApplicable="${allowed.isApplicable}"
+                data-sly-use.allowedTemplate="allowedcomponents.html"
+                data-sly-call="${allowedTemplate.allowedcomponents @ title=allowed.title, components=allowed.components}">
+            </sly>
+            <sly data-sly-test="${!isAllowedApplicable}" data-sly-repeat="${container.items}"
+                data-sly-resource="${item.path @ decoration=true}"></sly>
+            <sly data-sly-test="${!isAllowedApplicable && !wcmmode.disabled}"
+                data-sly-resource="${resource.path @ resourceType='core/wcm/components/container/v1/container/new', appendPath='/*', decorationTagName='div', cssClassName='new section'}" />
+        </amp-carousel>
+    </div>
+    <sly data-sly-test="${properties.checkAmpCarousel && properties.checkAmpCarouselSelector}">
+        <div class="a-hlpCaro">
+            <amp-carousel id="${properties.ampCarouselID}"
+                class="cmp-container${wcmmode.edit ? ' {0}': '' @ format=[allowed.cssClass]}"
+                data-sly-use.templates="core/wcm/components/commons/v1/templates.html" height="130" width="100"
+                layout="responsive" type="slides"
+                on="slideChange:${properties.ampCarouselSelectorID @ context = 'html'}.toggle(index=event.index, value=true)"
+                aria-label="${container.accessibilityLabel}" role="${container.roleAttribute}"
+                data-sly-attribute.loop="${properties.checkAmpCarouselLoop=='true'}"
+                data-sly-attribute.autoplay="${properties.checkAmpCarouselAutoplay=='true'}"
+                delay="${properties.ampCarouselDelay}">
+
+                <sly data-sly-test.isAllowedApplicable="${allowed.isApplicable}"
+                    data-sly-use.allowedTemplate="allowedcomponents.html"
+                    data-sly-call="${allowedTemplate.allowedcomponents @ title=allowed.title, components=allowed.components}">
+                </sly>
+                <sly data-sly-test="${!isAllowedApplicable}" data-sly-repeat="${container.items}"
+                    data-sly-resource="${item.path @ decoration=true}"></sly>
+                <sly data-sly-test="${!isAllowedApplicable && !wcmmode.disabled}"
+                    data-sly-resource="${resource.path @ resourceType='core/wcm/components/container/v1/container/new', appendPath='/*', decorationTagName='div', cssClassName='new section'}" />
+            </amp-carousel>
+        </div>
+        <div class="carousel-preview">
+            <amp-selector id="${properties.ampCarouselSelectorID}" class="a-dcr" layout="container"
+                on="select:${properties.ampCarouselID @ context = 'html'}.goToSlide(index=event.targetOption)">
+                <sly data-sly-repeat="${container.items}">
+                    <div class="a-dot" option="${itemList.index}" role="option" tabindex="0"
+                        data-sly-test="${itemList.index == 0}" selected>
+                        <span></span>
+                    </div>
+                    <div class="a-dot" option="${itemList.index}" role="option" tabindex="0" data-sly-test="${itemList.index != 0}">
+                        <span></span>
+                    </div>
+                </sly>
+            </amp-selector>
+        </div>
+    </sly>
+    <sly data-sly-test="${!properties.checkAmpCarousel && !properties.checkAmpCarouselSelector}">
+        <sly data-sly-test="${container.id != 'calculators-block'}">
+
+            <sly data-sly-test="${container.id == 'more-section'}">
+                <div id="${container.id}" class="cmp-container${wcmmode.edit ? ' {0}': '' @ format=[allowed.cssClass]}"
+                    aria-label="${container.accessibilityLabel}" role="${container.roleAttribute}"
+                    data-sly-use.templates="core/wcm/components/commons/v1/templates.html" hidden>
+                    <sly data-sly-test.isAllowedApplicable="${allowed.isApplicable}"
+                        data-sly-use.allowedTemplate="allowedcomponents.html"
+                        data-sly-call="${allowedTemplate.allowedcomponents @ title=allowed.title, components=allowed.components}">
+                    </sly>
+                    <sly data-sly-test="${!isAllowedApplicable}" data-sly-repeat="${container.items}"
+                        data-sly-resource="${item.path @ decoration=true}"></sly>
+                    <sly data-sly-test="${!isAllowedApplicable && !wcmmode.disabled}"
+                        data-sly-resource="${resource.path @ resourceType='core/wcm/components/container/v1/container/new', appendPath='/*', decorationTagName='div', cssClassName='new section'}" />
+                </div>
+            </sly>
+            <sly data-sly-test="${container.id != 'more-section'}">
+                <div id="${container.id}" class="a-cmpSpc"></div>
+                <div class="cmp-container${wcmmode.edit ? ' {0}': '' @ format=[allowed.cssClass]}"
+                    aria-label="${container.accessibilityLabel}" role="${container.roleAttribute}"
+                    data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+
+                    <sly data-sly-test.isAllowedApplicable="${allowed.isApplicable}"
+                        data-sly-use.allowedTemplate="allowedcomponents.html"
+                        data-sly-call="${allowedTemplate.allowedcomponents @ title=allowed.title, components=allowed.components}">
+                    </sly>
+                    <sly data-sly-test="${!isAllowedApplicable}" data-sly-repeat="${container.items}"
+                        data-sly-resource="${item.path @ decoration=true}"></sly>
+                    <sly data-sly-test="${!isAllowedApplicable && !wcmmode.disabled}"
+                        data-sly-resource="${resource.path @ resourceType='core/wcm/components/container/v1/container/new', appendPath='/*', decorationTagName='div', cssClassName='new section'}" />
+                </div>
+            </sly>
+        </sly>
+        <sly data-sly-test="${container.id == 'calculators-block'}">
+
+        </sly>
+    </sly>
+</template>

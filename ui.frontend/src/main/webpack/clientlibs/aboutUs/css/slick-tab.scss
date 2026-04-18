@@ -1,0 +1,38 @@
+.nested-accordion {
+
+  .boxContainer, .container.responsivegrid.boxContainer {
+    padding: 0 67px; 
+
+    @media screen and (max-width: 1400px) {
+      padding: 0 65px;
+    }
+  
+    @media screen and (max-width: 1200px) {
+      padding: 0 60px;
+
+    }
+    @media screen and (max-width: 992px) {
+      padding: 0 15px;
+    }
+  }
+
+  .pdf-filters {
+    justify-content: flex-start;
+  }
+
+  .pdf-filter-wrap.dropdown-filter {
+    margin-bottom: 0;
+
+    @media screen and (max-width: 768px) {
+      margin: 0;
+    }
+  }
+
+  .text.pdf-list.grid-list .cmp-text {
+    margin: 25px 0 0;
+
+    @media screen and (max-width: 992px) {
+      margin: 15px 0 0;
+    }
+  }
+}

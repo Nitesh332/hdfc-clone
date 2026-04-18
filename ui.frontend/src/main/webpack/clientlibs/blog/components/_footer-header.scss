@@ -1,0 +1,11 @@
+.backdrop {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100vw;
+  height: 100vh;
+  z-index: 99;
+}
+
+.hidden {
+  display: none;
+}

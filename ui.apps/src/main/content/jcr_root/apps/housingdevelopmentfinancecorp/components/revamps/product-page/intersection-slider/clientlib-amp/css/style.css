@@ -1,0 +1,215 @@
+/* intersection-slider css :start */
+.intersection-slider {
+    background-color: #f5f5f5;
+    position: sticky;
+    top: 56px;
+    z-index: 9;
+
+    height: 85px;
+}
+
+.a-isWp {
+    margin: 0 20px;
+}
+
+.a-isWp .a-intSld {
+    text-align: center;
+}
+
+.a-isWp .a-intSld > div > div {
+    align-items: center;
+    padding: 0 10px;
+}
+
+.a-isWp .a-intSld .a-sldIm a {
+    color: #666;
+    font-weight: 400;
+    padding: 10px 3px;
+    line-height: 24px;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.a-isWp .a-intSld .a-sldIm a span {
+    position: relative;
+    color: #666;
+}
+
+.a-intSld button {
+    margin: 0;
+}
+
+.a-intSld button[disabled] {
+    margin: 0;
+}
+
+.a-intSld button div {
+    backdrop-filter: unset;
+    background-color: unset;
+    box-shadow: unset;
+    -webkit-backdrop-filter: unset; 
+}
+
+.a-intSld button div:nth-child(3){
+    display:none
+}
+.a-intSld div button svg path{
+    display: none
+}
+.a-intSld div button[aria-label="Next item in carousel"] svg {
+    content: '';
+    border: 3px solid #000;
+    border-bottom: none;
+    border-left: none;
+    transform: rotate(45deg);
+    height: 15px;
+    width: 15px;
+    right:6px;
+    top: 3px;
+}
+
+.a-intSld div button[aria-label="Previous item in carousel"] svg {
+    content: '';
+    border: 3px solid #000;
+    border-bottom: none;
+    border-left: none;
+    transform: rotate(226deg);
+    height: 15px;
+    width: 15px;
+    left: 6px;
+    top:3px;
+}
+
+.a-intSld div button[aria-label="Next item in carousel"] {
+    right: -18px;
+    display: block;
+    width: 27px;
+    height: 88px;
+    background-color: #f5f5f5;
+    opacity: 1;
+}
+
+.a-intSld div button[aria-label="Previous item in carousel"] {
+    left: -20px;
+    display: block;
+    width: 30px;
+    height: 88px;
+    background-color: #f5f5f5;
+    opacity: 1;
+}
+
+.intersection-slider .a-isWp .a-intSld div button[aria-label="Previous item in carousel"][disabled],
+.intersection-slider .a-isWp .a-intSld div button[aria-label="Next item in carousel"][disabled] {
+    display: block;
+    opacity: 1;
+}
+.intersection-slider .a-isWp .a-intSld div button[aria-label="Previous item in carousel"][disabled] svg,
+.intersection-slider .a-isWp .a-intSld div button[aria-label="Next item in carousel"][disabled] svg {
+    opacity: 0.5;
+}
+
+.a-isWp .a-intSld .a-meItm a span::after {
+    background: none;
+    border: 2px solid #004c8f;
+    border-right: none;
+    border-top: none;
+    content: "";
+    display: inline-block;
+    height: 7px;
+    position: absolute;
+    right: -18px;
+    bottom: 9px;
+    -webkit-transform: rotate(-45deg);
+    transform: rotate(-45deg);
+    -webkit-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+    width: 7px;
+}
+.a-fxTb [option][selected] span a span::after{
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+}
+
+.a-isWp .a-mlWp {
+    align-items: center;
+    background: #fff;
+    border-bottom: 4px solid #004c8f;
+    display: none;
+    justify-content: center;
+    left: 0;
+    padding: 35px 0;
+    position: absolute;
+    top: 85px;
+    width: 100%;
+    z-index: 10
+}
+
+.a-isWp .a-mlWp .a-mlkLt {
+    align-items: center;
+    display: grid;
+    gap: 15px;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 100%;
+    grid-template-columns: auto;
+    padding: 0 20px;
+}
+
+.a-isWp .a-mlWp .a-mlkLt .a-mrIt.item-active .a-miLk {
+    font-weight: 600;
+    text-decoration: underline
+}
+
+.a-isWp .a-mlWp .a-mlkLt .a-mrIt .a-miLk {
+    font-size: 14px;
+    line-height: 21px
+}
+
+.a-olay {
+    width: 100%;
+    height: 100vh;
+    content: ".";
+    display: block;
+    z-index: 1;
+    position: absolute;
+    margin-top: 5.3rem;
+}
+@media screen and (min-width:481px) {
+    .a-isWp .a-mlWp .a-mlkLt {
+        grid-template-columns: auto auto
+    }
+}
+
+.a-isWp .a-intSld .a-sldIm .a-isldI, .a-isWp .a-intSld .a-sldIm .a-meItm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 88px;
+    border-right: 7px solid #f5f5f5;
+    border-left: 7px solid #f5f5f5;
+    width: 140px;
+    margin: auto;
+    font-size: 14px;
+}
+
+.a-fxTb [option][selected] .a-meItm, .a-fxTb [option][selected] .a-isldI {
+    width: 140px;
+    margin: auto;
+    background-color: #004c8f;
+}
+ .a-fxTb [option][selected] span a span {
+     font-weight: 600;
+     color: #fff;
+ }
+.a-isWp .a-mlWp .a-mlkLt .a-mrIt .a-miLk:active {
+    font-weight: 600;
+    text-decoration: underline;
+}
+/* intersection-slider css end */

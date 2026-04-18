@@ -1,0 +1,20 @@
+<div class="teaser multi-cta">
+	<div id="teaser-94b5a27f51" class="cmp-teaser">
+		<div class="cmp-teaser__content">
+			<div class="cmp-teaser__description">
+				<p>${properties.cardTitle}</p>
+			</div>
+			<div class="cmp-teaser__action-container">
+				<sly data-sly-list.listMf=${resource.children}>
+					<sly data-sly-test="${listMf.name == 'linkList'}">
+						<sly data-sly-list.listItems=${listMf.children}>
+
+							<a class="cmp-teaser__action-link" href="${listItems.listLink}"
+								target="${listItems.newTab ? '_blank' : '' }">${listItems.listText}</a>
+						</sly>
+					</sly>
+				</sly>
+			</div>
+		</div>
+	</div>
+</div>

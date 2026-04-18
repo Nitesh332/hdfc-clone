@@ -1,0 +1,163 @@
+.accordion.gray-accordion {
+  width: 90%;
+  margin: 0 auto;
+
+  @media screen and (max-width: 1200px) {
+    width: 95%;
+  }
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+  }
+
+  & > .cmp-accordion {
+
+    & > .cmp-accordion__item {
+      margin-bottom: 5px;
+
+      .cmp-accordion__header {
+
+        .cmp-accordion__button {
+          color: #000;
+          cursor: pointer;
+          font-size: 20px;
+          font-weight: 600;
+          line-height: 1.1;
+          padding: 25px 75px;
+          text-align: left;
+          text-decoration: none;
+          width: 100%;
+          background-color: #f2f2f2;
+          margin: 0;
+          border: none;
+          outline: none;
+          display: flex;
+          justify-content: space-between;
+
+          @media screen and (max-width: 1366px) {
+            padding: 25px 65px;
+          }
+        
+          @media screen and (max-width: 1200px) {
+            padding: 25px 60px;
+          }
+
+          @media only screen and (max-width: 992px) {
+            padding: 20px 15px;
+
+            .cmp-accordion__title {
+              width: 93%;
+            }
+          }
+        }
+
+        .cmp-accordion__icon::after {
+          content: '\e908';
+          font-size: 15px;
+          font-family: 'icomoon';
+          font-weight: 400;
+        }
+
+        .cmp-accordion__button.cmp-accordion__active {
+
+          .cmp-accordion__title {
+            color: #004C8F;
+          }
+
+          .cmp-accordion__icon::after {
+            content: "";
+            color: #004C8F;
+          }
+        }
+      }
+    }
+
+    .cmp-accordion__panel {
+
+      & > .container.responsivegrid.boxContainer {
+        padding: 0 75px;
+
+        @media screen and (max-width: 1366px) {
+          padding: 25px 65px;
+        }
+      
+        @media screen and (max-width: 1200px) {
+          padding: 25px 60px;
+        }
+
+        @media only screen and (max-width: 992px) {
+          padding: 20px 15px;
+        }
+
+        & > .cmp-container {
+          display: inline-block;
+          color: #000;
+          padding: 40px 0 20px;
+          text-align: left;
+          width: 100%;
+          
+          @media only screen and (max-width:991px) {
+            padding: 20px 0 20px;
+          }
+  
+          .rte {
+  
+            .rte-wrap {
+  
+              @media screen and (max-width: 768px) {
+                margin-bottom: 0px;
+              }
+            }
+          }
+        }
+      }
+
+      .rte.check-icon-list {
+
+        .rte-wrap {
+
+          ul {
+            list-style: none;
+            margin: 0;
+
+            li {
+              line-height: 1.35;
+              padding-bottom: 20px;
+              font-size: 19px;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+
+      p {
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 1.53;
+
+        @media only screen and (max-width:768px) {
+          font-size: 16px;
+        }
+      }
+
+      .anchor-btn-row {
+        justify-content: center;
+      }
+    }
+
+    .cmp-accordion__panel--expanded {
+      display: block;
+    }
+
+    .cmp-accordion__panel--hidden {
+      display: block;
+    }
+  }
+
+
+  &.conversion-fees-accordion{
+    > .cmp-accordion > .cmp-accordion__item .cmp-accordion__header .cmp-accordion__button{
+      font-size: 23px;
+    }
+  }
+}

@@ -1,0 +1,92 @@
+.accordion.white-box-accordion {
+    width: 100%;
+    margin: 0 auto;
+  
+    & > .cmp-accordion {
+  
+      & > .cmp-accordion__item {
+        margin-bottom: 10px;
+        border: 1px solid #E2E2E2;
+  
+        .cmp-accordion__header {
+  
+          .cmp-accordion__button {
+            background-color: #fff;
+            padding: 20px 32px 20px 34px;
+            color: #000;
+            cursor: pointer;
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 30px;
+            text-align: left;
+            text-decoration: none;
+            width: 100%;
+            margin: 0;
+            border: none;
+            outline: none;
+            display: flex;
+            justify-content: space-between;
+
+            @media only screen and (max-width: 992px) {
+              padding: 20px 20px 20px 26px;
+  
+              .cmp-accordion__title {
+                width: 93%;
+              }
+            }
+          }
+  
+          .cmp-accordion__icon::after {
+            content: '\e908';
+            font-size: 18px;
+            font-family: 'icomoon', sans-serif;
+            font-weight: 400;
+          }
+          .cmp-accordion__button.cmp-accordion__active{
+            .cmp-accordion__icon::after {
+              content: "";
+              font-weight: 900;
+            }
+          }
+        }
+      }
+  
+      .cmp-accordion__panel {
+        background-color: #fff;
+  
+        &>.container>.cmp-container {
+          display: inline-block;
+          color: #000;
+          padding: 15px 32px 40px 34px;
+          text-align: left;
+          width: 100%;
+          
+          @media only screen and (max-width:991px) {
+            padding: 15px 16px 40px 26px;
+          }
+        }
+  
+        p {
+          font-size: 18px;
+          font-weight: 300;
+          line-height: 1.53;
+  
+          @media only screen and (max-width:768px) {
+            font-size: 16px;
+          }
+        }
+  
+        .anchor-btn-row {
+          justify-content: center;
+        }
+      }
+  
+      .cmp-accordion__panel--expanded {
+        display: block;
+      }
+  
+      .cmp-accordion__panel--hidden {
+        display: block;
+      }
+    }
+  }

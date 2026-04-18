@@ -1,0 +1,204 @@
+ <!--/* instant-home-loan section starts */-->
+ <div class="a-banWrp">
+    <div class="a-insWrp">
+        <amp-script layout="fill" script="homeloan" class="a-scriptCl">
+
+            <div class="a-insLon">
+                <p class="a-lonTtl">${properties.hlTitle}</p>
+                <div class="a-proTb">
+                    <div class="a-dopDn" id="drop1">
+                        Select Product Type
+                    </div>
+                    <ul class="a-productList a-close" id="prodcutType">
+                    </ul>
+                </div>
+                <div class="a-proTb1">
+                    <div class="a-dopDn1" id="drop2">
+                        Select Product
+                    </div>
+                    <ul class="a-prodLst a-close" id="prodcutName">
+                        <li class="a-sidTb">Select Product Type</li>
+                    </ul>
+                </div>
+                <a class="a-expBtn a-expDisb" href="" id="exploreMoreBtn" title="${properties.ctaTitle}">${properties.ctaTitle}</a>
+            </div>
+        </amp-script>
+    </div>
+</div>
+<!--/* instant-home-loan section ends */-->
+
+<!--/* instant-homeloan js script start */-->
+
+<script id="homeloan" type="text/plain" target="amp-script">
+
+    var typeDropdwn = false;
+    var productDropdwn = false;
+    function fetchData() {
+        console.log('clicked')
+        var response = fetch('${request.scheme @context="scriptString"}://${request.serverName @context="scriptString"}:${request.serverPort @context="scriptString"}/api/assets/housingdevelopmentfinancecorp/content-fragments/explore-more-cf.json', {
+            Method: 'GET',
+            Headers: {
+                'Content-Type': 'application/json',
+            }
+        })
+            .then((response) => response.json())
+            .then((data) => {
+                var responseData = data;
+                var exploreObj = {};
+                console.log('responseData : ', responseData);
+                for (let i = 0; i < responseData.entities.length; i++) {
+                    var cfTitle = responseData.entities[i].properties.title;
+                    exploreObj[cfTitle] = [];
+                    var variations = responseData.entities[i].properties.elements.productUrl.variations;
+                    var varKeys = responseData.entities[i].properties.elements.productUrl.variationsOrder;
+                    varKeys.forEach(function (key) {
+                        var title = variations[key].title;
+                        var url = variations[key].value;
+                        exploreObj[cfTitle].push({
+                            title,
+                            url
+                        })
+                    })
+                }
+                var keysArr = Object.keys(exploreObj)
+                var htmlStr = '';
+                htmlStr = '<li class="a-slideTb" data-target="NA">Select Product Type</li>';
+                keysArr.forEach(function (key) {
+                    htmlStr += '<li class="a-slideTb" data-target="' + key + '">' + key + '</li>';
+                })
+                selectContainer.innerHTML = htmlStr;
+
+                // product name dropdown 
+                var productTypeList = document.querySelectorAll('.a-slideTb');
+                var currentNameActive;
+                productTypeList.forEach(function (el) {
+                    el.addEventListener('click', function (event) {
+                        select1.innerHTML = 'Select Product';
+                        var target = el.innerHTML;
+                        var prodArr = exploreObj[target];
+                        var prodStr = '<li class="a-sidTb" data-target="NA">Select Product</li>';
+                        if (prodArr) {
+                            prodArr.forEach(function (prod) {
+                                prodStr += '<li class="a-sidTb" data-target="' + prod.url + '">' + prod.title + '</li>';
+                            })
+                        }
+                        selectContainer1.innerHTML = prodStr;
+                    })
+                })
+            });
+    }
+    fetchData();
+    var selectContainer = document.getElementById("prodcutType");
+    var exploreMoreBtn = document.getElementById("exploreMoreBtn");
+    var select = document.querySelector(".a-dopDn");
+    var targetDiv = document.getElementById("drop1");
+    select.addEventListener("click", (e) => {
+        if (e.target.id == targetDiv.id) {
+            selectContainer.classList.toggle("a-open");
+            selectContainer1.classList.remove("a-open");
+
+            if (selectContainer.classList.contains('a-open')) {
+                select.style.borderBottomLeftRadius = '0px';
+                select.style.borderBottomRightRadius = '0px';
+            } else {
+                select.style.borderBottomLeftRadius = '8px';
+                select.style.borderBottomRightRadius = '8px';
+            }
+        }
+
+    });
+    setTimeout(() => {
+        var options = document.querySelectorAll(".a-slideTb");
+        options.forEach((e) => {
+            e.addEventListener("click", () => {
+                select.style.borderBottomLeftRadius = '8px';
+                select.style.borderBottomRightRadius = '8px';
+                setTimeout(secDorpdown, 1000);
+                select.innerHTML = e.innerHTML;
+                selectContainer.classList.remove("a-open");
+                options.forEach((e) => {
+                    e.classList.remove("selected");
+                });
+                e.classList.add("selected");
+                selectContainer1.innerHTML = "";
+                productDropdwn = false;
+
+                if (e.getAttribute('data-target') == 'NA') {
+                    exploreMoreBtn && exploreMoreBtn.classList.add('a-expDisb');
+                    typeDropdwn = false;
+                }
+                else {
+                    typeDropdwn = true;
+                    exploreMoreBtn && exploreMoreBtn.classList.add('a-expDisb');
+                }
+            });
+        });
+
+    }, 1000);
+
+    var selectContainer1 = document.getElementById("prodcutName");
+    var select1 = document.querySelector(".a-dopDn1");
+    var targetDiv1 = document.getElementById("drop2");
+    select1.addEventListener("click", (e) => {
+        if (e.target.id == targetDiv1.id) {
+            selectContainer1.classList.toggle("a-open");
+            selectContainer.classList.remove("a-open");
+            if (selectContainer1.classList.contains('a-open')) {
+                select1.style.borderBottomLeftRadius = '0px';
+                select1.style.borderBottomRightRadius = '0px';
+            } else {
+                select1.style.borderBottomLeftRadius = '8px';
+                select1.style.borderBottomRightRadius = '8px';
+            }
+        }
+
+    });
+    function secDorpdown() {
+        var options1 = document.querySelectorAll(".a-sidTb");
+        options1.forEach((ele) => {
+            ele.addEventListener("click", () => {
+                select1.style.borderBottomLeftRadius = '8px';
+                select1.style.borderBottomRightRadius = '8px';
+                select1.innerHTML = ele.innerHTML;
+                selectContainer1.classList.remove("a-open");
+                options1.forEach((ele) => {
+                    ele.classList.remove("selected");
+                });
+                var target;
+                ele.classList.add("selected");
+                // explore more button's data
+                if (exploreMoreBtn) {
+                    exploreMoreBtn.href = ele.getAttribute('data-target');
+                }
+
+                if (ele.getAttribute('data-target') == 'NA') {
+                    exploreMoreBtn && exploreMoreBtn.classList.add('a-expDisb');
+                    productDropdwn = false;
+                }
+                else {
+                    productDropdwn = true;
+                }
+                // enable explore button
+                if (typeDropdwn && productDropdwn) {
+                    exploreMoreBtn && exploreMoreBtn.classList.remove('a-expDisb');
+                } else {
+                    exploreMoreBtn && exploreMoreBtn.classList.add('a-expDisb');
+                }
+
+            });
+        });
+    }
+    document.addEventListener('click', (e) => {
+        if (e.target.id !== targetDiv.id) {
+            selectContainer.classList.remove("a-open");
+            select.style.borderBottomLeftRadius = '8px';
+            select.style.borderBottomRightRadius = '8px';
+        }
+        if (e.target.id !== targetDiv1.id) {
+            selectContainer1.classList.remove("a-open");
+            select1.style.borderBottomLeftRadius = '8px';
+            select1.style.borderBottomRightRadius = '8px';
+        }
+    })
+</script>
+<!--/* instant-homeloan js ends */-->

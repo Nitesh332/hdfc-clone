@@ -1,0 +1,211 @@
+<div class="get-quote-card-wrapper" id="get-detail-quote-popup">
+  <div class="container responsivegrid get-detail-quote-popup">
+    <button type="button" class="button-close" id="get-detail-quote-popup-close">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div class="options">
+      <fieldset class="cmp-form-options cmp-form-options--radio">
+        <label class="cmp-form-options__legend">${properties.propertyLabel}</label>
+        <label class="cmp-form-options__field-label">
+          <input class="cmp-form-options__field cmp-form-options__field--radio" name="drop"
+            value="${properties.yesLabel}" checked="" type="radio">
+          <span class="cmp-form-options__field-description">${properties.yesLabel}</span>
+        </label>
+        <label class="cmp-form-options__field-label">
+          <input class="cmp-form-options__field cmp-form-options__field--radio" name="drop"
+            value="${properties.noLabel}" type="radio">
+          <span class="cmp-form-options__field-description">${properties.noLabel}</span>
+        </label>
+      </fieldset>
+    </div>
+    <div class="get-detail-quote-card">
+      <div class="get-detail-card-inner">
+
+        <sly data-sly-list.cardMulti=${resource.children}>
+          <sly data-sly-test="${cardMulti.name == 'cardField'}">
+            <sly data-sly-list.cardData=${cardMulti.children}>
+
+              <div class="quote-section-popup ${cardData.activeCb ? 'active-card active' : '' }">
+                <div class="like" data-sly-test="${cardData.activeCb}">
+                </div>
+                <form>
+                  <div id="get-instant-emi-quote-form" class="get-instant-emi-quote-form">
+                    <div class="left-side">
+                      <h4 class="card-title">${cardData.cardTitle}</h4>
+                      <div class="tenure">
+                        <p class="tenure-text text-title">${cardData.tenureTitle}</p>
+                        <p class="tenure-year">${cardData.tenureYear}</p>
+                      </div>
+                      <div class="interest-rate">
+                        <p class="ir-text">${cardData.irTxt}</p>
+                        <p class="ir-rate" data-roiValue="${cardData.roiValue @ context='text'}"><strong>${cardData.roiValue}</strong>${cardData.roi}</p>
+                      </div>
+                    </div>
+
+                    <div class="right-side">
+                      <div class="amt-div">
+                        <p class="amount-title">${cardData.emiTitle}</p>
+                        <h3 class="emi-amount" id="${cardData.emiAmount}"></h3>
+                      </div>
+                        <div class="approval-text" data-sly-test="${cardData.approvalText}">
+                          <a href="${cardData.approvalLink}" target="_blank" rel="noopener">${cardData.approvalText}</a>
+                        </div>
+                      <div class="form-button">
+                        <a class="get-quote-btn" data-cust_remarks="${cardData.cardTitle @ context='text'}"
+                          data-loan_term="${cardData.tenureYear @ context='text'}" type="submit" id="${cardData.submitBtnId}"
+                          value="Get detailed quote">${cardData.btnText}</a>
+                      </div>
+                    </div>
+
+                  </div>
+                </form>
+              </div>
+            </sly>
+          </sly>
+        </sly>
+      </div>
+    </div>
+
+    <div>
+      <div class="credit-score-text">${properties.creditScoreLabel}</div>
+      <p id="dateTime" class="gdq-time">${properties.rateTxt}</p>
+    </div>
+    <div class="get-quote-last">
+      <p class="gdq-notsuretext">${properties.notSureTxt}</p>
+      <div class="button">
+        <a id="trigger-call-popup" class="cmp-button" href="#">
+          ${properties.btnTxt}
+        </a>
+        <p class="btn-bottomtext">${properties.missCallTxt}</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<div class="monthly-emi-div" id="monthly-emi-popup-get-quote">
+  <div class="monthly-emi-popup-wrapper">
+    <div class="monthly-emi-popup-child">
+      <button type="button" class="button-close" id="monthly-emi-close">
+        <span aria-hidden="true">×</span>
+      </button>
+      <div class="monthly-emi-inner">
+        <div class="get-emi-left-img">
+          <div class="get-emi-banner-img">
+            <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.bannerImgPath}" />
+            <img class="lozad" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" data-src="${properties.bannerImgPath @ context='uri'}" alt="${properties.bannerAltText}">
+          </div>
+          <div class="get-instant-emi-left-img-logo">
+            <sly data-sly-use.logoImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.logoImgPath}" />
+            <img class="lozad" width="${logoImg.imageWidth}" height="${logoImg.imageLength}" data-src="${properties.logoImgPath @ context='uri'}" alt="${properties.logoAltText}">
+          </div>
+          <div class="get-instant-emi-left-img__testimonial">
+            <div class="get-emi-testimonial-text">${properties.testimonialText}
+            </div>
+            <div class="get-emi-testimonial-name">${properties.testimonialName}</div>
+          </div>
+        </div>
+
+        <div class="pie-div">
+          <p class="details-text">${properties.thankYouText}</p>
+          <div class="calculator-div">
+            <div class="emi-result-div">
+              <div class="emi calculator-result-chart-div">
+                <div class="emi calculator-result-div">
+                  <div class="emi result-wrap">
+                    <label class="emi result-label">${properties.monthlyEmiLabel}
+                    </label>
+                    <span>
+                      <div class="emi result-output" id="card-monthly-emi">
+                        <span>₹</span>198341
+                      </div>
+                    </span>
+                  </div>
+
+                  <div class="emi result-wrap">
+                    <label class="emi result-label">${properties.principleAmountLabel}
+                      <div class="pie-arrow pa"></div>
+                    </label>
+                    <span>
+                      <div class="emi result-output" id="card-principal-amt">
+                        <span>₹</span>198341
+                      </div>
+                    </span>
+                  </div>
+
+                  <div class="emi result-wrap">
+                    <label class="emi result-label">${properties.interestAmountLabel}
+                      <div class="pie-arrow ia"></div>
+                    </label>
+                    <span>
+                      <div class="emi result-output" id="card-interest-amt">
+                        <span>₹</span>198341
+                      </div>
+                    </span>
+                  </div>
+
+                  <div class="emi result-wrap">
+                    <label class="emi result-label">${properties.totalAmountLabel}
+                    </label>
+                    <span>
+                      <div class="emi result-output" id="card-total-amt">
+                        <span>₹</span>198341
+                      </div>
+                    </span>
+                  </div>
+                </div>
+                <div class="calculator-chart-div" id="card-emi-chart"></div>
+              </div>
+              <div class="result-redirections">
+                <div class="anchor-btn apply-now">
+                  <div class="anchor-btn-wrap anchor-btn-row">
+                    <a href="${properties.applyButtonuttonPath}" target="_blank" rel="noopener" class="anchor-btn-link red-arrow-btn"
+                      title="${properties.applyNowBtn}">${properties.applyNowBtn}</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="cal-pop-view-emi-chart">${properties.scheduleLabel}</span>
+      </div>
+
+      <div class="container responsivegrid amortization-table">
+        <div class="generic-table">
+          <p class="tableHeading">${properties.emiChartLabel}</p>
+          <div class="table-rte" id="emi-calc-table">
+
+          </div>
+        </div>
+      </div>
+      <div class="anchor-btn apply-now table-apply-now-btn">
+        <div class="anchor-btn-wrap anchor-btn-row">
+          <a href="${properties.applyButtonuttonPath}" target="_blank" rel="noopener" class="anchor-btn-link red-arrow-btn"
+            title="${properties.applyNowBtn}">${properties.applyNowBtn}</a>
+        </div>
+      </div>
+
+      <div class="plan-detail">
+        <div class="useful-links">
+          <ul class="useful-links-ul emi-useful-link">
+            <sly data-sly-list.usefulMf=${resource.children}>
+              <sly data-sly-test="${usefulMf.name == 'usefulLinkListItem'}">
+                <sly data-sly-list.usefulItem=${usefulMf.children}>
+                  <li class="useful-links-li">
+                    <a href="${usefulItem.itemLink}">
+                      <sly data-sly-use.itemImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=usefulItem.itemImgPath}" />
+                      <img width="${itemImg.imageWidth}" height="${itemImg.imageLength}" data-src="${usefulItem.itemImgPath @ context='uri'}" alt="${usefulItem.itemAltText}" class="useful-links-img lozad">
+                      <span>${usefulItem.itemText}</span>
+                    </a>
+                  </li>
+                </sly>
+              </sly>
+            </sly>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,194 @@
+/* the below code is for Fees and charges */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown select {
+    width: 100%;
+    border: none;
+    background-color: #e22323;
+    color: #fff;
+    padding: 18px 35px 18px 25px;
+}
+
+.dropdown select option {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-transform: capitalize;
+    text-align: left;
+}
+
+.a-ddb>div:nth-of-type(1):after {
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+    content: "";
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    transform: rotate(-45deg);
+    width: 13px;
+    height: 13px;
+}
+
+.a-ddb>div:nth-of-type(1) {
+    font-size: 18px;
+}
+
+.a-tbp3 [option] {
+    display: none;
+}
+
+.a-tbp3 [option][selected] {
+    display: block;
+    color: black;
+}
+
+.a-fac amp-selector [option][selected] {
+    outline: none;
+}
+
+.a-ddav {
+    padding: 18px 35px 18px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    background-color: #004c8f;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.a-optn div {
+    padding: 18px 35px 18px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    background-color: #004c8f;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    text-transform: capitalize;
+    opacity: 0.8;
+}
+
+.a-ddb .a-sy {
+    display: block;
+}
+
+.a-ddb .a-hy {
+    display: none;
+}
+
+.a-gaol-drp1 .a-hyi {
+    display: none;
+}
+
+.tabpanels {
+    padding: 40px 0 0;
+}
+
+.tab-title {
+    color: #fff;
+}
+
+.text.fees-and-charges h2,
+.text.fees-and-charges h3 {
+    color: #000;
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 12px;
+    position: relative;
+}
+
+.text.fees-and-charges h2:before,
+.text.fees-and-charges h3:before {
+    color: #004c8f;
+    content: "\e935";
+    font-family: 'icomoon', sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    left: -35px;
+    position: absolute;
+    top: 0px;
+}
+
+.text.fees-and-charges .cmp-text {
+    padding-left: 40px;
+}
+
+.text.fees-and-charges p {
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 27px;
+}
+
+.chevron-btn {
+    background-color: #004c8f;
+    border: 1px solid #004c8f;
+    border-radius: 4px;
+    color: #fff;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-top: 35px;
+    padding: 10px 24px;
+    text-decoration: none;
+    transition: all .5s linear;
+}
+
+.text.fees-and-charges p b {
+    font-weight: 600;
+}
+
+.text.fees-and-charges a b {
+    color: #0f4d8b;
+    font-weight: 600;
+}
+.text.fees-and-charges ul {
+        margin-left: 20px;
+}
+
+.text.fees-and-charges ul li {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.text.fees-and-charges ul li:before {
+    color: #004c8f;
+    content: "\e935";
+    font-family: 'icomoon', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    left: 0px;
+    position: absolute;
+    top: 0;
+}
+
+.text.fees-and-charges a {
+    color: #0f4d8b;
+}
+
+.tick-icon:before {
+    color: #18ff56;
+    content: "\f00c";
+    display: inline-block;
+    font-family: 'Font Awesome\ 6 Free', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+}

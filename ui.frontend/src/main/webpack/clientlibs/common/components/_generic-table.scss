@@ -1,0 +1,370 @@
+.container.responsivegrid.table-title-center {
+
+    .cmp-container {
+        text-align: center;
+        margin-bottom: 20px;
+        display: flow-root;
+
+        .cmp-title__text {
+            font-size: 30px;
+            font-weight: 800;
+            color: #000;
+            letter-spacing: -1px;
+            line-height: 1.45;
+            margin: 30px auto 35px;
+
+            @media only screen and (max-width: 768px) {
+                font-size: 32px;
+                margin: 20px auto 25px;
+            }
+        }
+
+        .cmp-text {
+            font-size: 20px;
+            line-height: 24px;
+            margin-bottom: 15px;
+
+            a {
+              color: #004C8F;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+
+            @media only screen and (max-width: 768px) {
+                font-size: 18px
+            }
+        }
+
+        .add-orange-box {
+
+            .cmp-text {
+                font-size: 18px;
+                background-color: #004C8F;
+                border: 1px solid #004C8F;
+                margin: 20px auto 35px;
+                text-transform: capitalize;
+                display: inline-block;
+                text-align: center;
+                border-radius: 6px;
+                padding: 7px 50px;
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 16px;
+                    margin: 0 auto 25px;
+                    padding: 7px 49px;
+                }
+
+                h2 b, h3 b {
+                    letter-spacing: 1px;
+                    line-height: 24px;
+                    color: #fff;
+
+                    @media only screen and (max-width: 768px) {
+                        line-height: 26px;
+                    }
+                }
+            }
+        }
+
+        .generic-rates-table {
+
+            .tableHeading {
+                font-size: 20px;
+                margin-bottom: 5px;
+                font-weight: 600;
+                color: #000;
+                line-height: 1.38;
+                text-align: left;
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 18px;
+                }
+            }
+
+            .table-rte {
+                border: 1px solid #e0e0e0;
+                border-top: none;
+                border-right: none;
+                border-left: none;
+
+                @media only screen and (max-width: 532px) {
+                    overflow-x: scroll;
+                }
+
+                table {
+                    min-width: 500px;
+
+                    @media only screen and (min-width: 532px) {
+                        width: 100%;
+                    }
+
+                    h4::before {
+                      content: unset;
+
+                      @media only screen and (max-width: 992px) {
+                        content: unset;
+                      }
+                    }
+
+                    thead {
+
+                        th {
+                            background: #003D72;
+                            padding: 12px 40px;
+                            color: #fff;
+                            font-size: 14px;
+                            font-weight: 700;
+                            border: 1px solid #003D72;
+                            vertical-align: middle;
+                            line-height: 18px;
+
+                            @media only screen and (max-width: 992px) {
+                                padding: 15px;
+                                width: 50vw;
+                            }
+
+                            @media only screen and (max-width: 461px) {
+                                padding: 15px 10px;
+                            }
+                        }
+                    }
+
+                    tr {
+                        border-top: 1px solid #e0e0e0;
+                    }
+
+                    td {
+                        border-left: 1px solid #e0e0e0;
+                        border-right: 1px solid #e0e0e0;
+                    }
+
+                    tbody tr:nth-child(2n) {
+                        background: #f3f3f3;
+                    }
+
+                    tbody {
+                        background: #fff;
+
+                        td {
+                            padding: 12px 40px;
+                            color: #000;
+                            font-size: 14px;
+                            line-height: 18px;
+                            font-weight: 600;
+                            vertical-align: middle;
+
+                            @media only screen and (max-width: 992px) {
+                                padding: 15px 30px;
+                            }
+
+                            @media only screen and (max-width: 460px) {
+                                padding: 15px 10px;
+                            }
+                        }
+                    }
+                }
+
+                .funding-tenure-table {
+
+                    th,
+                    td {
+                        font-size: 18px;
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 17px;
+                            line-height: 18px;
+                        }
+                    }
+                }
+            }
+
+        }
+
+        .table-rte::-webkit-scrollbar {
+            height: 8px;
+            background: #fff;
+        }
+
+        .table-rte::-webkit-scrollbar-thumb {
+            background: #b2b2b2;
+            border-radius: 20px;
+        }
+
+        .tableDisclaimer {
+            font-size: 16px;
+            color: #000;
+            font-weight: 300;
+            margin: 10px auto 20px;
+            text-align: center;
+            width: 72%;
+            display: block;
+
+            @media only screen and (max-width: 992px) {
+                width: 62%;
+            }
+
+            @media only screen and (max-width: 768px) {
+                font-size: 15px;
+                width: 100%;
+            }
+
+            a {
+                color: #004C8F;
+                border-bottom: 1px dashed;
+                font-weight: 600;
+                transition: all 0.5s linear 0.1s;
+                outline: none;
+                margin-left: 5px;
+            }
+        }
+
+        .get-custom-quote {
+
+            .custom-quote-btn {
+                color: #fff;
+                font-size: 16px;
+                font-weight: 600;
+                background-color: #004C8F;
+                border-radius: 6px;
+                border: 1px solid #004C8F;
+                transition: all .5s linear;
+                padding: 7px 23px;
+                display: inline-block;
+                margin: 15px 0 10px;
+
+                &::after {
+                    -webkit-font-smoothing: antialiased;
+                    content: "\e931";
+                    display: inline-block;
+                    font-family: 'icomoon';
+                    font-size: 16px;
+                    font-weight: 900;
+                    margin-left: 10px;
+                    transform: translateY(2px);
+                    line-height: normal;
+                }
+
+
+                &:hover {
+                    background: #fff;
+                    color: #004C8F;
+
+                    &::after {
+                        color: #004C8F;
+                    }
+                }
+            }
+        }
+    }
+
+    .em-table-disclaimer {
+
+        .cmp-text {
+            font-size: 12px;
+            display: inline-block;
+            margin: 10px 0 20px;
+            font-weight: 400;
+            line-height: 1.38;
+
+            @media only screen and (max-width: 768px) {
+                font-size: 10px;
+                line-height: 14px;
+            }
+        }
+    }
+
+    .funding-tenure-title {
+
+        .cmp-text {
+            margin-bottom: 20px;
+            line-height: 1.38
+        }
+    }
+
+    .table-disclaimer-parts {
+
+        .cmp-container {
+            display: flex;
+            text-align: left;
+            justify-content: center;
+
+            @media only screen and (max-width: 768px) {
+                flex-direction: column;
+                text-align: center;
+                padding: 0 4%;
+            }
+
+            .text {
+                width: 35%;
+
+                i {
+                  font-size: 16px;
+                  display: inline-block;
+                  line-height: 1.38;
+                  font-style: normal;
+                  margin-top: 5px;
+
+                  @media screen and (max-width: 992px) {
+                    font-size: 15px;
+                  }
+                }
+
+                &:first-child {
+                  margin-right: 10%;
+                }
+
+                @media screen and (max-width: 1200px) {
+                    width: 40%;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    width: 100%;
+                    padding-right: 0;
+                }
+            }
+
+            .text:nth-child(2) {
+                .cmp-text {
+                    @media only screen and (max-width: 768px) {
+                        margin-bottom: 0;
+                    }
+                }
+            }
+
+            .cmp-text {
+                line-height: 1.38;
+                font-weight: 300;
+                text-align: justify;
+
+                @media only screen and (max-width: 768px) {
+                  text-align: center;
+                  margin-bottom: 35px;
+                }
+            }
+        }
+    }
+}
+
+#rates-offers-block {
+    margin-bottom: 0;
+}
+
+.generic-table.two-columns-table {
+  .generic-rates-table {
+
+    .table-rte {
+
+      table {
+
+        thead, tbody {
+
+          th {
+            width: 50vw;
+          }
+        }
+      }
+    }
+  }
+}

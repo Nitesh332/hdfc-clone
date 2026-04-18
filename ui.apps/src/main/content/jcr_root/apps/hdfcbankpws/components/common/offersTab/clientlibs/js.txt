@@ -1,3 +1,0 @@
-#base=js
-
-offersTab.js

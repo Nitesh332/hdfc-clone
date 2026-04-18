@@ -1,0 +1,170 @@
+.home-tax-calculator-div
+{
+    .calculator-div 
+    {       
+        width: 100%;
+        justify-content: center;
+        max-width: unset;
+        gap:50px;
+        @media screen and (max-width:992px) {
+            gap:30px;
+            
+        }
+        .calculator-wrap
+        {
+            width:70%;
+            display: flex;
+            gap:50px;
+            padding: 23px 50px 20px;
+            border: 1px solid #00406a;
+            border-radius: 22px;
+            @media screen and (max-width:992px) {
+                width: 100%;
+                flex-direction: column;
+                padding:23px 20px 20px;
+                gap:0;
+                
+            }
+            .calculator-range-inputs-div
+            {
+                width: 100%;
+                flex: 1;
+                @media screen and (max-width:992px) {
+                    .calculator-inp-wrap:last-child
+                    {
+                        margin-bottom: 24px;
+                    }
+                }
+                &:nth-child(2)
+                {
+                    .calculator-inp-wrap
+                    {
+                        &:last-child
+                        {
+                            margin-bottom: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .result-div
+    {
+        &.tax-result-div{
+            align-items: center;
+            padding: 23px 0px 20px;
+            border: 1px solid #00406a;
+            border-radius: 22px;
+            width: 45%;
+            @media screen and (max-width:991px) {
+                width: 100%;
+            }
+        }
+
+
+    }
+    .tax-calculator-result-div{
+        display: flex;
+        gap:30px;
+        // align-items: center;
+        justify-content: center;
+        @media screen and (max-width:991px) {
+            gap:70px;       
+        }
+        @media screen and (max-width:768px) {
+                gap:20px;       
+        }
+    }
+    .tax-result-wrap
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            .result-output.main-output.sub-output
+            {   
+                    font-size: 24px;
+                    @media screen and (max-width:540px) {
+                        font-size: 22px;
+                    }
+                    @media screen and (max-width:540px) {
+                       .text-super
+                       {
+
+                            font-size: 12px;
+                       }
+                    }
+            }
+            .tax-result-label
+            {
+                font-size: 27px;
+                @media screen and (max-width:540px) {
+                    font-size: 24px;
+                }
+            }
+            #saving-home-loans
+            {
+                font-size: 50px;
+                line-height: 1.1;
+                .text-super
+                {
+                    font-size: 24px;
+                }
+                @media screen and (max-width:412px) {
+                    font-size: 45px;
+                }
+            }
+            
+        }
+
+    div.vertical-line{
+        width: 0px; /* Use only border style */
+        height:60px;
+
+        // float: left; 
+        border: 1.8px solid #dedede; /* This is default border style for <hr> tag */
+      }
+      .result-redirections
+      {
+        &.tax-cta
+        {
+            flex-direction: row;
+            justify-content: center;
+            .float-btn
+            {
+                display: none;
+            }
+            .calc-apply-online
+            {
+                margin-bottom: 30px;
+            }
+            @media screen and (max-width:768px) {
+                .calc-apply-online
+                {
+                    width: unset;
+
+                }
+                .float-btn
+                {
+                    display: block;
+                    position: fixed;
+                    bottom: 66px;
+                    margin: auto;
+                    max-width: 75%;
+                    width: 100%;
+                    z-index: 1;
+                    text-align: center;
+                }
+            }
+        }
+      }
+}
+.calculator-sub-text
+{
+    &.calculator-sub-tax-text{
+        .cmp-text
+        {
+            margin: auto auto 32px
+        }
+    }
+}

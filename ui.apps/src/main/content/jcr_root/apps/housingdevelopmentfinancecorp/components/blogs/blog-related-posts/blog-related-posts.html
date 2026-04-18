@@ -1,0 +1,19 @@
+ <h2 class="bd-aside-title">Related Posts</h2>
+  <sly data-sly-use.relatedPostModel="${'com.housingdevelopmentfinancecorp.core.models.BlogsSlingModel' @searchpath=Properties.pagePath,  count=properties.count, related=properties.relatedBlog, featured=properties.featuredBlog, orderBy=properties.orderBy}" />
+  <sly data-sly-list.child="${relatedPostModel.blogsDataList}">
+  <div class="bd-aside-related-post-container">
+    <div class="bd-aside-related-post">
+      <div class="related-post-img-wrap">
+        <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=child.pageImage}" />
+        <img
+          src="${child.pageImage}" alt="${child.pageTitle}"
+          width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+      </div>
+      <div class="related-post-content-wrap">
+        <a href="${child.url @extension='html'}" class="related-post-title">${child.pageTitle}</a>
+        <div class="related-post-date">${child.pageBlogDate}</div>
+      </div>
+    </div>
+  </div>
+</section>
+</sly>

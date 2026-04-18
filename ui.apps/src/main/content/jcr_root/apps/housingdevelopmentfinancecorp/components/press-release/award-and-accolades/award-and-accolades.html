@@ -1,0 +1,46 @@
+<div class="options press-release-dropdown">
+  <fieldset class="cmp-form-options cmp-form-options--drop-down">
+    <select class="cmp-form-options__field cmp-form-options__field--drop-down" name="hdhbh">
+      <sly
+        data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.AwardAccoladesYearDetailsModel' @searchPath='/content/dam/housingdevelopmentfinancecorp/content-fragments/awards-and-accolades',ascDesc='asc' }" />
+      <sly data-sly-list.child="${testModel.awardAccoladeDetails}">
+        <option value="${child.year}"> ${child.year} </option>
+      </sly>
+    </select>
+  </fieldset>
+</div>
+
+
+<div class="container responsivegrid boxContainer">
+  <div id="container-fae73d6b9e" class="cmp-container">
+    <div class="title awards-title">
+      <div id="title-898949226f" class="cmp-title">
+        <h3 class="cmp-title__text">Latest Awards & Accolades</h3>
+      </div>
+    </div>
+    <div class="text pdf-list grid-list award-pdf-list">
+      <div id="text-1160058958" class="cmp-text">
+        <ul>
+          <sly
+            data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.AwardAccoladesDetailsModel' @searchPath='/content/dam/housingdevelopmentfinancecorp/content-fragments/awards-and-accolades' }" />
+          <sly data-sly-list.child="${testModel.awardAccoladeDetails}">
+            <li class="award-popup-card" data-award-year="${child.year @ context='text'}" data-upload-date="${child.uploadDate @ context='text'}"
+              data-img="${child.imagePath @ context='uri'}" data-title="${child.awardTitle @ context='text'}" data-desc="${child.description @ context='text'}">
+              <a>${child.awardTitle}</a>
+            </li>
+          </sly>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="award-popup" id="award-popup-id">
+  <div class="award-popup-wrap">
+    <button class="close-award">×</button>
+    <div class="data-wrapper" id="popup-card-data">
+
+    </div>
+  </div>
+</div>

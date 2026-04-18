@@ -1,0 +1,11 @@
+<sly data-sly-list.categoriesList="${resource.children}">
+    <sly data-sly-test="${categoriesList.name == 'clientlibField'}">
+        <sly data-sly-list.listItem="${categoriesList.children}">
+            <sly data-sly-test.categories="${listItem.clientlibName}" />
+              <sly
+                data-sly-use.clientlibs="${'com.adobe.cq.wcm.core.components.models.ClientLibraries' @ categories=categories,defer=true}">
+                ${clientlibs.jsIncludes @ context="scriptComment"}</sly>
+            </sly>
+        </sly>
+    </sly>
+</sly>

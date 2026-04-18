@@ -1,0 +1,488 @@
+.d-none {
+    display: none;
+}
+
+/* cibil-score-wrap-css-start */
+.cibil-score-wrap .cmp-container {
+    padding: 17px;
+    background-color: #f0f6fb;
+    margin: 0 auto 46px;
+    width: 100%;
+}
+.cibil-score-teaser .cmp-teaser{
+    align-items: flex-start;
+    flex-direction: column;
+    margin: 0 auto;
+    justify-content: space-between;
+    display: flex;
+    width: fit-content;
+}
+.cibil-score-teaser .cmp-image amp-img img{
+
+    display: block;
+    max-width: 100%;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__content {
+    width: 100%;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__pretitle{
+    display: none;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__title {
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 15px;
+    color: #333;
+    font-style: normal;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__title a {
+    color: #333;
+    cursor: default;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__description{
+    display: none;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__action-container {
+    display: inline-flex;
+    gap: 16px;
+    margin-top: 0;
+    flex-wrap: wrap;
+}
+.cibil-score-teaser .cmp-teaser .cmp-teaser__content .cmp-teaser__action-link {
+    background: #004c8f;
+    border: 1px solid #004c8f;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    padding: 8px 32px;
+}
+
+
+/* cibil-score-wrap-css-end */
+
+/* teaser-Ask-questions-css-start */
+.teaser-flex {
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.teaser-flex > .cmp-container {
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 25px;
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+}
+
+.teaser-flex > .cmp-container .teaser {
+  width: 100%;
+}
+
+.teaser-flex > .cmp-container .cmp-teaser {
+  position: relative;
+}
+
+.teaser-flex > .cmp-container .a-tsr-cont {
+  right: 10px;
+  top: 24px;
+  width: 42%;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  justify-content: start;
+  position: absolute;
+}
+
+.teaser-flex > .cmp-container .cmp-teaser__description h3 {
+  font-size: 18px;
+  line-height: 24px;
+  width: 97%;
+  color: #004c8f;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.teaser-flex > .cmp-container .cmp-teaser__description p {
+  font-size: 12px;
+  line-height: 16px;
+  width: 100%;
+  font-weight: 600;
+  position: relative;
+}
+
+.teaser-flex
+  > .cmp-container
+  .cmp-teaser__description
+  p
+  .split-whatsapp-icon {
+  bottom: 0;
+  /* background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover; */
+  height: 15px;
+  width: 15px;
+  /* background: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/homepage/images/whatsapp.png); */
+  background: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/homepage/images/whatsapp.png) 50% / cover no-repeat;
+  margin-left: 4px;
+  position: absolute;
+  z-index: 2;
+}
+
+.teaser-flex > .cmp-container .a-tsr-cont .cmp-teaser__description h3 b {
+  color: #ed232a;
+}
+
+.teaser-flex > .cmp-container .cmp-teaser__action-container {
+  margin-top: 15px;
+}
+
+.teaser-flex > .cmp-container .cmp-teaser__action-link {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  padding: 5px 12px;
+  background-color: #004c8f;
+  border: 1px solid #004c8f;
+  border-radius: 4px;
+  color: #fff;
+  display: inline-block;
+  transition: all 0.3s ease-in-out;
+}
+.teaser-flex > .cmp-container .cmp-teaser__action-link:hover{
+    background-color: #fff;
+    color: #004c8f;
+}
+
+@media screen and (max-width: 380px) {
+  .container.responsivegrid
+    .teaser-flex
+    > .cmp-container
+    .teaser
+    .cmp-teaser
+    .a-tsr-cont {
+    width: 48%;
+  }
+}
+
+ @media screen and (min-width: 581px) and (max-width: 767px)  {
+  .teaser .cmp-teaser .a-tsr-cont .cmp-teaser__description h3 {
+    color: #004c8f;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 48px;
+    margin-bottom: 10px;
+  }
+
+  .teaser .cmp-teaser .a-tsr-cont .cmp-teaser__description p {
+    font-size: 20px;
+    line-height: 32px;
+    width: 90%;
+  }
+
+  .teaser-flex
+    > .cmp-container
+    .a-tsr-cont
+    .cmp-teaser__description
+    p
+    .split-whatsapp-icon {
+    bottom: 7px;
+  }
+
+  .teaser-flex > .cmp-container .a-tsr-cont .cmp-teaser__action-link {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 8px 24px;
+  }
+}
+
+@media screen and (min-width: 581px) {
+  .teaser-flex > .cmp-container .a-tsr-cont {
+    right: 0;
+    top: 42px;
+    width: 47%;
+  }
+} 
+
+@media screen and (min-width: 768px) {
+  .teaser-flex > .cmp-container .a-tsr-cont {
+    right: 0;
+    top: 24px;
+    width: 42%;
+  }
+   .teaser-flex>.cmp-container .cmp-teaser__description h3 {
+    font-size: 18px;
+    line-height: 24px;
+    width: 97%;
+    color: #004c8f;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+} 
+
+/* teaser-Ask-questions-css-end */
+
+/* HDFC Bank Home Loan Products css start */
+.boxContainer,
+.container.responsivegrid.boxContainer {
+  padding: 0 20px;
+}
+
+.container,
+.container.responsivegrid {
+  margin: 0 auto;
+  max-width: unset;
+  padding: 0;
+  width: 100%;
+}
+
+.homepage-common-title {
+  margin: 24px 0px;
+}
+
+.container.responsivegrid.home-loan-product {
+  padding: 0;
+  background-color: #fff;
+  max-width: 100%;
+  /* margin-bottom: 48px; */
+  margin: 0 auto;
+  width: 100%;
+}
+
+.container.responsivegrid.home-loan-product .cmp-container {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+.homepage-block-title .cmp-title__text {
+    font-size: 24px;
+    line-height: 32px;
+    /*padding: 0 15px;*/
+    font-weight: 700;
+    text-align: center;
+}
+.homepage-block-title {
+       margin: 50px 10px 10px;
+}
+/* HDFC Bank Home Loan Products css end */
+
+/* Hdfc Bank Home Loan Product Component Start */
+.a-hlpCaro .teaser{
+    /*max-width: 240px;*/
+    border-left: 1px solid #ebebeb;
+    border-right: 1px solid #ebebeb;
+    background: #fff;
+    border-bottom: 4px solid #004c8f;
+    margin: 0 auto;
+    width: 75%;
+}
+.home-loan-product .a-hlpCaro amp-carousel{
+    max-width: 400px;
+    margin : 0 auto;
+    width : 100%;
+}
+.a-hlpCaro .teaser .cmp-teaser__content{
+    padding: 16px 20px 10px;
+}
+.a-hlpCaro .cmp-teaser__pretitle{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    min-height: 48px;
+    padding-right: 5px;
+}
+.a-hlpCaro .cmp-teaser__action-container a{
+    border-top: 1px solid #ebebeb;
+    color: #262626;
+    display: flex;
+    font-size: 14px;
+    font-weight: 400;
+    justify-content: space-between;
+    line-height: 18px;
+    margin-right: 10px;
+    padding: 11px 0;
+    text-decoration: none;
+    flex-wrap: wrap;
+}
+.a-hlpCaro .cmp-teaser__action-container a:first-child{
+    border-top: none;
+}
+.a-hlpCaro .cmp-teaser__action-container a::after{
+    color: #004c8f;
+    content: "\f105";
+    font-family: 'Font Awesome\ 6 Free', sans-serif;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    height: fit-content;
+    margin: auto 0;
+}
+.a-hlpCaro .amp-carousel-button{
+    background: none;
+    background-color: #fff;
+    border: 1px solid #0048cf;
+    border-radius: 50px;
+    font-size: 0;
+    height: 30px;
+    position: absolute;
+    top: 38%;
+    width: 30px;
+    z-index: 1;
+}
+.a-hlpCaro .amp-carousel-button-prev{
+    left: -15px
+}
+.a-hlpCaro .amp-carousel-button-prev::after{
+    color: #0048cf;
+    content: "\f104";
+    font-family: 'Font Awesome\ 6 Free', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    margin: 3px 0 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.a-hlpCaro .amp-carousel-button-next::after{
+    color: #0048cf;
+    content: "\f105";
+    font-family: 'Font Awesome\ 6 Free', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    margin: 3px 0 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.a-hlpCaro .amp-carousel-button-next{
+    right: -15px
+}
+.a-hlpCaro .amp-carousel-button.amp-disabled{
+    clip: unset;
+    clip-path: unset;
+    opacity: .5;
+}
+@media screen and (max-width: 320px){
+    .a-hlpCaro .teaser{
+        max-width: 70%
+    }
+}
+/* Hdfc Bank Home Loan Product Component End */
+
+
+    /* css start -  Looking for Home Loan components */
+
+    .home-loan.teaser {
+    margin: 0 auto 33px;
+    width: 95%;
+    }
+
+    .home-loan.teaser .cmp-teaser {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-evenly;
+    }
+
+    .home-loan.teaser .cmp-teaser .cmp-teaser__image {
+    min-height: 99px;
+    width: 99px;
+    background-color: #ebebeb;
+    border: 1px solid #ebebeb;
+    border-radius: 50%;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, .16);
+    justify-content: center;
+    margin-top: 0px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    }
+
+
+    .home-loan.teaser .cmp-teaser .cmp-teaser__pretitle, .home-loan.teaser .cmp-teaser .cmp-teaser__description {
+    padding: 16px 40px 32px;
+    color: #000;
+    font-size: 16px;
+    font-stretch: normal;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 20px;
+    text-align: center;
+    }
+
+    .home-loan.teaser .cmp-teaser .cmp-teaser__action-link {
+    background: transparent;
+    background-color: #fff;
+    border: 1px solid #004c8f;
+    border-radius: 6px;
+    color: #004c8f;
+    display: inline-block;
+    font-size: 16px;
+    font-stretch: normal;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: normal;
+    line-height: 32px;
+    padding: 3px 20px;
+    position: relative;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: all .5s linear;
+    }
+
+    /* css end -  Looking for Home Loan components */
+	/* css start - Looking for home loan title */
+	.home-loan-title{
+    margin:15px 0;
+    color: #000;
+    text-align:center;
+    }
+    .home-loan-title .cmp-title__text{
+    font-size: 24px;
+    margin: 0 auto;
+    text-transform: capitalize;font-stretch: normal;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 54px;text-align:center
+}
+.teaser.home-loan .cmp-teaser__action-container{
+text-align: center
+}
+
+   /* css end - Looking for home loan title */
+
+.container.responsivegrid.quicklinks-popup{
+    bottom: 0;
+    display: none;
+    left: 0;
+    opacity: 0;
+}
+
+#carouselwithpreview div .cmp-container .image{
+	margin-top: 18px
+}
+#carouselwithpreview div .cmp-container .image amp-img{
+	width: 100%;
+    height:100%;
+}
+#carouselwithpreview div .cmp-container .image amp-img img{
+    object-fit: contain;
+}
+
+#carouselwithpreview .image-text.d-lg-none .cmp-image-text{
+  margin-top: 18px;
+    text-align: center;
+}
+#carouselwithpreview .image-text.d-lg-none .cmp-image-text amp-img{
+  height: 225px;
+    width: 320px;
+}

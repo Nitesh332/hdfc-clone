@@ -1,0 +1,113 @@
+.text.pdf-list {
+
+  .cmp-text {
+
+    ul {
+
+      li {
+        display: inline-flex;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        margin-bottom: 16px;
+        position: relative;
+        line-height: 24px;
+        width: 100%;
+        background: #fff;
+        color: #000;
+
+        a {
+          padding: 15px 60px 15px 15px;
+          word-break: break-word;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          position: relative;
+          align-items: center;
+
+          &::after {
+            content: "\e909";
+            font-family: icomoon;
+            font-size: 24px;
+            top: 50%;
+            right: 20px;
+            margin: auto 0 auto 4px;
+            position: absolute;
+            transform: translateY(-50%);
+            color: #004c8f;
+          }
+        }
+
+        &.pdf-file a::after {
+          content: "\e909";
+        }
+        &.video-file a::after, &.other-links.video-file a::after {
+          content: "\f144";
+          font-family: 'FontAwesome';
+          font-size: 27px;
+        }
+        &.audio-file a::after {
+          content: "\e919";
+        }
+        &.other-links a::after {
+          content: "\e918";
+        }
+
+        &:nth-child(odd) {
+          background-color: #F2F2F2;
+        }
+      }
+    }
+  }
+}
+
+.text.pdf-list.grid-list {
+
+  .cmp-text {
+    margin: 20px auto 0;
+    width: 95%;
+
+    @media screen and (max-width: 768px) {
+      width: 100%;
+    }
+
+    ul {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+
+      @media screen and (max-width: 768px) {
+        grid-template-columns: 1fr;
+      }
+
+      li {
+        width: 92%;
+        background: #fff;
+
+        &:nth-of-type(4n+1), &:nth-of-type(4n+1)+* {
+          background: #F2F2F2;
+        }
+
+        &:nth-child(even) {
+          margin-left: auto;
+        }
+
+        @media screen and (max-width: 768px) {
+          background: inherit;
+          width: 100%;
+
+          &:nth-of-type(4n+1), &:nth-of-type(4n+1)+* {
+            background: unset;
+          }
+  
+          &:nth-child(even) {
+            margin: unset unset 15px unset;
+          }
+
+          &:nth-child(odd) {
+            background: #F2F2F2;
+          }
+        }
+      }
+    }
+  }
+}

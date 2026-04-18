@@ -1,0 +1,110 @@
+.container.responsivegrid.boxContainer {
+    margin: 0 auto;
+    max-width: 1600px;
+    padding: 0 75px;
+    width: 100%;
+    float: unset !important;
+}
+
+.container.responsivegrid.admin-form {
+    // margin-top: 50px;
+    width: 100%;
+    // margin-bottom: 50px;
+
+    .cmp-form {
+        display: flex;
+        gap: 0px 20px;
+        flex-wrap: wrap;
+        flex-direction: row;
+
+        .form-options-extended {
+            width: auto;
+
+            .cmp-form-options {
+                .cmp-form-options__label {
+                    font-size: 13px;
+                    font-weight: bold;
+                    display: block;
+                    margin-bottom: 10px;
+                }
+
+                .cmp-form-options__field {
+                    font-size: 13px;
+                    padding: 5px 10px;
+                    border: 1px solid #ccc;
+                    border-top-color: #999;
+                    background: #fff;
+                    color: #333;
+
+                    &::-webkit-scrollbar {
+                        width: 10px;
+                    }
+
+                    &::-webkit-scrollbar-track {
+                        background: #f0f6fb;
+                    }
+
+                    &::-webkit-scrollbar-thumb {
+                        background: #99b7d2;
+                    }
+
+                    &::-webkit-scrollbar-thumb:hover {
+                        background: 555;
+                    }
+                }
+            }
+        }
+
+        .button {
+            width: auto;
+
+            .cmp-form-button {
+                cursor: pointer;
+                // padding: 4px 17px;
+                margin: 25px 16px 0 0;
+                background-color: #004c8f;
+                border: 1px solid #004c8f;
+                border-radius: 4px;
+                color: #fff;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 20px;
+                padding: 10px 20px;
+                transition: all .3s ease-in-out;
+
+                &:hover {
+                    background-color: #fff;
+                    color: #004c8f;
+                }
+            }
+        }
+    }
+}
+
+.locn-multifield {
+    .cmp-form-options {
+        .cmp-form-options__field--multi-drop-down {
+            max-width: 178px;
+        }
+    }
+}
+
+.current-role-multi {
+    .cmp-form-options {
+        .cmp-form-options__field--multi-drop-down {
+            max-width: 302px;
+        }
+    }
+}
+
+.dt-button{
+    background-color: #004c8f;
+    color: #fff;
+    padding: 5px 10px;
+    border: 1px solid #004c8f;
+    border-radius: 4px;
+    margin-right :16px;
+    span{
+        color: #fff;
+    }
+}

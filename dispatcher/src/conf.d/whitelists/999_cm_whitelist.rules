@@ -1,0 +1,32 @@
+  ### Below subnets are required by CM when doing the performance test.
+  ### https://wiki.corp.adobe.com/display/WEM/CM+Deploy+-+Performance+Test+Allow-listing
+
+<RequireAny>
+
+  ### We make sure the environment variable AllowIP is enforced
+  Require env AllowIP
+
+  ### Assets and Sites Performance Test subnet CloudManager
+  Require ip 20.252.12.4/30
+  Require ip 20.121.88.208/30
+  Require ip 52.226.0.192/28
+  Require ip 52.226.0.208/28
+  Require ip 20.54.169.208/28
+
+  ### added 11/2022
+  Require ip 20.29.152.16/28
+  Require ip 20.252.85.176/28
+
+
+  ### Regex X-FFORWARDED-FOR allow listing
+  #SetEnvIf X-FORWARDED-FOR ^20\.252\.12\.[4-7]$ AllowIP
+  #SetEnvIf X-FORWARDED-FOR ^20\.121\.88\.(20[8-9]|21[0-1])$ AllowIP
+  #SetEnvIf X-FORWARDED-FOR ^52\.226\.0\.(19[2-9]|20[0-7])$ AllowIP
+  #SetEnvIf X-FORWARDED-FOR ^52\.226\.0\.(20[8-9]|21[0-9]|22[0-3])$ AllowIP
+  #SetEnvIf X-FORWARDED-FOR ^20\.54\.169\.(20[8-9]|21[0-9]|22[0-3])$ AllowIP
+  
+  ### added 11/2022
+  #SetEnvIf X-FORWARDED-FOR ^20\.29\.152\.(1[6-7]|3[0-1])$ AllowIP
+  #SetEnvIf X-FORWARDED-FOR ^20\.252\.85\.(17[6-9]|19[0-1])$ AllowIP
+
+</RequireAny>

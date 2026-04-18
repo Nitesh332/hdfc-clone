@@ -1,0 +1,17 @@
+<div class="form-options-extended options${properties.hideLabel ? ' label-none' : ''}">
+  <fieldset class="cmp-form-options cmp-form-options--checkbox api-${properties.apitype}" data-dropdown-apitype="${properties.apitype @ context='text'}">
+    <label class="cmp-form-options__legend${properties.isRequired ? ' field-required' : ''}">${properties.title}</label>
+    <sly data-sly-list.optionsField=${resource.children}>
+      <sly data-sly-test="${optionsField.name == 'optionList'}">
+        <sly data-sly-list.optionItem=${optionsField.children}>
+          <label for="${optionItem.inputId}" class="cmp-form-options__field-label">
+            <input class="cmp-input__field cmp-form-options__field cmp-form-options__field--checkbox" name="${properties.nameField}" id="${optionItem.inputId}" value="${optionItem.value}" title="${properties.inputTitleAttr}" type="checkbox" data-validation="${properties.dataValidationAttr @ context='text'}" checked="${optionItem.selected}"
+            disabled="${optionItem.disabled}" data-error-msg="${properties.dataValidationErrorMsg @ context='text'}">
+            <span class="cmp-form-options__field-description">${optionItem.label @ context = 'html'}</span>
+          </label>
+        </sly>
+      </sly>
+    </sly>
+    <span class="error-txt"></span>
+  </fieldset>
+</div>

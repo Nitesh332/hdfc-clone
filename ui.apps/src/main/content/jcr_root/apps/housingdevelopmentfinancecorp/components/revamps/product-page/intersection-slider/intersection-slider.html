@@ -1,0 +1,31 @@
+<div class="inter-slider-wrap${properties.boxTab ? ' boxContainer' : ''}" data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+  <ul class="inter-slider-list">
+    <sly data-sly-list.tabLinks="${resource.children}">
+      <sly data-sly-test="${tabLinks.name == 'tabLinkFieldset'}">
+        <sly data-sly-list.tabLinksItem="${tabLinks.children}">
+          <li class="slider-item${tabLinksItem.checkActive ? ' item-active' : ''}" data-observe="${tabLinksItem.observerId @ context='text'}" data-target="${tabLinksItem.observerId @ context='text'}" >
+            <a href="${tabLinksItem.tabLink}" role="link" aria-label="${tabLinksItem.tabTitle @context='html'}" target="${tabLinksItem.checkNewTab ? '_blank' : ''}" title="${tabLinksItem.tabTitle @context='html'}" class="slider-item-link">${tabLinksItem.tabText @context='html'}</a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+    <li class="slider-item more-items" id="${properties.moreId}-link" data-observe="${properties.moreId @ context='text'}" data-target="${properties.moreId @ context='text'}" data-sly-test="${properties.moreItems}">
+      <a href="${tabLinksItem.tabLink}" role="link" aria-label="${properties.moreTitle @context='html'}" title="${properties.moreTitle @context='html'}" class="slider-item-link">${properties.moreText @context='html'}</a>
+    </li>
+  </ul>
+  <span class="more-links-wrap" data-sly-test.moreItemsTest="${properties.moreItems}">
+    <ul class="more-links-list">
+      <sly data-sly-list.tabLinks="${resource.children}">
+        <sly data-sly-test="${tabLinks.name == 'moreLinksFieldset'}">
+          <sly data-sly-list.tabLinksItem="${tabLinks.children}">
+            <li class="more-item${tabLinksItem.checkActive ? ' item-active' : ''}" data-observe="${tabLinksItem.observerId @ context='text'}" data-target="${tabLinksItem.observerId @ context='text'}" >
+              <a href="${tabLinksItem.tabLink}" role="link" aria-label="${tabLinksItem.tabTitle @context='html'}" target="${tabLinksItem.checkNewTab ? '_blank' : ''}" title="${tabLinksItem.tabTitle @context='html'}" class="more-item-link">${tabLinksItem.tabText @context='html'}</a>
+            </li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+  </span>
+</div>
+
+<sly data-sly-call="${templates.placeholder @ isEmpty = !resource.children}"></sly>

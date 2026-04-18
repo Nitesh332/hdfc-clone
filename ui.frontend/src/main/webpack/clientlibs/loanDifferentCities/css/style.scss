@@ -1,0 +1,100 @@
+.card-slider>.cmp-container .diff-cities-loan-teaser {
+  background: #fff;
+  box-shadow: 0 0.4px 0.8px #0000000d;
+  border: 1px solid #f0f0f0;
+  border-radius: 19px;
+  font-size: 14px;
+  width: 100%;
+  overflow: hidden;
+  margin-right: 10px;
+  flex: 1;
+  height: auto;
+
+  @media only screen and (max-width: 768px){
+    margin-right: 0;
+  }
+
+}
+
+.card-slider>.cmp-container .diff-cities-loan-teaser>.cmp-image-text a {
+  display: flex;
+  gap: 19px;
+  padding: 16px;
+
+  @media only screen and (max-width: 768px){
+    gap: 10px;
+    align-items: center;
+  }
+  @media screen and (max-width:700px) {
+    align-items: flex-start;
+    
+  }
+}
+
+.card-slider>.cmp-container .image-text .cmp-image-text a {
+  img {
+    height: 40px;
+    width: 40px;
+
+    @media only screen and (max-width: 380px){
+      height: 30px;
+      width: 32px;
+    }
+  }
+
+  span {
+    word-wrap: break-word;
+    color: #333;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    @media only screen and (max-width: 380px){
+      font-size: 13px;
+      display: inline-block;
+      line-height: 15px;
+    }
+  }
+}
+.card-slider .cmp-container .slick-list .slick-track {
+  align-items: stretch;
+  display: flex;
+  margin-top: auto;
+  margin-bottom:7px;
+  @media only screen and (max-width: 768px){
+    gap:7px
+  }
+}
+.card-slider .cmp-container .slick-dots {
+  display: flex;
+  padding-left: 0;
+  gap: 5px;
+  border-radius: 10px;
+  width: 100%;
+  margin: 10px auto 20px;
+  justify-content: center;
+  align-items: center;
+}
+.card-slider .cmp-container .slick-dots li {
+  width: 12px;
+  height: 10px;
+  transition: all .3s linear;
+  display: none;
+}
+.card-slider .cmp-container .slick-dots li.slick-active button {
+  background: #004c8f;
+  border-radius: 6.9px;
+}
+.card-slider .cmp-container .slick-dots li.slick-active {
+  width: 28px;
+}
+.card-slider .cmp-container  .slick-dots button {
+  width: 100%;
+  height: 100%;
+  background: #e9e9e9;
+  border-radius: 50%;
+  border: none;
+  font-size: 0;
+  line-height: 0;
+}
+

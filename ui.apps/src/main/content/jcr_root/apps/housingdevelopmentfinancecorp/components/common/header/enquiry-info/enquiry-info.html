@@ -1,0 +1,35 @@
+<div class="hover-info-div">
+  <sly data-sly-list.contactInfoMf=${resource.children}>
+    <sly data-sly-test="${contactInfoMf.name == 'contactInfoFieldset'}">
+      <sly data-sly-list.contactInfoItems=${contactInfoMf.children}>
+        <div class="enquiry-info-div">
+          <p>${contactInfoItems.ciTitle}</p>
+          <span>
+            <a href="${contactInfoItems.ciLink}">
+              <img data-src="${contactInfoItems.ciIconPath @ context='uri'}" class="lozad"
+                alt="${contactInfoItems.ciAltText}">
+              ${contactInfoItems.ciText @ context = 'html'}</a>
+          </span>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+
+    <div class="enquiry-info-div" data-sly-test="${properties.queryText}">
+      <p class="query-text">${mnPmItems.queryText}</p>
+      <a href="${resource.queryLinkAddress}" class="query-link">${resource.queryLinkText}</a>
+    </div>
+
+  <div class="follow-social-div">
+    <p>${properties.smTitle}</p>
+    <div class="social-icon-wrap">
+      <sly data-sly-list.socialIconsMf=${resource.children}>
+        <sly data-sly-test="${socialIconsMf.name == 'socialIconsFieldset'}">
+          <sly data-sly-list.socialIconItems=${socialIconsMf.children}>
+            <a href="${socialIconItems.socialIconLink}"><img class="follow-social-icon linkedin lozad" data-src="${socialIconItems.socialIconPath @ context='uri'}" alt="${socialIconItems.socialAltText}"></a>
+          </sly>
+        </sly>
+      </sly>
+    </div>
+  </div>
+</div>

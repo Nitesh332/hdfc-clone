@@ -1,3 +1,0 @@
-#base=css
-
-calulatorTabs.css

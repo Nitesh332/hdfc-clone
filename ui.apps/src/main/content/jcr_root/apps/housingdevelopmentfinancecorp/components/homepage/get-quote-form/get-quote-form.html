@@ -1,0 +1,36 @@
+<style data-sly-test="${wcmmode.edit}">
+  .container.loan-modal {
+    display: block;
+    position: static;
+    opacity: 1;
+  }
+</style>
+<div class="loan-modal-backdrop backdrop-hidden"></div>
+
+<div class="get-quote-form">
+
+  <h3 class="get-quote__title">${properties.getInstantTitle}</h3>
+
+  <div class="get-quote-calc-wrap">
+   
+    <form class="get-quote-amount">
+      <label for="loan-amt-quote">${properties.loanAmtLabel}</label>
+      <div class="get-quote-inp-wrap">
+        <button type="button" class="get-quote-dec">
+          <img class="lozad" data-src="${properties.minusIcon @ context='uri'}" alt="Minus Button">
+        </button>
+        <input type="text" name="loan-amt-quote" id="loan-amt-quote" 
+        value="${properties.valueAmount}"
+        data-min-val="${properties.minval @ context='text'}"
+        data-max-val="${properties.maxval @ context='text'}"
+        maxlength="11"
+        >
+        <button type="button" class="get-quote-inc">
+          <img class="lozad" data-src="${properties.plusIcon @ context='uri'}" alt="Plus Button">
+        </button>
+      </div>
+      <button type="submit" class="get-quote-btn">${properties.getQuoteBtn}</button>
+      <input type="hidden" value="${properties.getQuoteFormId}" class="get-form-id">
+    </form>
+  </div>
+</div>

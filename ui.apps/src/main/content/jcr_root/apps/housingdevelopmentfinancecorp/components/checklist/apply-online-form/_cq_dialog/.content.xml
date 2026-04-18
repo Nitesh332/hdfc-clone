@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Apply online form - home buyers guide"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <applyOnlineTitle
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter apply online title"
+                        name="./applyOnlineTitle"/>
+                    <applyOnlineFormTabs
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <progressTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Progress Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <homeLoanSanction
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Home Loan Sanction Text"
+                                        name="./homeLoanSanction"/>
+                                    <progressBarList
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter list for process">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./processList">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <processName
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter apply online process name"
+                                                    name="./processName"/>
+                                            </items>
+                                        </field>
+                                    </progressBarList>
+                                </items>
+                            </progressTab>
+                            <sliderTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Connect Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <inp-label
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the Label for the Input"
+                                        name="./inpLabel"/>
+                                    <inpName
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the Name for the Input"
+                                        name="./inpName"/>
+                                    <inp-val
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the default value to be displayed"
+                                        name="./inpValue"/>
+                                    <inp-min-val
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the minimum value"
+                                        name="./inpMinVal"/>
+                                    <inp-max-val
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the maximum value"
+                                        name="./inpMaxVal"/>
+                                    <slider-min-value
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the minimum value for slider"
+                                        name="./sliderMinValue"/>
+                                    <slider-max-value
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the maximum value for slider"
+                                        name="./sliderMaxValue"/>
+                                    <slider-default-value
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the default value for slider"
+                                        name="./sliderDefaultValue"/>
+                                    <slider-min-label
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the minimum value label"
+                                        name="./sliderMinLabel"/>
+                                    <slider-max-label
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter the maximum value label"
+                                        name="./sliderMaxLabel"/>
+                                </items>
+                            </sliderTab>
+                            <inputFieldsTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Form Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <nameLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Name"
+                                        name="./nameLabel"/>
+                                    <namePlaceholder
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Placeholder for Name Input"
+                                        name="./namePlaceholder"/>
+                                    <nameInputId
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Id for Label and Input"
+                                        name="./nameInputId"/>
+                                    <nameValidation
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation for Name"
+                                        name="./nameValid"/>
+                                    <name-msg
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation Message for Name"
+                                        name="./nameMsg"/>
+                                    <nameParams
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Length Parameters for Name"
+                                        name="./nameParams"/>
+                                    <mobileLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Mobile Number"
+                                        name="./mobileLabel"/>
+                                    <mobilePlaceholder
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Placeholder for Mobile Input"
+                                        name="./mobilePlaceholder"/>
+                                    <mobileInputId
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Id for Label and Input"
+                                        name="./mobileInputId"/>
+                                    <mobileValidation
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation for Mobile"
+                                        name="./mobileValid"/>
+                                    <mobile-msg
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation Message for Mobile"
+                                        name="./mobileMsg"/>
+                                    <mobileParams
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Length Parameters for Mobile"
+                                        name="./mobileParams"/>
+                                    <emailLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Email Id"
+                                        name="./emailLabel"/>
+                                    <emailPlaceholder
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Placeholder for Email Id Input"
+                                        name="./emailPlaceholder"/>
+                                    <emailInputId
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Id for Label and Input"
+                                        name="./emailInputId"/>
+                                    <emailValidation
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation for Email"
+                                        name="./emailValid"/>
+                                    <email-msg
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation Message for Email"
+                                        name="./emailMsg"/>
+                                    <emailParams
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Length Parameters for Email"
+                                        name="./emailParams"/>
+                                    <locationLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Location"
+                                        name="./locationLabel"/>
+                                    <locationName
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Name for Location"
+                                        name="./locationName"/>
+                                    <locationInputId
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Id for Label and Input"
+                                        name="./locationInputId"/>
+                                    <locationValidation
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation for Label and Input"
+                                        name="./locationValidation"/>
+                                    <location-msg
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation Message for Location"
+                                        name="./locationMsg"/>
+                                    <apitype
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/foundation/form/select"
+                                        fieldDescription="Select API Type"
+                                        fieldLabel="Select Api Type"
+                                        name="./apitype">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <selectapitype
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Select API Type"
+                                                value="" />
+                                            <ourbranchs
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Our Branchs"
+                                                value="ourbranchs" />
+                                            <officesmiddleeast
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Offices Middle East"
+                                                value="officesmiddleeast" />
+                                            <nriinterimcountries
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Nri Interim Countries"
+                                                value="nriinterimcountries" />
+                                            <getemilocations
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Get EMI locations"
+                                                value="getemilocations" />
+                                            <auctionproperties
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Auction Properties"
+                                                value="auctionproperties" />
+                                            <city
+                                                jcr:primaryType="nt:unstructured"
+                                                text="City"
+                                                value="city" />
+                                            <country
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Country"
+                                                value="country" />
+                                        </items>
+                                    </apitype>
+                                    <inputTagMultifield
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Add Input Tag ">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./inputTagMultifield">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <tagLabel
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Tag Label"
+                                                    name="./tagLabel"/>
+                                                <tagName
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Tag Name"
+                                                    name="./tagName"/>
+                                                <tagId
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Tag Id"
+                                                    name="./tagId"/>
+                                                <tagValue
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Tag Value"
+                                                    name="./tagValue"/>
+                                                <tagValidation
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Tag Validation"
+                                                    name="./tagValidation"/>
+                                                <isTagHidden
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for Input Tag Hidden"
+                                                    name="./isTagHidden"
+                                                    value="hidden"
+                                                    text="Check for Hide" />
+                                            </items>
+                                        </field>
+                                    </inputTagMultifield>
+                                    <locationMultifield
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter Location list">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./inputTabListField">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <locationLabel
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Location Label"
+                                                    name="./locationLabel"/>
+                                                <locationValue
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                    fieldLabel="Enter Location Value"
+                                                    name="./locationValue"/>
+                                                <locationCheck
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Check for Selected"
+                                                    name="./checkSelected"
+                                                    text="Check for selected" />
+                                            </items>
+                                        </field>
+                                    </locationMultifield>
+                                    <disclaimerId
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Id for Label and Input"
+                                        name="./disclaimerInputId"/>
+                                    <disclaimerLabel
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Label for Disclaimer"
+                                        name="./disclaimerLabel"/>
+                                    <disclaimerVal
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Value for Disclaimer"
+                                        name="./disclaimerVal"/>
+                                    <disclaimerValidation
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation for Disclaimer"
+                                        name="./checkValidation"/>
+                                    <disc-msg
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Validation Message for Disclaimer"
+                                        name="./disclaimerMsg"/>
+                                </items>
+                            </inputFieldsTab>
+
+                            <submitTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Copyright Bottom Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <buttonText
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Submit button text"
+                                        name="./buttonText"/>
+                                    <missedCallUrl
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                        fieldLabel="Enter link for miss call"
+                                        name="./missedCallUrl"/>
+                                    <missedCallText
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter missed call text"
+                                        name="./missedCallText"/>
+                                    <orSeparatorText
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter 'or' text"
+                                        name="./orSeparatorText"/>
+                                </items>
+                            </submitTab>
+                        </items>
+                    </applyOnlineFormTabs>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

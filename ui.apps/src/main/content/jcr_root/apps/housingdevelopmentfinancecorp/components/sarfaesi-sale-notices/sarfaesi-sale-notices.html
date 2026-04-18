@@ -1,0 +1,75 @@
+<div class="sarfaesiSales">
+  <h1 class="page-header">${properties.sarfeasiTitle}</h1>
+
+  <div class="view-filters">
+    <form action="#" onsubmit="return false" method="POST">
+      <div class="form-inline">
+        <div class="form-group">
+          <label for="sarfaesi-offices-value" class="control-label"
+            >${properties.cityTitle}</label
+          >
+          <div class="select-wrapper">
+            <select
+              class="form-select form-control"
+              id="sarfaesi-offices-value"
+              name="field_sarfaesi_offices_value"
+            >
+              <option value="" selected="selected">
+                ${properties.dropdownDefaultValue}
+              </option>
+            </select>
+          </div>
+        </div>
+        <div class="form-wrapper">
+          <button
+            class="form-submit"
+            type="button"
+            id="filterBtn"
+            value="Apply"
+            name=""
+            title="${properties.dropdownButton}"
+          >
+            ${properties.dropdownButton}
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="view-content">
+    <div class="table-responsive">
+      <table class="table" aria-describedby="Sarfaesi sales notices table">
+        <thead>
+          <tr>
+            <th
+              id="view-counter-table-column"
+              class="views-field views-field-counter"
+              scope="col"
+            >
+              ${properties.tableHeading1}
+            </th>
+            <th
+              id="view-field-sarfaesi-offices-table-column"
+              class="views-field views-field-field-sarfaesi-offices"
+              scope="col"
+            >
+              ${properties.tableHeading2}
+            </th>
+            <th
+              id="view-nothing-table-column"
+              class="views-field views-field-nothing"
+              scope="col"
+            >
+              ${properties.tableHeading3}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        </tbody>
+      </table>
+    </div>
+
+    <div id="pagination-container"></div>
+  </div>
+</div>

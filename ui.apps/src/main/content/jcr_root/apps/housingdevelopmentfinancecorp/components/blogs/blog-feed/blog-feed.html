@@ -1,0 +1,8 @@
+<div class="main-iframe-div" style="background: ${properties.socialfeedbgcolor @ context='styleToken'}">
+  <h2 class="iframe-heading">${properties.socialfeedtitle}</h2>
+  <div class="iframe-div">
+    ${properties.socialfeediframe @context='unsafe'}
+  </div>
+</div>
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"
+  data-sly-call="${clientlib.js @categories='hdfchomeloan.blogfeed'}" />

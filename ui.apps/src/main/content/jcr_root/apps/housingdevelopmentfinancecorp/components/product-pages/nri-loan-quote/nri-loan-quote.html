@@ -1,0 +1,24 @@
+  <style data-sly-test="${wcmmode.edit}">
+    .container.loan-modal {
+      display: block;
+      position: static;
+      opacity: 1;
+    }
+  </style>
+<div class="loan-modal-backdrop backdrop-hidden"></div>
+
+<div class="nri-loan-quote-wrapper" style="background-image: url(${properties.bgImgPath @ context = 'styleString'})">
+  <div class="nri-loan-text">${properties.title @ context = 'html'}</div>
+  <div class="nri-loan-quote-form-wrapper">
+    <form action="#" class="nri-loan-quote-form">
+      <label for="loan-amt-quote" data-sly-test.valueTest="${properties.valueAmount}">${properties.inputLabel}</label>
+      <div class="nri-loan-inp-wrap">
+        <div class="nri-loan-inp-div" data-sly-test="${valueTest}">
+          <input type="text" name="loan-amt-quote" id="loan-amt-quote" value="${properties.valueAmount}" min="0" max="${properties.maxValue}">
+          <span class="error-txt"></span>
+        </div>
+        <button type="submit" class="nri-get-btn" id="nri-quote-btn">${properties.getQuoteBtn}</button>
+      </div>
+    </form>
+  </div>
+</div>

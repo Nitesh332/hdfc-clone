@@ -1,0 +1,74 @@
+<div class="a-testiCaro">
+<amp-carousel layout="fixed-height" height="310" type="slides" controls>
+ <sly data-sly-test.searchPath="${properties.testimonialCfRef}"></sly>
+  <sly data-sly-test.num="${properties.count @ context = 'number'}"></sly>
+  <sly data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.TestimoinialDetailsModel' @searchpath=searchPath,uploadDate='desc'}" />
+  <sly data-sly-test="${properties.count}" data-sly-list.testimony="${testModel.getTestimonialModel  @ end=2}">
+    <div class="a-testiWrap">
+      <div class="a-testiCont">
+        <div class="a-testiTitle">
+          <amp-img class="lozad" width="80" height="67" layout="intrinsic" src="${properties.quoteImg}" alt="Quote Icon"></amp-img>
+          ${testimony.title}
+        </div>
+
+        <div class="a-tstBxRt" data-sly-test="${testimony.rating}"> 
+          <div class="a-tRate" data-rating="${testimony.rating ? testimony.rating : 0}" data-sly-test="${testimony.rating != 'disable'}">
+            <div class="a-strOut">
+              <div class="a-strIn" style="width: 18%;" data-sly-test="${testimony.rating == '1'}"></div>
+              <div class="a-strIn" style="width: 28%;" data-sly-test="${testimony.rating == '1.5'}"></div>
+              <div class="a-strIn" style="width: 38%;" data-sly-test="${testimony.rating == '2'}"></div>  
+              <div class="a-strIn" style="width: 48%;" data-sly-test="${testimony.rating == '2.5'}"></div>
+              <div class="a-strIn" style="width: 58%;" data-sly-test="${testimony.rating == '3'}"></div>
+              <div class="a-strIn" style="width: 68%;" data-sly-test="${testimony.rating == '3.5'}"></div>
+              <div class="a-strIn" style="width: 78%;" data-sly-test="${testimony.rating == '4'}"></div>
+              <div class="a-strIn" style="width: 88%;" data-sly-test="${testimony.rating == '4.5'}"></div>
+              <div class="a-strIn" style="width: 98%;" data-sly-test="${testimony.rating == '5'}"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="a-testiDesc">
+          <span class="left-quote">&#8220;</span>${testimony.description @ context='html'}<span class="right-quote">&#8221;</span>
+        </div>
+      </div>
+    </div>
+  </sly>
+  <div class="a-testiWrap" data-sly-test="${!properties.count}" data-sly-list.testimony="${testModel.getTestimonialModel}">
+    <div class="a-testiCont">
+      <div class="a-testiTitle">
+        <amp-img class="lozad" width="100" height="100" layout="intrinsic" src="${properties.quoteImg}" alt="Quote Icon"></amp-img>
+        ${testimony.title}
+      </div>
+
+      <div class="a-tstBxRt" data-sly-test="${testimony.rating}">
+        <div class="a-tRate" data-rating="${testimony.rating ? testimony.rating : 0}" data-sly-test="${testimony.rating != 'disable'}">
+          <div class="a-strOut">
+            <div class="a-strIn" style="width: 18%;" data-sly-test="${testimony.rating == '1'}"></div>
+            <div class="a-strIn" style="width: 28%;" data-sly-test="${testimony.rating == '1.5'}"></div>
+            <div class="a-strIn" style="width: 38%;" data-sly-test="${testimony.rating == '2'}"></div>
+            <div class="a-strIn" style="width: 48%;" data-sly-test="${testimony.rating == '2.5'}"></div>
+            <div class="a-strIn" style="width: 58%;" data-sly-test="${testimony.rating == '3'}"></div>
+            <div class="a-strIn" style="width: 68%;" data-sly-test="${testimony.rating == '3.5'}"></div>
+            <div class="a-strIn" style="width: 78%;" data-sly-test="${testimony.rating == '4'}"></div>
+            <div class="a-strIn" style="width: 88%;" data-sly-test="${testimony.rating == '4.5'}"></div>
+            <div class="a-strIn" style="width: 98%;" data-sly-test="${testimony.rating == '5'}"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="a-tstBxRt"> 
+        <div class="a-tRate" data-rating="${testimony.rating ? testimony.rating : 0}">
+          <div class="a-strOut">
+            <div class="a-strIn" style="width: 18%;" data-sly-test="${testimony.rating == '1'}"></div>
+          </div>
+        </div>
+      </div>
+      <div class="a-testiDesc">
+        <span class="left-quote">&#8220;</span>${testimony.description @ context='html'}<span class="right-quote">&#8221;</span>
+      </div>
+    </div>
+  </div>
+
+</amp-carousel>
+
+</div>

@@ -1,0 +1,1 @@
+RewriteRule ^/api/(.*)$ /content/middlelayer/api/$1 [PT,L]

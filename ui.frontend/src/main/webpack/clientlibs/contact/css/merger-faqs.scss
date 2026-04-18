@@ -1,0 +1,89 @@
+
+.tabs.panelcontainer.interest-tabs {
+    .cmp-tabs {
+        .cmp-tabs__tablist {
+            justify-content: center;
+            margin-bottom: 10px;
+
+            @media only screen and (max-width: 768px) {
+                margin-bottom: 20px;
+                flex-wrap: nowrap;
+            }
+
+            @media only screen and (max-width: 450px) {
+                overflow: scroll;
+                justify-content: flex-start;
+            }
+
+            .cmp-tabs__tab {
+                background-color: #ebebeb;
+                color: #000;
+                font-weight: 500;
+                opacity: .7;
+                border: 0;
+                font-size: 16px;
+                min-width: 152px;
+                text-align: center;
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 15px;
+                    min-width: fit-content;
+                    padding: 8px 20px;
+                }
+
+                &:first-child {
+                    border-radius: 5px 0 0 5px;
+                }
+
+                &:last-child {
+                    border-radius: 0 5px 5px 0;
+                }
+
+                &.cmp-tabs__tab--active {
+                    background-color: #004C8F;
+                    color: #fff;
+                    font-weight: 600;
+                    opacity: 1;
+                    transition: all 0.5s linear 0.1s;
+                }
+            }
+        }
+    }
+
+    #two-tabs .cmp-tabs__tablist{
+        @media only screen and (max-width: 450px) {
+            justify-content: center;
+        }
+
+        @media only screen and (max-width: 410px) {
+            justify-content: flex-start;
+        }
+    }
+
+    .cmp-tabs:not(#two-tabs) {
+      
+      @media screen and (max-width: 768px) {
+        margin-bottom: 40px;
+      }
+    }
+
+    .files-list {
+      margin-top: 38px;
+
+      @media screen and (max-width: 768px) {
+        margin-top: 20px;
+      }
+    }
+}
+
+.nested-accordion-collapsed-panel .rte-wrap ol{
+    margin-bottom: 0;
+}
+
+.product-accordion .articles-videos>.cmp-container{
+    justify-content: flex-start;
+    
+    @media only screen and (max-width: 768px){
+        justify-content: flex-start;
+    }
+}

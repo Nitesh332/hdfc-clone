@@ -1,0 +1,37 @@
+<style data-sly-test="${wcmmode.edit}">
+  img {
+    width: 20px;
+  }
+</style>
+<div class="header-backdrop backdrop-hidden"></div>
+<header class="navbar-sticky-top">
+  <nav class="navbar-section">
+    <div class="secondary-navbar">
+      <div class="boxContainer">
+        <div class="secondary-navbar-wrap">
+          <sly data-sly-resource="${'top-navbar' @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+        </div>
+      </div>
+    </div>
+    
+    <div class="primary-navbar">
+      <div class="boxContainer">
+        <div class="primary-navbar-wrap">
+          <sly data-sly-resource="${'bottom-navbar' @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+          <div class="mn-btns-wrap">
+            <sly data-sly-list.pmMenuMf=${resource.children}>
+              <sly data-sly-test="${pmMenuMf.name == 'pmMenuFieldset'}">
+                <sly data-sly-list.item=${pmMenuMf.children}>
+                  <a href="${item.iconLink}" id="${item.fieldId}" target="${item.innerLink}" class="${item.iconClass}-btn" data-text="${item.iconText @ context='text'}">
+                    <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=item.iconPath}" />
+                    <img class="${item.iconClass}-icon mn-search-icon" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" data-src="${item.iconPath @ context='uri'}" alt="${item.iconAlt}">
+                  </a>
+                </sly>
+              </sly>
+            </sly>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

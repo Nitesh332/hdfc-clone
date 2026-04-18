@@ -1,0 +1,43 @@
+<div class="boxContainer">
+    <div class="admin-table" 
+    data-admin-path="${properties.dataAdminPath @ context='text'}"
+    data-error-msg="${properties.errorMsg @ context='text'}"
+    data-table-config="${properties.dataTableConfig @ context='text'}"
+    >
+        <div class="table-header">
+            <h2>${properties.dataTableTitle @ context='text'}</h2>
+        </div>
+        <div class="table-block">
+            <div class="dt-responsive">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-12">
+                        <table id="simpletable" class="table table-bordered" data-api-url="${properties.apiUrl @ context='text'}"
+                            role="grid" aria-describedby="simpletable_info">
+                            <thead>
+                                <tr role="row">
+                                    <sly data-sly-list.item=${resource.children}>
+                                        <sly data-sly-test="${item.name == 'tableHeaderFieldset'}">
+                                            <sly data-sly-list.header=${item.children}>
+                                                <th scope="col" class="sorting_disabled ${header.isNone ? 'dsp-none' : 'th-head'}" rowspan="1" colspan="1"
+                                                    data-atab-name="${header.headerName @ context='text'}"
+                                                    data-atab-isLink="${header.isLink @ context='text'}" 
+                                                    data-atab-linkText="${header.linkText @ context='text'}"
+                                                    data-atab-hide="${header.isNone @ context='text'}"
+                                                    data-atab-is-date="${header.isDate @ context='text'}"
+                                                    >
+                                                    ${header.headerTitle @ context='text'}
+                                                </th>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-table-body">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

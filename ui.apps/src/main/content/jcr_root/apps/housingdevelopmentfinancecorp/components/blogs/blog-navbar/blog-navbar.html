@@ -1,0 +1,30 @@
+<div class="blog-navbar-wrap">
+    <div class="navbarCard-wrap">
+      <sly data-sly-list.item=${resource.children}>
+        <sly data-sly-test="${item.name == 'navbarField'}">
+          <sly data-sly-list.listItem=${item.children}>
+            <div class="navbar-card" style="background: ${listItem.bgColor @ context='styleToken'}">
+              <div class="bgIcon">
+                <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=listItem.bgIcon}" />
+                <img src="${listItem.bgIcon}" alt="${listItem.navTitle}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+              </div>
+              <a class="navTitle">${listItem.navTitle}</a>
+              <div class="datahover">
+                <a href="${listItem.navTitleLink @extension='html'}" class="nav-preTitle">${listItem.navTitle}</a>
+                <a href="${listItem.navSubTitleLink @extension='html'}" class="nav-subTitle">${listItem.navSubtitle}
+                </a>
+                <a href="${listItem.navSubTitleLink @extension='html'}" class="nav-desc">
+                  ${listItem.navDesc}
+                </a>
+              </div>
+              <a href="${listItem.ctaLink @extension='html'}" class="nav-read-more">${listItem.navCta}</a>
+            </div>
+          </sly>
+        </sly>
+      </sly>
+    </div>
+</div>
+
+<div class="sixColorDivider"><span class="dark-blue"></span><span class="blue"></span><span class="light-blue"></span><span
+      class="dark-red"></span><span class="red"></span><span class="light-red"></span>
+  </div>

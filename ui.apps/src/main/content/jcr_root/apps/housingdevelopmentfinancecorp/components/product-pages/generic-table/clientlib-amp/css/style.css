@@ -1,0 +1,177 @@
+#rates-offers-block .product-title-common h2 {
+    margin-top: 0px;
+}
+
+.bg-wrapper>.cmp-container {
+    margin-top: 40px;
+    padding: 40px 0;
+    background:#F8F8F8;
+}
+
+.generic-table-heading h3 {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.generic-table-heading h3 b {
+    font-weight: 700;
+}
+
+.a-trte table tbody tr th,
+.a-trte table thead th {
+    border-right: 1px solid #e0e0e0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    padding: 15px 35px;
+    vertical-align: middle;
+    background-color: #003d72;
+}
+.a-trte table thead tr:first-child th, .a-trte table tbody tr:first-child th {
+border-right: 1px solid rgba(0, 0, 0, 0.141);
+    }
+
+.generic-table.two-columns-table .a-rteTable .a-trte table tbody th, .generic-table.two-columns-table .a-rteTable .a-trte table thead th {
+    width: 50vw;
+}
+
+.a-trte table tbody tr {
+    border-bottom: 1px solid rgb(112 112 112/14%);
+}
+
+.a-trte table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.a-trte table {
+
+    box-shadow: 0px 3px 20px rgba(0, 0, 0, .161);
+    text-align: center;
+}
+
+.a-trte table tbody tr td {
+    background-color: #fff;
+    border-right: 1px solid #e0e0e0;
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    padding: 15px 30px;
+    vertical-align: middle;
+}
+
+.a-fac .a-trte table thead tr:first-child th:last-child, .a-fac .a-trte table tbody tr:first-child th:last-child, .a-fac .a-trte table tbody tr td:last-child {
+    border-right: unset;
+}
+.a-trte {
+    box-shadow: 0px 3px 20px rgba(0, 0, 0, .161);
+    overflow-x: scroll;
+}
+
+.a-trte::-webkit-scrollbar {
+    height: 8px;
+    background: #fff;
+}
+
+.a-trte::-webkit-scrollbar-thumb {
+    background: #b2b2b2;
+    border-radius: 20px;
+}
+
+.a-rteTable .a-tHead {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.a-rteTable .a-tDisc{
+	margin: 28px 0 20px;
+}
+
+.a-rteTable .a-tDisc p{
+    color: #4c4c4c;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 27px;
+	text-align: center;
+}
+
+.a-rteTable .a-tDisc p .arrow-anchor{
+    font-weight: 600;
+    margin-top: 5px;
+    text-align: center;
+    color: #004c8f;
+    display: inline-block;
+    border-bottom: 1px dashed;
+    margin-left: 5px;
+    outline: none;
+}
+
+.a-rteTable .a-quote .a-qotBtn {
+	background-color: #004c8f;
+    border: 1px solid #004c8f;
+    border-radius: 4px;
+    color: #fff;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    margin: 42px 0 10px;
+    padding: 10px 24px;
+    transition: all .5s linear;
+}
+.a-rteTable .a-quote .a-qotBtn::after {
+    -webkit-font-smoothing: antialiased;
+    content: "\e931";
+    display: inline-block;
+    font-family: 'icomoon';
+    font-size: 16px;
+    font-weight: 900;
+    margin-left: 10px;
+    transform: translateY(2px);
+    line-height: normal;
+}
+.a-rteTable .a-quote{
+	text-align: center;
+}
+.a-trte table tbody tr td b{
+	font-weight: 600;
+}
+
+.generic-table.two-columns-table .a-rteTable .a-trte table tbody tr:nth-child(2) th, .generic-table.two-columns-table .a-rteTable .a-trte table thead tr:nth-child(2) th {
+    background-color: #f3f3f3;
+    border-bottom: 1px solid #003d72;
+    color: #000;
+    font-size: 18px;
+} 
+
+.a-fac .a-trte table tbody tr th, .a-fac .a-trte table thead th {
+    border-right: 1px solid rgb(112 112 112/14%);
+
+}
+
+@media screen and (min-width: 450px){
+.container.responsivegrid .cmp-container .generic-table.table-revamp .a-trte table {
+    width: 100%;
+}
+}
+
+.a-trte table tbody tr td:last-child{
+        border-right: unset;
+}
+
+.container.responsivegrid .cmp-container .generic-table.table-revamp.fees-and-charges {
+    margin-bottom: 30px;
+}
+
+.container.responsivegrid.table-title-center .cmp-container {
+    text-align: center;
+    margin-bottom: 20px;
+    display: flow-root;
+}

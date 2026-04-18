@@ -1,0 +1,98 @@
+<div class="white-wrapper">
+  <div class="filter-text">
+    <h3>${properties.filterTitle}</h3>
+  </div>
+  <div class="loanRequirements">
+    <div class="residentNriTab">
+      <div class="labelFilter">
+        <p>${properties.filterLabel}</p>
+      </div>
+      <div class="tabsForFilter">
+        <sly data-sly-list.filterTabsList="${resource.children}">
+          <sly data-sly-test="${filterTabsList.name == 'filterList'}">
+            <sly data-sly-list.filterTabsListItem="${filterTabsList.children}">
+              <a href="#" class="filterTabs ${filterTabsListItem.checkForActiveTab ? 'active' : '' }"
+                data-target="${filterTabsListItem.tabTarget @ context='text'}">${filterTabsListItem.tabName}</a>
+            </sly>
+          </sly>
+        </sly>
+      </div>
+    </div>
+    <div id="country-dropdown-option">
+      <div
+        class="form-item js-form-item form-type-select js-form-type-select form-item-product js-form-item-product form-group">
+        <label for="edit-country" class="control-label">${properties.countryDropdownLabel}</label>
+        <div class="select-wrapper">
+          <select class="checklist-product-form-field form-select form-control" id="edit-country" name="country">
+            <sly data-sly-list.dropdownListMf="${resource.children}">
+              <sly data-sly-test="${dropdownListMf.name == 'dropdownList'}">
+                <sly data-sly-list.dropdownListItem="${dropdownListMf.children}">
+                  <option value="${dropdownListItem.dropdownOptionValue}"
+                    selected="${productDropdownMfItem.checkForSelected}" data-generic-xf="${productDropdownMfItem.genericXf @ context='text'}">
+                    ${dropdownListItem.dropdownOptions}</option>
+                </sly>
+              </sly>
+            </sly>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="salariedSelfEmployed" data-sly-test="${properties.employeeLabel}">
+      <div class="labelFilter">
+        <p>${properties.employeeLabel}</p>
+      </div>
+      <div class="tabsForFilter">
+        <sly data-sly-list.filterTabsList="${resource.children}">
+          <sly data-sly-test="${filterTabsList.name == 'filterSalariedList'}">
+            <sly data-sly-list.filterTabsListItem="${filterTabsList.children}">
+              <a href="#" class="filterTabs ${filterTabsListItem.checkForActiveTab ? 'active' : '' }"
+                data-target="${filterTabsListItem.employeeTabTarget @ context='text'}">${filterTabsListItem.employeeTabName}</a>
+            </sly>
+          </sly>
+        </sly>
+      </div>
+    </div>
+    <div id="product-dropdown-option">
+      <div
+        class="form-item js-form-item form-type-select js-form-type-select form-item-product js-form-item-product form-group">
+        <label for="edit-product" class="control-label">${properties.productDropdownLabel}</label>
+        <div class="select-wrapper">
+          <select class="checklist-product-form-field form-select form-control" id="edit-product" name="product">
+            <sly data-sly-list.productDropdownMf="${resource.children}">
+              <sly data-sly-test="${productDropdownMf.name == 'productDropdownList'}">
+                <sly data-sly-list.productDropdownMfItem="${productDropdownMf.children}">
+                  <option value="${productDropdownMfItem.dropdownProductValue}"
+                    selected="${productDropdownMfItem.checkForSelected}" data-generic-xf="${productDropdownMfItem.genericXf @ context='text'}">${productDropdownMfItem.dropdownProductOptions}
+                  </option>
+                </sly>
+              </sly>
+            </sly>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div id="product-resident-dropdown-option">
+      <div
+        class="form-item js-form-item form-type-select js-form-type-select form-item-product js-form-item-product form-group">
+        <label for="edit-product" class="control-label">${properties.productDropdownLabel}</label>
+        <div class="select-wrapper">
+          <select class="checklist-product-form-field form-select form-control" id="edit-product" name="product">
+            <sly data-sly-list.productResidentDropdownMf="${resource.children}">
+              <sly data-sly-test="${productResidentDropdownMf.name == 'productResidentDropdownList'}">
+                <sly data-sly-list.productResidentDropdownMfItem="${productResidentDropdownMf.children}">
+                  <option value="${productResidentDropdownMfItem.dropdownResidentProductValue}"
+                    selected="${productResidentDropdownMfItem.checkForSelected}" data-generic-xf="${productResidentDropdownMfItem.genericXf @ context='text'}">${productResidentDropdownMfItem.dropdownResidentProductOptions}
+                  </option>
+                </sly>
+              </sly>
+            </sly>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="filterButton">
+    <a href="${properties.aLink}" class="filter-btn-link white-arrow-btn"
+      title="${properties.aTitle}">${properties.aText}</a>
+  </div>
+</div>

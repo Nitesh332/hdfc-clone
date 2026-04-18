@@ -1,0 +1,23 @@
+<style data-sly-test="${wcmmode.edit}">
+  .container.loan-modal {
+    display: block;
+    position: static;
+    opacity: 1;
+  }
+</style>
+
+<div class="need-loan-quote-wrapper">
+  <div class="need-loan-quote-form-wrapper">
+    <form action="#" class="need-loan-quote-form">
+      <label for="loan-amt-quote" data-sly-test.inputTest="${properties.inputLabel}">${properties.inputLabel}</label>
+      <div class="need-loan-inp-wrap">
+        <div class="need-loan-inp-div" data-sly-test="${inputTest}">
+          <input type="text" name="loan-amt-quote" id="loan-amt-quote" value="${properties.valueAmount}" min="0"
+            max="${properties.maxValue}">
+          <span class="error-txt"></span>
+        </div>
+        <button type="submit" class="get-call-btn" id="need-quote-btn" title="${properties.getQuoteBtn}" data-sly-test="${properties.getQuoteBtn}">${properties.getQuoteBtn}</button>
+      </div>
+    </form>
+  </div>
+</div>

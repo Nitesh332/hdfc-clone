@@ -1,0 +1,137 @@
+.customer-voice {
+    margin: 0 150px;
+    max-width: 916px;
+    position: relative;
+    text-align: center;
+    padding: 40px 0;
+    display: flex !important;
+
+    @media screen and (max-width:768px) {
+        align-items: center;
+        background-color: #fff;
+        border: solid 1px #ccc;
+        border-radius: 3px;
+        box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+        min-height: 350px;
+        margin: 0 10px 0;
+        padding: 28px 21px;
+        position: relative;
+        z-index: -1;
+    }
+
+    h4 {
+        font-size: 33px;
+        font-weight: 300;
+        line-height: 1.3;
+        margin: 0 0 35px;
+        word-break: break-word;
+
+        @media screen and (max-width:768px) {
+            font-size: 22px;
+        }
+
+        &::before {
+            color: #f1f1f1;
+            content: "\f10d";
+            font-family: 'FontAwesome';
+            font-size: 117px;
+            left: -35px;
+            position: absolute;
+            top: -25px;
+            z-index: -1;
+            font-weight: 500;
+
+            @media screen and (max-width:768px) {
+                font-size: 66px;
+                left: 10px;
+                top: 8px;
+            }
+        }
+    }
+
+    p {
+        font-size: 20px;
+        line-height: 1.38;
+
+        @media screen and (max-width:768px) {
+            font-size: 16px;
+        }
+    }
+}
+
+.customer-voice-container {
+    .cmp-container {
+        max-width: 1215px;
+        margin: 0 auto 75px;
+
+        @media screen and (max-width:768) {
+            margin: 0 auto 50px;
+        }
+    }
+
+    .slick-prev {
+        background: none;
+        border: none;
+        color: transparent;
+        left: -68px;
+        padding: 0;
+        position: absolute;
+        text-align: center;
+        top: 40%;
+        width: 25px;
+        z-index: 1;
+        font-size: 0;
+
+        &::before {
+            color: #000;
+            content: "\e90b";
+            display: inline-block;
+            font-family: "icomoon";
+            font-size: 32px;
+            vertical-align: middle;
+            transform: rotate(180deg);
+
+            @media screen and (max-width:768px) {
+                font-size: 20px;
+            }
+        }
+
+        @media screen and (max-width:1400px) {
+            left: -20px;
+        }
+    }
+
+    .slick-next {
+        background: none;
+        border: none;
+        color: transparent;
+        right: -60px;
+        padding: 0;
+        position: absolute;
+        text-align: center;
+        top: 40%;
+        width: 25px;
+        z-index: 1;
+        font-size: 0;
+
+        &::before {
+            color: #000;
+            content: "\e90b";
+            display: inline-block;
+            font-family: "icomoon";
+            font-size: 32px;
+            vertical-align: middle;
+
+            @media screen and (max-width:768px) {
+                font-size: 20px;
+            }
+        }
+
+        @media screen and (max-width:1400px) {
+            right: -20px;
+        }
+    }
+    .slick-disabled{
+        opacity: 0.5;
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "schedulerExpression": "0 0 9-18 ? * MON-SAT *",
+  "schedulerStart": "false",
+  "schedulerConcurrent": "false",
+  "myParameter": ""
+}

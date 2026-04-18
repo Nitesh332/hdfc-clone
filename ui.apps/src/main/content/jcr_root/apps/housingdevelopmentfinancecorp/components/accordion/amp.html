@@ -1,0 +1,18 @@
+<amp-accordion class="sample cmp-accordion a-faqAcc" expand-single-section animate data-cmp-is="accordion"
+  data-cmp-data-layer="${accordion.data.json}"
+  data-placeholder-text="${wcmmode.edit && 'Please drag Accordion item components here' @ i18n}"
+  data-sly-use.accordion="com.adobe.cq.wcm.core.components.models.Accordion">
+  <section data-sly-test="${accordion.items.size > 0}" data-sly-repeat.item="${accordion.items}"
+    class="cmp-accordion__item a-accItem" data-cmp-hook-accordion="item" data-cmp-data-layer="${item.data.json}"
+    id="${item.id}"  data-sly-attribute.expanded="${properties.checkAccdExpanded == 'true' ? itemList.first : ''}">
+    <h3 data-sly-element="${accordion.headingElement @ context='elementName'}" class="a-accHead cmp-accordion__header" >
+      <span class="cmp-accordion__title">${item.title}</span>
+      <span class="cmp-accordion__icon"></span>
+    </h3>
+    <div
+      class="cmp-accordion__panel${item.name in accordion.expandedItems ? ' cmp-accordion__panel--expanded' : ' cmp-accordion__panel--hidden'} a-accDesc"
+      data-sly-resource="${item.name @ decorationTagName='div'}" data-cmp-hook-accordion="panel" role="region"
+      aria-labelledby="${item.id}-button"></div>
+  </section>
+
+</amp-accordion>

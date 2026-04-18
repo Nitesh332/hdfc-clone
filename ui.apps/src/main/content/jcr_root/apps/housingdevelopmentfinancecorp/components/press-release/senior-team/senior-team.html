@@ -1,0 +1,37 @@
+<sly data-sly-test.searchPath="${properties.contentRef}"></sly>
+<sly data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.ManagementTeamSlingModel' @searchPath='/content/dam/housingdevelopmentfinancecorp/content-fragments/senior-management-team',ascDesc='desc'}"/>
+<sly data-sly-list.child="${testModel.managementTeamModelsData}">
+  <div class="teaser profile-teaser senior-team-card" data-title="${child.mangementTeamMemberName @ context='text'}"
+    data-ctabtn="${child.ctaText @ context='text'}" data-ctalink="${child.ctaLink @ context='uri'}" data-imgpath="${child.managementTeamMemberImage @ context='uri'}"
+    data-description="${child.managementTeamMemberDescription @context='html'}">
+    <div class="cmp-teaser">
+      <div class="cmp-teaser__image">
+        <div class="cmp-image">
+          <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=child.managementTeamMemberImage}" />
+          <img data-src="${child.managementTeamMemberImage @ context='uri'}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" class="cmp-image__image lozad" alt="View Profile">
+          <div class="caption">
+            <div class="team-member-profile">View Profile</div>
+          </div>
+        </div>
+      </div>
+      <div class="cmp-teaser__content">
+        <div class="cmp-teaser__pretitle">
+          ${child.mangementTeamMemberName}
+        </div>
+        <h2 class="cmp-teaser__title">${child.managementTeamMemberDesignation}</h2>
+      </div>
+    </div>
+  </div>
+</sly>
+
+
+<div class="team-profile-popup" id="senior-team-popup">
+  <div class="nested-child">
+    <button type="button" class="button-close" data-close-popup="close">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div class="team-profile-content" id="senior-team-popup-content">
+
+    </div>
+  </div>
+</div>

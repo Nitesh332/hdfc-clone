@@ -1,0 +1,991 @@
+.tabs.panelcontainer.buyers-guide-tab {
+
+    .title.orange-border-title {
+
+        .cmp-title__text {
+            font-size: 40px;
+            font-weight: 700;
+            margin: 0 0 20px 0px;
+            position: relative;
+            color: #004C8F;
+
+            @media only screen and (max-width: 992px) {
+                margin: 0 0 24px 0;
+                font-size: 24px;
+            }
+        }
+      
+        &.center-title {
+            .cmp-title__text {
+                @media only screen and (max-width: 768px) {
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    .title.center-title {
+        .cmp-title__text {
+            @media only screen and (max-width: 768px) {
+                text-align: center;
+            }
+        }
+    }
+
+    .title.home-loan-pricing-title {
+        margin-top: 140px;
+    }
+
+    .title.pink-bottom-title.orange-border-title {
+        text-align: left;
+
+        .cmp-title__text {
+            padding-bottom: 40px;
+            margin-bottom: 20px;
+            margin-top: 0;
+
+            @media only screen and (max-width: 992px) {
+                padding-bottom: 20px;
+                margin-bottom: 10px;
+            }
+        }
+    }
+
+    .title.pink-bottom-title {
+        text-align: center;
+
+        @media only screen and (max-width: 768px) {
+            text-align: left;
+        }
+
+        .cmp-title__text {
+            display: block;
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 1.5;
+            margin: 80px auto 35px;
+            position: relative;
+            display: inline-block;
+            color: #004C8F;
+
+            @media only screen and (max-width: 992px) {
+                margin: 60px auto 15px;
+                font-size: 25px;
+            }
+
+            &::before {
+                content: unset;
+            }
+        }
+    }
+
+    .title.buyer-guide-mr {
+        .cmp-title__text {
+            margin-bottom: 0px;
+        }
+    }
+
+    .cmp-tabs {
+        background: #F2F2F2;
+    }
+
+    .cmp-tabs__tablist {
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+
+
+        @media only screen and (max-width: 1200px) {
+            padding: 0 20px;
+        }
+
+        @media only screen and (max-width: 992px) {
+            display: block;
+            width: 100%;
+            overflow-x: scroll;
+            white-space: nowrap;
+            height: 71px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            height: 52px;
+        }
+
+        li {
+            position: relative;
+            padding: 13px 57px;
+            width: 305px;
+            border: none;
+            font-weight: 400;
+            font-size: 14px;
+            color: #666666;
+            display: block;
+            line-height: 24px;
+            text-align: left;
+
+
+            &:last-child {
+                margin: 0;
+            }
+
+            @media only screen and (max-width: 992px) {
+                width: auto;
+                height: auto;
+                display: inline-block;
+            }
+
+            @media only screen and (max-width: 768px) {
+                font-size: 14px;
+                padding: 13px 20px;
+            }
+        }
+
+        li.cmp-tabs__tab--active {
+            opacity: 1;
+            color: #004C8F;
+            border-bottom: 2px solid #004C8F;
+            font-weight: 600;
+        }
+    }
+
+    .container.responsivegrid.left-border-title {
+        .cmp-container {
+            .teaser .cmp-teaser {
+                .cmp-teaser__content {
+                    .cmp-teaser__title {
+                        font-size: 32px;
+                        margin-bottom: 15px;
+                        padding-left: 0px;
+                        color: #004C8F;
+                        line-height: 44px;
+                        margin-right: 6px;
+
+                        @media only screen and (max-width: 992px) {
+                            font-size: 21px;
+                        }
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 20px;
+                            padding: 0;
+                            line-height: 22px;
+                            margin-bottom: 22px;
+                            margin-right: 0;
+                        }
+
+                        &::after {
+                            content: unset;
+                        }
+                    }
+
+                    .cmp-teaser__description {
+                        ol {
+                            list-style-type: decimal;
+                            overflow: unset;
+                            background: unset;
+                            padding: 0 20px 0 0;
+                            margin: 7px 0 0 10px;
+                            height: auto;
+
+                            li {
+                                display: list-item;
+                                margin-left: 10px;
+                                font-size: 18px;
+                                font-weight: 400;
+                                opacity: 1;
+                                width: auto;
+                                padding: 5px 2px;
+                                white-space: normal;
+                                color: #000000;
+                                line-height: 27px;
+
+                                &::before {
+                                    content: unset;
+                                }
+
+                                &::marker {
+                                    color: #004C8F;
+                                }
+
+                                @media only screen and (max-width: 768px) {
+                                    line-height: 21px;
+                                    font-size: 14px;
+                                }
+
+                                ol {
+                                    padding-left: 12px;
+                                    list-style: lower-alpha;
+
+                                    @media only screen and (max-width: 768px) {
+                                        padding-right: 10px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .teaser.blue-bg-black-title {
+                .cmp-teaser {
+                    .cmp-teaser__content {
+                        .cmp-teaser__title {
+                            color: #333333;
+                            font-size: 32px;
+                            font-weight: 700;
+                            line-height: 44px;
+                        }
+                    }
+                }
+            }
+
+            .teaser.gray-numbered-ordered-list {
+                .cmp-teaser__content {
+
+                    .cmp-teaser__description {
+                        ul {
+                            text-align: left;
+                            vertical-align: top;
+                            margin-top: 16px;
+
+                            @media only screen and (max-width: 768px) {
+                                margin: 22px 0 0;
+                                padding: 0;
+                            }
+
+                            li {
+                                position: relative;
+                                padding-left: 25px;
+                                padding-bottom: 16px;
+                                display: inline-block;
+                                vertical-align: top;
+                                width: 100%;
+                                font-size: 18px;
+                                line-height: 27px;
+
+                                @media only screen and (max-width: 992px) {
+                                    font-size: 15px;
+                                    padding-bottom: 16px;
+                                }
+
+                                @media only screen and (max-width: 768px) {
+                                    counter-increment: li;
+                                    display: block;
+                                    padding: 0 0 25px 35px;
+                                    font-size: 14px;
+                                    color: #000;
+                                    opacity: 1;
+                                    font-weight: 400;
+                                    width: auto;
+                                    line-height: 21px;
+                                    margin-right: 0;
+
+                                    &:last-child {
+                                        padding-bottom: 0;
+                                    }
+                                }
+
+
+                                &::before {
+                                    color: #004C8F;
+                                    content: "";
+                                    font-family: icomoon;
+                                    font-size: 15px;
+                                    font-weight: 400;
+                                    left: 0;
+                                    position: absolute;
+                                    top: 2px;
+
+                                    @media only screen and (max-width:768px) {
+                                        background: #ddd;
+                                        border-radius: 50%;
+                                        color: #004c8f;
+                                        content: "";
+                                        display: inline-block;
+                                        height: 25px;
+                                        margin: 0 10px 0 0;
+                                        position: absolute;
+                                        text-align: center;
+                                        width: 25px;
+                                        font-size: 13px;
+                                        padding: 2px 0;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .teaser.why-should-you {
+        margin: 70px 0px;
+
+
+        @media only screen and (max-width: 992px) {
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        .cmp-teaser {
+            display: flex;
+            gap: 60px;
+
+            @media only screen and (max-width: 1200px) {
+                gap: 45px;
+            }
+
+            @media only screen and (max-width: 992px) {
+                gap: 25px;
+            }
+
+            .cmp-teaser__image {
+                @media only screen and (max-width: 992px) {
+                    display: none;
+                }
+
+                .cmp-image__image {
+                    max-width: 554px;
+                    min-width: 540px;
+
+                    @media only screen and (max-width: 1200px) {
+                        min-width: 500px;
+                    }
+
+                }
+
+            }
+
+            .cmp-teaser__content {
+                margin-right: 10px;
+                word-break: break-word;
+
+                @media only screen and (max-width: 992px) {
+                    margin-right: 0;
+                }
+
+                .cmp-teaser__title {
+                    font-size: 32px;
+                    font-weight: 700;
+                    margin: 0 auto 16px;
+                    display: inline-block;
+                    line-height: 44px;
+                    pointer-events: none;
+
+                    @media only screen and (max-width: 992px) {
+                        font-size: 25px;
+                    }
+
+                    @media only screen and (max-width: 768px) {
+                        line-height: 21px;
+                        font-size: 20px;
+                    }
+                }
+
+                .cmp-teaser__description {
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 28px;
+
+
+                    p {
+
+                        &:not(:first-child) {
+                            margin-top: 20px;
+                        }
+
+                        a {
+                            font-weight: 400;
+                            color: #004C8F;
+                        }
+                    }
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 14px;
+                        margin-top: 0;
+                        margin-bottom: 40px;
+                        line-height: 21px;
+                        display: inline;
+                    }
+
+                    ul {
+                        text-align: left;
+                        vertical-align: top;
+                        margin-top: 16px;
+
+                        @media only screen and (max-width: 768px) {
+                            margin-top: 22px;
+                        }
+
+                        li {
+                            position: relative;
+                            padding-left: 25px;
+                            padding-bottom: 16px;
+                            display: inline-block;
+                            vertical-align: top;
+                            width: 100%;
+                            font-size: 18px;
+                            line-height: 27px;
+
+                            @media only screen and (max-width: 992px) {
+                                font-size: 15px;
+                                padding-bottom: 16px;
+                            }
+
+                            @media only screen and (max-width: 768px) {
+                                font-size: 14px;
+                                line-height: 21px;
+                            }
+
+                            &:last-child {
+                                padding-bottom: 0;
+                            }
+
+                            &::before {
+                                color: #004C8F;
+                                content: "";
+                                font-family: icomoon;
+                                font-size: 15px;
+                                font-weight: 400;
+                                left: 0;
+                                position: absolute;
+                                top: 2px;
+                            }
+                        }
+                    }
+
+                    a {
+                        color: #004C8F;
+                        font-weight: 600;
+
+                        &:hover {
+                            text-decoration: underline;
+                        }
+                    }
+
+                    b {
+                        text-align: initial;
+                        font-weight: 700;
+                    }
+                }
+            }
+        }
+
+        @media only screen and (max-width: 768px) {
+
+            &.reverse-image-description {
+                .cmp-teaser {
+                    flex-direction: column-reverse;
+                }
+            }
+        }
+    }
+
+    .teaser.why-should-you.mr-top30 {
+        .cmp-teaser {
+            .cmp-teaser__content {
+                .cmp-teaser__description {
+                    margin-top: 30px;
+                }
+            }
+        }
+    }
+
+    .container.responsivegrid.background-blue {
+        background: #F0F6FB;
+        padding: 60px 0;
+
+        @media only screen and (max-width: 992px) {
+            padding: 40px 0;
+        }
+
+        .left-side-image {
+            margin: 0;
+        }
+
+        &.blue-title {
+
+            .cmp-container {
+
+                .title {
+                    display: none;
+
+                    @media only screen and (max-width: 992px) {
+                        display: block;
+                    }
+                }
+
+                @media only screen and (max-width: 992px) {
+
+                    .teaser .cmp-teaser .cmp-teaser__content {
+                        .cmp-teaser__title {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .container.responsivegrid.bg-blue-margin {
+        padding-top: 0px;
+    }
+
+
+    .teaser.advantages-teaser {
+
+        .cmp-teaser__content {
+            text-align: center;
+
+            @media only screen and (max-width: 768px) {
+                padding: 0 5px 0 0;
+            }
+
+            @media only screen and (max-width: 380px) {
+                padding: 0 3px 0 0;
+            }
+
+            .cmp-teaser__title {
+                display: block;
+                font-size: 40px;
+                font-weight: 700;
+                line-height: 60px;
+                margin: auto auto 16px;
+                position: relative;
+                display: inline-block;
+                z-index: 0;
+                color: #004C8F;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 24px;
+                    margin: auto auto 15px;
+                    line-height: 27px;
+                }
+            }
+
+            .cmp-teaser__description {
+                font-size: 18px;
+                text-align: center;
+                line-height: 27px;
+                font-weight: 400;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 15px;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 14px;
+                }
+
+                ul {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    margin: 60px auto 0;
+                    text-align: left;
+                    vertical-align: top;
+                    gap: 0 60px;
+                    width: 97%;
+
+                    @media only screen and (max-width: 992px) {
+                        display: block;
+                        margin: 16px auto 0;
+                        width: 100%;
+                    }
+
+                    li {
+                        position: relative;
+                        padding-left: 25px;
+                        padding-bottom: 30px;
+                        display: inline-block;
+                        vertical-align: top;
+                        width: 100%;
+                        line-height: 28px;
+                        font-weight: 400;
+                        font-size: 18px;
+
+                        @media only screen and (max-width: 992px) {
+                            font-size: 15px;
+                            padding-bottom: 16px;
+                        }
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 14px;
+                            line-height: 21px;
+                        }
+
+                        &::before {
+                            color: #004C8F;
+                            content: "";
+                            font-family: icomoon;
+                            font-size: 16px;
+                            font-weight: 400;
+                            left: -1px;
+                            position: absolute;
+                            top: 0;
+                        }
+                    }
+                }
+
+                a {
+                    color: #004C8F;
+
+                    &:hover {
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+
+    .teaser.left-side-image {
+        @media only screen and (max-width: 992px) {
+            margin-top: 40px;
+            margin-bottom: 0;
+        }
+
+        .cmp-teaser {
+
+            @media only screen and (max-width: 992px) {
+                flex-direction: column;
+
+                .container.responsivegrid.customer-voice-container.background-blue {
+                    margin-top: 40px;
+                }
+            }
+
+            .cmp-teaser__image {
+                @media only screen and (max-width: 992px) {
+                    display: block;
+                }
+
+                .cmp-image__image {
+
+                    @media only screen and (max-width: 1200px) {
+                        min-width: 500px;
+                    }
+
+                    @media only screen and (max-width: 1120px) {
+                        min-width: 400px;
+                    }
+
+                    @media only screen and (max-width: 992px) {
+                        min-width: 100%;
+                    }
+                }
+            }
+
+            .cmp-teaser__content {
+                box-shadow: none;
+                padding: 0;
+            }
+        }
+    }
+
+    .teaser.right-side-image {
+        margin: 70px 0;
+
+        @media only screen and (max-width: 992px) {
+            margin: 50px 0;
+        }
+
+        .cmp-teaser {
+            flex-direction: row-reverse;
+            gap: 50px;
+
+            @media only screen and (max-width: 992px) {
+                flex-direction: column;
+            }
+
+            @media only screen and (max-width: 768px) {
+                gap: 40px;
+            }
+
+            .cmp-teaser__image {
+                @media only screen and (max-width: 992px) {
+                    display: block;
+                }
+
+                .cmp-image__image {
+
+                    @media only screen and (max-width: 1200px) {
+                        min-width: 500px;
+                    }
+
+                    @media only screen and (max-width: 1120px) {
+                        min-width: 400px;
+                    }
+
+                    @media only screen and (max-width: 992px) {
+                        min-width: 100%;
+                    }
+                }
+            }
+
+            .cmp-teaser__content {
+                margin-right: 0;
+
+                @media only screen and (max-width: 992px) {
+                    margin-left: 0;
+                    box-shadow: none;
+                    padding: 0;
+                }
+            }
+        }
+
+        ~.anchor-btn {
+            .white-arrow-btn {
+                font-weight: 500;
+                &::after {
+                    -webkit-font-smoothing: antialiased;
+                    content: "";
+                    display: inline-block;
+                    font-family: Font Awesome\ 6 Free;
+                    font-size: 15px;
+                    font-weight: 600;
+                    margin-left: 10px;
+                    text-rendering: auto;
+                }
+
+                @media screen and (max-width: 768px) {
+                    padding: 2px 10px;
+                    font-weight: 500;
+                }
+                @media screen and (max-width: 372px) {
+                    font-size: 14px;
+                }
+            }
+
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .teaser.why-should-you.teaser.right-side-image {
+            margin: 40px 0 40px;
+        }
+    }
+
+    .teaser.right-side-mr-top {
+        margin-top: 0px;
+        margin-bottom: 70px;
+    }
+
+    .teaser.bg-blue-spacing {
+        margin: 0px;
+    }
+
+    .teaser.left-side-img-mr {
+        margin: 0px 0px 80px;
+    }
+
+    .teaser.affordable-home-loan {
+        margin: 80px 0 32px;
+    }
+
+    .tabs.panelcontainer.loan-types-tab {
+
+        .cmp-tabs {
+            background: inherit;
+        }
+
+        ol {
+            background: unset;
+            padding: 0;
+
+            @media only screen and (max-width: 992px) {
+                padding: 0 0;
+            }
+
+            @media only screen and (max-width: 768px) {
+                height: 52px;
+            }
+
+            li {
+                width: auto;
+
+                @media only screen and (max-width: 768px) {
+                    padding: 13px 57px;
+                }
+            }
+        }
+
+        .text {
+            .cmp-text {
+                font-size: 18px;
+                padding: 30px 0 0;
+                line-height: 28px;
+                font-weight: 400;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 14px;
+                    padding: 15px 0;
+                    line-height: 21px;
+                }
+
+                ul {
+                    text-align: left;
+                    vertical-align: top;
+
+                    li {
+                        position: relative;
+                        padding-left: 35px;
+                        padding-bottom: 25px;
+                        display: inline-block;
+                        vertical-align: top;
+                        width: 100%;
+                        font-size: 18px;
+
+                        @media only screen and (max-width: 992px) {
+                            font-size: 15px;
+                            padding-bottom: 16px;
+                        }
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 14px;
+                        }
+
+                        &::before {
+                            color: #004C8F;
+                            content: "";
+                            font-family: icomoon;
+                            font-size: 22px;
+                            font-weight: 400;
+                            left: 0;
+                            position: absolute;
+                            top: 0;
+                        }
+                    }
+                }
+
+                a {
+                    color: #004C8F;
+
+                    b {
+                        font-weight: 700;
+                        color: #004C8F;
+                    }
+
+                    u {
+                        color: #004C8F;
+                    }
+                }
+            }
+        }
+    }
+
+    .teaser.why-should-you.small-redirection-font {
+        .cmp-teaser__content {
+            .cmp-teaser__title {
+                color: #004C8F;
+            }
+
+            .cmp-teaser__description {
+                p {
+                    a {
+                        sup {
+                            color: #004C8F;
+                            font-size: 13px;
+                        }
+                    }
+
+                    sup {
+                        font-size: 11px;
+                        color: #003D72;
+                    }
+
+                    a {
+                        font-size: 14px;
+                        color: #003D72;
+                        font-weight: 400;
+                        line-height: 21px;
+                    }
+                }
+            }
+        }
+    }
+
+    .teaser.why-should-you.center-title {
+        .cmp-teaser__content {
+            .cmp-teaser__title {
+                @media screen and (max-width: 768px) {
+                    display: block;
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    .buyer-guide-extended-teaser.teaser.why-should-you.teaser {
+
+        .buyer-teaser-extended-mobileimg {
+            display: none;
+
+            @media only screen and (max-width: 768px) {
+                display: block;
+                width: 100%;
+            }
+
+            +.cmp-teaser__image {
+                @media only screen and (max-width: 768px) {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+.tabs.panelcontainer.buyers-guide-tab .tabs.panelcontainer.loan-types-tab.loan-types-extended ol li {
+    width: 30%;
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 700;
+
+    @media screen and (max-width: 992px) {
+        width: auto;
+    }
+
+    &.cmp-tabs__tab--active::before {
+        width: 81%;
+    }
+}
+
+.tabs.panelcontainer.buyers-guide-tab .tabs.panelcontainer.loan-types-tab.loan-types-extended {
+    margin-bottom: 95px;
+
+    @media screen and (max-width: 992px) {
+        margin-bottom: 20px;
+    }
+}
+
+.container.responsivegrid.category-banner-flex .cmp-container .banner-teaser.teaser.category-banner-content.banner-guide-content .cmp-teaser .cmp-teaser__action-container {
+    display: flex;
+    gap: 15px;
+
+    @media screen and (max-width: 768px) {
+        padding: 6px 0px;
+
+    }
+}
+
+
+@media only screen and (max-width: 992px) {
+    .container.responsivegrid.customer-voice-container.background-blue {
+        margin-top: 40px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+
+    .tabs.panelcontainer.buyers-guide-tab .container.responsivegrid.left-border-title .cmp-container .teaser {
+
+        &.black-title-mobile,
+        &.reverse-image-description {
+            .cmp-teaser {
+                .cmp-teaser__content {
+                    .cmp-teaser__title {
+                        color: #000000;
+                    }
+                }
+            }
+        }
+    }
+}

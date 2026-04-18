@@ -1,0 +1,44 @@
+<div class="a-hlap-slide" data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+    <amp-carousel width="auto" height="60" layout="fixed-height" type="slides" class="a-appCaro"
+        on="slideChange:baseD.toggle(index=event.index, value=true)" id="base-caro" controls>
+        <sly data-sly-list.item=${resource.children}>
+            <sly data-sly-test="${item.name == 'tabsFieldset'}">
+                <sly data-sly-list.listItem=${item.children}>
+                    <div class="a-stepCaro">
+                        <div class="stepper-tab">
+                            <p>${listItem.tabText}</p>
+                        </div>
+                    </div>
+                </sly>
+            </sly>
+        </sly>
+    </amp-carousel>
+
+
+    <div class="a-rel-dot">
+        <amp-selector id="baseD" layout="container" on="select:base-caro.goToSlide(index=event.targetOption)">
+            <sly data-sly-list.item=${resource.children}>
+                <sly data-sly-test="${item.name == 'tabsFieldset'}">
+                    <sly data-sly-list.listItem=${item.children}>
+
+                        <sly data-sly-test="${listItemList.index==0}">
+                            <div class="a-stepBox" option="${listItemList.index}" selected>
+                                <sly
+                                    data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}">
+                                </sly>
+                            </div>
+                        </sly>
+
+                        <sly data-sly-test="${listItemList.index!=0}">
+                            <div class="a-stepBox" option="${listItemList.index}">
+                                <sly
+                                    data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}">
+                                </sly>
+                            </div>
+                        </sly>
+                    </sly>
+                </sly>
+            </sly>
+        </amp-selector>
+    </div>
+</div>

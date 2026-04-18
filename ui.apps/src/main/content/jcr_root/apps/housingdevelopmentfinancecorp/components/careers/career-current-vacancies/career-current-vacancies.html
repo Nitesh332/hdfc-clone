@@ -1,0 +1,29 @@
+<div class="current-vacancies-carousel">
+
+  <sly data-sly-test.searchPath="${properties.vacancySearchPath @ context='text'}">
+  <sly data-sly-use.currentVacancyModel="${'com.housingdevelopmentfinancecorp.core.models.TestimoinialDetailsModel' @searchpath=searchPath,uploadDate='desc'}" />
+  <sly data-sly-list.child="${currentVacancyModel.TestimonialModel}">
+    <div class="slider-div">
+      <div class="job-info">
+        <div class="job-location">
+          <span class="place">${child.altTitle @ context='text'}</span>
+        </div>
+        <div class="job-title">
+          <sly data-sly-use.replaceDetailsModel="${'com.housingdevelopmentfinancecorp.core.models.ReplaceDetailsModel' @replaceValue=child.title,replaceStr='&map;,&' }" >
+            ${replaceDetailsModel.replaceValue @context='html'}
+          </sly>
+        </div>
+        <div class="job-requirement">
+          <div class="experience">
+            <sly data-sly-use.replaceDetailsModel="${'com.housingdevelopmentfinancecorp.core.models.ReplaceDetailsModel' @replaceValue=child.imageAltText,replaceStr='|,<br>' }" >
+              ${replaceDetailsModel.replaceValue @context='html'}
+            </sly>
+          </div>
+        </div>
+      </div>
+      <div class="action">
+        <a title="Apply Now" href="${child.callToActionLink @ context='text'}?position=${child.id @ context='text'}" class="apply-btn" rel="noopener" target="_blank" rel="noopener">${child.callToActionText @ context='text'}</a>
+      </div>
+    </div>
+  </sly>
+</div>

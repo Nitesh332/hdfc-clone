@@ -1,0 +1,200 @@
+<div class="a-footer">
+    <footer class="a-footDv">
+        <div class="a-footerWrap">
+            <div class="a-boxCont">
+                <div class="a-footerSec a-footerTop">
+                    <div class="a-ftLogo">
+                        <amp-img src="${properties.footerLogo}" width="178" height="35" alt="">
+                        </amp-img>
+                    </div>
+                    <div class="a-mainRdiSec"></div>
+                    <amp-accordion class="amp-accord" animate expand-single-section>
+
+                        <sly data-sly-list.footerLinks="${resource.children}">
+                            <sly data-sly-test="${footerLinks.name == 'redirectionList'}">
+                                <sly data-sly-list.footerLinksItem="${footerLinks.children}">
+
+                                    <sly data-sly-test.linksTest="${footerLinksItemList.first}">
+                                        <section class="a-bolHead">
+                                            <sly data-sly-list.footerUlItem="${footerLinksItem.children}">
+                                                <sly data-sly-test.multiList="${footerUlItem.name == 'wrapListMultifield'}">
+                                                    <sly data-sly-list.footerUlWrapItems="${footerUlItem.children}">
+                                                        <sly data-sly-test="${footerUlWrapItemsList.first}">
+    
+                                                            <header class="a-hedAcco">
+                                                                <h4>${footerUlWrapItems.liItemText}</h4>
+                                                            </header>
+                                                            <ul class="a-acdianShow panel">
+                                                                <sly data-sly-list.footerInsideLinks="${footerUlWrapItems.children}">
+                                                                    <sly data-sly-test.footerInsideTest="${footerInsideLinks.name == 'innerItemsMultifield'}">
+                                                                        <sly data-sly-list.footerInsideLinksItem="${footerInsideLinks.children}">
+                                                                            <li>
+                                                                                <sly data-sly-test="${!footerInsideLinksItem.linkId}">
+                                                                                    <a id="${footerInsideLinksItem.linkId}" href="${footerInsideLinksItem.innerLiItemUrl}" target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }" title="${footerInsideLinksItem.liItemText}">
+                                                                                    ${footerInsideLinksItem.liItemText} </a>
+                                                                                </sly>
+                                                                                <sly data-sly-test="${footerInsideLinksItem.linkId}">
+                                                                                    <a on="tap:${footerInsideLinksItem.linkId @ context = 'html'}" role tabindex="" target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }" title="${footerInsideLinksItem.liItemText}">
+                                                                                    ${footerInsideLinksItem.liItemText} </a>
+                                                                                </sly>
+                                                                            </li>
+                                                                        </sly>
+                                                                    </sly>
+                                                                </sly>
+                                                            </ul>
+                                                        </sly>
+                                                       
+                                                    </sly>
+                                                </sly>
+                                            </sly>
+                                            
+                                        </section>
+                                    </sly>
+                                    <sly data-sly-test="${linksTest}">
+                                        <section class="a-bolHead">
+                                            <sly data-sly-list.footerUlItem="${footerLinksItem.children}">
+                                                <sly data-sly-test="multiList">
+                                                    <sly data-sly-list.footerUlWrapItems="${footerUlItem.children}">
+                                                        <sly data-sly-test="${!footerUlWrapItemsList.first}">
+    
+                                                            <header class="a-hedAcco">
+                                                                <h4>${footerUlWrapItems.liItemText}</h4>
+                                                            </header>
+                                                            <ul class="a-acdianShow panel">
+                                                                <sly data-sly-list.footerInsideLinks="${footerUlWrapItems.children}">
+                                                                    <sly data-sly-test="footerInsideTest">
+                                                                        <sly data-sly-list.footerInsideLinksItem="${footerInsideLinks.children}">
+                                                                            <li>
+                                                                                <sly data-sly-test="${!footerInsideLinksItem.linkId}">
+                                                                                    <a id="${footerInsideLinksItem.linkId}" href="${footerInsideLinksItem.innerLiItemUrl}" target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }" title="${footerInsideLinksItem.liItemText}">
+                                                                                    ${footerInsideLinksItem.liItemText} </a>
+                                                                                </sly>
+                                                                                <sly data-sly-test="${footerInsideLinksItem.linkId}">
+                                                                                    <a on="tap:${footerInsideLinksItem.linkId @ context = 'html'}" role tabindex="" target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }" title="${footerInsideLinksItem.liItemText}">
+                                                                                    ${footerInsideLinksItem.liItemText} </a>
+                                                                                </sly>
+                                                                            </li>
+                                                                        </sly>
+                                                                    </sly>
+                                                                </sly>
+                                                            </ul>
+                                                        </sly>
+                                                       
+                                                    </sly>
+                                                </sly>
+                                            </sly>
+                                            
+                                        </section>
+                                    </sly>
+                                    <sly data-sly-test="${!footerLinksItemList.first}">
+                                        <section class="a-bolHead">
+                                            <sly data-sly-list.footerUlItem="${footerLinksItem.children}">
+                                                <sly data-sly-test="multiList">
+                                                    <sly data-sly-list.footerUlWrapItems="${footerUlItem.children}">
+                                                        <sly data-sly-test="${footerUlWrapItemsList.first}">
+    
+                                                            <header class="a-hedAcco">
+                                                                <h4>${footerUlWrapItems.liItemText}</h4>
+                                                            </header>
+                                                            <ul class="a-acdianShow panel">
+                                                                <sly data-sly-list.footerInsideLinks="${footerUlWrapItems.children}">
+                                                                    <sly data-sly-test="footerInsideTest">
+                                                                        <sly data-sly-list.footerInsideLinksItem="${footerInsideLinks.children}">
+                                                                            <li>
+                                                                                <sly data-sly-test="${!footerInsideLinksItem.linkId}">
+                                                                                    <a id="${footerInsideLinksItem.linkId}" href="${footerInsideLinksItem.innerLiItemUrl}" target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }" title="${footerInsideLinksItem.liItemText}">
+                                                                                    ${footerInsideLinksItem.liItemText} </a>
+                                                                                </sly>
+                                                                                <sly data-sly-test="${footerInsideLinksItem.linkId}">
+                                                                                    <a on="tap:${footerInsideLinksItem.linkId @ context = 'html'}" role tabindex="" target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }" title="${footerInsideLinksItem.liItemText}">
+                                                                                    ${footerInsideLinksItem.liItemText} </a>
+                                                                                </sly>
+                                                                            </li>
+                                                                        </sly>
+                                                                    </sly>
+                                                                </sly>
+                                                            </ul>
+                                                        </sly>
+                                                       
+                                                    </sly>
+                                                </sly>
+                                            </sly>
+                                            
+                                        </section>
+                                    </sly>
+      
+                                    
+                                </sly>
+                            </sly>
+                        </sly>
+
+                    </amp-accordion>
+                    <ul class="a-suprtTab">
+                        <h4>${properties.supportText}</h4>
+                        <ul class="a-iconWhEnq">
+                            <sly data-sly-list.supportTabList="${resource.children}">
+                                <sly data-sly-test="${supportTabList.name == 'supportTabListField'}">
+                                    <sly data-sly-list.supportTabListItem="${supportTabList.children}">
+                                        <li>
+                                            <p>${supportTabListItem.supportTextMain}</p>
+                                            <a href="${supportTabListItem.supportTextUrl}" class="needHelpPart" target="_blank">
+                                                <amp-img src="${supportTabListItem.supportTextIcon}" width="14" height="15"
+                                                    alt="${supportTabListItem.supportIconAlt}"></amp-img>
+                                                <span>${supportTabListItem.supportTextValue}</span>
+                                            </a>
+                                        </li>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </ul>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="a-footBotm">
+            <div class="a-boxCont">
+                <div class="a-botmEnqFtr">
+                    <div class="a-bolHead a-dnloApp" data-sly-test="${properties.downloadApp}">
+                        <h4>${properties.downloadApp}</h4>
+                        <ul class="a-strToInst">
+                            <sly data-sly-list.platform="${resource.children}">
+                                <sly data-sly-test="${platform.name == 'platformList'}">
+                                    <sly data-sly-list.platformItems="${platform.children}">
+                                        <li>
+                                            <a href="${platformItems.redirectToStore}" target="_blank">
+                                                <amp-img src="${platformItems.redirectAppImage}" alt="${platformItems.redirectAppImageAlt}" width="157" height="48" layout="intrinsic"></amp-img>
+                                            </a>
+                                        </li>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="a-moVFtBtm">
+                <div class="a-copyRSec">
+                    ${properties.copyrightRte @ context = 'html'}
+                </div>
+                <div class="a-fowUsLink">
+                    <p>${properties.followUsText}</p>
+                    <ul>
+                        <sly data-sly-list.socialMediaLinks="${resource.children}">
+                            <sly data-sly-test="${socialMediaLinks.name == 'socialMediaLinksList'}">
+                                <sly data-sly-list.socialMediaLinksItems="${socialMediaLinks.children}">
+                                    <li>
+                                        <a href="${socialMediaLinksItems.socialMediaIconUrl}" target="_blank">
+                                            <amp-img src="${socialMediaLinksItems.socialMediaIcon}" width="15" height="14"
+                                                alt="${socialMediaLinksItems.socialMediaIconAlt}"></amp-img>
+                                            <span style="display:none;">${socialMediaLinksItems.socialMediaIconAlt}</span>
+                                        </a>
+                                    </li>
+                                </sly>
+                            </sly>
+                        </sly>
+                    </ul>
+                </div>
+            </div>
+        </div>
+</footer>
+</div>

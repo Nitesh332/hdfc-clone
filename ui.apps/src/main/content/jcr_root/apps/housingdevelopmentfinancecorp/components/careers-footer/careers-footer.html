@@ -1,0 +1,27 @@
+<footer class="career-footer">
+    <div class="inner-container">
+        <div class="career-footer-desctiption">
+            ${properties.footerData @context='html'}
+        </div>
+       
+        <div class="footer-subcontent" >
+            <section class="careers-footer-copyright">
+                <p>${properties.copyRightText}</p>
+            </section>
+            <section class="careers-footer-icons">
+                <div class="socialConnect-block">
+                    <sly data-sly-list.item=${resource.children}>
+                        <sly data-sly-test="${item.name == 'socialiconsList'}">
+                            <sly data-sly-list.listItem=${item.children}>
+                                <a class="socialIcon ${listItem.socialIconImgClass}" href="${listItem.socialIconsLink}"
+                                    target="_blank" rel="noopener" title="${listItem.socialIconImgAlt}">
+                                    <img src="${listItem.socialIconImg}" alt="${listItem.socialIconImgAlt}">
+                                </a>
+                            </sly>
+                        </sly>
+                    </sly>
+                </div>
+            </section>
+         </div>
+    </div>
+</footer>

@@ -1,0 +1,8 @@
+<sly  data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.bannerData="${testModel.getModelData}" />
+<!-- MainData=${bannerData.toString} -->
+<div class="title homepage-block-title">
+  <div class="cmp-title">
+    <h1 class="cmp-title__text">Featured Products in HDFC Bank Home Loan Branch, <span data-sly-test="${properties.city}">${properties.city}</span><span data-sly-test="${properties.state}">, ${properties.state}</span></h1>
+  </div>
+</div>

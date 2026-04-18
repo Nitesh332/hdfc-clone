@@ -1,0 +1,30 @@
+<header>
+    <section class="a-stikHd">
+        <nav class="a-hdNav">
+            <div class="a-cnt">
+                <div class="a-hdWrp">
+                    <div class="a-hdLogo">
+                        <sly data-sly-resource="${'bottom-navbar' @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+                    </div>
+                    <div class="a-navBtn">
+                        <sly data-sly-list.pmMenuMf=${resource.children}>
+                            <sly data-sly-test="${pmMenuMf.name == 'pmMenuFieldset'}">
+                              <sly data-sly-list.item=${pmMenuMf.children}>
+
+                                  <a href="${item.iconLink}" id="${item.fieldId}" target="${item.innerLink}" data-text="${item.iconText @ context='text'}" data-sly-test="${!item.fieldId}">
+                                      <amp-img src="${item.iconPath}" width="18" height="18" alt="${item.iconAlt}">
+                                      </amp-img>
+                                  </a>
+                                  <a id="${item.fieldId}" on="tap:hdfcSidebar2" data-text="${item.iconText @ context='text'}" data-sly-test="${item.fieldId}">
+                                      <amp-img src="${item.iconPath}" width="18" height="18" alt="${item.iconAlt}">
+                                      </amp-img>
+                                  </a>               
+                            </sly>
+                        </sly>
+                      </sly>              
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+</header>

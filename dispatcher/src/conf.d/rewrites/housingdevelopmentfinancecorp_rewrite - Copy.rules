@@ -1,0 +1,10 @@
+RewriteRule ^/$ /content/housingdevelopmentfinancecorp/en.html [PT,L]
+
+
+###Extension less Redirection ###
+    RewriteRule ^/(.*).html /$1 [R=301,L]
+    RewriteRule ^/content/housingdevelopmentfinancecorp/en/(.*)$ /$1 [R=301,L]
+    RewriteCond %{REQUEST_URI} !^/(apps|content|etc|home|libs|system|tmp|var|services|images)
+    RewriteCond %{REQUEST_URI} !^.*\.(js|tff|woff|css|jpg|gif|svg|png|jpeg|pdf|ico)
+    RewriteCond %{REQUEST_URI} !^/robots.txt
+    RewriteRule ^/(.*)$ /content/housingdevelopmentfinancecorp/en/$1.html [PT,L]

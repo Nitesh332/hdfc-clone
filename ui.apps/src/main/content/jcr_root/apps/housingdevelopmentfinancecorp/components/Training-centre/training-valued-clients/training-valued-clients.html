@@ -1,0 +1,14 @@
+<div class="red-rounded-bullets">
+  <ul>
+    <sly data-sly-test.searchPath="${properties.trainingSearchPath}"></sly>
+    <sly data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.HeaderMenuDetailsModel' @searchpath=searchPath }" />
+      <sly data-sly-list.sdItem="${testModel.HeaderMenuModel}">
+        <sly data-sly-list.item="${sdItem.secondaryMenuItem @start=0 ,end=13}">
+            <li>
+              ${item @ context = 'html'}
+            </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>

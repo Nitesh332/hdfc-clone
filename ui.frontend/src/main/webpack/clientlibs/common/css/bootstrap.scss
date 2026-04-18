@@ -1,0 +1,74 @@
+.form-control {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-clip: padding-box;
+  background-color: #fff;
+  border: 1px solid #ced4da;
+  border-radius: 0.375rem;
+  color: #212529;
+  display: block;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 0.375rem 0.75rem;
+  -webkit-transition: border-color .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+  transition: border-color .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+  transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+  transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+  width: 100%;
+}
+
+.form-select {
+  -moz-padding-start: calc(.75rem - 3px);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+  background-position: right 0.75rem center;
+  background-repeat: no-repeat;
+  background-size: 1pc 9pt;
+  border: 1px solid #ced4da;
+  border-radius: 0.375rem;
+  color: #212529;
+  display: block;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 0.375rem 2.25rem 0.375rem 0.75rem;
+  -webkit-transition: border-color .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+  transition: border-color .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+  transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+  transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out,-webkit-box-shadow .15s ease-in-out;
+  width: 100%;
+}
+
+.d-none {
+  display: none !important;
+}
+
+@media screen and (min-width: 992px) {
+
+  .d-lg-block {
+    display: block !important;
+  }
+
+  .d-lg-none {
+    display: none !important;
+  }
+}
+
+.container.responsivegrid.form-container .cmp-form .form-text-extended.dsp-none,
+.container.responsivegrid.live-chat-form-container .cmp-form .form-text-extended.dsp-none,
+.container.responsivegrid.live-chat-form-container .cmp-form .form-options-extended.dsp-none,
+.container.responsivegrid.form-container .cmp-form .form-options-extended.dsp-none,
+.container.responsivegrid.loan-modal-form .cmp-form .form-text-extended.dsp-none,
+.container.responsivegrid.loan-modal-form .cmp-form .form-options-extended.dsp-none
+{
+    display: none;
+}
+
+.container.responsivegrid.loan-modal-form .cmp-form .form-options-extended.hide-label .cmp-form-options .cmp-form-options__legend{
+  display: none;
+}

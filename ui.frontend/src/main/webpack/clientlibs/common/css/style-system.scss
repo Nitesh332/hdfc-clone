@@ -1,0 +1,393 @@
+// @import '../components/*.scss';
+@import '../components/**/*.scss';
+
+.hide-input.form-text-extended, .hide-input.form-options-extended {
+  display: none !important;
+}
+
+.backdrop-hidden {
+  display: none;
+}
+
+.black-backdrop {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  opacity: 0.5;
+  z-index: 99;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+}
+
+.bold-link {
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.bold-link:hover {
+  text-decoration: none;
+  color: #004C8F;
+}
+
+b {
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.arrow-cta-wrap {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+  
+  @media screen and (max-width: 992px) {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+.flex-row-between>.cmp-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-flex>.cmp-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.news-comp>.cmp-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.homepage-block-title {
+  margin: 10px;
+
+  .cmp-title__text {
+    font-size: 40px;
+    font-weight: 700;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 54px;
+    letter-spacing: normal;
+    text-align: center;
+    color: #000;
+
+    @media screen and (max-width: 992px) {
+      font-size: 24px;
+      margin-top: 50px;
+    }
+  }
+}
+
+@media screen and (max-width: 992px) {
+
+  .news-comp>.cmp-container {
+    gap: 30px;
+    flex-direction: column;
+    padding-bottom: 30px;
+    padding-top: 40px;
+  }
+
+  .homepage-block-title {
+    margin: 10px;
+    margin-top: 50px;
+
+    .cmp-title__text {
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+
+}
+
+.gray-bg {
+  background-color: #f2f2f2;
+}
+
+.tab-btn-flex {
+
+  .anchor-btn {
+
+    @media screen and (max-width: 992px) {
+      width: 49%;
+    }
+
+    .anchor-btn-row {
+      justify-content: flex-end;
+    }
+  }
+
+  &>.cmp-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+  }
+}
+
+.lds-ellipsis {
+  display: block;
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+}
+
+.lds-ellipsis div {
+  position: absolute;
+  top: 33px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #004C8F;
+  animation-timing-function: cubic-bezier(0, 1, 1, 0);
+}
+
+.lds-ellipsis div:nth-child(1) {
+  left: 8px;
+  animation: lds-ellipsis1 0.6s infinite;
+}
+
+.lds-ellipsis div:nth-child(2) {
+  left: 8px;
+  animation: lds-ellipsis2 0.6s infinite;
+}
+
+.lds-ellipsis div:nth-child(3) {
+  left: 32px;
+  animation: lds-ellipsis2 0.6s infinite;
+}
+
+.lds-ellipsis div:nth-child(4) {
+  left: 56px;
+  animation: lds-ellipsis3 0.6s infinite;
+}
+
+@keyframes lds-ellipsis1 {
+  0% {
+    transform: scale(0);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes lds-ellipsis3 {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(0);
+  }
+}
+
+@keyframes lds-ellipsis2 {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(24px, 0);
+  }
+}
+
+.card-sub-title {
+  .cmp-text {
+    color: #000;
+    font-size: 20px;
+    margin: 46px 0 0;
+
+    @media only screen and (max-width: 768px) {
+      font-size: 18px;
+      margin: 30px 20px;
+    }
+
+    h4 {
+      font-weight: 600;
+      line-height: 1.38;
+    }
+  }
+}
+
+.error-txt {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #ed1c24;
+}
+
+#landing-bg {
+  background-position: 0 450px;
+  background-size: 100% !important;
+  background-repeat: no-repeat;
+}
+
+.inline-whatsapp-icon {
+
+  &::before {
+    content: "\e92f";
+    color: #696969;
+    vertical-align: middle;
+    font-family: 'icomoon';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 12px;
+  }
+}
+
+@keyframes glyphicon-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(359deg);
+  }
+}
+.glyphicon-spin {
+  
+  &::before {
+    animation: glyphicon-spin 1s infinite linear;
+    content: "\e031";
+    font-family: "Glyphicons Halflings";
+    font-size: 15px;
+    position: absolute;
+    right: 44px;
+    top: 9px;
+    font-weight: 400;
+  }
+}
+
+.label-hidden {
+
+  .cmp-form-options__label, .cmp-form-options__legend, .cmp-form-text__label {
+    opacity: 0;
+  }
+}
+.label-none {
+
+  .cmp-form-options__label, .cmp-form-options__legend, .cmp-form-text__label {
+    display: none;
+  }
+}
+
+.cmp-form-options--checkbox {
+
+  .cmp-form-options__field-label {
+    cursor: pointer;
+  }
+}
+
+// #map {
+//   height: 400px;
+// }
+
+.tick-icon::before {
+  content: "\f00c";
+  font-size: 16px;
+  display: inline-block;
+  font-family: 'Font Awesome 6 Free', sans-serif;
+  font-weight: 900;
+  color: #18ff56;
+}
+
+.rte.generic-info-text {
+  border: 2px solid #8cb0cd;
+
+  @media only screen and (max-width: 768px){
+      margin: 25px 0px 0;
+  }
+
+  .rte-wrap{
+      padding: 20px;
+
+      @media only screen and (max-width: 768px){
+          margin-bottom: 0;
+          padding: 15px;
+      }
+
+      @media only screen and (max-width: 768px){
+          a{
+              word-break: break-all;
+          }
+      }
+  }
+}
+
+.get-detail-quote-card, .loan-modal-wrapper.form-two-get-quote, .generic-content-modal {
+  display: none;
+}
+
+@keyframes blink-text {
+
+  from {
+    color: #004c8f;
+  }
+  
+  to {
+    color: #e90000;
+  }
+}
+
+@keyframes blink-img {
+
+  from {
+    filter: hue-rotate(1deg);
+  }
+  
+  to {
+    filter: hue-rotate(148deg) brightness(1) saturate(1.9);
+  }
+}
+
+.image-text.blink-style {
+
+  a, b, span {
+    animation-direction: alternate;
+    animation-duration: .7s;
+    animation-iteration-count: infinite;
+    animation-name: blink-text;
+  }
+
+  img {
+    animation-direction: alternate;
+    animation-duration: .7s;
+    animation-iteration-count: infinite;
+    animation-name: blink-img;
+  }
+}
+
+.pulse-icon img {
+  animation: pulseImg 1.5s 55 ease-out;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  border-radius: 50%;
+}
+
+@keyframes pulseImg {
+  1% {
+    box-shadow: 0 0 0 0 rgba(233, 0, 0, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 15px rgba(233, 0, 0, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(233, 0, 0, 0);
+  }
+}

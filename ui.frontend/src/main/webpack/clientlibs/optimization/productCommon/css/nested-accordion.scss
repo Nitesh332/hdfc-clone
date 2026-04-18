@@ -1,0 +1,122 @@
+.nested-accordion {
+  margin-bottom: 30px;
+}
+
+.accordion-panel-box {
+  .accordion-panel-heading {
+    cursor: pointer;
+    background-color: #f2f2f2;
+    border: none;
+    border-radius: 5px;
+    padding: 25px 67px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+
+    @media screen and (max-width: 1366px) {
+      padding: 25px 65px;
+    }
+  
+    @media screen and (max-width: 1200px) {
+      padding: 25px 60px;
+    }
+
+    @media only screen and (max-width: 768px) {
+      padding: 20px 15px;
+    }
+
+    .accordion-panel-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 24px;
+      color: #000;
+    }
+
+    .accordion-panel-desc {
+      font-weight: 300;
+      font-size: 16px;
+      color: #000;
+
+      @media only screen and (max-width: 768px) {
+        display: none;
+      }
+    }
+
+    .accord-icon-toggle::before {
+      color: #000;
+      content: "\e908";
+      display: inline-block;
+      font-family: icomoon;
+      font-size: 15px;
+    }
+  }
+
+  .accordion-active {
+    .accord-icon-toggle::before {
+      color: #004C8F;
+      content: "\e903";
+      font-size: 15px;
+    }
+
+    .accordion-panel-title,
+    .accordion-panel-desc {
+      color: #004C8F;
+    }
+  }
+
+  .nested-accordion-collapsed-panel {
+    .accordion-panel-collapsed {
+      display: none;
+
+      .text.accordion-disclaimer {
+        padding: 0 75px;
+        margin-bottom: 10px;
+
+        p {
+          font-size: 14px;
+        }
+
+        @media screen and (max-width: 992px) {
+          padding: 0 15px;
+        }
+      }
+
+      .text-content-auto {
+        p {
+          width: 80%;
+          margin: auto;
+          margin: 30px auto 15px;
+        }
+      }
+
+      p {
+        font-size: 16px;
+        font-weight: 300;
+        color: #000;
+        line-height: 1.38;
+
+        a {
+          color: #004C8F;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+
+      .nested-product-accordion {
+        .cmp-accordion {
+          .cmp-accordion__panel>.container>.cmp-container {
+            width: 100%;
+          }
+
+          .container.responsivegrid.table-title-center .cmp-container .generic-rates-table .table-rte table thead th {
+            vertical-align: middle;
+            font-size: 20px;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+  }
+}

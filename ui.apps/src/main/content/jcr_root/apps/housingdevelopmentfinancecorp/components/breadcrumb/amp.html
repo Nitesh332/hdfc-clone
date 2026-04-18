@@ -1,0 +1,18 @@
+<nav data-sly-use.breadcrumb="com.adobe.cq.wcm.core.components.models.Breadcrumb"
+  data-sly-use.component="com.adobe.cq.wcm.core.components.models.Component"
+  data-sly-use.template="core/wcm/components/commons/v1/templates.html" id="${component.id}" class="a-bCrm"
+  aria-label="${'Breadcrumb' @ i18n}" data-sly-test="${breadcrumb.items.size > 0}"
+  data-cmp-data-layer="${breadcrumb.data.json @context='text'}">
+  <ol class="a-bCrLs" itemscope itemtype="http://schema.org/BreadcrumbList" data-sly-list.navItem="${breadcrumb.items}">
+    <li class="a-bCrbIm${navItem.active ? ' a-bCrbIm--active' : ''}"
+      data-cmp-data-layer="${navItem.data.json @context='text'}" itemprop="itemListElement" itemscope
+      itemtype="http://schema.org/ListItem">
+      <a href="${navItem.URL}" class="a-bCrItm" itemprop="item"
+        data-cmp-clickable="${breadcrumb.data ? true : false @context='text'}" data-sly-unwrap="${navItem.active}">
+        <span itemprop="name">${navItem.title}</span>
+      </a>
+      <meta itemprop="position" content="${navItemList.count}" />
+    </li>
+  </ol>
+</nav>
+<sly data-sly-call="${template.placeholder @ isEmpty=breadcrumb.items.size == 0, classAppend='a-bCrm'}"></sly>

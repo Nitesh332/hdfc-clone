@@ -1,0 +1,41 @@
+.accordion.product-accordion .cmp-accordion .cmp-accordion__panel>.container>.cmp-container .text.fees-and-charges p{
+    color: #000;
+    font-size: 1pc;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 27px;
+    @media screen and (max-width: 768px) {
+        font-size: 16px;
+    }
+}
+
+.accordion.product-accordion .cmp-accordion .cmp-accordion__panel>.container>.cmp-container .text.disclaimer p {
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.accordion.product-accordion .cmp-accordion .cmp-accordion__panel>.container>.cmp-container .generic-table.table-revamp .table-rte table tbody tr td p{
+    font-size: 16px;
+    font-weight: normal;
+    text-align: unset;
+    color: #000;
+    
+    @media only screen and (max-width: 768px) {
+        font-size: 16px;
+        text-size-adjust: none;
+    }
+}
+
+.container.responsivegrid.table-title-center .cmp-container .generic-table.table-revamp .table-rte table thead th {
+  border-left: unset;
+}
+
+.nested-accordion .text.fees-and-charges .cmp-text {
+    padding-left: 35px;
+
+    @media screen and (max-width: 992px) {
+        .nested-accordion .text.fees-and-charges .cmp-text {
+            padding-left: 35px;
+        }
+    }
+}

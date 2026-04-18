@@ -1,0 +1,76 @@
+<sly
+    data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.MilestoneSlingModel' @searchPath='/content/dam/housingdevelopmentfinancecorp/content-fragments/about-ht-parekh',  ascDesc = 'asc'}" />
+<sly
+    data-sly-use.mileStoneModel="${'com.housingdevelopmentfinancecorp.core.models.MilestoneSlingModel' @searchPath='/content/dam/housingdevelopmentfinancecorp/content-fragments/hdfc-milestones', ascDesc = 'desc'}" />
+<div role="tabpanel" class="tab-pane our-story active" id="our-story">
+    <div class="block-region-our-story">
+        <section class="block block-hdfc-about-us block-about-ht-parekh-block">
+            <div class="ht-parekh-wrapper timeline-wrapper">
+                <div class="slider-wrap">
+                    <div class="prev-btn slide-btn" data-dir="next">prev</div>
+                    <div class="next-btn slide-btn active-btn" data-dir="prev">next</div>
+                    <div class="timeline history-points-parekh ">
+                        <div class="timeline-list draggable">
+                            <div class="active-track" style="margin-left: 0px;"></div>
+                            <div class="timeline-track">
+                                <sly data-sly-list.child="${testModel.getTestimonialModel}">
+                                    <div class="year-number" data-year="${child.aboutYear @context='number'}"
+                                        aria-hidden="false"> <span>${child.aboutYear}</span> <span
+                                            class="mobile-active"></span> </div>
+                                </sly>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="history-details parekh timeline-data">
+                    <sly data-sly-list.child="${testModel.getTestimonialModel}">
+                        <div class="timeline-year" id="year-${child.aboutYear}">
+                            <div class="ht-year"> ${child.aboutYear}
+                            </div>
+                            <div class="ht-title"> ${child.aboutTitle}
+                            </div>
+                            <div class="history-wrap">
+                                <div class="ht-img"> 
+                                  <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=child.historyImage}" />
+                                  <img class="lozad" alt="${child.aboutTitle}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}"
+                                        src="${child.historyImage @ context='text'}" data-src="${child.historyImage @ context='text'}"> </div>
+                                <div class="ht-content"> ${child.aboutDescription @context = 'html'}
+                                </div>
+                            </div>
+                        </div>
+                    </sly>
+                </div>
+            </div>
+        </section>
+        <section class="block block-hdfc-about-us block-hdfc-milestone-block">
+            <div class="milestone-wrapper timeline-wrapper">
+                <h2 class="milestone-title text-center">${properties.milestoneTle}</h2>
+                <section class="cd-timeline js-cd-timeline">
+                    <div class="cd-timeline__container">
+                        <sly data-sly-list.milestone="${milestoneModel.getTestimonialModel}">
+                            <div class="cd-timeline__block 12 js-cd-block milestone-year-${milestone.milestoneYear}">
+                                <div class="cd-timeline__img js-cd-img cd-is-hidden"></div>
+                                <div
+                                    class="cd-timeline__content ${milestone.checkForLeftSideBounce ? 'cd-timeline__left' : 'cd-timeline__right'} js-cd-content cd-is-hidden">
+                                    <span class="cd-timeline__date">${milestone.milestoneYear}</span>
+                                    <div class="cd-timeline__imgarea cd-timeline__imgarea_mobile">
+                                        <div class="cd-timeline__cardimg">
+                                          <sly data-sly-use.milestoneImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=milestone.milestoneImage}" />
+                                          <img class="lozad" width="${milestoneImg.imageWidth}" height="${milestoneImg.imageLength}"
+                                                data-src="${milestone.milestoneImage @ context='text'}" alt="our story"
+                                                src="${milestone.milestoneImage @ context='text'}"> </div>
+                                        <div class="cd-timeline__cardcaption">${milestone.milestoneTitle @ context='text'}</div>
+                                    </div>
+                                    <div class="cd-timeline__details_content read_more">
+                                        ${milestone.milestoneDescription @context = 'html'}
+                                    </div> <a href="#0"
+                                        class="cd-timeline__read-more read_show">${milestone.readMoreContent @ context='text'}</a>
+                                </div>
+                            </div>
+                        </sly>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </div>
+</div>

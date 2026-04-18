@@ -1,0 +1,423 @@
+.container.responsivegrid.title-container {
+    padding-top: 10px;
+    text-align: center;
+
+    .title {
+        .cmp-title {
+
+            h1 {
+                font-weight: bold;
+                font-size: 40px;
+                color: #000;
+                margin: 50px 0 15px;
+                line-height: 1.27;
+
+                @media only screen and (max-width: 768px) {
+                    line-height: 1;
+                    margin: 40px 0px;
+                }
+            }
+
+            h2 {
+                font-weight: bold;
+                font-size: 40px;
+                color: #000;
+                margin: 65px 0 15px;
+                line-height: 1.27;
+
+                @media only screen and (max-width: 768px) {
+                    line-height: 1;
+                    margin: 25px 0px 20px;
+                }
+            }
+        }
+    }
+
+    .text {
+        .cmp-text {
+            p {
+                font-size: 15px;
+                line-height: 1.5;
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 14px;
+                    margin: 0 10px;
+                }
+            }
+        }
+    }
+}
+
+// Locate Us page scss
+
+.container.responsivegrid.background-blue{
+    position: relative;
+    background: #00334e url('/content/dam/housingdevelopmentfinancecorp/contact-page/book-bg.png');
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &.background-blueColor{
+        background: unset;
+        min-height: 165px;
+        padding: 60px 0;
+        background-color: #00334e;
+    }
+
+    .cmp-image__image{
+        max-height: 180px;
+        object-fit: cover;
+        object-position: 0 0;
+
+        @media only screen and (max-width: 768px) and (min-width: 420px) {
+            min-height: 330px;
+        } 
+
+        @media only screen and (max-width: 421px) and (min-width: 360px) {
+            min-height: 350px;
+        } 
+
+        @media only screen and (max-width: 991px){
+            margin-bottom: 15px;
+        }
+    }
+}
+
+.container.responsivegrid.place-dropdown{
+
+    .text{
+        text-align: center;
+
+        .cmp-text{
+            p{
+                font-size: 15px;
+                color: #fff;
+                padding: 19px 0;
+                @media only screen and (max-width: 768px){
+                    font-size: 14px;
+                    line-height: 1.2;
+                }
+
+                a{
+                    color: #004C8F;
+
+                    &:hover{
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+
+    .cmp-container{
+        text-align: center;
+
+        .cmp-form{
+            display: flex;
+            justify-content: center;
+            gap:10px;
+
+            @media only screen and (max-width: 768px){
+                flex-wrap: wrap;
+            }
+            .options{
+                width: unset;
+
+                @media only screen and (max-width: 768px){
+                    width: 100%;
+                }
+            }
+
+            .cmp-form-options__label{
+                display: none;
+            }
+
+            .cmp-form-options{
+                background-color: #fff;
+                border: 1px solid #e4e4e4;
+                border-radius: 3.5px;
+                float: none;
+                padding: 4px 8px 4px 8px;
+                width: 165px;
+                display: inline-block;
+                position: relative;
+                
+                @media only screen and (max-width: 768px){
+                    width: 100%;
+                }
+
+                &:after{
+                    content: "";
+                    font-family: "Font Awesome\ 6 Free";
+                    font-size: 15.5px;
+                    font-weight: 900;
+                    right: 8px;
+                    pointer-events: none;
+                    position: absolute;
+                    top: 10px;
+                    color: #333;
+                }
+            }
+
+            .cmp-form-options__field{
+                border: 0;
+                color: #00334e;
+                font-size: 18px;
+                font-weight: 600;
+                padding: 0 15px 0 0;
+                width: 100%;
+                appearance: none;
+                line-height: 1.9;
+                background-color: transparent;
+            }
+        }
+    }    
+}
+
+.container.responsivegrid.place-dropdown.depositCenter-dropdown{
+    position: unset;
+    padding: 60px 0;
+}
+
+#branch-list{
+    display: flex;
+    flex-wrap: wrap;
+    word-break: break-word;
+
+    .locate-us-cards{
+        flex: 0 0 31.3333%;
+        margin: 10px;
+        position: relative;
+        box-shadow: 0 2px 6px 0 rgb(0 0 0 / 8%);
+        border: solid 1px #f0f0f0;
+        border-radius: 8px;
+        padding: 25px 18px;
+        padding-bottom:40px;
+        margin-bottom: 32px;
+
+        @media only screen and (max-width: 991px) {
+            flex: 0 0 100%;
+            margin: 10px auto;
+        }
+
+        >div {
+            font-size: 16px;
+            font-weight: normal;
+            line-height: 1.5;
+            margin-bottom: 10px;
+            padding-left: 35px;
+            position: relative;
+
+            &:before{
+                font-family: "icomoon";
+                font-size: 16px;
+                left: 4px;
+                position: absolute; 
+                font-weight: 900;
+            }
+
+            
+        }
+
+        .direction {
+            font-size: 16px;
+            font-weight: normal;
+            line-height: 1.5;
+            margin-bottom: 0;
+            padding-left: 0px;
+            bottom: 20px;
+            position: absolute;
+
+            a {
+                position: relative;
+                text-decoration: none;
+                font-weight: 600;
+                color: #004C8F;
+                cursor: pointer;
+                outline: 0;
+                margin-right:20px;
+                text-decoration: none;
+                &:after {
+                    content: "\f061";
+                    font-family: "Font Awesome 6 Free";
+                    font-size: 0.75em;
+                    font-weight: 900;
+                    margin: 0 0 0 8px;
+                    color: #004C8F;
+                    transition: all 0.5s ease-in-out 0s;
+                }
+
+                &:hover::after {
+                    margin-left: 16px;
+                }
+
+            }
+        }
+        .branch-name{
+            font-size: 20px;
+            font-weight: bold;
+            font-stretch: normal;
+            font-style: normal;
+            line-height: 1.36;
+            margin-bottom: 25px;
+            padding-left: 35px;
+            padding-right: 53px;
+            position: relative;
+
+            @media only screen and (max-width: 768px) {
+                padding-right: 65px;
+            }
+
+            .kms{
+                color: #aaa;
+                float: right;
+                font-size: 13px;
+                font-weight: normal;
+                line-height: 24px;
+                position: absolute;
+                right: -9px;
+                top: 0;
+            }
+
+            &:before{
+                color: #004C8F;
+                content: "\e91c";
+                font-family: "icomoon";
+                font-size: 20px;
+                left: 0;
+                position: absolute;
+                top: 0;
+            }
+        }
+
+        .branch-address{
+            &:before{
+                color: #004C8F;
+                content: "\e916";
+            }
+        }
+
+        .branch-phone{
+            a{
+                color: #004C8F;
+                cursor: pointer;
+            }
+            
+            &:before{
+                color: #004C8F;
+                content: "\e901";
+            }
+
+            p{
+                margin-bottom: 20px;
+
+                @media only screen and (max-width: 768px){
+                    margin-bottom: 15px;
+                }
+
+                &:last-child{
+                    margin-bottom: unset;
+                }
+
+                a{
+                    font-size: 14px;
+                    font-weight: 600;
+                }
+            }
+        }
+
+        .branch-time{
+            &:before{
+                color: #004C8F;
+                content: "\e91d";
+            }
+        }
+
+        .branch-disclaimer {
+          position: relative;
+          color: #4c4c4c;
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 16px;
+          margin: 0;
+          padding-left: 25px;
+
+          p {
+            color: #4c4c4c;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 16px;
+          }
+
+          &::before {
+            content: '\f05a';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            padding-left: 1px;
+            color: #004c8f;
+            font-size: 14px;
+          }
+        }
+
+        .direction.with-disclaimer {
+          position: relative;
+          margin-top: 20px;
+          margin-bottom: 5px
+        }
+    }
+}
+
+
+// Maps scss
+.location-map{
+    iframe{
+        height: 350px;
+        width: 100%;
+        box-shadow: 0 10px 30px 0 rgb(0 0 0 / 20%);
+
+        @media only screen and (max-width: 991px) {
+            box-shadow: none;
+        }
+    }
+}
+
+#branch_count{
+    color: #333;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 15px 11px 11px;
+
+    @media only screen and (max-width: 768px) {
+        font-size: 15px;
+    }
+}
+
+.container.responsivegrid.location-list{
+    @media only screen and (max-width: 768px){
+        position: relative;
+        margin-top: -4px;
+        background-color: #fff;
+        border-radius: 5px;
+    }
+}
+
+
+.margin-container-top.container.responsivegrid {
+    margin-top:35px;
+
+} 
+.margin-container-bottom.container.responsivegrid {
+    margin-bottom:60px;
+
+}   
+.home-loanPro .container.responsivegrid.home-loan-product .cmp-container
+{
+    margin-bottom:0;
+}
+.home-loanPro  .container.responsivegrid.home-loan-product
+{
+    margin-bottom: 0;
+}
+.contact-us-banner >.cmp-container{
+    margin-bottom: 0;
+}

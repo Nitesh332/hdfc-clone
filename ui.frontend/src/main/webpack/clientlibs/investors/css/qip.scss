@@ -1,0 +1,196 @@
+.text.qip-content {
+
+  p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+
+    @media screen and (max-width: 768px) {
+      margin-bottom: 10px;
+    }
+  }
+
+  b {
+    font-weight: 700;
+  }
+}
+
+.qip-form {
+
+  .cmp-form {
+    display: inline-block;
+  }
+
+  .cmp-form-options.cmp-form-options--checkbox {
+    display: flex;
+    flex-direction: column;
+
+    .cmp-form-options__legend {
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 15px;
+
+      @media screen and (max-width: 768px) {
+        font-size: 14px;
+      }
+    }
+
+    .cmp-form-options__field-label {
+      margin-bottom: 20px;
+      font-size: 15px;
+      position: relative;
+      padding-left: 25px;
+      cursor: pointer;
+
+      @media screen and (max-width: 768px) {
+        font-size: 14px;
+      }
+
+      .cmp-form-options__field--checkbox {
+        appearance: none;
+        display: none;
+        position: relative;
+
+        &:checked + span::before {
+          background: none;
+          border: solid #004C8F;
+          border-width: 0 0.15em 0.21em 0;
+          content: "";
+          display: inline-block;
+          height: 20px;
+          left: 10px;
+          margin-left: 0;
+          position: absolute;
+          top: -5px;
+          transform: rotate(45deg);
+          width: 6px;
+        }
+      }
+
+      &::before {
+        appearance: none;
+        background: #e7e7e7;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        border-radius: 3px;
+        box-shadow: inset 0 0 0 2.4em #fefefe, 0 0 0 0.1em #a9aaa9;
+        content: "";
+        cursor: pointer;
+        display: inline-block;
+        height: 15px;
+        left: 0;
+        margin: 0;
+        padding: 0;
+        position: absolute;
+        top: 2px;
+        transition: 0.2s;
+        vertical-align: middle;
+        width: 15px;
+      }
+    }
+  }
+
+  .cmp-form-options.cmp-form-options--radio {
+
+    .cmp-form-options__legend {
+      color: #000;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 15px;
+
+      @media only screen and (max-width: 768px) {
+        font-size: 14px;
+      }
+    }
+
+    .cmp-form-options__field-description {
+      padding-left: 10px;
+    }
+
+    .cmp-form-options__field-label {
+      font-size: 15px;
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      margin-bottom: 20px;
+
+      .cmp-form-options__field {
+        box-shadow: inset 0 0 0 0.4em #fefefe, 0 0 0 0.1em #a9aaa9;
+      }
+
+      &:checked {
+        font-weight: 600;
+      }
+
+      &:hover {
+        .cmp-form-options__field {
+          background: #004C8F;
+          box-shadow: inset 0 0 0 4px #fefefe, 0 0 0 0.1em;
+          opacity: 1;
+          color: #004C8F;
+        }
+      }
+
+      .cmp-form-options__field {
+        appearance: none;
+        border-radius: 50%;
+        box-shadow: inset 0 0 0 0.4em #fefefe, 0 0 0 0.1em #a9aaa9;
+        cursor: pointer;
+        height: 17px;
+        width: 17px;
+        opacity: .5;
+        transition: .25s all linear;
+        background: #e7e7e7;
+
+        &:checked {
+          background: #004C8F;
+          box-shadow: inset 0 0 0 4px #fefefe, 0 0 0 0.1em;
+          opacity: 1;
+          color: #004C8F;
+        }
+      }
+    }
+  }
+
+  .cmp-form-button {
+    background: #004C8F;
+    border: 0 none;
+    box-shadow: none;
+    color: #fff;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    min-width: 140px;
+    position: relative;
+    text-decoration: none;
+    text-align: left;
+    padding: 8px 48px 8px 24px;
+    border: 1px solid #004C8F;
+    letter-spacing: normal;
+    transition: all 0.5s linear 0.1s;
+
+    &::after {
+      content: "\e931";
+      font-family: "icomoon";
+      font-style: normal;
+      font-weight: normal;
+      font-variant: normal;
+      text-transform: none;
+      line-height: 1;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 24px;
+      position: absolute;
+    }
+
+    &:hover {
+      color: #004C8F;
+      background: transparent;
+    }
+  }
+}
+
+.generic-fixed-div .generic-content-modal-wrap .modal-body .rte .rte-wrap p:last-child {
+  margin-bottom: 0;
+}

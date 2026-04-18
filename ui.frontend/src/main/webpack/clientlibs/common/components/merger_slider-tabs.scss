@@ -1,0 +1,109 @@
+.slider-tabs-sticky {
+  position: sticky;
+  top: 75px;
+  z-index: 20;
+  box-shadow: 0 0 30px 0 rgb(0 0 0 / 12%);
+
+  @media screen and (max-width: 992px) {
+    top: 57px;
+  }
+}
+
+.slider-tabs {
+  width: 100%;
+
+  @media screen and (max-width: 767px) {
+    width: 90%;
+    margin: 0 auto;
+  }
+}
+
+.slider-tabs-wrap {
+
+  .slider-tabs-list {
+    display: flex;
+    position: relative;
+
+    .slick-arrow {
+      background: transparent;
+      border-bottom: 0;
+      border-left: 3px solid #000;
+      border-right: 0;
+      border-top: 3px solid #000;
+      cursor: pointer;
+      font-size: 0;
+      height: 20px;
+      left: 0;
+      outline: 10px solid transparent;
+      position: absolute;
+      text-indent: 0;
+      top: 0;
+      bottom: 0;
+      margin: auto 0;
+      transform: rotate(-45deg);
+      width: 20px;
+      z-index: 10;
+      border-color: #000;
+
+      @media screen and (max-width: 480px) {
+        left: -15px;
+        width: 15px;    
+        height: 15px;
+      }
+
+      &.slick-next {
+        border-left: 0;
+        border-right: 3px solid #000;
+        left: unset;
+        right: 0;
+        transform: rotate(45deg);
+        border-color: #000;
+
+        @media screen and (max-width: 480px) {
+          right: -15px;
+        }
+      }
+
+      &.slick-disabled {
+        opacity: 0.5;
+      }
+    }
+
+    .slider-tab {
+      text-align: center;
+      min-height: 52px;
+
+      @media screen and (max-width: 992px) {
+        min-height: 42px;
+      }
+
+      .slider-tab-link {
+        color: #666666;
+        display: block;
+        font-size: 14px;
+        line-height: 24px;
+        padding: 13px 57px;
+        text-decoration: none;
+        height: 100%;
+        cursor: pointer;
+
+        @media screen and (max-width: 1400px) {
+          padding: 13px 30px;
+        }
+
+        @media screen and (max-width: 992px) {
+          padding: 8px 16px;
+        }
+      }
+
+      &.active-tab {
+        border-bottom: 3px solid #004C8F;
+        font-weight: 600;
+
+        .slider-tab-link {
+          color: #004C8F;
+        }
+      }
+    }
+  }
+}

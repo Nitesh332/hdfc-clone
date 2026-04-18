@@ -1,0 +1,28 @@
+<sly  data-sly-use.branchModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.breadCrumbObj="${branchModel.getModelData}" />
+<div class="breadcrumb static-breadcrumb">
+    <nav class="cmp-breadcrumb">
+      <ol class="cmp-breadcrumb__list">
+        <li class="cmp-breadcrumb__item">
+          <a href="${properties.linkURLHome}" class="cmp-breadcrumb__item-link">
+            <span>HDFC Bank</span>
+          </a>
+        </li>
+        <li class="cmp-breadcrumb__item">
+          <a href="${properties.linkURLBranchLocator}" class="cmp-breadcrumb__item-link branch-anchor">
+            <span>Branch Locator</span>
+          </a>
+        </li>
+        <li class="cmp-breadcrumb__item" data-sly-test="${breadCrumbObj.State}">
+            <a href="${properties.linkURLBranchLocator}" class="cmp-breadcrumb__item-link state-anchor" data-city-detail="${breadCrumbObj.City}" data-state-detail="${breadCrumbObj.State}" data-country-detail="${breadCrumbObj.Country}">
+              <span >${breadCrumbObj.State}</span>
+            </a>
+        </li>
+        <li class="cmp-breadcrumb__item cmp-breadcrumb__item--active city-anchor" data-sly-test="${breadCrumbObj.City}">
+            <span>${breadCrumbObj.City}</span>
+        </li>
+
+      </ol>
+    </nav>
+  </div>
+  

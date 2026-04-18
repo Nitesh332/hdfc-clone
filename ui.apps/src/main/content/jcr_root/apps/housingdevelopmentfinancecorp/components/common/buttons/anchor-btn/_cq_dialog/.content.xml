@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Anchor Button"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA Class (For Styling)"
+                    name="./aClass">
+                    <btn-layout
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                        fieldLabel="Buttons Layout"
+                        name="./btnLayout">
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                text="Column Layout"
+                                value="anchor-btn-col"/>
+                            <row
+                                jcr:primaryType="nt:unstructured"
+                                text="Row Layout"
+                                value="anchor-btn-row"/>
+                        </items>
+                    </btn-layout>
+                    <btn-mf
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Anchor Buttons">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Anchor Buttons"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./anchorFieldset">
+                            <items jcr:primaryType="nt:unstructured">
+                                <column
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <cta-text
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Enter CTA Text"
+                                            name="./aTitle"/>
+                                        <cta-link
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                            fieldLabel="Enter CTA Link"
+                                            name="./aLink"/>
+                                        <cta-class
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Enter CTA Class (For Styling)"
+                                            name="./aClass"/>
+                                        <cta-id
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Enter CTA ID"
+                                            name="./aId"/>
+                                        <cta-newtab
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            fieldDescription="Check for redirect to new tab"
+                                            name="./checkNewTab"
+                                            text="Check for redirect to new tab"
+                                            value="{Boolean}true"/>
+                                    </items>
+                                </column>
+                            </items>
+                        </field>
+                    </btn-mf>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

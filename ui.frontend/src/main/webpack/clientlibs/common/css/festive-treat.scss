@@ -1,0 +1,245 @@
+.festive-main-container {
+    &>.cmp-container {
+        // opacity: .8;
+
+        .festive-container>.cmp-container {
+            &::before {
+                content: '';
+                display: block;
+                height: 40px;
+                background: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/Toran-image.png) no-repeat;
+                background-size: cover;
+                background-position: -1px -54px;
+                
+                
+                @media screen and (max-width: 768px) {
+                    content: unset;
+                }
+            }
+        }
+    }
+
+    .festive-toran-mobile>.cmp-container {
+        @media screen and (max-width: 768px) {
+            position: relative;
+            z-index: 10;
+        }
+
+        &::before {
+            content: unset;
+
+            @media screen and (max-width: 768px) {
+                content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/mobile/Toran.png);
+                top: 0;
+                left: 0;
+                z-index: 0;
+                height: 10px;
+            }
+        }
+    }
+
+    .calcWrapper {
+        padding: 0 15px 15px 0;
+        margin-bottom: 112px;
+
+        @media screen and (max-width: 768px) {
+            padding: 10px;
+            margin-bottom: 31px;
+        }
+    }
+
+    .display-flex>.cmp-container {
+        @media screen and (max-width: 768px) {
+            margin-top: 0;
+            padding-top: 60px;
+        }
+    }
+
+    // Diya
+    .homepage-common-title.festive-diya,
+    .homepage-block-title.festive-diya {
+        .cmp-title {
+            @media only screen and (max-width: 768px) {
+                position: relative;
+
+                &::before {
+                    content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/diya-small.png);
+                    position: absolute;
+                    top: -39px;
+                    transform: scale(0.5);
+                    display: inline-block;
+                    left: -34px;
+                }
+
+                &::after {
+                    content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/diya-small.png);
+                    position: absolute;
+                    top: -39px;
+                    transform: scale(0.5);
+                    display: inline-block;
+                    right: -34px;
+                }
+            }
+        }
+    }
+
+    /* Merger Home loan products */
+
+    .container.responsivegrid.home-loan-product {
+        background-color: unset;
+    }
+
+    /* Merger home loan */
+
+    .container.responsivegrid.home-loan {
+        padding-bottom: 60px;
+
+        @media screen and (max-width: 768px) {
+            padding-bottom: 40px;
+        }
+    }
+
+    /* banner -new */
+
+    .festive-bg {
+        position: relative;
+        margin-top: -40px;
+        z-index: 0;
+
+        &::before {
+            content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/Lanttern_left.png);
+            position: absolute;
+            z-index: -2;
+            left: 0;
+            top: 0;
+            height: 23px;
+            display: block;
+
+            @media screen and (max-width: 768px) {
+                content: unset;
+            }
+        }
+
+        &::after {
+            content: url(/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/festive/Lanttern_right.png);
+            position: absolute;
+            z-index: -2;
+            right: 0;
+            height: 23px;
+            display: block;
+            top: 0;
+
+            @media screen and (max-width: 768px) {
+                content: unset;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            position: unset;
+        }
+    }
+
+    // Product page
+
+    .dropdown-tabs .dropdown-tabs-wrap {
+        background: #fff;
+    }
+
+    .bg-wrapper .cmp-container {
+        background: unset !important;
+    }
+
+    .text.benefits-box,
+    .key-feature-teaser {
+        background-color: #fff;
+    }
+
+    //
+    .container.responsivegrid.product-calc>.cmp-container {
+        background-color: #fff !important;
+    }
+
+    .text.benefits-box {
+        background-color: #fff !important;
+    }
+
+    //key feature section
+    .key-feature-teaser {
+        background-color: #fff;
+    }
+
+    .teaser.red-shadow-card {
+        background-color: #fff;
+    }
+
+    .container.responsivegrid.inner-box-container #terms-conditions-blocks {
+        padding-bottom: 60px;
+
+        @media screen and (max-width: 768px) {
+            padding-bottom: 40px;
+        }
+    }
+
+    .anchor-btn.btn-align-center {
+        padding-bottom: 60px;
+
+        @media screen and (max-width: 768px) {
+            padding-bottom: 40px;
+        }
+    }
+}
+
+.festive-main-container.festive-main-product-container {
+    >.cmp-container {
+        .festive-container>.cmp-container:before {
+            height: 58px;
+        }
+
+        .container.responsivegrid.banner-flex>.cmp-container{
+            position: relative;
+            z-index: 10;
+
+            @media only screen and (max-width: 768px) {
+                padding-top: 0;
+            }
+        }
+
+        .breadcrumb {
+            margin: -30px 0 10px;
+
+            @media only screen and (max-width: 768px) {
+                margin: -20px 0 10px;
+                padding-top: 10px;
+            }
+        }
+
+        .dropdown-tabs .dropdown-tab-panels .cmp-tab__panel {
+            @media only screen and (max-width: 768px) {
+                background-color: #fff;
+                padding: 40px 10px 19px;
+            }
+        }
+
+        .festive-bg {
+            z-index: 10;
+            margin-top: 0;
+
+            >.cmp-container {
+                @media only screen and (max-width: 768px) {
+                    padding-top: 20px;
+                }
+            }
+        }
+
+        .festive-bg::before {
+            left: -10%;
+            top: -14px;
+            // z-index: -2;
+        }
+
+        .festive-bg::after {
+            right: -10%;
+            top: -14px;
+        }
+    }
+}

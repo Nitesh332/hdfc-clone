@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Refinance Calculator"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <tabs
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <input-tabs
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Input Tabs"
+                                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <principal
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Principal Outstanding Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <inp-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the Label for the Input"
+                                                name="./prinLabel"/>
+                                            <inp-prefix
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the prefix for the Input"
+                                                name="./prinPrefix"/>
+                                            <inp-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the default value to be displayed"
+                                                name="./prinValue"/>
+                                            <inp-max-length
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the max number of digits allowed"
+                                                name="./prinMaxLength"/>
+                                            <inp-min-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value"
+                                                name="./prinMinVal"/>
+                                            <inp-max-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value"
+                                                name="./prinMaxVal"/>
+                                            <inp-min-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value label"
+                                                name="./prinMinLabel"/>
+                                            <inp-max-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value label"
+                                                name="./prinMaxLabel"/>
+                                        </items>
+                                    </principal>
+                                    <tenure
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Tenure Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <inp-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the Label for the Input"
+                                                name="./tenureLabel"/>
+                                            <tenureSuffix
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the suffix for the Input"
+                                                name="./tenureSuffix"/>
+                                            <inp-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the default value to be displayed"
+                                                name="./tenureValue"/>
+                                            <inp-max-length
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the max number of digits allowed"
+                                                name="./tenureMaxLength"/>
+                                            <inp-min-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value"
+                                                name="./tenureMinVal"/>
+                                            <inp-max-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value"
+                                                name="./tenureMaxVal"/>
+                                            <inp-min-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value label"
+                                                name="./tenureMinLabel"/>
+                                            <inp-max-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value label"
+                                                name="./tenureMaxLabel"/>
+                                        </items>
+                                    </tenure>
+                                    <roi
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Rate of Interest Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <inp-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the Label for the Input"
+                                                name="./roiLabel"/>
+                                            <inp-suffix
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the suffix for the Input"
+                                                name="./roiSuffix"/>
+                                            <inp-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the default value to be displayed"
+                                                name="./roiValue"/>
+                                            <inp-max-length
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the max number of digits allowed"
+                                                name="./roiMaxLength"/>
+                                            <inp-min-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value"
+                                                name="./roiMinVal"/>
+                                            <inp-max-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value"
+                                                name="./roiMaxVal"/>
+                                            <inp-min-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value label"
+                                                name="./roiMinLabel"/>
+                                            <inp-max-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value label"
+                                                name="./roiMaxLabel"/>
+                                        </items>
+                                    </roi>
+                                    <hl-tenure
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Tenure Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <inp-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the Label for the Input"
+                                                name="./hlTenureLabel"/>
+                                            <inp-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the default value to be displayed"
+                                                name="./hlTenureValue"/>
+                                            <tenureSuffix
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the suffix for the Input"
+                                                name="./hltenureSuffix"/>
+                                            <inp-max-length
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the max number of digits allowed"
+                                                name="./hlTenureMaxLength"/>
+                                            <inp-min-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value"
+                                                name="./hlTenureMinVal"/>
+                                            <inp-max-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value"
+                                                name="./hlTenureMaxVal"/>
+                                            <inp-min-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value label"
+                                                name="./hlTenureMinLabel"/>
+                                            <inp-max-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value label"
+                                                name="./hlTenureMaxLabel"/>
+                                        </items>
+                                    </hl-tenure>
+                                    <hl-roi
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Rate of Interest Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <inp-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the Label for the Input"
+                                                name="./hlRoiLabel"/>
+                                            <inp-suffix
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the suffix for the Input"
+                                                name="./hlRoiSuffix"/>
+                                            <inp-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the default value to be displayed"
+                                                name="./hlRoiValue"/>
+                                            <inp-max-length
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the max number of digits allowed"
+                                                name="./hlRoiMaxLength"/>
+                                            <inp-min-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value"
+                                                name="./hlRoiMinVal"/>
+                                            <inp-max-val
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value"
+                                                name="./hlRoiMaxVal"/>
+                                            <inp-min-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the minimum value label"
+                                                name="./hlRoiMinLabel"/>
+                                            <inp-max-label
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter the maximum value label"
+                                                name="./hlRoiMaxLabel"/>
+                                        </items>
+                                    </hl-roi>
+                                </items>
+                            </input-tabs>
+                            <output-tabs
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Output Tabs"
+                                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <output
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Calculator Output"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <cash-output
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter text to be displayed for Cash Outflow"
+                                                name="./cashOutputLabel"/>
+                                            <exist-output
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter text to be displayed for Existing EMI Output"
+                                                name="./existOutputLabel"/>
+                                            <prop-output
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter text to be displayed for Proposed EMI Output"
+                                                name="./propOutputLabel"/>
+                                            <saving-output
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter text to be displayed for Saving in EMI Output"
+                                                name="./savingOutputLabel"/>
+                                            <resultRedirections
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Result Redirections"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <applyOnline
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldLabel="Enter Apply Online text"
+                                                        name="./applyOnline"/>
+                                                    <btnRows
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                        fieldLabel="Select class buttons layout (Row or Column)"
+                                                        name="./btnRows">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                            <selectWidth
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Columns Layout"
+                                                                value=" "/>
+                                                            <addWidth
+                                                                jcr:primaryType="nt:unstructured"
+                                                                text="Row Layout"
+                                                                value="btn-rows"/>
+                                                        </items>
+                                                    </btnRows>
+                                                    <applyOnlineUrl
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                        fieldLabel="Enter apply online redirection URL"
+                                                        name="./applyOnlineUrl"/>
+                                                    <cta-newtab-apply
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        fieldDescription="Check for redirect to new tab"
+                                                        name="./checkNewTabApply"
+                                                        text="Check for redirect to new tab"
+                                                        value="{Boolean}true"/>
+                                                    <letUsContactYou
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldLabel="Enter Let us contact you text"
+                                                        name="./letUsContactYou"/>
+                                                    <letUsContactYouUrl
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                        fieldLabel="Enter Let us contact you redirection URL"
+                                                        name="./letUsContactYouUrl"/>
+                                                    <cta-newtab-contact
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                        fieldDescription="Check for redirect to new tab"
+                                                        name="./checkNewTabContact"
+                                                        text="Check for redirect to new tab"
+                                                        value="{Boolean}true"/>
+                                                </items>
+                                            </resultRedirections>
+                                        </items>
+                                    </output>
+                                </items>
+                            </output-tabs>
+                            <inp-grp-tab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Input Group Titles"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <inp-grp-one
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter First Input Group Heading"
+                                        name="./grpOneHeading"/>
+                                    <inp-grp-two
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Second Input Group Heading"
+                                        name="./grpTwoHeading"/>
+                                </items>
+                            </inp-grp-tab>
+                            <contentTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Content Tab"
+                                sling:resourceType="granite/ui/components/coral/foundation/container"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <columns
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                        margin="{Boolean}true">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <column
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <noteTitle
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Note"
+                                                        fieldLabel="Enter Note Title"
+                                                        name="./noteTitle"/>
+                                                    <noteContent
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                                        fieldLabel="Enter Note Content"
+                                                        name="./noteContent"
+                                                        useFixedInlineToolbar="{Boolean}true">
+                                                        <rtePlugins jcr:primaryType="nt:unstructured">
+                                                            <format
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <justify
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <paraformat
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <links
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <image
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <findreplace
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <subsuperscript
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <spellcheck
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <misctools
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*">
+                                                                <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                                                    <chars jcr:primaryType="nt:unstructured">
+                                                                        <copyright
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#169;"/>
+                                                                        <trademark
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#8482;"/>
+                                                                        <registered
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#174;"/>
+                                                                        <emDash
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#8212;"/>
+                                                                        <pound
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#163;"/>
+                                                                        <nbsp
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            entity="&amp;#160;"/>
+                                                                    </chars>
+                                                                </specialCharsConfig>
+                                                            </misctools>
+                                                            <styles
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*">
+                                                                <styles jcr:primaryType="nt:unstructured">
+                                                                    <lead
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="lead"
+                                                                        text="Lead"/>
+                                                                    <ul
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="list-style-disc"
+                                                                        tag="ul"
+                                                                        text="Add Custom Bullets"/>
+                                                                    <ratesTable
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cssName="ratesTable"
+                                                                        text="Rates Table"/>
+                                                                </styles>
+                                                            </styles>
+                                                            <table
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                            <lists
+                                                                jcr:primaryType="nt:unstructured"
+                                                                features="*"/>
+                                                        </rtePlugins>
+                                                        <uiSettings jcr:primaryType="nt:unstructured">
+                                                            <cui jcr:primaryType="nt:unstructured">
+                                                                <inline
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    toolbar="[format#bold,format#italic,format#underline,#justify,#lists,subsuperscript#subscript,subsuperscript#superscript,links#modifylink,links#unlink,links#anchor,#image,findreplace#find,findreplace#replace,spellcheck#checktext,misctools#specialchars,misctools#sourceedit,#styles,#paraformat,table#table]">
+                                                                    <popovers jcr:primaryType="nt:unstructured">
+                                                                        <justify
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="[justify#justifyleft,justify#justifycenter,justify#justifyright]"
+                                                                            ref="justify"/>
+                                                                        <lists
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="[lists#unordered,lists#ordered,lists#outdent,lists#indent]"
+                                                                            ref="lists"/>
+                                                                        <paraformat
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="paraformat:getFormats:paraformat-pulldown"
+                                                                            ref="paraformat"/>
+                                                                        <styles
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            items="styles:getStyles:styles-pulldown"
+                                                                            ref="styles"/>
+                                                                    </popovers>
+                                                                </inline>
+                                                            </cui>
+                                                        </uiSettings>
+                                                    </noteContent>
+                                                </items>
+                                            </column>
+                                        </items>
+                                    </columns>
+                                </items>
+                            </contentTab>
+                        </items>
+                    </tabs>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

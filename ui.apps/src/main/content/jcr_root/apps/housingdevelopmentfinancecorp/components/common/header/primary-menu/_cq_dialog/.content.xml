@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:granite="http://www.adobe.com/jcr/granite/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Primary Menu"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <menu-tabs
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <pm-menu-tab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Primary Menu"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <pm-menu-mf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Primary Menu Links">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            jcr:title="Primary Menu Links"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./pmMenuFieldset">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <link-title
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Primary Menu Link Title"
+                                                            name="./pmMenuLinkTitle"/>
+                                                        <link-address
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Primary Menu Link Address"
+                                                            name="./pmMenuLinkAddress"/>
+                                                        <link-newtab
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            text="Redirect link to a new tab"
+                                                            name="./checkNewTab"
+                                                            value="{Boolean}true" />
+                                                        <sub-menu-cb
+                                                            granite:class="cb-toggle"
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            name="./hasSubMenu"
+                                                            text="Has Sub Menu"
+                                                            value="true">
+                                                            <granite:data
+                                                                jcr:primaryType="nt:unstructured"
+                                                                cb-toggle-target=".toggleSubMenu"/>
+                                                        </sub-menu-cb>
+                                                        <sub-menu
+                                                            granite:class="toggleSubMenu"
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <link-id
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="Primary Menu Link ID"
+                                                                    name="./pmMenuLinkId"/>
+                                                                <cf-ref
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                                    fieldLabel="Content Fragment Reference"
+                                                                    name="./cfRef"
+                                                                    rootPath="/content/dam/housingdevelopmentfinancecorp/content-fragments/"/>
+                                                                <list-cb
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    name="./hasListMenu"
+                                                                    text="Add List Type Menu"
+                                                                    value="true" />
+                                                                <frag-layout-dd
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                                    fieldLabel="Number of Grid Columns in List"
+                                                                    name="./gridLayout">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                        <one
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="Single Column"
+                                                                            value="one"/>
+                                                                        <two
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="Two Columns"
+                                                                            value="two"/>
+                                                                        <three
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="Three Columns"
+                                                                            value="three"/>
+                                                                        <four
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="Four Columns"
+                                                                            value="four"/>
+                                                                        <five
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            text="Five Columns"
+                                                                            value="five"/>
+                                                                    </items>
+                                                                </frag-layout-dd>
+                                                                <side-menu-cb
+                                                                    granite:class="side-cb-toggle"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                    name="./hasSideMenu"
+                                                                    text="Add a Teaser Banner "
+                                                                    value="true">
+                                                                    <granite:data
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        cb-toggle-target=".toggleSideMenu"/>
+                                                                </side-menu-cb>
+                                                                <side-menu
+                                                                    granite:class="toggleSideMenu"
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                                    <items jcr:primaryType="nt:unstructured">
+                                                                      <link-id
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                        fieldLabel="Set Width for List Type Menu"
+                                                                        name="./listWidth"/>
+                                                                      <mobile-cb
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                                        name="./showMobile"
+                                                                        text="Show in Mobile Menu as well"
+                                                                        value="true" />
+                                                                    </items>
+                                                                </side-menu>
+                                                            </items>
+                                                        </sub-menu>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </pm-menu-mf>
+                                </items>
+                            </pm-menu-tab>
+                            <sd-menu-tab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Mobile Secondary Menu"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <sd-menu-cf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                        fieldLabel="Secondary Menu Content Fragment Reference"
+                                        name="./sdMenuCfRef"
+                                        rootPath="/content/dam/housingdevelopmentfinancecorp/content-fragments/"/>
+                                </items>
+                            </sd-menu-tab>
+                            <mn-footer-tab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Mobile Menu Footer"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <mn-footer-heading
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Footer Heading"
+                                        name="./mnFooterHeading"/>
+                                    <contact-info-mf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Contact Info Menu">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            jcr:title="Contact Info Menu"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./mnCiFieldset">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <contact-info-title
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Contact Info Title"
+                                                            name="./ciTitle"/>
+                                                        <hover-title
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Enter Hover Title"
+                                                            name="./hoverTitle"/>
+                                                        <contact-info-text
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                                            fieldLabel="Contact Info Text"
+                                                            name="./ciText"
+                                                            useFixedInlineToolbar="{Boolean}true">
+                                                            <rtePlugins jcr:primaryType="nt:unstructured">
+                                                                <format
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <justify
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <lists
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <paraformat
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*">
+                                                                    <formats jcr:primaryType="cq:WidgetCollection">
+                                                                        <para-default
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="Paragraph"
+                                                                            tag="p"/>
+                                                                        <h1
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="H1"
+                                                                            tag="h1"/>
+                                                                        <h2
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="H2"
+                                                                            tag="h2"/>
+                                                                        <h3
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="H3"
+                                                                            tag="h3"/>
+                                                                        <h4
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="H4"
+                                                                            tag="h4"/>
+                                                                        <h5
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="H5"
+                                                                            tag="h5"/>
+                                                                        <h6
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            description="H6"
+                                                                            tag="h6"/>
+                                                                    </formats>
+                                                                </paraformat>
+                                                                <links
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <image
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <findreplace
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <subsuperscript
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <spellcheck
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                                <misctools
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*">
+                                                                    <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                                                        <chars jcr:primaryType="nt:unstructured">
+                                                                            <copyright
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                entity="&amp;#169;"/>
+                                                                            <trademark
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                entity="&amp;#8482;"/>
+                                                                            <registered
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                entity="&amp;#174;"/>
+                                                                            <emDash
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                entity="&amp;#8212;"/>
+                                                                            <pound
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                entity="&amp;#163;"/>
+                                                                            <nbsp
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                entity="&amp;#160;"/>
+                                                                        </chars>
+                                                                    </specialCharsConfig>
+                                                                </misctools>
+                                                                <styles
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*">
+                                                                    <styles jcr:primaryType="nt:unstructured">
+                                                                        <boldLinkBlue
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            cssName="bold-link-blue"
+                                                                            text="Bold Link Blue"/>
+                                                                    </styles>
+                                                                </styles>
+                                                                <table
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    features="*"/>
+                                                            </rtePlugins>
+                                                            <uiSettings jcr:primaryType="nt:unstructured">
+                                                                <cui jcr:primaryType="nt:unstructured">
+                                                                    <inline
+                                                                        jcr:primaryType="nt:unstructured"
+                                                                        toolbar="[format#bold,format#italic,format#underline,#justify,#lists,subsuperscript#subscript,subsuperscript#superscript,links#modifylink,links#unlink,links#anchor,#image,findreplace#find,findreplace#replace,spellcheck#checktext,misctools#specialchars,misctools#sourceedit,#styles,#paraformat,table#table]">
+                                                                        <popovers jcr:primaryType="nt:unstructured">
+                                                                            <justify
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                items="[justify#justifyleft,justify#justifycenter,justify#justifyright]"
+                                                                                ref="justify"/>
+                                                                            <lists
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                items="[lists#unordered,lists#ordered,lists#outdent,lists#indent]"
+                                                                                ref="lists"/>
+                                                                            <paraformat
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                items="paraformat:getFormats:paraformat-pulldown"
+                                                                                ref="paraformat"/>
+                                                                            <styles
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                items="styles:getStyles:styles-pulldown"
+                                                                                ref="styles"/>
+                                                                        </popovers>
+                                                                        <dialogFullScreen
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            toolbar="[format#bold,format#italic,format#underline,justify#justifyleft,justify#justifycenter,justify#justifyright,lists#unordered,lists#ordered,lists#outdent,lists#indent,links#modifylink,links#unlink,table#createoredit,#paraformat,image#imageProps,experience-aem#colorPicker]">
+                                                                            <popovers jcr:primaryType="nt:unstructured">
+                                                                                <paraformat
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    items="paraformat:getFormats:paraformat-pulldown"
+                                                                                    ref="paraformat"/>
+                                                                            </popovers>
+                                                                        </dialogFullScreen>
+                                                                        <tableEditOptions
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            toolbar="[table#insertcolumn-before,table#insertcolumn-after,table#removecolumn,-,table#insertrow-before,table#insertrow-after,table#removerow,-,table#mergecells-right,table#mergecells-down,table#mergecells,table#splitcell-horizontal,table#splitcell-vertical,-,table#selectrow,table#selectcolumn,-,table#ensureparagraph,-,table#modifytableandcell,table#removetable,-,undo#undo,undo#redo,-,table#exitTableEditing,-]"/>
+                                                                    </inline>
+                                                                </cui>
+                                                            </uiSettings>
+                                                            <htmlRules jcr:primaryType="nt:unstructured">
+                                                                <blockHandling
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    removeSingleParagraphContainer="{Boolean}true"/>
+                                                            </htmlRules>
+                                                        </contact-info-text>
+                                                        <contact-info-link
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Contact Info Link"
+                                                            name="./ciLink"/>
+                                                        <link-newtab
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            text="Redirect link to a new tab"
+                                                            name="./checkNewTabContact"
+                                                            value="{Boolean}true" />
+                                                        <contact-info-icon-path
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Contact Info Icon Path"
+                                                            name="./ciIconPath"
+                                                            rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                                        <contact-info-icon-alt-text
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Alt Text for Icon"
+                                                            name="./ciAltText"/>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </contact-info-mf>
+                                </items>
+                            </mn-footer-tab>
+                            <ec-menu-tab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Mobile Existing Customer Menu"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <ec-menu-title
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Mobile Menu Existing Customer Button Name"
+                                        name="./ecBtnTitle"/>
+                                </items>
+                            </ec-menu-tab>
+                        </items>
+                    </menu-tabs>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

@@ -1,0 +1,21 @@
+<div id="${properties.popupId @ context='text'}" data-target="${properties.popupId @ context='text'}" class="cmp-teaser">
+	<div class="cmp-teaser__image">
+		<div>
+			<img data-src="${properties.quicklinkImgPath @ context='uri'}" class="cmp-image__image lozad" alt="${properties.imgAlt @ context='text'}">
+		</div>
+	</div>
+	<div class="cmp-teaser__content">
+		<div class="cmp-teaser__pretitle" data-sly-element="${properties.type}">
+			${properties.quicklinkTitle}
+		</div>
+		<div class="cmp-teaser__action-container">
+			<sly data-sly-list.listMf=${resource.children}>
+				<sly data-sly-test="${listMf.name == 'quicklinkList'}">
+					<sly data-sly-list.listItems=${listMf.children}>
+						<a id="${listItems.listId @ context='text'}" data-target="${listItems.listId @ context='text'}" class="cmp-teaser__action-link" href="${listItems.listLink}" target="${listItems.newTab ? '_blank' : '' @ context='text' }">${listItems.listText @ context='text'}</a>
+					</sly>
+				</sly>
+			</sly>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,119 @@
+.accordion.product-accordion .cmp-accordion .cmp-accordion__panel>.container>.cmp-container {
+  @media screen and (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.accordion-panel-box .accordion-panel-heading .accordion-panel-title {
+  font-size: 20px;
+
+  @media screen and (max-width: 768px) {
+    font-size: 18px;
+  }
+}
+
+.homepage-block-title.default-comp {
+  margin: 38px auto 20px;
+
+  @media only screen and (max-width: 768px) {
+    margin: 20px auto 10px;
+  }
+
+  h3.cmp-title__text {
+    font-size: 30px;
+
+    @media only screen and (max-width: 768px) {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .cmp-title__text {
+    margin: 38px auto 20px;
+
+    @media only screen and (max-width: 768px) {
+      margin: 20px auto 10px;
+    }
+  }
+}
+
+.text.faqs-sub-title {
+  margin-bottom: 20px;
+
+  @media screen and (max-width: 768px) {
+    margin-top: 10px;
+  }
+
+  h2,
+  h3,
+  p {
+    font-size: 28px;
+
+    @media screen and (max-width: 768px) {
+      font-size: 20px;
+    }
+  }
+}
+
+.text.faqs-sub-text {
+  margin-bottom: 20px;
+
+  h2,
+  h3,
+  p {
+    font-size: 24px;
+
+    @media screen and (max-width: 768px) {
+      font-size: 18px;
+    }
+  }
+}
+
+.container.responsivegrid.table-title-center .cmp-container .generic-table.desktop-scroll .generic-rates-table{
+
+  @media only screen and (min-width: 768px) {
+
+    .table-rte {
+      // overflow: scroll;
+
+      table {
+        width: 1015px;
+
+        thead th {
+          padding: 15px 17px;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 18px;
+        }
+
+        tbody td {
+          padding: 15px 16px;
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .table-rte table thead th {
+      font-weight: 400;
+      font-size: 14px;
+    }
+  }
+}
+
+.container.responsivegrid.table-title-center .cmp-container .generic-table.table-head-weight .generic-rates-table{
+  .table-rte table thead th {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+
+    @media only screen and (max-width: 768px) {
+      font-size: 14px;
+    }
+  }
+}
+
+.accordion.product-accordion.bank-faq-accordion>.cmp-accordion .cmp-accordion__item{
+  background: #f2f2f2;
+  margin-bottom: 5px;
+}

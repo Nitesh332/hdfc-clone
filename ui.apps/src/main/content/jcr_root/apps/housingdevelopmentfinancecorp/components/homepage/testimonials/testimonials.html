@@ -1,0 +1,68 @@
+<div class="testimonials-carousel">
+  <sly data-sly-test.searchPath="${properties.testimonialCfRef}"></sly>
+  <sly data-sly-test.num="${properties.count @ context = 'number'}"></sly>
+  <sly data-sly-use.testimonyModel="${'com.housingdevelopmentfinancecorp.core.models.TestimoinialDetailsModel' @searchpath=searchPath,uploadDate='desc'}" />
+  <sly data-sly-test="${properties.count}" data-sly-list.testimony="${testimonyModel.getTestimonialModel  @ end=2}">
+    <div class="testimonial-box-wrapper">
+      <div class="testimonial-box-container">
+        <div class="testimonial-box-title">
+          <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.quoteImg}" />
+          <img class="lozad" data-src="${properties.quoteImg @ context='uri'}" alt="Quote Icon" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+          ${testimony.title}
+        </div>
+          <div class="testimonial-box-rating" data-sly-test="${testimony.rating}"> 
+            <div class="rating" data-rating="${testimony.rating ? testimony.rating : 0}">
+              <div class="stars-outer-target">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+                <div class="stars-inner">
+                  <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+  
+                </div>
+              </div>
+            </div>
+          </div>
+        <div class="testimonial-box-desc">
+          <span class="left-quote">&#8220;</span>${testimony.description @ context='html'}<span class="right-quote">&#8221;</span>
+        </div>
+      </div>
+    </div>
+  </sly>
+  <div class="testimonial-box-wrapper" data-sly-test="${!properties.count}" data-sly-repeat.testimony="${testimonyModel.getTestimonialModel}">
+    <div class="testimonial-box-container">
+      <div class="testimonial-box-title">
+        <sly data-sly-use.mobileImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.quoteImg}" />
+        <img class="lozad" data-src="${properties.quoteImg @ context='uri'}" alt="Quote Icon" width="${mobileImg.imageWidth}" height="${mobileImg.imageLength}">
+        ${testimony.title @ context='text'}
+      </div>
+        <div class="testimonial-box-rating" data-sly-test="${testimony.rating}"> 
+          <div class="rating" data-rating="${testimony.rating ? testimony.rating : 0}">
+            <div class="stars-outer-target">
+              <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+              <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+              <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+              <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+              <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/empty-star.svg" alt="empty-star" class="empty-stars" loading="lazy">
+              <div class="stars-inner">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+                <img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/product/filled-star.svg" alt="filled-star" class="filled-stars" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      <div class="testimonial-box-desc">
+        <span class="left-quote">&#8220;</span>${testimony.description @ context='html'}<span class="right-quote">&#8221;</span>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,115 @@
+.terms-condition-title {
+    .cmp-title__text {
+        font-size: 40px;
+        line-height: 54px;
+        margin: 40px auto 18px;
+        max-width: 680px;
+        text-align: center;
+        font-weight: 700;
+
+        @media screen and (max-width: 768px) {
+            font-size: 26px;
+            margin: 30px auto 20px;
+        }
+    }
+}
+
+.terms-tab {
+
+    .cmp-tabs__tablist {
+        font-size: 18px;
+        margin: 0 auto 27px;
+        padding: 0;
+        justify-content: center;
+
+        @media screen and (max-width: 768px) {
+            margin: 0 auto 20px;
+        }
+
+        .cmp-tabs__tab {
+            background-color: #F2F2F2;
+            border-radius: 2.5px;
+            float: left;
+            margin: 0;
+            padding: 4px 16px;
+            width: auto;
+            font-size: 18px;
+            text-align: center;
+            color: #808080;
+            transition: all 0.5s linear;
+            font-weight: 600;
+            line-height: 24px;
+            
+            @media screen and (max-width: 768px) {
+              font-size: 9pt;
+            }
+        }
+
+        .cmp-tabs__tab:last-child {
+            border-radius: 0 4px 4px 0;
+        }
+
+        .cmp-tabs__tab:first-child {
+            border-radius: 4px 0px 0px 4px;
+        }
+
+        .cmp-tabs__tab--active {
+            text-decoration: none;
+            background-color: #004C8F;
+            color: #fff;
+            cursor: default;
+            opacity: 1;
+            font-weight: 700;
+        }
+    }
+
+    .cmp-tab__tabpanel {
+      max-width: 1144px;
+      margin: 0 auto;
+    }
+}
+
+.files-list {
+
+  .text.pdf-list:not(.grid-list) {
+    width: 450px;
+    margin: 20px auto 0 auto;
+
+    @media screen and (max-width: 768px) {
+      width: 100%;
+    }
+  }
+
+  .text.pdf-list.grid-list .cmp-text ul {
+    width: 80%;
+    margin: 0 auto;
+
+    @media screen and (max-width: 768px) {
+      width: 100%;
+    }
+  }
+}
+
+#terms-background {
+  background-attachment: fixed;
+  background-position: 24px 122px;
+  background-size: 160% !important;
+  display: inline-block;
+  width: 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 80px;
+
+  @media screen and (max-width: 992px) {
+    padding-bottom: 40px;
+    background-position: 0px 56px;
+    background-size: 132% !important;
+  }
+}
+
+.footer.aem-GridColumn {
+  margin-top: 0;
+
+  @media screen and (max-width: 992px) {
+    margin-top: 0;
+  }
+}

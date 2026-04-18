@@ -1,0 +1,59 @@
+.pop-blogs-flex > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 60px;
+    @media screen and (max-width:992px) {
+      overflow-x: auto;
+      margin-bottom: 0px;
+    }
+  }
+  
+  .pop-blogs-teaser .cmp-teaser {
+    width: 320px;
+    text-align: center;
+    @media screen and (max-width:500px) {
+      width: 178px;
+    }
+  }
+  
+  .pop-blogs-teaser .cmp-teaser .cmp-teaser__image {
+    max-width: 335px;
+    max-height: 335px;
+    @media screen and (max-width:500px) {
+      max-width: 178px;
+      max-height: 178px;
+    }
+  }
+  
+  .pop-blogs-teaser .cmp-teaser .cmp-teaser__title {
+    text-overflow: ellipsis;
+    margin: 10px 0;
+    font-size: 25px;
+  }
+  
+  .pop-blogs-teaser .cmp-teaser .cmp-teaser__title-link {
+    color: #727272;
+    line-height: 34px;
+    font-size: 24px;
+    font-weight: 500;
+    transition: all 0.5s linear 0.1s;
+    @media screen and (max-width:500px) {
+      font-size: 20px;
+    }
+  }
+  
+  .pop-blogs-teaser .cmp-teaser .cmp-teaser__title-link:hover {
+    color: #004C8F;
+    transition: all 0.5s linear 0.1s;
+  }
+  
+  .pop-blogs-teaser .cmp-teaser .cmp-teaser__description p{
+    font-size: 17px;
+    color: #727272;
+    overflow: hidden;
+    line-height: 22px;
+    @media screen and (max-width:500px) {
+      font-size: 15px;
+    }
+  }

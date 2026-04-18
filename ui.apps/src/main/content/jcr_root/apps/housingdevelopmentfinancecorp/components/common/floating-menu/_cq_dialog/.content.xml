@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Floating Menu"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <float-icons-mf
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Floating Menu Items">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./floatIcons">
+                            <items jcr:primaryType="nt:unstructured">
+                                <float-text
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Menu Item Text"
+                                    name="./floatText"/>
+                                <float-id
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Menu Item ID"
+                                    name="./floatId"/>
+                                <float-class
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Menu Item Class"
+                                    name="./floatClass"/>
+                                <float-link
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                    fieldLabel="Enter Menu Item Link"
+                                    name="./floatLink"/>
+                                <float-icon-path
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                    fieldLabel="Enter Menu Icon Path"
+                                    name="./floatIconPath"
+                                    rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                <float-alt-text
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Icon Alt Text"
+                                    name="./floatIconAltText"/>
+                                <datalayerBannerFormName
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                    fieldDescription="Banner form name for datalayer"
+                                    fieldLabel="Datalayer side ribbon Form Name"
+                                    name="./datalayerBannerFormName"/>
+                                <datalayerBannerFormId
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                    fieldDescription="Banner form id for datalayer"
+                                    fieldLabel="Datalayer side ribbon Form Id"
+                                    name="./datalayerBannerFormId"/>
+                                <link-target-dd
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                    fieldLabel="Set Link Target"
+                                    name="./linkTarget">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <self
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Self"
+                                            value="_self"/>
+                                        <blank
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Blank"
+                                            value="_blank"/>
+                                        <top
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Top"
+                                            value="_top"/>
+                                        <parent
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Parent"
+                                            value="_parent"/>
+                                    </items>
+                                </link-target-dd>
+                                <mobile-cb
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    name="./showMobile"
+                                    text="Show in Mobile View"
+                                    value="true"/>
+                                <animate-cb
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    name="./animate"
+                                    text="Add Animation"
+                                    value="true"/>
+                            </items>
+                        </field>
+                    </float-icons-mf>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

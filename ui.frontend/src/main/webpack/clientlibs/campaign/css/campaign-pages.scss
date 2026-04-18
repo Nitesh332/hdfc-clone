@@ -1,0 +1,3101 @@
+.campaign-box-title {
+    h1 {
+        margin-bottom: 15px;
+        font-size: 18px;
+    }
+
+    h3 {
+        background-color: #004c8f;
+        padding: 8px 20px;
+        color: #fff;
+        margin-bottom: 0;
+        font-size: 15px;
+        line-height: 20px;
+        font-weight: 900;
+    }
+
+    h2 {
+        background-color: #3370a5;
+        padding: 15px 20px;
+        color: #fff;
+        margin-bottom: 0;
+        font-family: "Titillium Web", sans-serif;
+        font-weight: 700;
+    }
+
+    h4 {
+        padding: 15px 20px;
+        padding-bottom: 5px;
+        font-size: 18px;
+        line-height: 20px;
+        font-weight: 500;
+        margin: 0 0 8px;
+    }
+}
+
+.campaign-box-title.margin-top-8px {
+    margin-top: 8px;
+}
+
+.container.responsivegrid.campaign-main-container {
+    &>.cmp-container {
+        //Main Contain which contain d-flex
+        display: flex;
+        gap: 30px;
+        margin: 20px 15px 0px;
+
+        @media screen and (max-width: 768px) {
+            flex-direction: column-reverse;
+        }
+
+        .container.responsivegrid.campaign-box-container {
+            //campaign-box container
+            width: 71%;
+
+            @media screen and (max-width: 768px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.campaign-box {
+    form {
+        overflow: hidden;
+        background: #eceaea;
+        background: -moz-linear-gradient(top, #eceaea 1%, #ffffff 26%, #ffffff 76%, #eceaea 100%);
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(1%, #eceaea), color-stop(26%, #ffffff), color-stop(76%, #ffffff), color-stop(100%, #eceaea));
+        background: -webkit-linear-gradient(top, #eceaea 1%, #ffffff 26%, #ffffff 76%, #eceaea 100%);
+        background: linear-gradient(to bottom, #eceaea 1%, #ffffff 26%, #ffffff 76%, #eceaea 100%);
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#eceaea', endColorstr='#eceaea', GradientType=0);
+        border: 2px solid #cfcfcf;
+        padding: 20px;
+
+
+        .form-text-extended {
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 0 15px;
+
+            .cmp-form-text {
+                .cmp-form-text__label {
+                    display: inline-block;
+                    width: 26%;
+                    vertical-align: middle;
+                    margin: 0 20px 0 0;
+                    padding: 0 0px 0 0;
+                    font-weight: 600;
+
+                    @media screen and (max-width: 1024px) {
+                        font-size: 14px;
+                        width: 100%;
+                        margin-bottom: 5px;
+
+                    }
+                }
+
+                .cmp-form-text__text {
+                    height: 34px;
+                    padding: 6px 12px;
+                    font-size: 14px;
+                    line-height: 1.42857;
+                    color: #555555;
+                    background-color: #fff;
+                    background-image: none;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+                    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+                    display: inline-block;
+                    width: 65%;
+                    vertical-align: top;
+                    max-width: inherit;
+
+                    &:focus {
+                        border-color: #66afe9;
+                        outline: 0;
+                        box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%), 0 0 8px rgb(102 175 233 / 60%);
+                    }
+
+                    @media screen and (max-width: 1024px) {
+                        width: 85%;
+                    }
+                }
+            }
+        }
+
+        .form-options-extended {
+            width: 100% !important;
+            padding: 0 !important;
+            margin: 0 0 15px;
+
+            .cmp-form-options {
+
+                .cmp-form-options__label,
+                .cmp-form-options__legend {
+                    display: inline-block;
+                    width: 26%;
+                    vertical-align: middle;
+                    margin: 0 20px 0 0;
+                    padding: 0 0px 0 0;
+                    font-weight: 600;
+
+                    @media screen and (max-width: 1024px) {
+                        font-size: 14px;
+                        width: 100%;
+                        margin-bottom: 5px;
+
+                    }
+                }
+
+                .cmp-form-options__field.cmp-form-options__field--drop-down {
+                    height: 34px;
+                    padding: 6px 12px;
+                    font-size: 14px;
+                    line-height: 1.42857;
+                    color: #555555;
+                    background-color: #fff;
+                    background-image: none;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+                    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+                    display: inline-block;
+                    width: 180px;
+                    vertical-align: top;
+                    max-width: inherit;
+
+                    @media screen and (max-width: 1024px) {
+                        width: 85%;
+
+                    }
+                }
+
+                .cmp-form-options__field-label {
+                    display: inline-block;
+                    vertical-align: top;
+                    padding-left: 32px !important;
+
+                    .cmp-form-options__field--radio {
+                        appearance: none;
+
+                        &:checked {
+                            &+.cmp-form-options__field-description::after {
+                                background: #004c8f;
+                                content: "";
+                                display: block;
+                                position: absolute;
+                                top: 6px;
+                                left: -26px;
+                                height: 14px;
+                                width: 14px;
+                                border: none;
+                                border-radius: 50%;
+
+                                @media only screen and (max-width: 768px) {
+                                    top: 5px;
+                                }
+                            }
+                        }
+                    }
+
+                    .cmp-form-options__field-description {
+                        position: relative;
+
+                        &::before {
+                            content: "";
+                            display: block;
+                            position: absolute;
+                            top: 2px;
+                            left: -30px;
+                            height: 22px;
+                            width: 22px;
+                            background: #fff;
+                            border: none;
+                            box-shadow: 1px 1px 2px 0 rgb(0 0 0 / 60%) inset;
+                            margin-top: 0;
+                            border-radius: 50%;
+
+                            @media only screen and (max-width: 768px) {
+                                top: 1px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .btn-cnt-width {
+            .anchor-btn-wrap {
+                width: 105px;
+                margin: 0 auto;
+                text-align: center;
+
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+
+                }
+            }
+        }
+    }
+
+}
+
+.xf-container {
+    //red border Table Container
+    display: inline-block;
+    width: 100%;
+
+    .generic-rates-table {
+        .tableHeading {
+            font-weight: 600;
+        }
+
+        .table-rte {
+            margin: 15px 0px;
+
+            table {
+                width: 100%;
+
+                thead {
+                    tr {
+                        th {
+
+                            border: 0;
+                            border-right: 1px solid #ddd;
+                            background-color: #eee;
+                            color: #000;
+                            font-weight: 600;
+                            font-size: 15px;
+                            padding: 8px;
+                            color: #000;
+                            border: 1px solid #004c8f;
+                            font-family: "Titillium Web", sans-serif;
+                            width: 50%;
+
+                        }
+                    }
+                }
+
+                tbody {
+                    tr {
+                        td {
+                            border: 1px solid #ddd;
+                            color: #000;
+                            font-weight: normal;
+                            padding: 8px;
+
+                            &:first-child {
+                                border-left: 0;
+                                border-bottom: 0;
+                            }
+
+                            &:last-child {
+                                border-right: 0;
+                                border-bottom: 0;
+                            }
+                        }
+
+                    }
+
+                    border: 1px solid #004c8f;
+                }
+            }
+        }
+    }
+}
+
+.xf-container.hdfc-campaign-table-grey-border {
+
+    //Grey Border Table Container
+    .generic-rates-table {
+
+        .table-rte {
+
+            table {
+                thead {
+                    tr {
+                        th {
+                            border: 1px solid #004c8f;
+                        }
+                    }
+                }
+
+                tbody {
+                    border: 1px solid #004c8f;
+                }
+            }
+        }
+    }
+}
+
+
+.tableDisclaimer,
+.get-custom-quote {
+    display: none;
+}
+
+.campaign-qna-text-container {
+    .cmp-text {
+        b {
+            font-size: 20px;
+            text-transform: capitalize;
+        }
+
+        ul {
+            margin: 7.5px 0 15px;
+            padding: 0 0 0 15px;
+            list-style: disc;
+
+            li {
+                padding: 0 0 5px;
+                font-size: 15px;
+
+                @media screen and (max-width: 768px) {
+                    font-size: 14px;
+                }
+
+            }
+        }
+
+        p {
+            font-size: 15px;
+
+            @media screen and (max-width: 768px) {
+                font-size: 14px;
+            }
+
+            a {
+                text-decoration: none;
+                color: #004c8f;
+            }
+        }
+    }
+}
+
+.campaign-footer {
+    padding: 20px 5px;
+    margin-top: 20px;
+    background-color: #004c8f;
+    border: 0;
+
+    .cmp-text {
+        text-align: center;
+
+        p {
+            color: white;
+            font-size: 15px;
+
+            a {
+                text-decoration: underline;
+                color: #fff;
+            }
+
+            @media screen and (max-width: 992px) {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+
+
+//###############################################Feature Benefits###################################//
+
+.cmp-tabs {
+    .container.responsivegrid.feature-benefit-main-container {
+        &>.cmp-container {
+            display: flex;
+            width: 100%;
+            margin: 70px auto;
+            max-width: 1200px;
+            padding: 0 25px;
+            font-family: "Roboto";
+
+            @media screen and (max-width: 992px) {
+                margin: 0 auto;
+                padding: 15px;
+            }
+        }
+    }
+}
+
+.container.responsivegrid.feature-benefit-main-container {
+
+    //.feature-benefit-main-container
+    // Main Container
+    &>.cmp-container {
+        display: flex;
+        width: 100%;
+        margin: 0px auto 70px;
+        max-width: 1200px;
+        padding: 0 25px;
+        font-family: "Roboto";
+
+        @media screen and (max-width: 768px) {
+            padding: 0 15px;
+            flex-direction: column;
+
+        }
+    }
+
+    .key-feature-text-container {
+        //.key-feature-text-container
+        width: 50%;
+
+        @media screen and (max-width: 768px) {
+            width: 100%;
+        }
+    }
+
+    .container.responsivegrid.key-feature-benefit-card-container {
+
+        // .key-feature-benefit-card-container
+        //key feature benefits cards Container
+        &>.cmp-container {
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+
+            @media screen and (max-width: 768px) {
+                display: block;
+            }
+
+            .key-feature-benefit-teaser {
+                width: 200px;
+                padding: 20px 10px;
+                text-align: center;
+                border: 1px solid #ddd;
+                margin: 0 20px 20px 15px;
+                min-height: 200px;
+                background-color: #fff;
+                box-shadow: 0 4px 17px #c1b8b8;
+
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+                    max-width: 300px;
+                    float: none;
+                    min-height: inherit;
+                    padding: 10px 5px;
+                    display: flex;
+                    align-items: center;
+                    box-shadow: none;
+                    margin: 11px auto 0px;
+                }
+
+                .cmp-teaser {
+                    @media screen and (max-width: 768px) {
+                        display: flex;
+                    }
+
+                    .cmp-teaser__image {
+                        width: 56%;
+                        margin: auto;
+
+                        .cmp-image {
+                            @media screen and (max-width: 768px) {
+                                .cmp-image__image {
+                                    width: 75%;
+                                }
+                            }
+                        }
+                    }
+
+                    .cmp-teaser__description {
+                        p {
+                            font-size: 17px;
+                            color: #00304c;
+                            font-weight: 700;
+                            margin-top: 15px;
+                            line-height: 20px;
+
+                            @media screen and (max-width: 768px) {
+                                font-size: 14px;
+                                color: #00304c;
+                                font-weight: 700;
+                                margin-top: 15px;
+                                width: 160px;
+                                text-align: start;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .container.responsivegrid.key-feature-benefit-card-container.minimize-cardSize
+    {   
+        >.cmp-container{
+            .key-feature-benefit-teaser
+            {
+                margin: 0 10px 10px 10px;
+                width: 150px;
+                min-height: 180px;
+            }
+        }
+    }
+}
+
+.key-feature-text {
+
+    //key feature component
+    .cmp-text {
+        h2 {
+            font-size: 26px;
+            font-weight: bold;
+            font-family: "Montserrat";
+            position: relative;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            line-height: 35px;
+            padding-top: 2px;
+
+            @media screen and (max-width:768px) {
+                font-size: 24px;
+                padding-bottom: 10px;
+                margin-bottom: 15px;
+            }
+
+            &::after {
+                content: "";
+                width: 90px;
+                height: 5px;
+                border-radius: 10px;
+                background-color: #004c8f;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+            }
+
+        }
+
+        p {
+            font-family: "Roboto";
+            font-size: 17px;
+            margin-bottom: 20px;
+            max-width: 300px;
+            line-height: 24px;
+
+            @media screen and (max-width:768px) {
+                max-width: 100%;
+                text-align: justify;
+                font-size: 15px;
+            }
+        }
+    }
+}
+
+//Campaign Quote Component
+.campaign-quote-container {
+    width: 84%;
+    padding: 60px 90px;
+    box-shadow: -1px 1px 9px #74686880;
+    border-radius: 4px;
+    text-align: center;
+    margin: 0 auto 55px;
+    background-color: #fff;
+
+    @media screen and (max-width: 992px) {
+        margin: 0 auto;
+        padding: 50px 25px;
+    }
+
+    .cmp-text {
+
+        p {
+            font-size: 23px;
+            line-height: 1.3;
+            width: 90%;
+            margin: 0 auto 30px;
+            position: relative;
+            font-weight: 700;
+
+            @media screen and (max-width: 992px) {
+                font-size: 18px;
+            }
+
+            &::before {
+                content: "";
+                background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/testimonial-quotes.png');
+                background-repeat: no-repeat;
+                background-position: top;
+                background-size: contain;
+                position: absolute;
+                top: -17px;
+                left: -47px;
+                width: 55px;
+                height: 35px;
+
+                @media screen and (max-width: 992px) {
+                    display: none;
+                }
+            }
+
+            &::after {
+                content: "";
+                background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/testimonial-quotes-left.png');
+                background-repeat: no-repeat;
+                background-position: top;
+                background-size: contain;
+                position: absolute;
+                width: 55px;
+                height: 35px;
+
+                @media screen and (max-width: 992px) {
+                    display: none;
+                }
+            }
+        }
+
+        h3 {
+            font-size: 23px;
+            line-height: 1.3;
+            margin-bottom: 5px;
+            font-weight: 700;
+
+            @media screen and (max-width: 992px) {
+                font-size: 18px;
+            }
+
+        }
+
+        h4 {
+            font-size: 23px;
+            line-height: 20px;
+
+            @media screen and (max-width: 992px) {
+                font-size: 18px;
+            }
+        }
+
+        h3,
+        h4,
+        p {
+            color: #004c8f;
+        }
+    }
+}
+
+//#######################################Careers at HDFC############################################//
+.container.responsivegrid.careers-at-hdfc-main-container {
+
+    //.careers-at-hdfc-main-container{ //Main Container for careers at hdfc
+    &>.cmp-container {
+        padding: 50px 0;
+        width: 85%;
+        margin: 0 auto;
+
+        @media screen and (max-width: 992px) {
+            padding: 0;
+            width: 100%;
+        }
+    }
+
+    .container.responsivegrid.careers-nested-container {
+        &>.cmp-container {
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            @media screen and (max-width: 992px) {
+                flex-direction: column;
+                padding: 50px 0 35px;
+            }
+
+            .resume-image-text {
+                width: 50%;
+                display: inline-block;
+                vertical-align: top;
+                position: relative;
+
+                @media screen and (max-width: 992px) {
+                    width: 100%;
+                }
+
+                .cmp-image-text {
+                    a {
+                        img {
+                            display: block;
+                            max-width: 100%;
+                            height: auto;
+                            width: 100%;
+                        }
+
+                        span {
+                            font-size: 25px;
+                            position: absolute;
+                            bottom: 30px;
+                            color: #fff;
+                            left: 50px;
+                            opacity: 0.85;
+
+                            @media screen and (max-width: 992px) {
+                                left: 20px;
+                            }
+
+                        }
+                    }
+                }
+            }
+
+            .resume-upload-form {
+                width: 48%;
+                display: inline-block;
+                vertical-align: top;
+                box-shadow: -1px 1px 9px #74686880;
+                padding: 30px;
+                background-color: #fff;
+                margin: 0px;
+
+                @media screen and (max-width: 1024px) {
+                    width: 85%;
+                    padding: 30px 20px;
+                    margin: 10px auto 0;
+                }
+
+                .cmp-form {
+                    .form-text-extended {
+                        margin-bottom: 25px;
+
+                        .cmp-form-text {
+                            .cmp-form-text__label {
+                                display: block;
+                                margin-bottom: 5px;
+                                font-size: 14px;
+                                font-weight: bold;
+                                color: #004c8f;
+                            }
+
+                            .cmp-input__field.cmp-form-text__text {
+
+                                display: inline-block;
+                                width: 421px;
+                                max-width: 100%;
+                                vertical-align: middle;
+                                height: 34px;
+                                padding: 6px 12px;
+                                font-size: 14px;
+                                line-height: 1.42857;
+                                color: #555555;
+                                background-color: #fff;
+                                background-image: none;
+                                border: 1px solid #ccc;
+                                border-radius: 4px;
+                                transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+
+                                &:focus {
+                                    border-color: #66afe9;
+                                    outline: 0;
+                                    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%), 0 0 8px rgb(102 175 233 / 60%);
+                                }
+
+                            }
+                        }
+                    }
+
+                    .form-options-extended {
+                        width: 49%;
+                        vertical-align: top;
+                        display: inline-block;
+                        margin-bottom: 25px;
+                        float: unset;
+
+                        @media screen and (max-width: 992px) {
+                            width: 100%;
+
+                        }
+
+                        .cmp-form-options {
+                            .cmp-form-options__label {
+                                display: block;
+                                margin-bottom: 5px;
+                                font-size: 14px;
+                                font-weight: bold;
+                                color: #004c8f;
+                            }
+
+                            .cmp-input__field.cmp-form-options__field.cmp-form-options__field--drop-down {
+                                display: inline-block;
+                                width: 77%;
+                                vertical-align: middle;
+                                height: 34px;
+                                padding: 6px 12px;
+                                font-size: 14px;
+                                line-height: 1.42857;
+                                color: #555555;
+                                background-color: #fff;
+                                background-image: none;
+                                border: 1px solid #ccc;
+                                border-radius: 4px;
+                                transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+
+
+                                @media screen and (max-width: 992px) {
+                                    width: 100%;
+
+                                }
+
+                                &:focus {
+                                    border-color: #66afe9;
+                                    outline: 0;
+                                    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+                                }
+                            }
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+
+    //.careers-nested-container{///container which contains content
+}
+
+// ###################upload Button###################################
+.upload-file-btn-container {
+    //Btn container
+    background-color: #004c8f;
+    width: fit-content;
+    max-width: 100%;
+    border-radius: 5px;
+    margin: 20px auto 0;
+    text-align: center;
+    position: relative;
+    margin-bottom: 40px;
+
+    .upload-file-txt {
+        color: white;
+        display: block;
+        padding: 7px 40px;
+    }
+
+    .cmp-input-wrapper {
+        position: relative;
+
+        .error-txt {
+            position: absolute;
+            top: 2px;
+            width: max-content;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    }
+
+    &>span {
+
+        position: absolute;
+        padding-top: 25px;
+        text-align: center;
+        display: inherit;
+        margin: 0 0 0 -30px;
+        padding: 17px 0 0 0;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        color: #777777;
+        width: 190px;
+        max-width: 100%;
+        left: 50%;
+        transform: translateX(-35%);
+
+    }
+
+    .error-message {
+        display: none;
+        padding: 7px 40px;
+        position: relative;
+
+        .close-button {
+            display: none;
+            height: fit-content;
+            font-size: 21px;
+            line-height: 1;
+            color: #fff;
+            background: transparent;
+            border: none;
+            position: absolute;
+            top: 0;
+            right: 20px;
+        }
+    }
+}
+
+// #################careers-footer#################################
+.career-footer {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin: 0;
+    border: none;
+
+    @media screen and (max-width: 991px) {
+        padding: 30px 15px 10px 15px;
+    }
+
+    .inner-container {
+        margin-right: auto;
+        margin-left: auto;
+        padding-left: 15px;
+        padding-right: 15px;
+
+        @media screen and (min-width: 768px) {
+            width: 750px;
+        }
+
+        @media screen and (min-width: 992px) {
+            width: 970px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            width: 1170px;
+        }
+
+        .career-footer-desctiption {
+            margin-bottom: 20px;
+            padding: 0;
+
+            p {
+                color: #004c8f;
+                font-size: 15px;
+
+                @media screen and (max-width: 992px) {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .footer-subcontent {
+            display: flex;
+            justify-content: space-between;
+
+            @media screen and (max-width: 488px) {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .careers-footer-copyright {
+                p {
+                    color: #004c8f;
+                    font-size: 15px;
+
+                    @media screen and (max-width: 992px) {
+                        font-size: 14px;
+                    }
+                }
+            }
+
+            .careers-footer-icons {
+                .socialConnect-block {
+                    .socialIcon {
+                        display: inline-block;
+                        width: 15px;
+                        margin-right: 35px;
+                        height: 20px;
+                        cursor: pointer;
+
+                        @media screen and (max-width:992px) {
+                            margin-right: 20px;
+                        }
+                    }
+
+                    .socialIcon.linkedin {
+                        img:hover {
+                            filter: brightness(0) saturate(100%) invert(21%) sepia(74%) saturate(3406%) hue-rotate(185deg) brightness(100%) contrast(101%);
+                        }
+                    }
+
+                    .socialIcon.facebook {
+                        img:hover {
+                            filter: brightness(0) saturate(100%) invert(36%) sepia(9%) saturate(3703%) hue-rotate(183deg) brightness(85%) contrast(86%);
+                        }
+                    }
+
+                    .socialIcon.twitter {
+                        img:hover {
+                            filter: brightness(0) saturate(100%) invert(50%) sepia(63%) saturate(2048%) hue-rotate(176deg) brightness(99%) contrast(92%);
+                        }
+                    }
+
+                    .socialIcon.youtube {
+                        img:hover {
+                            filter: brightness(0) saturate(100%) invert(17%) sepia(70%) saturate(6906%) hue-rotate(357deg) brightness(99%) contrast(116%);
+                        }
+                    }
+
+                    .socialIcon.instagram {
+                        img:hover {
+                            filter: brightness(0) saturate(100%) invert(39%) sepia(85%) saturate(4147%) hue-rotate(253deg) brightness(95%) contrast(90%);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// ####################################LAP COMPONENT#####################################
+.container.responsivegrid.common-lap-banner-main-container {
+    &>.cmp-container {
+        background-repeat: no-repeat;
+        background-position: 0;
+        background-size: cover;
+        position: relative;
+    }
+
+    //.common-lap-banner-main-container//LAP Component Main Container
+}
+
+.container.responsivegrid.common-lap-core-form-container {
+
+    // .common-lap-core-form-container///container for core form
+    &>.cmp-container {
+        position: absolute;
+        right: 5%;
+        top: 0;
+        bottom: 0;
+        margin: auto;
+        height: fit-content;
+
+        .container.responsivegrid.lap-core-form-container {
+            padding: 15px 25px;
+            max-width: 530px;
+            width: 100%;
+            box-shadow: 0px 3px 12px #646464;
+            z-index: 0;
+            background-color: #fff;
+            overflow: hidden;
+            bottom: 0;
+            color: #004c8f;
+            margin-top: 0;
+            border-radius: 5px;
+            height: fit-content;
+
+            @media screen and (max-width: 1140px) {
+                width: 100%;
+                max-width: 380px;
+            }
+
+            .text {
+                .cmp-text {
+                    p {
+                        font-size: 22px;
+                        font-weight: 600;
+                        line-height: 1;
+                        width: 100%;
+                        margin: 10px auto 25px;
+                        text-align: center;
+                        color: #004c8f;
+                    }
+                }
+            }
+
+            .form-text-extended {
+                .cmp-form-text {
+                    margin-bottom: 10px;
+                    position: relative;
+
+                    .cmp-input__field {
+                        font-size: 13px;
+                        border: none;
+                        box-shadow: none;
+                        padding: 0;
+                        border: 1px solid #004c8f;
+                        border-radius: 15px;
+                        width: 100%;
+                        height: 37px;
+                        padding: 0px 0px 0px 45px;
+
+                        &::placeholder {
+                            color: #999999;
+                        }
+                    }
+                }
+            }
+
+            .red-static-btn-container {
+                width: 100%;
+
+                .anchor-btn-wrap {
+                    width: 141px;
+                    margin: auto;
+
+                    @media screen and (max-width: 460px) {
+                        width: 100%;
+                        margin: 15px auto;
+                    }
+
+                    .red-static-btn {
+                        @media screen and (max-width: 460px) {
+                            text-align: center;
+                        }
+                    }
+                }
+            }
+
+            .form-options-extended {
+                .cmp-form-options {
+                    margin-bottom: 10px;
+                    position: relative;
+
+                    .cmp-form-options__label,
+                    .cmp-form-options__legend {
+                        display: none;
+                    }
+
+                    .cmp-form-options__field-label {
+                        font-size: 13px;
+                        line-height: 1.5;
+                        min-height: auto;
+                        text-transform: initial;
+                        display: inline-block;
+                        color: rgba(0, 0, 0, 0.7);
+                        padding-top: 0;
+
+                        .cmp-form-options__field--radio {
+                            appearance: none;
+
+                            &:checked {
+                                &+.cmp-form-options__field-description::after {
+                                    content: "\f00c";
+                                    position: absolute;
+                                    top: 0;
+                                    left: 0;
+                                    border: none;
+                                    border-radius: 50%;
+                                    display: inline-block;
+                                    font: normal normal normal 14px/1 FontAwesome;
+                                    font-size: inherit;
+                                    text-rendering: auto;
+                                    font-size: 11px;
+                                    background-color: #004C8F;
+                                    color: #fff;
+                                    height: 17px;
+                                    width: 17px;
+                                    padding-top: 3.5px;
+                                    padding-left: 3px;
+                                }
+                            }
+                        }
+
+                        .cmp-form-options__field-description {
+                            position: relative;
+                            padding-left: 25px;
+                            font-size: 13px;
+                            line-height: 1.5;
+                            min-height: auto;
+                            text-transform: initial;
+                            display: inline-block;
+                            color: rgba(0, 0, 0, 0.7);
+                            padding-top: 0;
+                            cursor: pointer;
+
+                            &::before {
+                                content: "";
+                                display: block;
+                                position: absolute;
+                                top: 0;
+                                left: 0px;
+                                height: 17px;
+                                width: 17px;
+                                background: #e4e4e4;
+                                border: none;
+                                border-radius: 50%;
+                            }
+                        }
+                    }
+
+                    .cmp-form-options__field--drop-down {
+                        font-size: 13px;
+                        border: none;
+                        box-shadow: none;
+                        padding: 0;
+                        border: 1px solid #004c8f;
+                        border-radius: 15px;
+                        width: 100%;
+                        padding: 18px 0 18px 45px;
+                        height: 20px;
+                    }
+                }
+            }
+        }
+
+        @media screen and (max-width: 1350px) {
+            position: static;
+            width: 90%;
+            padding: 30px 0px;
+            margin: auto;
+
+        }
+    }
+}
+
+.container.responsivegrid.common-banner-lap-text-container {
+    &>.cmp-container {
+        min-height: 320px;
+        background-position: left top;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        .lap-text {
+            display: flex;
+            align-items: center;
+            height: 550px;
+            text-align: left;
+            margin: 0px;
+            left: 210px;
+            top: 120px;
+            width: 500px;
+            max-width: 100%;
+            margin-left: 15%;
+
+
+            @media screen and (max-width: 767px) {
+                display: block;
+                text-align: left;
+                left: 50%;
+                transform: translateX(-50%);
+                position: absolute;
+                top: 120px;
+                max-width: 100%;
+                min-height: 320px;
+                width: auto;
+            }
+
+
+            @media screen and (max-width: 1350px) {
+                margin: 0 auto;
+            }
+
+            @media screen and (max-width: 992px) {
+                margin: -40px auto 20px;
+                width: 65%;
+                height: auto;
+            }
+
+            .cmp-text {
+                height: fit-content;
+
+                p,
+                h2 {
+                    color: #fff;
+                    padding: 0;
+                    text-shadow: inherit;
+                    background: none;
+                    font-size: 40px;
+                    font-weight: 600;
+                    line-height: 1.2;
+                    margin-bottom: 10px;
+
+                    @media screen and (max-width: 540px) {
+                        font-size: 23px;
+                    }
+                }
+
+                h2 {
+                    color: yellow;
+                }
+            }
+
+        }
+
+        .rte.hdfc-campaign-banner-txt {
+            display: flex;
+            align-items: center;
+            height: 600px;
+            text-align: left;
+            // left: 210px;
+            top: 112px;
+            width: 500px;
+            max-width: 100%;
+            margin: 0 0 0 11.3%;
+            position: relative;
+
+            @media screen and (max-width: 1350px) {
+                margin: 0 auto;
+            }
+
+            @media screen and (max-width: 992px) {
+                height: auto;
+                min-height: auto;
+                width: auto;
+                margin: 0 0 0 18%;
+                top: 0;
+            }
+            
+            @media screen and (max-width: 767px) {
+                display: block;
+                position: unset;
+                max-width: 100%;
+                margin: 0 0 0 32%;
+            }
+
+            @media screen and (max-width: 767px) {
+                margin: 0 0 0 15%;
+            }
+
+
+            .rte-wrap {
+                height: fit-content;
+                position: absolute;
+                top: 0;
+
+                @media screen and (max-width: 992px) {
+                    top: 70px;
+                }
+
+                p,
+                h2,
+                .emi-text {
+                    color: #fff;
+                    padding: 0;
+                    text-shadow: inherit;
+                    background: none;
+                    font-size: 48px;
+                    font-weight: 700;
+                    // font-family: 'Rubik';
+                    line-height: 1.1;
+
+                    @media screen and (max-width: 992px) {
+                        font-size: 36px;
+                    }
+
+                    @media screen and (max-width: 768px) {
+                        font-size: 24px;
+                    }
+                }
+
+                p {
+                    display: inline-block;
+                }
+
+                h2 {
+                    color: #fef200;
+                }
+
+                .emi-text {
+                    font-size: 30px;
+                    display: block;
+                    margin-top: 38px;
+
+                    @media screen and (max-width: 992px) {
+                        font-size: 26px;
+                        margin-top: 22px;
+                    }
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 16px;
+                        margin-top: 18px;
+                    }
+                }
+
+                span.steal-the-deal-int-yellow {
+                    color: #fef200;
+                    padding: 0;
+                    text-shadow: inherit;
+                    background: none;
+                    font-weight: 600;
+                    font-family: 'Rubik';
+
+                    @media screen and (max-width: 768px) {
+                        font-size: 15px;
+                    }
+                }
+
+                span.rate-percent {
+                    font-size: 70px;
+                    color: #fef200;
+                    font-family: 'Rubik';
+                    font-weight: 600;
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 55px;
+                    }
+
+
+                    .home-loan-rate {
+                        font-family: 'Rubik';
+                        font-weight: 600;
+                        color: #fef200;
+                        font-size: 100px;
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 55px;
+                        }
+                    }
+
+                    sup {
+                        color: #fef200;
+                        font-size: 35px;
+                        font-family: 'Rubik';
+                        font-weight: 600;
+                    }
+                }
+
+                span.per-annum {
+                    color: #fff;
+                    font-size: 15px;
+                    font-family: 'Rubik';
+                    font-weight: 600;
+                    position: absolute;
+                    bottom: 27%;
+                    right: 30%;
+
+                    @media screen and (max-width: 992px) {
+                        bottom: 22%;
+                        right: 24%;
+                    }
+                }
+            }
+
+            @media screen and (max-width: 992px) {
+                width: auto;
+            }
+        }
+
+        .rte.hdfc-campaign-banner-txt.corporate-banner-height {
+            height: 700px;
+
+            @media screen and (max-width: 992px) {
+                height: auto;
+            }
+        }
+
+        //.common-banner-lap-text-container//text comtainer
+    }
+
+    //.common-banner-lap-text-container//text comtainer
+}
+
+.container.responsivegrid.banner-lap-container-full-height {
+    &>.cmp-container {
+        min-height: 630px;
+
+        @media screen and (max-width:992px) {
+            min-height: 320px;
+        }
+    }
+}
+
+.lap-logo-container {
+    &>.cmp-container {
+        display: flex;
+        position: absolute;
+        left: 35px;
+        top: 30px;
+
+        @media screen and (max-width: 992px) {
+            left: 0px;
+            top: 16px;
+        }
+
+        img {
+            width: 175px;
+
+            @media screen and (max-width: 992px) {
+                width: 135px;
+                margin-left: 10px;
+            }
+        }
+
+        .form-options-extended {
+            .cmp-form-options {
+                .cmp-form-options__label {
+                    display: none;
+                }
+
+                .cmp-input__field.cmp-form-options__field.cmp-form-options__field--drop-down {
+                    background: transparent;
+                    border: 0;
+                    cursor: pointer;
+                    font-size: 14px;
+                    font-weight: 600;
+                    padding: 0 4px;
+                    box-shadow: inherit;
+                    position: relative;
+                    background-image: none;
+                    background-color: rgba(255, 255, 255, 0.7);
+                    height: 34px;
+                    padding: 0px 4px;
+                    line-height: 1.42857;
+                    color: #555555;
+                    border-radius: 4px;
+                    margin-left: 20px;
+                    top: 1px;
+
+                    @media screen and (max-width: 767px) {
+                        font-size: 11px;
+                        height: 27px;
+                        padding: 0px 4px;
+                        top: 0px;
+                    }
+                }
+            }
+        }
+    }
+
+    //.lap-logo-container
+}
+
+.user-icon,
+.mobile-icon,
+.mail-icon,
+.location-icon,
+.building-icon {
+
+    .cmp-form-text,
+    .cmp-form-options {
+        &::before {
+            content: "";
+            background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/man-user.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 35%;
+            position: absolute;
+            left: 0;
+            width: 40px;
+            height: 37px;
+            top: 0;
+            background-color: #004c8f1a;
+            border-radius: 15px 0 0 15px;
+            z-index: 12;
+        }
+    }
+}
+
+.mobile-icon {
+    .cmp-form-text {
+        &::before {
+            content: "";
+            background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/noun-mobile.png');
+            background-size: 26%;
+
+        }
+    }
+}
+
+.location-icon {
+    .cmp-form-text {
+        &::before {
+            content: "";
+            background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/location.png');
+            background-size: 26%;
+
+        }
+    }
+}
+
+.mail-icon {
+    .cmp-form-text {
+        &::before {
+            content: "";
+            background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/mail.png');
+        }
+    }
+}
+
+.building-icon {
+    .cmp-form-options {
+        &::before {
+            content: "";
+            background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/noun-buildings.png');
+        }
+    }
+}
+
+.red-static-btn {
+    text-align: center;
+
+    .cmp-form-button {
+        background-color: #004c8f !important;
+        color: #fff;
+        padding: 10px 30px;
+        border-radius: 50px;
+        margin: 10px 0 5px;
+        text-align: center;
+        text-transform: capitalize;
+        border: none;
+        line-height: 1.5;
+
+        &:hover {
+            color: #fff;
+        }
+    }
+}
+
+.red-static-anchor-btn {
+    text-align: center;
+    background-color: #004c8f !important;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 50px;
+    margin: 10px 0 5px;
+    text-align: center;
+    text-transform: capitalize;
+    border: none;
+    line-height: 1.5;
+    width: fit-content;
+
+    &:hover {
+        color: #fff;
+    }
+}
+
+.lap-footer {
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid #c8c8c8;
+    font-family: "Roboto";
+    position: relative;
+    z-index: 999;
+    background-color: #fff;
+
+    .rte-wrap {
+        max-width: 1200px;
+        width: 100%;
+        padding: 40px 0;
+        margin: 0 auto;
+        padding: 40px 0px;
+
+        @media screen and (max-width:768px) {
+            padding: 40px 25px;
+        }
+
+        p {
+            color: #a0a0a0;
+            font-size: 14px;
+            padding-left: 0;
+
+            a {
+                color: #004c8f;
+            }
+        }
+
+        sup {
+            font-size: 78%;
+            color: #a0a0a0;
+            top: -5px;
+        }
+    }
+}
+
+.container.responsivegrid.campaign-main-accordion-container {
+    &>.cmp-container {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        width: 66%;
+        margin: auto;
+    }
+
+    //accordion main container
+}
+
+.accordion.panelcontainer.campaign-faq-accordion {
+    width: 100%;
+
+    .cmp-accordion__panel--expanded {
+        display: block;
+    }
+
+    .cmp-accordion__panel--hidden {
+        display: block;
+    }
+
+    &>.cmp-accordion {
+        .cmp-accordion__item {
+            .cmp-accordion__header {
+                .cmp-accordion__button {
+                    color: #004c8f;
+                    background-color: transparent;
+                    padding: 20px 0;
+                    border-color: #ddd;
+                    border-bottom: 0;
+                    border: 0;
+                    border-bottom: 1px solid #ddd;
+                    border-top-right-radius: 3px;
+                    border-top-left-radius: 3px;
+                    display: flex;
+                    justify-content: space-between;
+
+                    .cmp-accordion__title {
+                        font-size: 16px;
+                        color: #004c8f;
+                        position: relative;
+                        font-family: "Roboto";
+                        font-weight: 400;
+                        position: relative;
+                    }
+                }
+
+                .cmp-accordion__icon::after {
+                    font-family: "FontAwesome";
+                    font-size: 14px;
+                    text-rendering: auto;
+                    content: "\f067";
+                    padding-right: 5px;
+                    color: #ccc;
+                    font-weight: normal;
+                }
+
+                .cmp-accordion__button.cmp-accordion__active {
+                    .cmp-accordion__icon::after {
+                        content: "\f068";
+                    }
+                }
+            }
+
+            .cmp-accordion__panel {
+                &>.container.responsivegrid {
+                    display: inline-block;
+                    border-bottom: 1px solid #ddd;
+
+                    &>.cmp-container {
+                        display: inline-block;
+                    }
+                }
+
+                .text {
+                    // border-top: 1px solid #ddd;
+                    padding: 15px;
+
+                    .cmp-text {
+                        ul {
+                            list-style: disc;
+                            padding: 0 0 0 30px;
+                        }
+
+                        p {
+                            @media screen and (max-width: 767px) {
+                                font-size: 14px;
+                            }
+
+                            margin: 0 0 10px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// #####################################TABS##########################################
+.tabs.panelcontainer.campaign-tab {
+    @media screen and (max-width: 768px) {
+        display: none;
+    }
+
+    .cmp-tabs {
+        position: relative;
+
+        &::before {
+            content: "";
+            height: 100%;
+            width: 231px;
+            background-image: url("/content/dam/housingdevelopmentfinancecorp/campaign-pages/tab-right-top-image.png");
+            background-position: 0 140px;
+            background-size: 100%;
+            background-repeat: no-repeat;
+            position: absolute;
+            right: 0;
+            z-index: 0;
+            pointer-events: none;
+
+            @media screen and (max-width: 768px) {
+                content: unset;
+            }
+        }
+
+        &::after {
+            content: "";
+            height: 100%;
+            width: 471px;
+            background-image: url("/content/dam/housingdevelopmentfinancecorp/campaign-pages/tab-left-top-image.png");
+            background-position: 0 180px;
+            background-size: 80%;
+            background-repeat: no-repeat;
+            position: absolute;
+            bottom: 0;
+            pointer-events: none;
+            z-index: 0;
+
+            @media screen and (max-width: 768px) {
+                content: unset;
+            }
+        }
+
+        .cmp-tabs__tablist {
+            border: 0;
+            padding: 0;
+            margin: 0 auto;
+            max-width: 100%;
+            font-family: "Roboto";
+            width: 100%;
+            background-color: #002E56;
+            position: relative;
+            padding-left: 8%;
+
+            @media screen and (max-width: 768px) {
+                padding-left: 0;
+                flex-direction: column;
+                flex-wrap: unset;
+            }
+
+            .cmp-tabs__tab {
+                padding: 20px 60px;
+                font-family: "Roboto";
+                color: #fff;
+                border-radius: 0;
+                border: none;
+                font-weight: 600;
+                margin: 4px 0 -4px 0;
+                transition: all 0.5s linear 0.1s;
+
+                @media screen and (max-width: 1024px) {
+                    font-size: 14px;
+                    padding: 20px 30px;
+                }
+
+                @media screen and (max-width: 768px) {
+                    margin: 0;
+                }
+
+                &::after {
+                    content: "";
+                    height: 35px;
+                    width: 100%;
+                    background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/panel-tabs-top.png');
+                    background-repeat: no-repeat;
+                    background-position: top;
+                    background-size: 100%;
+                    position: absolute;
+                    pointer-events: none;
+                    bottom: -37px;
+                    left: 0;
+                }
+
+                &:hover {
+                    border: none;
+                    margin: 4px 0 -4px 0;
+                    color: #004c8f;
+                    font-weight: 600;
+                    border-radius: 0;
+                    background-color: #fff;
+                    transition: all 0.5s linear 0.1s;
+                }
+            }
+
+            .cmp-tabs__tab.cmp-tabs__tab--active {
+                margin: 4px 0 -4px 0;
+                padding: 20px 60px;
+                font-family: "Roboto";
+                color: #004c8f;
+                font-weight: 600;
+                background-color: #fff;
+                margin: 0 0 -6px;
+                padding: 20px 60px;
+                font-family: "Roboto";
+                border-radius: 0;
+                border: none;
+                font-weight: 600;
+                margin: 4px 0 -4px 0;
+                transition: all 0.5s linear 0.1s;
+                margin-left: 2px;
+
+                @media screen and (max-width: 992px) {
+                    font-size: 14px;
+                    padding: 20px 30px;
+                }
+
+                @media screen and (max-width: 768px) {
+                    margin: 0;
+                }
+            }
+        }
+
+        .cmp-tabs__tabpanel.cmp-tabs__tabpanel--active {
+
+            width: 100%;
+            margin: 80px 0 0;
+            max-width: 100%;
+            padding: 0;
+
+        }
+    }
+}
+
+
+.accordion.panelcontainer.campaign-tab-accordion {
+    @media screen and (min-width: 768px) {
+        display: none;
+    }
+
+    &>.cmp-accordion {
+        .cmp-accordion__item {
+            border-bottom: 1px solid white;
+
+            .cmp-accordion__header {
+                .cmp-accordion__button {
+                    background-color: #004c8f;
+                    padding: 0;
+                    border: none;
+
+                    .cmp-accordion__title {
+                        color: #fff;
+                        padding: 20px;
+                        width: 100%;
+                        display: block;
+                        position: relative;
+
+                        &::after {
+                            font-family: "FontAwesome";
+                            font-size: 14px;
+                            text-rendering: auto;
+                            content: "\f067";
+                            padding-right: 5px;
+                            color: #ccc;
+                            font-weight: normal;
+                            border: 1px solid;
+                            padding: 0;
+                            border-radius: 50%;
+                            position: absolute;
+                            height: 25px;
+                            width: 25px;
+                            top: 0;
+                            right: 14px;
+                            bottom: 0;
+                            margin: auto;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                        }
+                    }
+                }
+
+                .cmp-accordion__button.cmp-accordion__active {
+                    .cmp-accordion__title::after {
+                        content: "\f068";
+                        border: 1px solid;
+                        padding: 4px;
+                        border-radius: 50%;
+                    }
+                }
+            }
+        }
+
+        .accordion.panelcontainer.campaign-faq-accordion {
+            width: 100%;
+
+            &>.cmp-accordion {
+                .cmp-accordion__item {
+                    .cmp-accordion__header {
+                        .cmp-accordion__button {
+                            color: #004c8f;
+                            background-color: transparent;
+                            padding: 20px 0;
+                            border-color: #ddd;
+                            border-bottom: 0;
+                            border: 0;
+                            border-bottom: 1px solid #ddd;
+                            border-top-right-radius: 3px;
+                            border-top-left-radius: 3px;
+                            display: flex;
+                            justify-content: space-between;
+
+                            .cmp-accordion__title {
+                                font-size: 14px;
+                                color: #004c8f;
+                                position: relative;
+                                font-family: "Roboto";
+                                font-weight: 400;
+                                position: relative;
+                                padding: 0px;
+
+                                &::after {
+                                    content: unset;
+                                }
+                            }
+                        }
+
+                        .cmp-accordion__icon::after {
+                            font-family: "FontAwesome";
+                            font-size: 14px;
+                            text-rendering: auto;
+                            content: "\f067";
+                            padding-right: 5px;
+                            color: #004c8f;
+                            font-weight: normal;
+                        }
+
+                        .cmp-accordion__button.cmp-accordion__active {
+                            .cmp-accordion__icon::after {
+                                content: "\f068";
+                            }
+                        }
+                    }
+
+                    .cmp-accordion__panel {
+                        .text {
+                            // border-top: 1px solid #ddd;
+                            padding: 15px;
+
+                            .cmp-text {
+                                ul {
+                                    list-style: disc;
+                                    padding: 0 0 0 30px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.container.responsivegrid.live-chat-main-container {
+    &>.cmp-container {
+        background: #dfdfdf none repeat scroll 0 0;
+
+        .container.responsivegrid.live-chat-nested-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+
+            .image-container {
+                padding: 0 0 20px;
+            }
+
+            .live-chat-form-container {
+                margin: 0 auto;
+                float: none;
+                width: 50%;
+                padding: 0px 15px;
+
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+                }
+
+                .campaign-box {
+                    form {
+                        .form-text-extended {
+                            width: 100%;
+                            padding: 0;
+                            margin: 0 0 15px;
+
+                            .cmp-form-text {
+                                .cmp-form-text__label {
+                                    @media screen and (max-width: 992px) {
+                                        width: 100%;
+                                    }
+                                }
+                            }
+                        }
+
+                        .form-options-extended {
+                            width: 100%;
+                            padding: 0;
+                            margin: 0 0 15px;
+
+                            .cmp-form-options {
+
+                                .cmp-form-options__label,
+                                .cmp-form-options__legend {
+                                    font-size: 15px;
+
+                                    @media screen and (max-width: 1024px) {
+                                        font-size: 14px;
+                                        width: 100%;
+                                        margin-bottom: 5px;
+                                    }
+                                }
+
+                                .cmp-form-options__field.cmp-form-options__field--drop-down {
+                                    @media screen and (max-width: 1024px) {
+                                        width: 85%;
+
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.live-chat-footer-container {
+    &>.cmp-container {
+        padding: 20px 5px;
+        color: #fff;
+        margin-top: 20px;
+        background-color: #004c8f;
+        border: 0;
+
+        .image {
+            .cmp-image {
+                width: 16%;
+
+                @media screen and (max-width: 768px) {
+                    margin: auto;
+
+                }
+
+                .cmp-image__image {
+                    max-width: 100%;
+                    max-width: 100%;
+                    height: auto;
+                    margin-left: 10px;
+                    width: 87px;
+                }
+            }
+        }
+    }
+}
+
+.campaign-box {
+    form {
+        .form-options-extended.text-color-red {
+            &>.cmp-form-options {
+                .cmp-form-options__legend {
+                    display: none;
+                }
+
+                .cmp-form-options__field-label {
+                    .cmp-form-options__field-description {
+                        color: #004c8f;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.position-absolute,
+#container-0c9ae1ae97 {
+    position: absolute;
+}
+
+.position-relative-container {
+    position: relative;
+}
+
+.webform-confirmation {
+    width: 800px;
+    margin: auto;
+    padding: 55px 20px 50px 130px;
+    background-image: url('/content/dam/housingdevelopmentfinancecorp/campaign-pages/thanks.png');
+    background-repeat: no-repeat;
+    background-position: 0 0;
+
+    @media screen and (max-width:992px) {
+        width: 100%;
+        padding: 40px 20px 50px 111px;
+    }
+
+    h2 {
+        font-family: "Proxima Nova Lt";
+        font-size: 30px;
+        line-height: 20px;
+        margin-bottom: 15px;
+
+        @media screen and (max-width:992px) {
+            font-size: 25px;
+        }
+    }
+
+    p {
+        margin: 0 0 10px;
+        font-size: 15px;
+
+        @media screen and (max-width:992px) {
+            font-size: 14px;
+        }
+    }
+
+    .links {
+        padding: 10px 0 0;
+        border-top: 1px solid #adadad;
+    }
+
+    .btn {
+        background: none repeat scroll 0 0 #004c8f;
+        border: 0 none;
+        border-radius: 5px;
+        box-shadow: none;
+        color: #fff;
+        padding: 7px 15px;
+        margin: 10px 10px 10px 0;
+        transition: all 0.5s linear 0.1s;
+        position: relative;
+        display: inline-block;
+        z-index: 1;
+        font-family: "Proxima Nova Lt";
+        text-transform: uppercase;
+        font-weight: normal;
+        text-align: center;
+        vertical-align: middle;
+        touch-action: manipulation;
+        cursor: pointer;
+        white-space: nowrap;
+        user-select: none;
+        font-size: 14px;
+
+        &:hover {
+            transition: all 0.5s linear 0.1s;
+            background-color: #3f3f3f;
+        }
+    }
+}
+
+
+.mb-emi-calculator,
+.mb-eligibility-calc {
+    .calculator-div {
+        margin: auto;
+
+        .calculator-range-inputs-div {
+            margin: auto;
+
+            @media screen and (max-width: 768px) {
+                width: 100%;
+            }
+        }
+
+        .emi-result-div {
+            margin: auto;
+        }
+    }
+}
+
+.form-options-extended.options.min-width {
+    .cmp-form-options.cmp-form-options--radio {
+        .cmp-form-options__field-label {
+            &:nth-child(2) {
+                min-width: 165px;
+            }
+        }
+    }
+}
+
+.career-banner {
+    .hr-career-banner {
+        position: relative;
+
+        .hdfc-icon {
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            width: 140px;
+
+            @media screen and (max-width: 768px) {
+                width: 130px;
+            }
+        }
+
+        .desktop-img {
+            width: 100%;
+            display: block;
+
+            @media screen and (max-width: 992px) {
+                display: none;
+
+            }
+        }
+
+        .mobile-img {
+            display: none;
+
+            @media screen and (max-width: 992px) {
+                display: block;
+                width: 100%;
+            }
+        }
+
+        .banner-description {
+
+            position: absolute;
+            top: 160px;
+            color: #fff;
+            left: 130px;
+            display: none;
+
+            @media screen and (max-width: 992px) {
+                display: block;
+                position: static;
+                margin: -2px auto 0;
+                padding-top: 40px;
+                text-align: center;
+                background-color: #004c8f;
+            }
+
+            h2 {
+                font-size: 32px;
+                font-weight: 500;
+                padding: 0 10px 15px;
+                color: #fff;
+                line-height: 1;
+            }
+
+            b {
+                color: #fff;
+            }
+        }
+
+        .drop-resume-wrapper {
+            position: absolute;
+            left: 0;
+            right: 0;
+            margin: auto;
+            text-align: center;
+            bottom: 40px;
+
+            p {
+                font-family: "Titillium Web";
+                color: #004c8f;
+                background-color: #fff;
+                border-radius: 4px;
+                display: inline-block;
+                padding: 10px 30px;
+                font-size: 20px;
+                text-transform: uppercase;
+                position: relative;
+                letter-spacing: 0.6px;
+
+                &::before {
+                    content: "\f107";
+                    position: absolute;
+                    bottom: -50px;
+                    left: 0;
+                    right: 0;
+                    color: #fff;
+                    font-family: "Titillium Web";
+                    display: inline-block;
+                    font: normal normal normal 14px/1 FontAwesome;
+                    text-rendering: auto;
+                    font-size: 50px;
+                }
+
+                a {
+                    color: #004c8f;
+                    text-decoration: none;
+                    outline: 0;
+                    font-weight: 700;
+                    transition: all 0.5s linear 0.1s;
+
+                    &:hover {
+                        color: #3f3f3f;
+                    }
+                }
+            }
+
+            @media screen and (max-width: 992px) {
+                position: static;
+                padding: 30px 0 60px;
+                background-color: #004c8f;
+            }
+        }
+    }
+}
+
+.container.responsivegrid.common-lap-core-form-container {
+    &>.cmp-container {
+        .container.responsivegrid.lap-core-form-container {
+            .form-options-extended.blue-radio-btn {
+                .cmp-form-options {
+                    margin-bottom: 10px;
+                    position: relative;
+
+                    .cmp-form-options__legend {
+                        display: none;
+                    }
+
+                    .cmp-form-options__label {
+                        display: inline;
+                        padding-right: 10px;
+                        color: #004c8f;
+                        font-weight: 600;
+                        line-height: 1.1;
+                        font-size: 13px;
+                        width: 100%;
+                        font-weight: 600;
+                        margin-bottom: 5px;
+                        padding-right: 10px;
+
+                        @media screen and (max-width: 1350px) {
+                            display: block;
+                        }
+                    }
+
+                    .cmp-form-options__field-label {
+                        .cmp-form-options__field-description {
+                            display: inherit;
+
+                            p {
+                                cursor: pointer;
+
+                                a {
+                                    color: #004c8f;
+
+                                    &:hover {
+                                        color: rgba(0, 0, 0, 0.7);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.next-arrow-btn {
+    text-align: center;
+
+    .cmp-form-button {
+        background: none repeat scroll 0 0 #004c8f;
+        border: 0 none;
+        border-radius: 5px;
+        box-shadow: none;
+        color: #fff;
+        margin: 10px 10px 10px 0;
+        transition: all 0.5s linear 0.1s;
+        position: relative;
+        display: inline-block;
+        z-index: 1;
+        font-family: "Proxima Nova Lt";
+        max-width: 150px;
+        font-size: 14px;
+        padding: 11px 22px;
+        text-transform: capitalize;
+        font-weight: 600;
+
+        &::after {
+            content: "\f178";
+            display: inline-block;
+            font: normal normal normal 14px/1 FontAwesome;
+            font-size: inherit;
+            text-rendering: auto;
+            font-weight: normal;
+            margin-left: 4px;
+            vertical-align: middle;
+        }
+
+        &:hover {
+            background-color: #3f3f3f !important;
+            color: #ffffff;
+            cursor: pointer;
+        }
+    }
+}
+
+
+.prev-arrow-btn {
+    text-align: center;
+    background: none repeat scroll 0 0 #004c8f;
+    border: 0 none;
+    border-radius: 5px;
+    box-shadow: none;
+    color: #fff;
+    margin: 10px 10px 10px 0;
+    transition: all 0.5s linear 0.1s;
+    position: relative;
+    display: inline-block;
+    z-index: 1;
+    font-family: "Proxima Nova Lt";
+    max-width: 150px;
+    font-size: 14px;
+    padding: 11px 22px;
+    text-transform: capitalize;
+    font-weight: 600;
+
+    &::before {
+        content: "\f177";
+        display: inline-block;
+        font: normal normal normal 14px/1 FontAwesome;
+        font-size: inherit;
+        text-rendering: auto;
+        font-weight: normal;
+        margin-right: 4px;
+        vertical-align: middle;
+    }
+
+    &:hover {
+        background-color: #3f3f3f !important;
+        color: #ffffff;
+        cursor: pointer;
+    }
+}
+
+.red-grey-btn {
+    text-align: center;
+
+    .cmp-form-button {
+        border-radius: 50px !important;
+        line-height: 1;
+        padding: 10px 20px;
+        background: none repeat scroll 0 0 #004c8f;
+        border: 0 none;
+        border-radius: 5px;
+        box-shadow: none;
+        color: #fff;
+        padding: 10px 21px;
+        margin: 10px 10px 10px 0;
+        transition: all 0.5s linear 0.1s;
+        position: relative;
+        display: inline-block;
+        z-index: 1;
+        text-transform: uppercase;
+        font-weight: normal;
+        text-align: center;
+        vertical-align: middle;
+        touch-action: manipulation;
+        cursor: pointer;
+        margin: auto;
+        max-width: 100%;
+        font-weight: 700;
+        font-size: 14px;
+
+        &:hover {
+            background-color: #3f3f3f;
+            color: #fff;
+        }
+    }
+}
+
+
+.form-options-extended.visibility-hidden {
+    .cmp-form-options {
+        .cmp-form-options__label {
+            visibility: hidden;
+        }
+    }
+}
+
+
+.disable-input-field.form-text-extended {
+    .cmp-form-text {
+        .cmp-input__field.cmp-form-text__text {
+            width: 110px;
+            display: inline-block;
+            background-color: #eeeeee;
+            opacity: 1;
+        }
+    }
+}
+
+.campaign-box {
+    form {
+        .disable-option-field.form-options-extended {
+            .cmp-form-options {
+                .cmp-input__field.cmp-form-options__field {
+                    background-color: #eeeeee;
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}
+
+
+.campaign-box {
+    form {
+        .disable-text-field.form-text-extended {
+            .cmp-form-text {
+                .cmp-input__field.cmp-form-text__text {
+                    background-color: #eeeeee;
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}
+
+.campaign-box {
+    form {
+        .label-hidden-input-field.form-text-extended {
+            .cmp-form-text {
+                .cmp-form-text__label {
+                    font-size: 0px;
+
+                    @media screen and (max-width: 992px) {
+                        display: none;
+
+                    }
+                }
+
+                .cmp-input__field.cmp-form-text__text {
+                    display: inline-block;
+                    width: 45%;
+                    vertical-align: top;
+                }
+            }
+        }
+    }
+}
+
+.input-width-min.form-text-extended {
+    .cmp-form-text {
+        .cmp-input__field.cmp-form-text__text {
+            width: 180px;
+        }
+    }
+}
+
+.container.responsivegrid.image-banner-container {
+    padding-bottom: 20px;
+}
+
+.container.responsivegrid.page-main-container {
+    &>.cmp-container {
+        padding-bottom: 20px;
+    }
+}
+
+.career-page-main-container {
+    background-image: -webkit-linear-gradient(60deg, #efefef 34.7%, #ffffff 30%);
+
+    &>.cmp-container {
+        margin-bottom: 20px;
+    }
+}
+
+.resend-otp-container {
+    .cmp-container {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+.resend-text {
+    .cmp-text {
+        p {
+            color: #777777;
+            display: inline-block;
+            vertical-align: middle;
+            margin: 0;
+            padding: 20px 0 0 0;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+
+            .otp-spin {
+                pointer-events: none;
+
+                &::after {
+                    animation: glyphicon-spin 1s infinite linear;
+                    content: "\e031";
+                    font-family: "Glyphicons Halflings";
+                    font-size: 10px;
+                    position: absolute;
+                    font-weight: 400;
+                    margin-left: 6px;
+                }
+            }
+
+            a {
+                color: #004c8f;
+                text-decoration: none;
+                outline: 0;
+                cursor: pointer;
+
+                &:hover {
+                    background: transparent;
+                    color: #3f3f3f;
+                    text-decoration: none;
+                    outline: 0;
+                    transition: all 0.5s linear 0.1s
+                }
+            }
+        }
+    }
+}
+
+.text.faq-have-more-question {
+    p {
+        color: #004c8f;
+        font-weight: 600;
+        font-size: 17px;
+        font-family: "Roboto";
+    }
+
+    a {
+        color: #004c8f;
+        font-weight: 600;
+        font-size: 17px;
+        font-family: "Roboto";
+
+        &:hover {
+            color: #004c8f;
+        }
+    }
+}
+
+.common-lap-banner-main-container {
+    .common-lap-core-form-container {
+        &>.cmp-container {
+            .lap-core-form-container {
+                .cmp-form {
+                    .form-options-extended.cityOptionFiled {
+                        &>.cmp-form-options {
+                            &.cmp-form-options--drop-down::after {
+                                top: 10px;
+                                content: "\f078";
+                                font-family: 'Font Awesome 6 Free';
+                                font-size: 11px;
+                                font-weight: 900;
+                                pointer-events: none;
+                                position: absolute;
+                                right: 13px;
+                            }
+
+                            .cmp-input__field.cmp-form-options__field.cmp-form-options__field--drop-down {
+                                appearance: none;
+                                height: 37px;
+                                padding: 6px 0px 5px 45px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.upload-file-btn-container {
+    .error-message .error-txt {
+        border: 1px solid transparent;
+        border-radius: 4px;
+        border-color: #ebccd1;
+        padding: 8px;
+        color: #fff;
+        display: none;
+        margin-bottom: 20px;
+    }
+}
+
+.calculator-inp-wrap {
+    @media screen and (max-width: 768px) {
+        margin-bottom: 10px;
+
+        &>span {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+    }
+}
+
+.cursor-pointer {
+    a {
+        pointer-events: none;
+    }
+}
+
+
+.tab-red-contact-me-btn {
+    outline: none;
+    font-size: 15px;
+    font-weight: 800;
+    color: #fff;
+    margin: 20px auto 45px;
+    text-decoration: none;
+    padding: 18px 53px;
+    line-height: normal;
+    border-radius: 50px;
+    background-color: #004C8F;
+    border: 1px solid #004C8F;
+    transition: all 0.5s linear;
+    text-transform: capitalize;
+
+    @media screen and (max-width:992px) {
+        font-size: 15px;
+        margin: 20px 0 0;
+        padding: 8px 19px;
+    }
+
+    &:hover {
+        color: #fff;
+    }
+}
+
+.campaign-disclaimer {
+    font-size: 15px;
+
+    a {
+        font-size: 12px;
+        color: #00a9ff;
+        text-decoration: underline;
+    }
+
+    &+.anchor-btn>.anchor-btn-wrap {
+        justify-content: center;
+    }
+
+    &+.anchor-btn>.anchor-btn-wrap>.tab-red-contact-me-btn {
+        margin: 0 0 0 25px;
+
+        @media screen and (max-width: 768px) {
+            margin: 0;
+        }
+    }
+}
+
+.xf-container+.text a {
+    color: #004c8f;
+}
+
+
+// for New Requirement for the Campaign Pages
+.campaign-container.common-lap-banner-main-container
+{
+    margin-top:60px;
+    @media screen and (max-width:768px) {
+        margin-top: 56px;
+    }
+    .rte .rte-wrap{
+        h3{
+            font-size: 40px;
+            color: #fff;
+            margin-top: 1rem;
+            line-height: 1;
+            @media screen and (max-width:768px) {
+               font-size: 20px;
+            }
+     
+        }
+    }
+    .rte.for-large-content .rte-wrap{
+        h3{
+            font-size: 20px;
+            @media screen and (max-width:992px) {
+               font-size: 15px;
+               margin-top: 10px;
+               margin-bottom: 10px;
+            }
+        }
+    }
+
+}
+.campaign-child-container{
+    @media screen and (max-width:768px) {
+        display: none;
+    }
+    >.cmp-container{
+        .campaign-inner-container
+        {
+            margin-top: 60px;
+        }
+
+    }
+}
+.container.responsivegrid.boxContainer.component-container
+{
+    padding: 20px 0;
+    @media screen and (max-width:768px) {
+        padding: 20px;
+    }
+
+}
+.campaign-thank-you{
+    margin-top: 40px;
+    @media screen and (max-width:768px) {
+        margin-top: 30px;
+    }
+    .webform-confirmation{
+        width: 500px;
+        @media screen and (max-width:991px) {
+           width:100%;
+        }
+        h2{
+            font-size: 40px;
+            font-weight: 700;
+            @media screen and (max-width:768px) {
+                font-size: 30px;
+            }
+        }
+    }
+}
+.thank-you-campaign-container.container{
+    padding:30px;
+    @media screen and (max-width:768px) {
+        padding: 20px;
+    }
+    .homepage-block-title
+    {
+        @media screen and (max-width:768px) {
+            margin-top: 0;
+        }
+        .cmp-title__text{
+            @media screen and (max-width:768px) {
+                margin-top: 0;
+            }
+        }
+    }
+    border-radius: 20px;
+    border: 3px solid #004c8f;
+    .home-loan-product.container.responsivegrid{
+        margin-bottom: 0;
+        >.cmp-container 
+        {
+            margin-bottom: 0;
+        }
+    }
+}
+
+// For Suggested Changes of Thank You Page
+.thank-you-container{
+    margin-top: 150px;
+    @media screen and (max-width:768px) {
+        margin-top: 100px;
+    }
+    .webform-confirmation{
+        padding-top: 12px;
+        @media screen and (max-width:992px) {
+            padding-top: 10px;
+        }
+    }
+     h2{
+        font-size: 35px;
+        line-height: 40px;
+        color: #035296;
+        @media screen and (max-width:500px) {
+            font-size: 30px;
+            line-height: 35px;
+        }
+     }
+}
+.rte.steps-content{
+    width: 60%;
+    margin: 0 auto;
+    @media screen and (max-width:768px) {
+        width: 100%;
+    }
+    .rte-wrap 
+    {
+        ul
+        {
+            li{
+                font-size: 20px;
+                padding-bottom: 15px;
+                &:last-child{
+                    padding-bottom: 0;
+                }
+            }
+        }
+    } 
+}
+.rte{
+    &.list-items{
+        .rte-wrap
+        {
+           @media screen and (max-width:768px) {
+            margin-right: 55px;
+           }
+        }
+      ul{
+        display: flex;
+        list-style: none;
+        padding: 10px 20px;
+        border: 1px solid #fff;
+        margin-top: 20px;
+        border-radius: 20px;
+        margin-left: 0;
+        @media screen and (max-width:768px) {
+            flex-direction: column;
+            margin-top:10px;
+        }
+        li{
+            // position: relative;
+            display: flex;
+            color:#fff;
+            gap:5px;
+            border-right:2px dotted;
+            padding-right: 15px;
+            margin-right: 10px;
+            @media screen and (max-width:768px) {
+                border:none;
+                padding-right: 0px;
+                margin-right: 0;
+            }
+            &::before{
+                content: "\e935";
+                font-size: 19px;
+                font-family: 'icomoon';
+                font-weight: 400;
+                color: #fff;
+
+            }
+           &:last-child{
+            border:none;
+           }
+        }
+      }
+    }
+}
+.accordion.panelcontainer.campaign-tab-accordion.festive-tab-accordion > .cmp-accordion .cmp-accordion__item .cmp-accordion__panel .container.responsivegrid.feature-benefit-main-container.reduce-padding > .cmp-container{
+    @media screen and (max-width:768px) {
+        padding-bottom: 20px;
+    }
+}
+.container.responsivegrid.common-banner-lap-text-container > .cmp-container .rte.hdfc-campaign-banner-txt.list-items .rte-wrap
+{
+    @media screen and (max-width:412px) {
+        top:52px;
+    }
+    @media screen and (max-width:350px) {
+        top:30px;
+    }
+}
+.campaign-wrapper-for-form{
+    .container.responsivegrid.common-banner-lap-text-container 
+    {
+        > .cmp-container
+        {
+            .rte.hdfc-campaign-banner-txt
+            {
+                @media screen and (max-width:1300px) {
+                    margin: 0px 0 0 5%;
+                } 
+                @media screen and (max-width:1000px) {
+                    margin:0 auto;
+                }
+                @media screen and (max-width:991px) {
+                    margin: 0 0 0 18%;
+                } 
+            }
+        }
+    } 
+    .container.responsivegrid.common-lap-core-form-container 
+    {
+        &.mt-50
+        {
+            >.cmp-container{
+                margin-top: 50px;
+            }
+        }
+        >.cmp-container{
+            @media screen and (max-width:1300px) {
+                position: absolute;
+                width: unset;
+             } 
+             @media screen and (max-width:1000px) {
+                position: static;
+                width: 90%;
+            } 
+             
+        }
+    }
+
+}
+
+.dsp-none{
+    display: none !important;
+}

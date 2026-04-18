@@ -1,0 +1,328 @@
+.container.responsivegrid.home-loan-product-container {
+  margin-bottom: 40px;
+
+  .cmp-title__text {
+    margin: 15px auto 5px;
+    font-size: 40px;
+    font-weight: bold;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.15;
+    letter-spacing: normal;
+    text-align: center;
+    color: #000;
+
+    @media screen and (max-width: 991px) {
+      margin: 20px auto 15px;
+      width: 70%;
+      font-size: 28px;
+      line-height: 1.1;
+    }
+  }
+}
+
+.container.responsivegrid.home-loan-product {
+  background-color: #fff;
+  padding: 25px 0 0;
+  margin-bottom: 100px;
+
+  @media screen and (max-width: 991px) {
+    & {
+      padding: 0;
+      margin-bottom: 48px;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    & {
+      max-width: 100%;
+      padding-bottom: 0;
+    }
+  }
+
+  .cmp-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 55px;
+
+    @media screen and (max-width: 992px) {
+      margin-bottom: 0;
+      justify-content: center;
+    }
+
+    &.slick-initialized {
+      .slick-slide {
+        height: inherit !important;
+      }
+
+      .slick-list {
+        padding: 0 10px; // Note: !important used to override other css file.
+        width: 95%;
+        margin: 0 auto;
+
+        @media screen and (max-width: 991px) {
+          width: 75%;
+        }
+
+        @media screen and (max-width: 768px) {
+          width: 85%;
+        }
+
+        .slick-track {
+          margin: 0 auto;
+          display: flex !important;
+
+          @media screen and (max-width: 1400px) {
+            margin: inherit;
+            display: flex !important;
+          }
+        }
+      }
+
+      .slick-prev {
+        position: absolute;
+        left: -25px;
+        top: 45%;
+        font-size: 0;
+        border-radius: 50px;
+        width: 42px;
+        height: 42px;
+        z-index: 1;
+        border: solid 1px #004c8f;
+        background-color: #fff;
+
+        @media screen and (max-width: 1100px) {
+          left: 10px;
+          top: 30%;
+        }
+
+        @media screen and (max-width: 1023px) {
+          left: 40px;
+          top: 32%;
+        }
+
+        @media screen and (max-width: 991px) {
+          top: 50%;
+        }
+
+        @media screen and (max-width: 767px) {
+          left: 2px;
+        }
+
+        @media screen and (max-width: 768px) {
+          width: 30px;
+          height: 30px;
+          left: -10px;
+        }
+        @media screen and (max-width: 460px) {
+          top: 45%;
+        }
+        @media screen and (max-width: 420px) {
+          top: 44%;
+        }
+        @media screen and (max-width: 389px) {
+          top: 41.7%;
+        }
+
+        &:after {
+          content: "\f104";
+          z-index: 2;
+          font-family: "Font Awesome 6 Free";
+          font-weight: 900;
+          font-size: 28px;
+          color: #004c8f;
+          margin: 4px 0 0 0;
+
+          @media screen and (max-width: 768px) {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .slick-next {
+        position: absolute;
+        right: -25px;
+        top: 45%;
+        font-size: 0;
+        border-radius: 50px;
+        width: 42px;
+        height: 42px;
+        z-index: 1;
+        border: solid 1px #004c8f;
+        background-color: #fff;
+
+        @media screen and (max-width: 1100px) {
+          right: 10px;
+          top: 30%;
+        }
+
+        @media screen and (max-width: 1023px) {
+          right: 40px;
+          top: 32%;
+        }
+
+        @media screen and (max-width: 991px) {
+          top: 50%;
+        }
+
+        @media screen and (max-width: 767px) {
+          right: 2px;
+        }
+
+        @media screen and (max-width: 768px) {
+          width: 30px;
+          height: 30px;
+          right: -10px;
+        }
+        @media screen and (max-width: 460px) {
+          top: 45%;
+        }
+        @media screen and (max-width: 420px) {
+          top: 44%;
+        }
+        @media screen and (max-width: 389px) {
+          top: 41.7%;
+        }
+
+        &:after {
+          content: "\f105";
+          z-index: 2;
+          font-family: "Font Awesome 6 Free";
+          font-weight: 900;
+          font-size: 28px;
+          color: #004c8f;
+          margin: 4px 0 0 0;
+
+          @media screen and (max-width: 768px) {
+            font-size: 16px;
+          }
+        }
+      }
+      .slick-disabled {
+        opacity: 0.5;
+      }
+    }
+  }
+}
+
+.container.responsivegrid.home-loan-product {
+  background-color: #fff;
+  padding: 25px 0px 0;
+
+  @media screen and (max-width: 991px) {
+    & {
+      padding: 0;
+      padding-bottom: 0;
+    }
+  }
+
+  .teaser {
+    width: 330px;
+    background: #fff;
+    border-bottom: 4px solid #004c8f;
+
+    @media only screen and (max-width: 991px) {
+      & {
+        margin: 40px 50px;
+      }
+    }
+
+    @media only screen and (max-width: 768px) {
+      & {
+        margin: 0 10px 3px;
+      }
+    }
+    @media only screen and (max-width: 392px) {
+      & {
+        margin: 0px 12px 3px;
+      }
+    }
+
+    .cmp-teaser {
+      border-left: 1px solid #ebebeb;
+      border-right: 1px solid #ebebeb;
+      height: 100%;
+
+      .cmp-teaser__image {
+        img {
+          min-height: 236px;
+
+          @media only screen and (max-width: 768px) {
+            min-height: 213px;
+          }
+        }
+      }
+      .cmp-teaser__content {
+        padding: 16px 20px 10px;
+
+        @media only screen and (max-width: 768px) {
+          .product-content {
+            padding: 10px 45px 20px;
+          }
+        }
+
+        @media only screen and (max-width: 420px) {
+          .product-content {
+            padding: 10px 20px 8px;
+          }
+        }
+
+        .cmp-teaser__pretitle {
+          font-size: 16px;
+          font-weight: 700;
+          line-height: 20px;
+          margin-bottom: 12px;
+          padding-right: 5px;
+          min-height: 41px;
+
+          @media only screen and (max-width: 991px) {
+            height: 48px;
+            margin-bottom: 0;
+            min-height: auto;
+          }
+        }
+
+        .cmp-teaser__action-container {
+          display: flex;
+          flex-direction: column;
+
+          :first-child {
+            border-top: none;
+          }
+
+          a {
+            font-size: 14px;
+            font-weight: 400;
+            margin-right: 10px;
+            color: #262626;
+            text-decoration: none;
+            border-top: 1px solid #ebebeb;
+            padding: 11px 0;
+            display: flex;
+            justify-content: space-between;
+            transform: translateX(0px);
+            transition: all 0.5s linear 0s;
+            line-height: 18px;
+
+            &:hover {
+              color: #004c8f;
+              padding-left: 10px;
+            }
+
+            &::after {
+              color: #004c8f;
+              content: "\e90b";
+              display: inline-block;
+              font-family: icomoon;
+              font-size: 0.8em;
+              height: fit-content;
+              margin: auto 0;
+              font-weight: 600;
+            }
+          }
+        }
+      }
+    }
+  }
+}

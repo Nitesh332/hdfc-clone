@@ -1,0 +1,862 @@
+* {
+  font-family: 'Titillium Web', sans-serif;
+}
+
+.hidden {
+  display: none;
+}
+
+.header-backdrop {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  opacity: 0.5;
+  z-index: 98;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+}
+
+.hdfc-logo {
+  margin-right: 10px;
+}
+
+.secondary-menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.secondary-menu .secondary-menu-list .secondary-menu-item {
+  margin-left: 20px;
+}
+
+.secondary-menu ul .secondary-menu-item a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  transition: all 0.3s ease-in-out;
+}
+
+.secondary-menu ul .secondary-menu-item a:hover {
+  color: #004C8F;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.rg-container {
+  display: flex;
+  align-items: center;
+}
+
+.twoColumn {
+  column-count: 2;
+}
+
+.threeColumn {
+  column-count: 3;
+}
+
+.navbar-sticky-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  width: 100%;
+  transition: all 0.3s linear;
+
+  @media screen and (max-width: 992px) {
+    box-shadow: 0 3px 9px 0 rgb(0 0 0 / 16%);
+  }
+}
+
+body {
+  margin-top: 120px;
+
+  @media screen and (max-width: 992px) {
+    margin-top: 56px;
+  }
+}
+
+.navbar-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  z-index: 99;
+}
+
+.secondary-navbar {
+  background-color: #D9D9D9;
+  padding: 5px 0;
+  height: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  @media screen and (max-width: 991px) {
+    height: unset;
+    padding: 9px 15px;
+    display: none;
+  }
+}
+
+.secondary-navbar-wrap>.cmp-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.secondary-navbar-wrap>.cmp-container .container.responsivegrid {
+  margin: unset;
+  width: unset;
+
+  &:not(.header-flex) {
+    width: 50%;
+  }
+}
+
+.call-us-div>.call-us-text {
+  color: #000000;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.call-us-div>.call-us-text::before {
+  content: "\e901";
+  color: #004C8F;
+  font-family: "icomoon";
+  margin-right: 6px;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.call-us-text {
+
+  .cmp-image-text a {
+    cursor: default;
+
+    @media screen and (max-width: 992px) {
+      justify-content: center;
+    }
+
+    img {
+      height: 22px;
+      margin-right: 10px;
+
+      @media screen and (max-width: 992px) {
+        height: 12px;
+      }
+    }
+
+    span {
+      font-size: 16px;
+
+
+      b {
+        color: #0F4D8B;
+        font-weight: 600;
+      }
+
+      @media screen and (max-width: 1200px) {
+        font-size: 13px;
+      }
+
+      @media screen and (max-width: 992px) {
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+.call-us-text:hover {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.secondary-menu {
+  display: flex;
+  align-items: center;
+}
+
+.language-option {
+  color: #000;
+  background-color: #ffffff;
+}
+
+.region-select label {
+  display: none;
+}
+
+.region-select,
+.secondary-menu-select-wrap {
+  position: relative;
+
+  @media screen and (max-width: 992px) {
+    margin-left: 15px;
+  }
+}
+
+.region-select::before,
+.secondary-menu-select-wrap::before {
+  content: '';
+  position: absolute;
+  z-index: 10;
+  width: 22px;
+  height: 22px;
+  background-image: url('/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/country-icon.svg');
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  top: 1px;
+  left: 3px;
+
+  @media screen and (max-width: 992px) {
+    height: 12px;
+    left: 5px;
+    top: 6px;
+    width: 12px;
+    background-image: url('/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/country-icon-mobile.svg');
+  }
+}
+
+.region-select::after,
+.secondary-menu-select-wrap::after {
+  content: '\f078';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 13px;
+  color: #004C8F;
+  position: absolute;
+  top: 2px;
+  right: 0px;
+  pointer-events: none;
+
+  @media screen and (max-width: 992px) {
+    font-size: 10px;
+    top: 1px;
+    color: #fff;
+  }
+}
+
+div.region-select-remove::after {
+  content: '';
+}
+div.region-select-remove
+{
+  option{
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: transparent;
+    font-weight: 600;
+    color: #0F4D8B;
+    padding-right: 13px;
+    line-height: 20px;
+  }
+}
+.region-select fieldset,
+.secondary-menu-select-wrap #langSelect {
+  padding: 0px 0px 0px 34px;
+
+  @media screen and (max-width: 992px) {
+    padding: 0 0 0 22px;
+  }
+}
+
+.region-select select,
+.secondary-menu-select-wrap #langSelect {
+  outline: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  background-color: transparent;
+  font-weight: 600;
+  color: #0F4D8B;
+  padding-right: 13px;
+  appearance: none;
+  line-height: 20px;
+
+  @media screen and (max-width: 1200px) {
+    font-size: 13px;
+  }
+
+  @media screen and (max-width: 992px) {
+    font-size: 12px;
+    color: #fff;
+  }
+}
+
+.region-select select option {
+  background-color: #ffffff;
+}
+
+.secondary-menu .secondary-menu-list {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.secondary-menu .secondary-menu-list .secondary-menu-item {
+  margin-left: 26px;
+}
+
+.secondary-menu .secondary-menu-list .secondary-menu-item a {
+  color: #0F4D8B;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 5px 0px;
+  transition: all 0.3s ease-in-out;
+}
+
+.secondary-menu .secondary-menu-list .secondary-menu-item a:hover {
+  color: #004C8F;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.primary-navbar {
+  background-color: #004C8F;
+}
+
+.primary-navbar-wrap>.cmp-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 75px;
+}
+
+.primary-navbar-wrap>.cmp-container .container.responsivegrid {
+  margin: unset;
+  width: unset;
+}
+
+.header-logo {
+  .cmp-image__link {
+    cursor: pointer;
+  }
+
+  .cmp-image__image_text {
+    max-width: 175px;
+
+    @media screen and (max-width: 1366px) {
+      width: unset;
+      max-width: 150px;
+    }
+
+    @media screen and (max-width: 1200px) {
+      max-width: 140px;
+    }
+
+    @media screen and (max-width: 1100px) {
+      max-width: 110px;
+    }
+
+    @media screen and (max-width: 992px) {
+      max-width: 130px;
+    }
+  }
+
+  .cmp-image__image {
+    max-width: 175px;
+
+    @media screen and (max-width: 1366px) {
+      width: unset;
+      max-width: 150px;
+    }
+
+    @media screen and (max-width: 1200px) {
+      max-width: 140px;
+    }
+
+    @media screen and (max-width: 1100px) {
+      max-width: 110px;
+    }
+
+    @media screen and (max-width: 992px) {
+      max-width: 130px;
+    }
+  }
+}
+
+.primary-menu-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+
+  @media screen and (max-width: 1400px) {
+    margin-right: 25px;
+  }
+
+  @media screen and (max-width: 1100px) {
+    margin-right: 20px;
+  }
+}
+
+.primary-menu-link {
+  position: relative;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 0px 10px 0px 0px;
+  margin-left: 20px;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+}
+
+.primary-menu-link:hover {
+  color: #FFFFFF;
+}
+
+.primary-menu-link.dd {
+  padding: 0px 22px 25px 0px;
+  margin-left: 32px;
+
+  @media screen and (max-width: 1400px) {
+    margin-left: 20px;
+  }
+
+  @media screen and (max-width: 1100px) {
+    margin-right: 15px;
+  }
+}
+
+.primary-menu-list li:first-child .primary-menu-link.dd {
+  margin-left: 0;
+}
+
+.primary-menu-link.dd::after {
+  content: "\f078";
+  font-family: 'Font Awesome 6 Free';
+  font-size: 14px;
+  font-weight: 900;
+  position: absolute;
+  right: 0px;
+  top: 3px;
+  transition: all 0.3s ease-out;
+}
+
+.primary-menu-link.pm-hover::before {
+  content: "";
+  background: url('/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/menu/menu-pointer.svg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  bottom: -4px;
+  display: inline-block;
+  width: 22px;
+  height: 18px;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  z-index: 111;
+}
+
+.primary-menu-link.pm-hover {
+  color: #FFFFFF;
+}
+
+.primary-menu-link.dd.pm-hover::after {
+  top: 4px;
+  transform: rotate(180deg);
+}
+
+.search-exist-custo-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-icon {
+  min-width: 60px;
+
+  .cmp-image-text a img {
+    height: 20px;
+    width: 20px;
+    margin-right: 12px;
+
+    @media screen and (max-width: 1024px) {
+      margin-right: 5px;
+    }
+  }
+
+  .cmp-image-text a span {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+
+    @media screen and (max-width: 1366px) {
+      font-size: 15px;
+    }
+  }
+}
+
+.primary-navbar-search-link {
+  font-size: 18px;
+  color: #848484;
+  font-weight: 600;
+}
+
+.primary-navbar-search-link:hover {
+  color: #848484;
+}
+
+.primary-navbar-search-link:focus {
+  color: #848484;
+}
+
+.hover-wrap {
+  position: absolute;
+  top: 120px;
+  z-index: 110;
+  left: 0;
+  right: 0;
+  width: 100%;
+  margin: 0 auto;
+  height: 100vh;
+
+  &>.boxContainer {
+    height: 100%;
+
+    .adjust-wrap {
+      max-height: 75vh;
+      overflow: auto;
+      scrollbar-width: auto;
+      scrollbar-color: #d4d4d4 #ffffff;
+
+      &::-webkit-scrollbar {
+        width: 10px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background: #ffffff;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background-color: #d4d4d4;
+        border-radius: 10px;
+        border: 3px solid #ffffff;
+      }
+    }
+  }
+}
+
+.adjust-wrap {
+  display: flex;
+  justify-content: space-between;
+  background: #F7F7F7;
+  border: 1px solid #F2F2F2;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+
+  .list-cf-wrap {
+    display: grid;
+    width: 100%;
+
+    &.grid-layout-col-one {
+      grid-template-columns: 1fr;
+    }
+
+    &.grid-layout-col-two {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    &.grid-layout-col-three {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    &.grid-layout-col-four {
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    &.grid-layout-col-five {
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+  }
+}
+
+.teaser-cf-wrap {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 25px 30px 25px 0;
+  gap: 20px;
+
+  @media screen and (max-width: 992px) {
+    padding: 0;
+  }
+
+  &.no-list-menu {
+    padding: 25px 30px;
+    width: 100%;
+  }
+
+  .nav-teaser-wrap {
+    position: relative;
+
+    .teaser-img-wrap {
+
+      img {
+        width: 100%;
+      }
+    }
+
+    .teaser-content-wrap {
+      position: absolute;
+      top: 30px;
+      left: 25px;
+      width: 90%;
+
+      @media screen and (max-width: 992px) {
+        top: 20px;
+        left: 20px;
+      }
+
+      p {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 32px;
+        color: #004C8F;
+
+        @media screen and (max-width: 992px) {
+          font-size: 16px;
+          line-height: 21px;
+        }
+
+        i {
+          color: #333333;
+          font-style: normal;
+        }
+
+        b {
+          color: #ED232A;
+        }
+      }
+
+      a {
+        margin-top: 12px;
+        display: inline-block;
+        width: fit-content;
+        font-size: 16px;
+        line-height: 21px;
+        font-weight: 600;
+        padding: 10px 19px;
+        color: #fff;
+        border-radius: 5px;
+        background-color: #004C8F;
+        border: 1px solid #004C8F;
+        transition: all 0.5s linear 0.1s;
+
+        &:first-child {
+          margin-top: 24px;
+        }
+
+        @media screen and (max-width: 992px) {
+          font-size: 12px;
+          line-height: 16px;
+          padding: 7px 14px;
+        }
+
+        &:hover {
+          color: #004C8F;
+          background-color: #fff;
+        }
+      }
+    }
+  }
+}
+
+.hover-nav-list {
+  list-style: none;
+  padding: 25px 30px;
+  border-right: 1px solid #EBEBEB;
+
+  @for $i from 1 through 10 {
+    &.frag-order-#{$i} {
+      order: #{$i};
+    }
+  }
+
+  &.nav-border-bottom {
+    border-bottom: 1px solid #EBEBEB;
+  }
+
+  .hover-nav-item {
+
+    .hover-nav-link {
+      display: inline-block;
+      margin-bottom: 25px;
+      width: 100%;
+      transition: all 0.3s ease-in-out;
+
+      &:not([href]) {
+        pointer-events: none;
+      }
+
+      &:focus {
+        color: #004C8F;
+
+        &:not([href]) {
+          color: #000;
+
+          span {
+            color: #000;
+          }
+        }
+
+        span {
+          color: #004C8F;
+        }
+      }
+
+      &:hover {
+
+        &:not([href]) {
+          color: #000;
+
+          span {
+            color: #000;
+          }
+        }
+
+        span {
+          color: #004C8F;
+        }
+      }
+
+      img,
+      span {
+        display: inline;
+        vertical-align: text-top;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        max-height: 24px;
+        max-width: 24px;
+        margin-right: 8px;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 19px;
+        transition: all 0.3s ease-in-out;
+      }
+    }
+
+    .hover-nav-sub-list {
+
+      .hover-sub-item {
+        margin-bottom: 20px;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        a {
+          font-size: 14px;
+          line-height: 19px;
+          font-weight: 400;
+          transition: all 0.3s ease-in-out;
+          color: #000;
+
+          &:hover {
+            color: #004C8F;
+          }
+
+          &:focus {
+            color: #004C8F;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1366px) {
+
+  .secondary-navbar {
+    padding: 5px 0;
+  }
+
+  .hdfc-logo {
+    max-width: 160px;
+    margin-right: 0px;
+  }
+
+  .primary-menu-link {
+    font-size: 16px;
+    padding: 0px 15px 0px 0px;
+    margin-left: 15px;
+  }
+
+  .primary-navbar-search-link {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+
+  .secondary-navbar {
+    padding: 5px 0;
+    margin-bottom: 0px
+  }
+
+  .hdfc-logo {
+    width: 140px;
+  }
+
+  .primary-menu-link {
+    font-size: 15px;
+    padding: 0 10px 0 0;
+  }
+
+  .primary-menu-link.pm-hover::before {
+    bottom: -7px;
+  }
+
+  .primary-menu-link.dd::after {
+    font-size: 13px;
+    top: 2px;
+    right: 0px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+
+  .secondary-menu .secondary-menu-list .secondary-menu-item {
+    font-size: 14px;
+  }
+
+  .primary-menu-link {
+    font-size: 14px;
+  }
+
+  .primary-menu-link.dd {
+    padding: 0px 20px 25px 0px;
+  }
+
+  .primary-navbar-search-link {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+
+  .primary-navbar {
+    padding: 0;
+  }
+}

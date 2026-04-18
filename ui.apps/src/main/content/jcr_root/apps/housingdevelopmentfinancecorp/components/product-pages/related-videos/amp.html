@@ -1,0 +1,31 @@
+<div class="a-trv" data-toggle="modal" data-target="${properties.youtubeTarget @ context='text'}" data-src="https://www.youtube.com/embed/${properties.youtubeIframe @ context='text'}?autoplay=1"
+  on="tap:related-videos${properties.youtubeIframe @context='html'}" role tabindex>
+  <div href="${properties.videoLink}" class="cmp-teaser">
+    <div class="a-ctImg">
+      <div class="cmp-image">
+        <amp-img class="a-cmpImg" data-src="${properties.imagePath @ context='uri'}" src="${properties.imagePath @ context='uri'}"
+          alt="${properties.imageAltText}" width="243" height="137" layout="intrinsic"></amp-img>
+      </div>
+    </div>
+    <div class="a-tCnt">
+      <div class="a-tDesc">
+        <a href="${properties.videoLink}" role="link" aria-label="${properties.videoTitle}"
+          title="${properties.videoTitle}">${properties.videoTitle}</a>
+      </div>
+    </div>
+  </div>
+</div>
+<amp-lightbox id="related-videos${properties.youtubeIframe @context='html'}" layout="nodisplay" class="a-backdrop"
+  on="tap:related-videos${properties.youtubeIframe @context='html'}.close" role tabindex>
+  <div class="lightbox">
+    <div class="a-ytModal" id="${properties.youtubeTagretId}" tabindex="-1" role="dialog"
+      aria-labelledby="myModalLabel">
+      <span class="close-button" on="tap:related-videos${properties.youtubeIframe @context='html'}.close" role="button"
+        tabindex="0">&times;</span>
+      <div class="a-ytBody">
+        <amp-youtube height="172" width="339" layout="responsive" data-param-modestbranding="1" data-param-rel="1"
+          data-videoid="${properties.youtubeIframe @ context='text'}" autoplay></amp-youtube>
+      </div>
+    </div>
+  </div>
+</amp-lightbox>

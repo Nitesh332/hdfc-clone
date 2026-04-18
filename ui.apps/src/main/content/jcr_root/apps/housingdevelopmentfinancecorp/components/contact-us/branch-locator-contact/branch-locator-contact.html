@@ -1,0 +1,48 @@
+<sly data-sly-use.contactModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.branchInfoObj="${contactModel.getModelData}" />
+<div class="card">
+  <div class="card-body">
+    <ul class="list-unstyled info-group">
+      <li class="info-card">
+        <span class="d-table-cell info-icon text-primary">
+          <span class="sprite-icon intro-icon icn-alternative_name"></span>
+        </span>
+        <div class="d-table-cell info-text"> ${branchInfoObj.Title} </div>
+      </li>
+      <li class="info-card"> 
+        <span class="d-table-cell info-icon text-primary"> 
+          <span class="sprite-icon intro-icon icn-address"></span> 
+        </span> 
+        <span class="d-table-cell info-text">
+          ${branchInfoObj.Address} ${branchInfoObj.City} ${branchInfoObj.State} -  ${branchInfoObj.Pincode} ${branchInfoObj.Country} 
+        </span> 
+      </li>
+      <li class="info-card">
+        <span class="d-table-cell info-icon text-primary">
+          <span class="sprite-icon intro-icon icn-phone"></span>
+        </span>
+        <div class="d-table-cell info-text">
+          <a class="hover-hide-url" data-href="${branchInfoObj.Telephone @ context='html'}" href="${branchInfoObj.Telephone @ context='html'}">
+            ${branchInfoObj.Telephone @ context='html'} </a>
+        </div>
+      </li>
+    </ul>
+    <ul class="contact-second-ul list-unstyled">
+      <li class="info-card intro-web"> <span class="d-table-cell info-icon text-primary"> <span
+            class="sprite-icon intro-icon icn-website"></span> </span>
+        <div class="d-table-cell info-text">
+          <a href="${branchInfoObj.pagePath @ context='text'}" title="Home - ${branchInfoObj.Title @ context='html'}">
+            Home - ${branchInfoObj.Title @ context='html'}
+          </a>
+        </div>
+      </li>
+      <li class="info-card intro-web"> <span class="d-table-cell info-icon text-primary"> <span
+            class="sprite-icon intro-icon icn-envelope"></span> </span>
+        <div class="d-table-cell info-text">
+          <a href="mailto:${properties.urlLink}"
+            target="${properties.checkCta ? _blank : _self}">${properties.linkText}</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>

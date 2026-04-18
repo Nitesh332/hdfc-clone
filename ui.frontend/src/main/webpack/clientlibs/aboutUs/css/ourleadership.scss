@@ -1,0 +1,639 @@
+.container.responsivegrid.our-leadership-container {
+  div {
+    outline: none;
+  }
+    width: 85%;
+    margin: 0 auto;
+
+    @media screen and (min-width:1200px) and (max-width: 1366px) {
+        width: 95%;
+    }
+
+    @media screen and (min-width:320px) and (max-width: 767px) {
+        width: 100%;
+    }
+
+    @media screen and (min-width:768px) and (max-width: 1199px) {
+        width: 95%;
+    }
+
+    .cmp-container {
+        .tabs.panelcontainer.terms-tab {
+            .cmp-tabs {
+                .cmp-tabs__tablist {
+                    margin: 0 auto 63px;
+                    background: #ebebeb;
+                    justify-content: center;
+                    width: fit-content;
+
+                    .cmp-tabs__tab {
+                        font-weight: 700;
+                        min-width: 250px;
+                        font-size: 16px;
+                        border-radius: 2.5px;
+                        text-align: center;
+                        color: #00334e;
+                        opacity: 0.5;
+                        padding: 4px 15px;
+
+                        @media screen and (max-width: 992px) {
+                          min-width: 250px;
+                          padding: 4px 15px;
+                        }
+
+                        @media screen and (max-width: 767px) {
+                          min-width: 186px;
+                          font-size: 15px;
+                          font-weight: 700;
+                          padding: 8px 15px;
+                        }
+
+                        @media screen and (max-width: 480px) {
+                            min-width: unset;
+                            width: 155px;
+                            font-size: 14px;
+                            padding: 8px 0px;
+                        }
+                    }
+
+                    .cmp-tabs__tab:last-child {
+                        border-radius: 0 3px 3px 0;
+                    }
+
+                    .cmp-tabs__tab:first-child {
+                        border-radius: 3px 0px 0px 3px;
+                    }
+
+                    .cmp-tabs__tab--active {
+                        text-decoration: none;
+                        background-color: #004C8F;
+                        border: 1px solid #ddd;
+                        border-bottom-color: transparent;
+                        border-color: #004C8F;
+                        color: #fff;
+                        cursor: default;
+                        opacity: 1;
+                    }
+
+                    @media screen and (min-width:360px) and (max-width: 480px) {
+                        margin: 0px auto 27px;
+                        flex-wrap: nowrap;
+
+                    }
+                }
+
+                .cmp-tabs__tabpanel {
+                    .boxContainer {
+                        @media screen and (min-width:320px) and (max-width: 767px) {
+                            padding: 0px 0px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .container.responsivegrid.our-leadership-item-container {
+        outline: none;
+        
+        @media screen and (min-width:1200px) and (max-width: 1367px) {
+            padding: 0px 0px;
+
+        }
+
+        &:focus-visible{
+            outline: none;
+        }
+
+        .cmp-container {
+
+            .profile-teaser {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            .profile-teaser-aboutus {
+                width: 25%;
+
+                @media screen and (min-width:768px) and (max-width: 991px) {
+                    width: 33.33%;
+                }
+
+                @media screen and (min-width:320px) and (max-width: 767px) {
+                    width: 50%;
+                }
+
+                .cmp-teaser {
+                  background: #fff;
+                    .cmp-teaser__image {
+                        position: relative;
+
+                        .cmp-image__image {
+                            width: 100%;
+                        }
+
+                        .caption {
+                            cursor: pointer;
+                            align-items: center;
+                            background-color: rgba(226, 35, 35, 0.8);
+                            display: flex;
+                            font-size: 0.9em;
+                            height: 100%;
+                            transition: all 0.5s ease-in-out 0.1s;
+                            justify-content: center;
+                            left: 0;
+                            opacity: 0;
+                            padding: 4em 2em;
+                            position: absolute;
+                            text-align: left;
+                            top: 0;
+                            width: 100%;
+
+                            .team-member-profile {
+                                color: white;
+                            }
+                        }
+                    }
+
+                    .cmp-teaser__content {
+                        padding: 17px;
+
+                        @media screen and (min-width:320px) and (max-width: 767px) {
+                            padding: 10px;
+                        }
+
+                        .cmp-teaser__pretitle {
+                            font-size: 21px;
+                            font-weight: 600;
+                            line-height: 1.63;
+
+                            @media screen and (min-width:769px) and (max-width: 992px) {
+
+                                font-size: 20px;
+                                font-weight: 600;
+                            }
+
+                            @media screen and (min-width:481px) and (max-width: 768px) {
+                                font-size: 15px;
+                                font-weight: 600;
+                            }
+
+                            @media screen and (min-width:320px) and (max-width: 480px) {
+                                font-size: 15px;
+                                font-weight: 600;
+                            }
+                        }
+
+                        .cmp-teaser__title {
+                            font-size: 15px;
+                            font-weight: 700;
+                            line-height: 1.42;
+                            text-transform: uppercase;
+
+                            @media screen and (min-width:769px) and (max-width: 992px) {
+                                font-size: 14px;
+                                font-weight: 700;
+                            }
+
+                            @media screen and (min-width:481px) and (max-width: 768px) {
+                                font-size: 13px;
+                                font-weight: 700;
+                            }
+
+                            @media screen and (min-width:320px) and (max-width: 480px) {
+                                font-size: 12px;
+                                font-weight: 700;
+                            }
+                        }
+
+                        .cmp-teaser__description p {
+                            font-size: 16px;
+                            line-height: 1.8;
+
+                            @media screen and (min-width:769px) and (max-width: 992px) {
+                                font-size: 15px;
+                            }
+
+                            @media screen and (min-width:481px) and (max-width: 768px) {
+                                font-size: 14px;
+                            }
+
+                            @media screen and (min-width:320px) and (max-width: 480px) {
+                                font-size: 13px;
+                            }
+                        }
+                    }
+                }
+
+                @media screen and (min-width: 992px) {
+                    &:hover {
+
+                        .cmp-image__image+.caption {
+                            background-color: #004C8F;
+                            opacity: 0.7;
+                            cursor: pointer;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.text-container {
+
+    .profile-team-member-teaser {
+        display: flex;
+        flex-wrap: wrap;
+
+        @media screen and (min-width:736px) and (max-width: 840px) {
+            padding: 0px 10px;
+        }
+
+        @media screen and (min-width:736px) and (max-width: 766px) {
+            gap: 7px;
+        }
+
+        .rest-team-member {
+            align-items: center;
+            background-color: #fff;
+            border: 1px solid #aaa;
+            cursor: pointer;
+            min-height: 180px;
+            width: 29%;
+            text-align: center;
+            padding: 10px;
+            margin: 1em 1.56%;
+
+            .cmp-text {
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                width: fit-content;
+                margin: auto;
+                height: 100%;
+            }
+
+            @media screen and (min-width:320px) and (max-width: 735px) {
+                border: 1px solid rgba(170, 170, 170, 0.4);
+                margin: 0px 0px -1px -1px;
+                width: 50%;
+                padding: 24px 12px;
+
+                &:nth-child(even) {
+                    border-right: 0;
+                }
+
+                &:nth-child(odd) {
+                    border-left: 0;
+                }
+            }
+
+            @media screen and (min-width:736px) and (max-width: 768px) {
+                margin: 10px;
+                width: 47%;
+                padding: 24px 12px;
+            }
+
+            @media screen and (min-width:769px) and (max-width: 840px) {
+                margin: 10px;
+                width: 46%;
+                padding: 24px 12px;
+            }
+
+
+            .cmp-text {
+                .member-name {
+                    font-weight: 600;
+                    font-size: 18px;
+                    color: #004C8F;
+                    margin-bottom: 7px;
+
+                    @media screen and (min-width:768px) and (max-width: 992px) {
+                        font-size: 17px;
+                    }
+
+
+                    @media screen and (min-width:481px) and (max-width: 767px) {
+                        font-size: 16px;
+                    }
+
+                    @media screen and (min-width:320px) and (max-width: 480px) {
+                        font-size: 14px;
+                        line-height: 1.49;
+                        margin-bottom: 5px;
+                    }
+                }
+
+                .member-designation {
+                    font-size: 15px;
+                    margin-bottom: 5px;
+
+                    @media screen and (min-width:768px) and (max-width: 992px) {
+                        font-size: 17px;
+                    }
+
+                    @media screen and (min-width:481px) and (max-width: 767px) {
+                        font-size: 16px;
+                    }
+
+                    @media screen and (min-width:320px) and (max-width: 480px) {
+                        font-size: 12px;
+                    }
+                }
+
+                .member-department{
+                    font-weight: 300;
+                    line-height: 1.33;
+                    font-size: 15px;
+                    margin-bottom: 4px;
+
+                    @media screen and (max-width: 992px) {
+                        font-size: 17px;
+                    }
+
+                    @media screen and (max-width: 767px) {
+                        font-size: 16px;
+                    }
+
+                    @media screen and (max-width: 480px) {
+                        font-size: 12px;
+                    }
+                }
+
+                p {
+                    font-size: 15px;
+                    margin-bottom: 4px;
+
+                    @media screen and (min-width:320px) and (max-width: 480px) {
+                        font-size: 12px;
+                    }
+
+
+                    @media screen and (min-width:481px) and (max-width: 767px) {
+                        font-size: 13px;
+                    }
+
+                    @media screen and (min-width:768px) and (max-width: 992px) {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .rest-team-member:active {
+            box-shadow: unset;
+        }
+
+        .rest-team-member:focus {
+            box-shadow: unset;
+        }
+
+        .rest-team-member:hover {
+            box-shadow: 0 0 10px rgb(0 0 0 / 35%);
+            transition: all 0.1s linear;
+
+            @media only screen and (max-width: 768px) {
+                box-shadow: unset;
+                transition: none;
+            }
+        }
+    }
+}
+
+#loadMore {
+    margin: 26px auto;
+    padding: 7px 23px;
+
+    &:hover{
+        color: #fff;
+        background-color: #004C8F;
+
+        @media screen and (max-width: 768px) {
+          background-color: #fff;
+          color: #004C8F;
+        }
+    }
+
+    &:active {
+      background: #fff;
+      color: #004C8F;
+    }
+
+    &:focus {
+        background: #fff;
+        color: #004C8F;
+    }
+    @media screen and (max-width:768px) {
+        margin: 26px auto 11px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .cs-card-last{
+        margin-top: 15px;
+    }
+}
+
+.team-profile-popup {
+    overflow-y: scroll;
+    display: none;
+    position: fixed;
+    border: none;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 100;
+
+    .nested-child {
+        margin: auto;
+        background: white;
+        /* padding: 60%; */
+        position: relative;
+        border-radius: 4px;
+        max-width: 1024px;
+        width: 90%;
+
+
+        .button-close {
+            position: absolute;
+            right: 25px;
+            font-size: 37.5px;
+            top: 6px;
+            background: none;
+            padding: 5px 10px;
+            border: none;
+
+            span {
+                color: #878787;
+            }
+
+            &:hover {
+              span {
+                color: #004C8F;
+              }
+            }
+
+            @media screen and (max-width: 991px) {
+                top: -17px;
+                right: -1px;
+            }
+        }
+
+        .team-profile-content {
+            display: flex;
+            justify-content: center;
+            margin: 30px auto;
+            padding: 60px;
+
+            @media screen and (min-width:320px) and (max-width: 991px) {
+                display: block;
+                margin: 30px auto;
+                padding: 30px;
+            }
+
+            .team-member-image {
+                margin-right: 7%;
+                width: 40%;
+
+                @media screen and (min-width:841px) and (max-width: 992px) {
+                    float: left;
+                    width: 35%;
+                    margin: 0 20px 10px 0;
+                    padding: 0;
+                    vertical-align: middle;
+                }
+
+                @media screen and (min-width:554px) and (max-width: 840px) {
+                    float: left;
+                    width: 34%;
+                    margin: 0 20px 10px 0;
+                }
+
+                @media screen and (min-width:320px) and (max-width: 553px) {
+                    float: left;
+                    width: 42%;
+                    margin: 0 20px 10px 0;
+                }
+            }
+
+            .cmp-image__image {
+                margin-top: 48px;
+                width: 95%;
+
+                @media screen and (min-width:320px) and (max-width: 991px) {
+                    margin-top: 0px;
+                    width: 100%;
+                    float: left;
+                }
+            }
+
+            .team-profile-description-content {
+                width: 100%;
+                text-align: justify;
+                line-height: 1.88;
+
+                .red-arrow-btn{
+                    margin: 10px 0;
+                    padding: 5px 27px;
+                }
+                
+                h2 {
+                    font-size: 22px;
+                    font-weight: 700;
+                    margin-bottom: 11px;
+
+                    @media only screen and (max-width: 768px) {
+                        text-align: start;
+                    }
+                }
+
+                h1 {
+                    margin-bottom: 11px;
+                    font-size: 22px;
+                    font-weight: 600;
+                }
+
+                p {
+                    text-align: justify;
+                    margin-bottom: 20px;
+                    font-size: 16px;
+                    line-height: 1.88;
+                    font-weight: 400;
+                }
+
+                .member-description {
+                    ul {
+                        list-style: disc;
+                        margin: 0.5em 0 1em;
+
+                        li {
+                            margin-left: 25px;
+
+                            &::marker {
+                                color: #004C8F;
+                            }
+                        }
+                    }
+                    ol {
+                        list-style: none;
+                        margin: 0.5em 0 1em;
+
+                        li {
+                          position: relative;
+                          padding-left: 12px;
+
+                            &::before {
+                              content: '';
+                              width: 4px;
+                              height: 5px;
+                              background: #000;
+                              display: inline-block;
+                              position: absolute;
+                              top: 13.6px;
+                              left: 3px;
+                            }
+                        }
+                    }
+
+                    .red-arrow-btn {
+                        margin: 13px 20px 10px 0;
+                    }
+
+                }
+
+                @media only screen and (max-width: 768px) {
+                    .red-arrow-btn {
+                        padding: 5px 27px;
+                        margin-top: 20px;
+                    }
+                }
+
+            }
+
+            .executive-team-profile-content {
+                padding: 60px;
+                margin-top: 30px;
+            }
+        }
+    }
+
+    .teaser.profile-teaser-aboutus {
+        width: 25%;
+
+        @media screen and (min-width:768px) and (max-width: 991px) {
+            width: 33%;
+        }
+
+        @media screen and (min-width:320px) and (max-width: 767px) {
+            width: 50%;
+        }
+
+    }
+}
+
+.load-more-cards .profile-team-member-teaser .rest-team-member {
+    display: none;
+}

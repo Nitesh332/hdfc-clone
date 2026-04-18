@@ -1,3 +1,0 @@
-#base=css
-
-mobile_widget.css

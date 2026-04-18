@@ -1,0 +1,35 @@
+<style data-sly-test="${wcmmode.edit}">
+  .stepper-tab-panels .cmp-tab__panel {
+    display: block;
+  }
+</style>
+
+<div class="stepper-tabs-wrap" data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+  <button type="button" data-role="none" class="slick-prev slick-arrow" aria-label="Previous" role="button"></button>
+  <ul class="stepper-tab-list">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'tabsFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="stepper-tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.tabId @ context='text'}">
+            <a href="${listItem.tabLink}" class="stepper-tab-link">${listItem.tabText}</a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+  <button type="button" data-role="none" class="slick-next slick-arrow" aria-label="Next" role="button"></button>
+</div>
+
+<div class="stepper-tab-panels">
+  <sly data-sly-list.item=${resource.children}>
+    <sly data-sly-test.fieldsetTest="${item.name == 'tabsFieldset'}">
+      <sly data-sly-list.listItem=${item.children}>
+        <div class="cmp-tab__panel${listItem.isActive ? ' panel-active' : ''}" id="${listItem.tabId}">
+          <sly data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>
+
+<sly data-sly-call="${templates.placeholder @ isEmpty = !resource.children}"></sly>

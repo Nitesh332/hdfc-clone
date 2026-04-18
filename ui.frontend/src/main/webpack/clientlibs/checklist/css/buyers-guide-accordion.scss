@@ -1,0 +1,115 @@
+.container.responsivegrid {
+    .cmp-container {
+        .accordion.panelcontainer.buyers-guide-accordion {
+            margin: 0 0 36px;
+
+            @media screen and (max-width: 768px) {
+                margin: 0 0 20px;
+            }
+
+            .cmp-accordion {
+                .cmp-accordion__item {
+                    background-color: #F0F6FB;
+                    padding: 19px 20px 21px 20px;
+                    margin-top: 15px;
+                    border-color: transparent;
+                    border-bottom: 2px solid rgba(153, 183, 210, 0.3);
+                    border-radius: 0;
+                    box-shadow: none;
+                    margin-bottom: 0;
+                    display: flow-root;
+
+                    @media only screen and (max-width: 768px){
+                        padding: 10px;
+                    }
+
+                    .cmp-accordion__header {
+                        font-size: 20px;
+                        font-weight: 700;
+                        line-height: 1.5;
+                        padding: 0;
+                        margin: 0;
+                        display: block;
+                        position: relative;
+
+                        @media only screen and (max-width: 768px){
+                            font-size: 15px;
+                        }
+
+                        &::before {
+                            content: "\f0d7";
+                            display: inline-block;
+                            font-family: 'FontAwesome';
+                            font-style: normal;
+                            font-weight: normal;
+                            text-rendering: auto;
+                            color: #000;
+                            position: absolute;
+                            top: 0;
+                            right: 20px;
+
+                            @media only screen and (max-width: 768px){
+                                right: 4px;
+                            }
+                        }
+
+                        .cmp-accordion__button {
+                            background: transparent;
+                            border: none;
+                            width: 95%;
+                        }
+                    }
+
+                    .cmp-accordion__panel {
+                        .container.responsivegrid {
+                            .cmp-container {
+                                .rte {
+                                    padding: 20px 0;
+
+                                    .rte-wrap {
+                                        font-size: 18px;
+                                        position: relative;
+                                        padding: 0 20px;
+                                        text-align: justify;
+                                        line-height: 28px;
+                                        font-weight: 400;
+
+                                        @media only screen and (max-width: 768px){
+                                            font-size: 14px;
+                                            line-height: 21px;
+                                        }
+
+                                        &::before {
+                                            content: "";
+                                            position: absolute;
+                                            left: 5px;
+                                            width: 2.5px;
+                                            height: 100%;
+                                            background-color: #ddd;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.container.responsivegrid.buyers-accordion-container{
+    .cmp-container{
+        .cmp-text{
+            font-size: 18px;
+            line-height: 27px;
+            margin-bottom: 32px;
+
+            @media only screen and (max-width: 768px){
+                font-size: 14px;
+                line-height: 21px;
+                margin-bottom: 16px;
+            }
+        }
+    }
+}

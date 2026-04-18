@@ -1,0 +1,55 @@
+.image-text.faqs-btn {
+  margin-left: 20px;
+
+  .cmp-image-text {
+
+    a {
+      display: inline-flex;
+      flex-direction: row-reverse;
+      padding: 5px 0;
+      align-items: center;
+
+      img {
+        width: 19px;
+        // animation-name: blink-img;
+        // animation-duration: 0.7s;
+        // animation-iteration-count: infinite;
+        // animation-direction: alternate;
+      }
+
+      span {
+        display: inline-block;
+        margin-right: 5px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #0f4d8b;
+        // animation-name: blink-text;
+        // animation-duration: 0.7s;
+        // animation-iteration-count: infinite;
+        // animation-direction: alternate;
+      }
+    }
+  }
+}
+
+@keyframes blink-text {
+
+  from {
+    color: #004c8f;
+  }
+  
+  to {
+    color: #e90000;
+  }
+}
+
+@keyframes blink-img {
+
+  from {
+    filter: hue-rotate(1deg);
+  }
+  
+  to {
+    filter: hue-rotate(148deg) brightness(1) saturate(1.9);
+  }
+}

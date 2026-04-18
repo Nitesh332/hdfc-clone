@@ -1,0 +1,663 @@
+.container.responsivegrid.apply-form-container {
+    display: inline-block;
+
+    &>.cmp-container {
+        display: inline-block;
+
+        .apply-online-form {
+            display: inline-block;
+        }
+    }
+}
+
+.home-buyer-apply-online-bottom-wrapper {
+    overflow: hidden;
+    margin-bottom: 60px;
+    width: 100%;
+
+    @media only screen and (max-width: 768px) {
+        margin: 0 0 20px;
+    }
+
+    .home-buyer-apply-online-blue-bg {
+        background-color: #084069;
+        overflow: hidden;
+        height: 400px;
+    }
+
+    .home-buyer-apply-online-bottom {
+        padding: 60px 0px 0;
+        margin: -400px auto 0;
+
+        @media only screen and (max-width: 1200px) {
+            padding: 60px 20px 0;
+        }
+
+        @media only screen and (max-width: 768px) {
+            padding: 54px 20px 0;
+        }
+
+        h3 {
+            font-size: 28px;
+            font-weight: 600;
+            line-height: 27px;
+            position: relative;
+            padding-left: 0;
+            padding-bottom: 25px;
+            color: #fff;
+            width: 90%;
+            margin-bottom: 15px;
+
+            @media only screen and (max-width: 992px) {
+                font-size: 22px;
+            }
+
+            @media only screen and (max-width: 768px) {
+                font-size: 21px;
+                margin-bottom: 10px;
+            }
+
+        }
+
+        .home-loan-table-wrapper {
+            background-color: #fff;
+            overflow: hidden;
+            padding: 30px 117px 30px 35px;
+            box-shadow: 0 0 10px 0 #0000001f;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            display: flex;
+
+            @media only screen and (max-width: 992px) {
+                padding: 0 20px;
+                flex-direction: column;
+            }
+
+            @media only screen and (max-width: 768px) {
+                padding: 0;
+            }
+
+            .table-left-progress-section {
+                background-color: #F2F2F2;
+                border-radius: 5px;
+                width: 100%;
+                max-width: 407px;
+                min-width: 407px;
+                max-height: 485px;
+
+                @media only screen and (max-width: 992px) {
+                    display: none;
+                }
+
+                p {
+                    font-size: 18px;
+                    font-weight: 600;
+                    padding: 20px 75px 0;
+                    text-align: center;
+                    line-height: 27px;
+                }
+
+                ul {
+                    margin: 0;
+                    padding: 0 0 50px;
+
+                    li {
+                        list-style: none;
+                        position: relative;
+                        padding: 55px 0 15px 80px;
+
+                        &:first-child {
+                            padding-top: 20px;
+
+                            &::before {
+                                content: unset;
+                            }
+                        }
+
+                        &::before {
+                            content: "";
+                            height: 100%;
+                            width: 2px;
+                            background-color: #ddd;
+                            position: absolute;
+                            top: -13px;
+                            left: 47px;
+                            z-index: 1;
+                        }
+
+                        span.progress-icon {
+                            position: relative;
+
+                            &::before {
+                                content: "";
+                                width: 15px;
+                                height: 15px;
+                                background-color: #004C8F;
+                                position: absolute;
+                                left: -40px;
+                                border-radius: 50px;
+                                top: 4px;
+                                z-index: 1;
+                            }
+
+                            &::after {
+                                content: "";
+                                width: 30px;
+                                height: 30px;
+                                background-color: #F0F6FB;
+                                position: absolute;
+                                left: -48px;
+                                border-radius: 50px;
+                                top: -3px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            #buyersGuideFormSubmit {
+                width: 100%;
+            }
+
+            .home-buyer-form-wrapper {
+                width: 100%;
+                margin-left: 18px;
+                padding: 30px 30px 30px;
+
+                @media only screen and (max-width: 992px) {
+                    margin-left: 0;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    padding: 20px 20px 30px;
+                }
+
+                #thanks-you-comp {
+                    width: 100%;
+                    margin-left: 25px;
+                    text-align: center;
+                    margin: 120px auto;
+                    font-size: 24px;
+                    font-weight: 700;
+
+                    @media only screen and (max-width: 992px) {
+                        margin: 60px auto;
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.form-with-slider-wrap {
+    margin-bottom: 15px;
+    max-width: 595px;
+    min-width: 595px;
+    
+    @media screen and (max-width: 992px) {
+        margin-bottom: 20px;
+        max-width: 100%;
+        min-width: 100%;
+    }    
+}
+
+.form-label {
+    display: inline-block;
+
+    @media screen and (max-width: 992px) {
+        margin-bottom: 20px;
+    }
+    @media screen and (max-width: 412px) {
+        margin-bottom: 13px;
+    }
+}
+
+.form-label p {
+    display: block;
+    font-weight: 700;
+    color: #000;
+    letter-spacing: normal;
+    font-size: 16px;
+    margin-top: 0;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.slider-with-range {
+    margin-top: 10px;
+
+    @media screen and (max-width: 992px) {
+        margin-top: 0px;
+    }
+}
+
+.slidecontainer {
+    position: relative;
+}
+
+.range-values {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 7px;
+    line-height: 1;
+    @media screen and (max-width: 412px) {
+         margin-top: 7px;
+    }
+}
+
+.range-values span {
+    color: #4d4d4d;
+    font-size: 12px;
+    margin-top: 0;
+}
+
+.input-amount {
+    font-size: 15px;
+    display: inline-block;
+    align-items: center;
+
+    @media screen and (min-width: 992px) {
+        margin-top: 10px;
+    }
+}
+
+.input-amount>span {
+    font-size: 17px;
+    margin-left: 10px;
+}
+
+.amount-input-field {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    padding-left: 2px;
+    color: #000;
+    font-weight: 700;
+    border: none;
+    font-size: 16px;
+    border-bottom: 1px solid #000;
+    line-height: 26px;
+    border-radius: 0;
+    width: 100%;
+    max-width: 102px;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.get-quote-btn:disabled .glyphicon {
+    font-family: 'GlyphiconHalflings';
+    margin-left: 8px;
+    margin-right: -9px;
+}
+
+.get-quote-btn:disabled .glyphicon-spin {
+    animation: glyphicon-spin 1s infinite linear;
+    display: inline-block;
+}
+
+.form-fields {
+    display: inline-block;
+    width: 44%;
+    vertical-align: top;
+    margin-right: 20px;
+
+    &.hidden {
+        display: none;
+    }
+
+    @media only screen and (max-width: 992px) {
+        width: 100%;
+    }
+
+    .form-inp-fields {
+        margin: 0 0 25px;
+        padding: 0;
+        width: 100%;
+
+        label {
+            display: inline-block;
+            float: none;
+            padding: 0;
+            margin: 5px 0 0;
+            vertical-align: middle;
+            width: 100%;
+            font-weight: 700;
+            position: relative;
+            font-size: 13px;
+            line-height: 20px;
+
+            &::after {
+                color: #004C8F;
+                content: "\f069";
+                font-size: 0.45em;
+                display: inline-block;
+                font-family: FontAwesome;
+                font-style: normal;
+                font-weight: normal;
+                top: 3px;
+                position: absolute;
+                line-height: normal;
+            }
+        }
+
+        input,
+        select {
+            display: inline-block;
+            width: 100%;
+            height: 34px;
+            padding: 5px;
+            font-size: 14px;
+            line-height: 1.42857;
+            color: #000;
+            background-color: #fff;
+            background-image: none;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: none;
+            transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+            margin-top: 4px;
+
+            &:focus {
+                border-color: #66afe9;
+                outline: 0;
+            }
+        }
+
+        .select-wrapper {
+            position: relative;
+        }
+
+        .select-wrapper::after {
+            color: #333;
+            content: "";
+            font-family: Font Awesome\ 6 Free;
+            font-size: 15.5px;
+            font-weight: 900;
+            pointer-events: none;
+            position: absolute;
+            right: 8px;
+            top: 10px;
+        }
+    }
+}
+
+@keyframes glyphicon-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.rangeslider--horizontal {
+    height: 6px;
+}
+
+.rangeslider {
+    background: #cdd6dd;
+    box-shadow: unset;
+}
+
+.rangeslider__handle {
+    height: 25px;
+    width: 25px;
+    background-image: unset;
+    box-shadow: 0 7px 39px 0 rgb(0 0 0 / 15%);
+    border: solid 1.3px #c1c1c1;
+    background: #004C8F;
+}
+
+.rangeslider__handle:after {
+    content: unset;
+}
+
+// Custom Range Slider CSS
+.slider
+{
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    border-radius: 4px;
+    width: 100%;
+    cursor: pointer;
+    &::-webkit-slider-thumb {
+        appearance: none;
+        background: #004c8f;
+        border: 1.3px solid #c1c1c1;
+        -webkit-box-shadow: 0 7px 39px 0 rgba(0,0,0,.15);
+        box-shadow: 0 7px 39px 0 rgba(0,0,0,.15);
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        cursor: pointer;
+       
+      }
+      &::-moz-range-thumb {
+        appearance: none;
+        background: #004c8f;
+        border: 1.3px solid #c1c1c1;
+        -webkit-box-shadow: 0 7px 39px 0 rgba(0,0,0,.15);
+        box-shadow: 0 7px 39px 0 rgba(0,0,0,.15);
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        cursor: pointer;
+          
+      }
+      &::-ms-thumb {
+        appearance: none;
+        background: #004c8f;
+        border: 1.3px solid #c1c1c1;
+        -webkit-box-shadow: 0 7px 39px 0 rgba(0,0,0,.15);
+        box-shadow: 0 7px 39px 0 rgba(0,0,0,.15);
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+}
+
+.form-with-slider-wrap .rangeslider__fill {
+    background-color: #00334e;
+}
+
+@media only screen and (max-width: 992px) {
+
+    .form-with-slider {
+        max-width: 235px;
+        margin: 0 auto;
+    }
+
+    .input-amount {
+        position: relative;
+        width: 60%;
+    }
+
+    .input-amount span {
+        font-size: 14px;
+        font-weight: 600;
+        position: absolute;
+        left: 0;
+        top: 14px;
+        color: #00334e;
+    }
+
+    .amount-input-field {
+        padding-left: 12px;
+        font-size: 15px;
+        margin-left: 0;
+    }
+
+    .get-quote-btn {
+        font-size: 11.2px;
+        padding: 9px 14px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+
+    .form-label p {
+        font-size: 14px;
+    }
+
+    .amount-input-field {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (max-width: 420px) {
+
+    .input-amount {
+        width: 35%;
+    }
+}
+
+.form-checkbox-disclaimer {
+    display: block;
+    position: relative;
+
+    label {
+        min-height: 20px;
+        padding: 0;
+        padding: 0 0 0 28px;
+        font-weight: normal;
+        cursor: pointer;
+        position: relative;
+        display: block;
+        font-size: 14px;
+        line-height: 21px;
+        width: 98%;
+
+        @media only screen and (max-width: 768px) {
+            padding: 0 0 0 22px;
+            width: 100%;
+        }
+
+        &::before {
+            background: #e7e7e7;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 3px;
+            box-shadow: inset 0 0 0 2.4em #fefefe, 0 0 0 0.1em #a9aaa9;
+            content: "";
+            cursor: pointer;
+            display: inline-block;
+            height: 15px;
+            left: 0;
+            margin: 0;
+            padding: 0;
+            position: absolute;
+            top: 2px;
+            transition: 0.2s;
+            vertical-align: middle;
+            width: 15px;
+        }
+
+        .form-checkbox {
+            appearance: none;
+            position: absolute;
+        }
+
+        .form-checkbox:checked+span::before {
+            background: none;
+            border: solid #004C8F;
+            border-width: 0 1px 1px 0;
+            content: "";
+            display: inline-block;
+            height: 20px;
+            left: 10px;
+            margin-left: 0;
+            position: absolute;
+            top: -5px;
+            transform: rotate(45deg);
+            width: 6px;
+        }
+        .cmp-form-options__field-description::after {
+            color: #004c8f;
+            content: "\f069";
+            font-size: 0.45em;
+            display: inline-block;
+            font-display: swap;
+            font-family: FontAwesome;
+            font-style: normal;
+            font-weight: normal;
+            text-rendering: auto;
+            line-height: normal;
+            position: absolute;
+        }
+    }
+}
+
+.red-arrow-btn {
+    display: inline-block;
+    font-size: 16px;
+    text-decoration: none;
+    color: #fff;
+    padding: 7px 24px;
+    border-radius: 6px;
+    background-color: #004C8F;
+    transition: all 0.5s linear;
+    border: 1px solid #004C8F;
+    font-weight: 600;
+    cursor: pointer;
+    line-height: 24px;
+
+    &::after {
+        content: "\f061";
+        display: inline-block;
+        text-rendering: auto;
+        margin-left: 10px;
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        font-size: 15px;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    &:hover {
+        color: #004C8F;
+        background: transparent;
+    }
+}
+
+.submitOrCall {
+    display: flex;
+    gap: 18px;
+    margin-top: 30px;
+    align-items: center;
+
+    a {
+        font-size: 15px;
+        font-weight: 600;
+        color: #004C8F;
+        border-bottom: 1px #004C8F;
+
+        @media only screen and (max-width: 768px) {
+            text-align: center;
+        }
+    }
+
+
+    @media only screen and (max-width: 992px) {
+        flex-direction: column;
+        gap: 8px;
+
+        .orSeparator {
+            font-size: 14px;
+        }
+    }
+
+    .missedCallClass {
+        color: #004C8F;
+        font-size: 15px;
+        text-decoration: underline;
+        margin-left: -8px;
+        font-weight: 600;
+
+        @media only screen and (max-width: 992px) {
+            font-size: 14px;
+            text-align: center;
+        }
+    }
+}

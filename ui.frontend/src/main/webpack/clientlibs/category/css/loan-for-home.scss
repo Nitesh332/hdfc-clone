@@ -1,0 +1,203 @@
+.loan-for-home-teaser.teaser {
+  margin: 60px 0 90px;
+  background-color: #F2F2F2;
+
+  @media screen and (max-width: 992px) {
+    margin: 25px 0px 22px;
+  }
+
+  .cmp-teaser {
+    display: flex;
+
+    @media screen and (max-width: 992px) {
+      flex-direction: column;
+    }
+
+    .cmp-teaser__image { 
+      position: relative; 
+      width: 47%;
+      overflow: hidden;
+
+      @media screen and (max-width: 992px) {
+        position: static;
+        width: 100%;
+        overflow: unset;
+      }
+      
+      .cmp-image__image { 
+        position: absolute;
+        top: 0;
+        left: 0;
+        max-width: unset;
+        height: 100%;
+        object-fit: cover;
+        object-position: left top;
+        
+        @media screen and (max-width: 992px) {
+          position: static;
+          max-width: 100%;
+          width: 100%;
+          object-fit: unset;
+          object-position: unset;
+        }
+      } 
+    }
+
+    .cmp-teaser__content {
+      max-width: 634px;
+      padding: 54px 68px;
+
+      @media screen and (max-width: 992px) {
+        padding: 24px 22px 47px 22px;
+        max-width: 100%;
+      }
+
+      .cmp-teaser__pretitle {
+        display: block;
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 400;
+        color: #333333;
+        text-transform: uppercase;
+
+        @media screen and (max-width: 992px) {
+          font-size: 12px;
+          line-height: 12px;
+        }
+      }
+
+      .cmp-teaser__title {
+        font-size: 24px;
+        line-height: 32px;
+        margin: 16px 0;
+        width: 95%;
+        color: #333333;
+
+        @media screen and (max-width: 992px) {
+          width: 100%;
+          font-size: 18px;
+          line-height: 24px;
+          margin: 10px 0;
+        }
+
+        .cmp-teaser__title-link {
+          cursor: default;
+          pointer-events: none;
+          font-size: 24px;
+          line-height: 32px;
+          color: #333333;
+
+          @media screen and (max-width: 992px) {
+            font-size: 18px;
+            line-height: 24px;
+          }
+        }
+      }
+
+      .cmp-teaser__description {
+        width: 95%;
+
+        @media screen and (max-width: 992px) {
+          width: 100%;
+        }
+
+        p {
+          font-size: 14px;
+          word-wrap: break-word;
+          margin-bottom: 16px;
+          font-weight: 600;
+        }
+
+        ul {
+          display: grid;
+          grid-template-columns: auto auto;
+          gap: 16px 24px;
+          padding: 0;
+          margin-bottom: 40px;
+          
+          @media screen and (max-width: 992px) {
+            grid-template-columns: auto;
+            gap: 16px;
+            margin-bottom: 32px;
+          }
+
+          li {
+            font-size: 14px;
+            font-weight: 600;
+            padding: 0 0px 0 30px;
+            position: relative;
+            line-height: 24px;
+            
+            @media screen and (max-width: 992px) {
+              line-height: 16px;
+              padding: 0 0px 0 20px;
+            }
+
+            &::before {
+              left: -1px;
+              position: absolute;
+              top: 0px;
+              color: #004C8F;
+              font-size: 20px;
+              content: '\f058';
+              font-family: 'Font Awesome 6 Free';
+              font-weight: 500;
+
+              @media screen and (max-width: 992px) {
+                font-size: 13px;
+                line-height: 16px;
+              }
+            }
+          }
+        }
+      }
+
+      .cmp-teaser__action-container {
+        display: flex;
+        gap: 24px;
+
+        @media screen and (max-width: 992px) {
+          gap: 16px;
+        }
+
+        .cmp-teaser__action-link {
+          display: inline-block;
+          font-size: 16px;
+          font-weight: 600;
+          text-decoration: none;
+          color: #fff;
+          padding: 8px 24px;
+          line-height: 20px;
+          border-radius: 4px;
+          background-color: #004C8F;
+          border: 1px solid #004C8F;
+          transition: all 0.5s linear;
+
+          &:last-child {
+            padding: 8px 14px;
+            background-color: transparent;
+            color: #004C8F;
+
+            &:hover {
+              background-color: #004C8F;
+              color: #fff;
+            }
+          }
+        }
+
+        .cmp-teaser__action-link:hover {
+          color: #004C8F;
+          background: transparent;
+        }
+      }
+    }
+  }
+}
+
+.articles>.cmp-container {
+  margin-bottom: 70px;
+
+  @media screen and (max-width: 992px) {
+    margin-bottom: 26px;
+  }
+}

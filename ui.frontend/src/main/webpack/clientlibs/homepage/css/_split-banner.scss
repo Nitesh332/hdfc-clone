@@ -1,0 +1,151 @@
+.container.responsivegrid.teaser-flex {
+
+  &>.cmp-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 58px;
+
+    @media screen and (max-width: 992px) {
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .teaser {
+      width: 50%;
+
+      @media screen and (max-width: 768px) {
+        width: 100%;
+      }
+
+      .cmp-teaser {
+        position: relative;
+
+        .ctr-banner-extended-mobileimg {
+
+          @media screen and (min-width: 768px) {
+            display: none;
+          }
+
+          .cmp-image__mobile-image {
+            min-height: 185px;
+          }
+        }
+
+        .cmp-teaser__content {
+          width: 47%;
+          position: absolute;
+          top: 42px;
+          right: 0px;
+          height: fit-content;
+          display: flex;
+          flex-direction: column;
+          justify-content: start;
+
+          @media screen and (max-width: 580px) {
+            right: 10px;
+            width: 42%;
+            top: 24px;
+          }
+
+          @media screen and (max-width: 380px) {
+            width: 48%;
+          }
+
+          .cmp-teaser__description {
+
+            h2,
+            h3 {
+              font-size: 32px;
+              font-weight: 700;
+              line-height: 48px;
+              margin-bottom: 10px;
+              color: #004C8F;
+
+              @media screen and (max-width: 580px) {
+                font-size: 18px;
+                line-height: 24px;
+                width: 97%;
+              }
+
+              b {
+                color: #ED232A;
+              }
+            }
+
+            p {
+              font-size: 20px;
+              font-weight: 600;
+              line-height: 32px;
+              width: 90%;
+              position: relative;
+
+
+              @media screen and (max-width: 580px) {
+                font-size: 12px;
+                line-height: 16px;
+                width: 100%;
+              }
+
+              .split-whatsapp-icon {
+                background: url('/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/homepage/images/whatsapp.png');
+                z-index: 2;
+                position: absolute;
+                height: 24px;
+                width: 24px;
+                bottom: 7px;
+                margin-left: 4px;
+
+                @media screen and (max-width:768px) {
+                  height: 15px;
+                  width: 15px;
+                  background-position: center;
+                  background-repeat: no-repeat;
+                  background-size: cover;
+                }
+
+                @media screen and (max-width:580px) {
+                  bottom: 0;
+                }
+              }
+            }
+          }
+
+          .cmp-teaser__action-container {
+            margin-top: 25px;
+
+            @media screen and (max-width: 768px) {
+              margin-top: 15px;
+            }
+          }
+
+          .cmp-teaser__action-link {
+            display: inline-block;
+            font-size: 16px;
+            background-color: #004C8F;
+            border: 1px solid #004C8F;
+            padding: 8px 24px;
+            font-weight: 600;
+            color: #fff;
+            border-radius: 4px;
+            line-height: 20px;
+            transition: all 0.3s ease-in-out;
+
+            &:hover {
+              background-color: #fff;
+              color: #004C8F;
+            }
+
+            @media screen and (max-width: 580px) {
+              padding: 5px 12px;
+              font-size: 14px;
+              line-height: 18px;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+  }
+}

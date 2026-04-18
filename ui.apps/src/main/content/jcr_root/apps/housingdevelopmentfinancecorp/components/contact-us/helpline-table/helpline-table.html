@@ -1,0 +1,38 @@
+<div id="helpline-table">
+  <div class="helpline-first-table">
+    <div id="helpline-first-half">
+      <div class="helpline-table-heading">
+        <div class="city-title">CITY</div>
+        <div class="tele-title">TELEPHONE NO.</div>
+      </div>
+      <sly
+        data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.TestimoinialDetailsModel' @searchpath='/content/dam/housingdevelopmentfinancecorp/content-fragments/helpline-numbers/first-half',ascDesc='asc'}" />
+      <sly data-sly-list.child="${testModel.TestimonialModel}">
+        <div class="helpline-data ${child.altTitle}">
+          <div class="helpline-city">${child.title}</div>
+          <div class="helpline-numbers">
+            <span class="helpline-number">${child.description}</span>
+          </div>
+        </div>
+      </sly>
+    </div>
+  </div>
+  <div class="helpline-second-table">
+    <div id="helpline-second-half">
+      <div class="helpline-table-heading">
+        <div class="city-title">CITY</div>
+        <div class="tele-title">TELEPHONE NO.</div>
+      </div>
+      <sly
+        data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.TestimoinialDetailsModel' @searchpath='/content/dam/housingdevelopmentfinancecorp/content-fragments/helpline-numbers/second-half',ascDesc='asc'}" />
+      <sly data-sly-list.child="${testModel.TestimonialModel}">
+        <div class="helpline-data ${child.altTitle}">
+          <div class="helpline-city">${child.title}</div>
+          <div class="helpline-numbers">
+            <span class="helpline-number">${child.description}</span>
+          </div>
+        </div>
+      </sly>
+    </div>
+  </div>
+</div>

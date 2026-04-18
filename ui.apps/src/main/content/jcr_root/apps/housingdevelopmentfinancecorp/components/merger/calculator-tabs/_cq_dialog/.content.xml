@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Calculator Tabs"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <select-tab-width
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                        name="./selectWidth"
+                        text="Maximum width tabs (Select Only For Home Page)"
+                        value="true"/>
+                    <select-panel-width
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                        name="./selectWidthPanel"
+                        text="Maximum width for panel (Select Only For Home Page)"
+                        value="true"/>
+                    <cal-tabs-mf
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Calculator Tabs">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./tabsFieldset">
+                            <items jcr:primaryType="nt:unstructured">
+                                <cal-img
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                                    fieldLabel="Select Icon Image"
+                                    name="./calImg"
+                                    rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                <active-tab-img
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                                    fieldLabel="Select Active Icon Image"
+                                    name="./activeTabImg"
+                                    rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                <inactive-tab-img
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                                    fieldLabel="Select Inactive Icon Image"
+                                    name="./inactiveTabImg"
+                                    rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                <mobile-tab-img
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                                    fieldLabel="Select Mobile Icon Image"
+                                    name="./mobileTabImg"
+                                    rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                <icon-alt
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Calculator Description"
+                                    name="./iconAlt"/>
+                                <cal-title
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Calculator Title"
+                                    name="./calTitle"/>
+                                <cal-id
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Calculator ID"
+                                    name="./calId"/>
+                                <active-cb
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    name="./isActive"
+                                    text="Default Active Tab (Only one tab should be active)"
+                                    value="true"/>
+                            </items>
+                        </field>
+                    </cal-tabs-mf>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

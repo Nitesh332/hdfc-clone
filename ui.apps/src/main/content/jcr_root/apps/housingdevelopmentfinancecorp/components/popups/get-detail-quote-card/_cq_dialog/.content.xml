@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Get Detail Quote Card"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <radioLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Woman Co-Owner in Property Label"
+                        name="./propertyLabel"/>
+                    <yesLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Yes Label"
+                        name="./yesLabel"/>
+                    <noLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter No Label"
+                        name="./noLabel"/>
+                    <creditScoreLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Credit Score Label"
+                        name="./creditScoreLabel"/>
+                    <rate-text
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Today rate Text"
+                        name="./rateTxt"/>
+                    <notsure-text
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Not Sure Text"
+                        name="./notSureTxt"/>
+                    <button-text
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Button Text"
+                        name="./btnTxt"/>
+                    <miss-call
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Miss Call Text"
+                        name="./missCallTxt"/>
+                    <card-multifield
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Card Multifield">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Card Details"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./cardField">
+                            <items jcr:primaryType="nt:unstructured">
+                                <column
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <card-title
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Card Title"
+                                            name="./cardTitle"/>
+                                        <tenure-title
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Tenure Title"
+                                            name="./tenureTitle"/>
+                                        <tenure-year
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Tenure Year"
+                                            name="./tenureYear"/>
+                                        <interest-rate-text
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Interest Rate Text"
+                                            name="./irTxt"/>
+                                        <rate-of-int
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Rate of Interest Value"
+                                            name="./roiValue"/>
+                                        <rate-of-interest
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Rate of Interest"
+                                            name="./roi"/>
+                                        <emi-title
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="EMI Title"
+                                            name="./emiTitle"/>
+                                        <emi-amount
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Id for EMI Amount"
+                                            name="./emiAmount"/>
+                                        <linked-text
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Enter Linked Text"
+                                            name="./approvalText"/>
+                                        <linked-url
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                            fieldLabel="Enter Linked Text"
+                                            name="./approvalLink"
+                                            rootPath="/content/housingdevelopmentfinancecorp/"/>
+                                        <button-id
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Button Text ID"
+                                            name="./submitBtnId"/>
+                                        <button-text
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Button Text"
+                                            name="./btnText"/>
+                                        <active-card-cb
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            name="./activeCb"
+                                            text="Check for Active Card"
+                                            value="{Boolean}true"/>
+                                    </items>
+                                </column>
+                            </items>
+                        </field>
+                    </card-multifield>
+                    <img-path
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                        fieldLabel="Enter Banner Image Path"
+                        name="./bannerImgPath"
+                        rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                    <img-alt-text
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Banner Image Alt Text"
+                        name="./bannerAltText"/>
+                    <logo-path
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                        fieldLabel="Enter Logo Image Path"
+                        name="./logoImgPath"
+                        rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                    <logo-alt-text
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Logo Image Alt Text"
+                        name="./logoAltText"/>
+                    <testimonials-text
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Testimonials Text"
+                        name="./testimonialText"/>
+                    <testimonials-name
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Testimonials Name"
+                        name="./testimonialName"/>
+                    <thankYouText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Thank You Text"
+                        name="./thankYouText"/>
+                    <monthlyEmiLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Monthly EMI Label"
+                        name="./monthlyEmiLabel"/>
+                    <principleAmountLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Principle Amount Label"
+                        name="./principleAmountLabel"/>
+                    <interestAmountLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Interest Amount Label"
+                        name="./interestAmountLabel"/>
+                    <totalAmountLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Total Amount Payable Label"
+                        name="./totalAmountLabel"/>
+                    <buttonText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter Apply Now Button Text"
+                        name="./applyNowBtn"/>
+                    <btnPath
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                        fieldLabel="Enter Button Path Path"
+                        name="./applyButtonuttonPath"
+                        rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                    <scheduleText
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter View Amortization Schedule Text"
+                        name="./scheduleLabel"/>
+                    <emiChartLabel
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Enter EMI break-down chart Label"
+                        name="./emiChartLabel"/>
+                    <usefullink-mf
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Useful Link Items">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./usefulLinkListItem">
+                            <items jcr:primaryType="nt:unstructured">
+                                <link
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                    fieldLabel="Enter Useful Item Link"
+                                    name="./itemLink"/>
+                                <img-path
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                    fieldLabel="Enter Useful Image Path"
+                                    name="./itemImgPath"
+                                    rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                <img-alt-text
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Image Alt Text"
+                                    name="./itemAltText"/>
+                                <item-text
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter Useful Item Text"
+                                    name="./itemText"/>
+                            </items>
+                        </field>
+                    </usefullink-mf>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

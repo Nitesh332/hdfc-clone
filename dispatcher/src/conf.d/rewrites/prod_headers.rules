@@ -1,0 +1,3 @@
+<LocationMatch "/stats">
+Header set X-Frame-Options https://homeloans.hdfc.bank.in/
+</LocationMatch>

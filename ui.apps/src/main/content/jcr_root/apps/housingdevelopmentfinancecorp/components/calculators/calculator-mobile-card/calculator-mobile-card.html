@@ -1,0 +1,24 @@
+<div class="calc-box-desk">
+  <div class="box-data">
+    <div>
+      <a href="${properties.calcNameUrl}" title="${properties.calcName}">
+        <h6 class="calculator-name">${properties.calcName}</h6>
+      </a>
+      <div class="calculator-description">
+        ${properties.calcDescRte @ context = 'html'}
+      </div>
+    </div>
+    <a href="${properties.calcNameUrl}" class="box-link" title="${properties.calcRedirectText}">${properties.calcRedirectText}</a>
+  </div>
+</div>
+
+<div class="calc-box">
+  <div class="box-data">
+    <a title="${properties.calcName}" href="${properties.calcNameUrl}" class="box-link">
+      <h6 class="calculator-name">${properties.calcName}</h6>
+      <div class="calculator-description">
+        ${properties.calcDescRte @ context = 'html'}
+      </div>
+    </a>
+  </div>
+</div>

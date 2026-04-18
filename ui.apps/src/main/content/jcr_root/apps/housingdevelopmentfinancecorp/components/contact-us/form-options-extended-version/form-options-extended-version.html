@@ -1,0 +1,9 @@
+<sly data-sly-test.pageUrl="${request.requestURI @ selectors='amp'}" />
+
+<sly data-sly-test="${pageUrl == request.requestURI}">
+  <sly data-sly-include="amp.html" />
+</sly>
+
+<sly data-sly-test="${pageUrl != request.requestURI}">
+  <sly data-sly-include="nonamp.html" />
+</sly>

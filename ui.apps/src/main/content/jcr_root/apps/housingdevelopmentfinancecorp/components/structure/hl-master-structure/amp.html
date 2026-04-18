@@ -1,0 +1,15 @@
+<sly
+  data-sly-test.flag="${(!pageProperties['ampEnabledPage'] && !pageProperties['ampDisableAction']) || (pageProperties['ampEnabledPage'] != 'true' && pageProperties['ampDisableAction'] && pageProperties['ampDisableAction'] == 'Redirect to Non-AMP page')}" />
+<sly data-sly-test="${flag}">
+  <sly data-sly-test.url="${'{0}{1}' @format=[currentPage.path, '.html']}" />
+  <sly
+    data-sly-use.ampUtilSendRedirect="${'com.tekno.addons.amp.core.models.AMPUtilModel' @ type='redirection', inputs=url}" />
+  ${ ampUtilSendRedirect.process }
+</sly>
+<sly data-sly-test.ampUrlObj="${'{0},{1},{2}' @format=[request.getRequestURL.toString,'prefix','amp']}" />
+<sly
+  data-sly-use.ampUrlUtil="${'com.tekno.addons.amp.core.models.AMPUtilModel' @ type='convertAmpUrl', inputs=ampUrlObj}" />
+${ ampUrlUtil.process }
+<sly data-sly-use.ampUtil="${'com.tekno.addons.amp.core.models.AMPUtilModel' @ type='filterRequestURI'}" />
+<sly data-sly-use.include="/apps/tekno-addons/amp/structure/amppage/template.html"
+  data-sly-call="${include.pageTemplate @ampScripts=[ ['element','amp-accordion','0.1'],['element','amp-sidebar','0.1'], ['element','amp-bind','0.1'], ['element','amp-lightbox','0.1'], ['element','amp-form','0.1'], ['template','amp-mustache','0.2'], ['element','amp-list','0.1'], ['element','amp-inputmask','0.1'], ['element','amp-analytics','0.1'], ['element','amp-user-notification','0.1'], ['element','amp-iframe','0.1'], ['element','amp-carousel','0.2'], ['element','amp-selector','0.1'], ['element','amp-youtube','0.1'], ['element','amp-video','0.1']], ampVersion='v0', ampCategories=ampCategories, metaData=[ ['viewport','width=device-width,minimum-scale=1,initial-scale=1', !request.requestParameterMap['utm_source'][0].toString], ['description', properties['jcr:description'], !request.requestParameterMap['utm_source'][0].toString], ['productId', properties.productId, !request.requestParameterMap['utm_source'][0].toString], ['productDeptId', properties.productDeptId, !request.requestParameterMap['utm_source'][0].toString], ['productDataSource', properties.productDataSource, !request.requestParameterMap['utm_source'][0].toString], ['metakeywords', properties.metakeywords, !request.requestParameterMap['utm_source'][0].toString] ], links=[ ['canonical', canonicalUrl] ]}" />

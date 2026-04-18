@@ -1,0 +1,129 @@
+<amp-sidebar id='hdfcSidebar' side='left' layout='nodisplay' class="a-hdSdBx">
+    <form class="menu-layer primary" action="/" target="_top">
+        <div class="a-menDiv">
+            <div class="a-menLogo">
+                <a href="/content/housingdevelopmentfinancecorp/in/en.html">
+                    <amp-img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/hdfc-bank-logo.svg"
+                        width="130" height="25.5" alt="HDFC Bank Logo">
+                    </amp-img>
+                </a>
+                <div class="a-menSlct" style="display:none">
+                    <select name="language-options" id="langSelect">
+                        <option class="language-option" value="/"> English </option>
+                        <option class="language-option" value="/hindi/"> हिंदी </option>
+                        <option class="language-option" value="/marathi/"> मराठी </option>
+                        <option class="language-option" value="/telugu/"> తెలుగు </option>
+                        <option class="language-option" value="/tamil/"> தமிழ் </option>
+                        <option class="language-option" value="/kannada/"> ಕನ್ನಡ </option>
+                        <option class="language-option" value="/malayalam/"> മലയാളം </option>
+                    </select>
+                </div>
+            </div>
+            <a on="tap:hdfcSidebar.close" class="a-clIg">
+                <amp-img src="/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/menu/close.svg"
+                    width="16" height="16" alt="Close Icon">
+                </amp-img>
+            </a>
+        </div>
+        <div class="items sideNavi" id="commonSidebar">
+            <sly data-sly-list.pmMenuMf=${resource.children}>
+                <sly data-sly-test="${pmMenuMf.name == 'pmMenuFieldset'}">
+                    <sly data-sly-list.pmMenuItems=${pmMenuMf.children}>
+                        <sly data-sly-test="${pmMenuItems.hasSubMenu}">
+                            <label class="menu-item item-layer-1 has-sub-level a-btmm" on="tap:submenuBar${pmMenuItemsList.index @context='html'}.show, AMP.setState({toggleSubMenu${pmMenuItemsList.index @context='html'}:!toggleSubMenu${pmMenuItemsList.index @context='html'}})" role="" tabindex="">
+                               
+                                ${pmMenuItems.pmMenuLinkTitle}
+                            </label>
+                            <div class="submenu menu-layer secondary a-sidePadd"
+                                id="submenuBar${pmMenuItemsList.index}" [class]="toggleSubMenu${pmMenuItemsList.index @context='html'} ? 'submenu menu-layer secondary a-sidePadd slideNext' : 'submenu menu-layer secondary a-sidePadd'">
+                                <ul class="a-listview">
+                                    <li class="a-listItem a-backBtn" on="tap:AMP.setState({toggleSubMenu${pmMenuItemsList.index @context='html'}:!toggleSubMenu${pmMenuItemsList.index @context='html'}})" role="" tabindex="">
+                                        <a class="a-liItmTxt">${pmMenuItems.pmMenuLinkTitle}</a>
+                                    </li>
+                                    <sly data-sly-test.searchPath="${pmMenuItems.cfRef}"></sly>
+                                    <sly
+                                        data-sly-use.menuModel="${'com.housingdevelopmentfinancecorp.core.models.HeaderMenuDetailsModel' @searchpath=searchPath }" />
+                                    <sly data-sly-test="${pmMenuItems.hasListMenu}">
+                                        <sly data-sly-list.child="${menuModel.HeaderMenuModel}">
+                                            <sly data-sly-test="${child.cfType == 'listFrag'}">
+                                                <li class="a-listItem">
+                                                    <a href="${child.listTitleLink}" target="${child.targetTab}"
+                                                        class="a-liItmTxt a-listHd">${child.listTitle}</a>
+                                                </li>
+                                                <sly data-sly-list.item=${child.listItems}>
+                                                    <li class="a-listItem">
+                                                        ${item @ context = 'html'}
+                                                    </li>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                    <div class="a-cf-wrap" data-sly-test="${pmMenuItems.hasSideMenu && pmMenuItems.showMobile}">
+                                        <sly data-sly-list.child="${menuModel.HeaderMenuModel}">
+                                            <sly data-sly-test="${child.cfType == 'teaserFrag'}">
+                                                <sly data-sly-list.item=${child.listItems}>
+                                                    <div class="a-navWrap">
+                                                        <div class="a-imgWrap">
+                                                            <amp-img src="${child.iconPath}" width="529"
+                                                                height="280" layout="intrinsic"
+                                                                alt="${child.iconAltText}">
+                                                            </amp-img>
+                                                        </div>
+                                                        <div class="a-contWrap">
+                                                            <p>${item @ context = 'html'}</p>
+                                                        </div>
+                                                    </div>
+                                                </sly>
+                                            </sly>
+                                        </sly>
+                                    </div>
+                                </ul>
+                            </div>
+                        </sly>
+                        <label class="menu-item item-layer-1 has-sub-level active a-btmm" data-sly-test="${!pmMenuItems.hasSubMenu}">
+                            <a href="${pmMenuItems.pmMenuLinkAddress}" class="a-liItmTxt"
+                                target="${pmMenuItems.checkNewTab ? '_blank' :'' }">${pmMenuItems.pmMenuLinkTitle}</a>
+                        </label>
+                    </sly>
+                </sly>
+            </sly>
+
+            <div class="a-redBtn">
+                <a on="tap:hdfcSidebar2" class="a-opnLogin">
+                    ${properties.ecBtnTitle}
+                </a>
+            </div>
+
+            <sly data-sly-test.sdSearchPath="${properties.sdMenuCfRef}"></sly>
+            <sly data-sly-use.sdModel="${'com.housingdevelopmentfinancecorp.core.models.HeaderMenuDetailsModel' @searchpath=sdSearchPath }" />
+            <sly data-sly-list.sdItem="${sdModel.HeaderMenuModel}">
+                <sly data-sly-list.item=${sdItem.secondaryMenuItem}>
+                    <div class="menu-item item-layer-3">${item @ context = 'html'}</div>
+                </sly>
+            </sly>
+
+            <div class="a-mainFoot">
+                <h6 class="a-fotHd">${properties.mnFooterHeading}</h6>
+                <sly data-sly-list.contactInfoMf=${resource.children}>
+                    <sly data-sly-test="${contactInfoMf.name == 'mnCiFieldset'}">
+                        <sly data-sly-list.contactInfoItems=${contactInfoMf.children}>
+                            <div class="a-fotPhon">
+                                <p>${contactInfoItems.ciTitle}</p>
+                                <span>
+                                    <a title="${contactInfoItems.hoverTitle}"
+                                        target="${contactInfoItems.checkNewTabContact ? '_blank' :'' }"
+                                        href="${contactInfoItems.ciLink}">
+                                        <amp-img src="${contactInfoItems.ciIconPath}" width="14" height="13"
+                                            alt="${contactInfoItems.ciAltText}">
+                                        </amp-img>
+                                        ${contactInfoItems.ciText @ context = 'html'}
+                                    </a>
+                                </span>
+                            </div>
+                        </sly>
+                    </sly>
+                </sly>
+            </div>
+        </div>
+    </form>
+</amp-sidebar>

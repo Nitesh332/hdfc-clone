@@ -1,0 +1,58 @@
+.tabs.panelcontainer.buyers-guide-tab .rte.document-checklist.home-loan-lender {
+    background-color: unset;
+    box-shadow: none;
+    width: 100%;
+    margin-top: 0;
+    padding-top: 0;
+
+    @media only screen and (max-width: 992px){
+        padding: 0 20px 10px;
+        margin: 0;
+    }
+
+    @media only screen and (max-width: 768px) {
+        padding: 0 10px 0px;
+    }
+
+    .rte-wrap{
+
+        p{
+            font-size: 18px;
+            margin: auto;
+            width: 91%;
+
+            @media only screen and (max-width: 768px) {
+                font-size: 14px;
+                width: 100%;
+            }
+        }
+        ol{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: unset;
+            margin: 0 auto;
+            width: 100%;
+            text-align: justify;
+            column-gap: 78px;
+
+            @media only screen and (max-width: 992px){
+                grid-template-columns: 1fr;
+            }
+
+            @media only screen and (max-width: 768px){
+                width: 100%;
+            }
+
+            @media only screen and (max-width: 992px){
+                li{
+                    margin-right: 0;
+                    padding-bottom: 8px;
+
+                    &::before{
+                        background: #F0F6FB;
+                    }
+                }
+            }
+        }
+    }
+}

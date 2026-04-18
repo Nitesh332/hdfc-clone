@@ -1,0 +1,230 @@
+/*Variables*/
+$basefont-size: 16px;
+$baseline-height: 19px;
+$base-color: #737373;
+$link-color: #004C8F;
+$hover-color: #333;
+$page-width: 1095px;
+$border-color: #dbdbdb;
+$footer-bgcolor: #004C8F;
+$header-bgcolor: #004C8F;
+$red-color: #004C8F;
+$red2-color: #004C8F;
+$gray-color: #004C8F;
+$green-color: #004C8F;
+$blue-color: #004C8F;
+$white-color: #fff;
+$yellow-color: #004C8F;
+$blue-gray-color: #607683;
+$bg-color: #f7f7f7;
+$dark-grey: #5d5d5f;
+$border-color: #b6b6b6;
+$black-color: #000;
+$lightblue-color: #004C8F;
+$green: #004C8F;
+$orange: #004C8F;
+$blue :  #004C8F;
+$dark-red: #004C8F;
+$light-green: #004C8F;
+$light-red: #004C8F;
+$light-orange: #004C8F;
+$dark-blue: #004C8F;
+$light-blue: #004C8F;
+$dark-orange: #004C8F;
+$mild-green: #004C8F;
+$dark-green: #004C8F;
+$border-red-right: #004C8F;
+$dark-green-bg: #004C8F;
+$dark-orange-bg: #004C8F;
+$dark-grey: #eee;
+$off-white-orange: #004C8F;
+$mild-orange: #004C8F;
+$light-gray: #646464;
+$coffee-white: #f6f6f6;
+$at-home-orange: #004C8F;
+$alpine-color: #004C8F;
+$bilbao-color: #004C8F;
+$dark-green: #004C8F;
+/*End Variables*/
+
+/*Fonts*/
+/*New fonts - Homepage redesign*/
+/** Montserrat light fonts **/
+@font-face {
+  font-family: 'Conv_Montserrat-Light';
+  src: url('../fonts/Montserrat-Light.woff');
+    src: url('../fonts/Montserrat-Light.eot'); 
+    src: url('../fonts/Montserrat-Light.eot?#iefix') format('embedded-opentype'), 
+    url('../fonts/Montserrat-Light.ttf') format('truetype'), 
+    url('../fonts/Montserrat-Light.woff') format('woff'),
+    url('../fonts/Montserrat-Light.svg') format('svg');    
+}
+$conv-montserrat-light: "Conv_Montserrat-Light";
+
+/** Montserrat regular fonts **/
+@font-face {
+  font-family: 'Conv_Montserrat-Regular';
+  src: url('../fonts/Montserrat-Regular.woff');
+    src: url('../fonts/Montserrat-Regular.eot'); 
+    src: url('../fonts/Montserrat-Regular.eot?#iefix') format('embedded-opentype'), 
+    url('../fonts/Montserrat-Regular.ttf') format('truetype'), 
+    url('../fonts/Montserrat-Regular.woff') format('woff'),
+    url('../fonts/Montserrat-Regular.svg') format('svg');    
+}
+$conv-montserrat-regular: "Conv_Montserrat-Regular";
+
+/** Montserrat semi-bold fonts **/
+@font-face {
+  font-family: 'Conv_Montserrat-SemiBold';
+  src: url('../fonts/Montserrat-SemiBold.woff');
+    src: url('../fonts/Montserrat-SemiBold.eot'); 
+    src: url('../fonts/Montserrat-SemiBold.eot?#iefix') format('embedded-opentype'), 
+    url('../fonts/Montserrat-SemiBold.ttf') format('truetype'), 
+    url('../fonts/Montserrat-SemiBold.woff') format('woff'),
+    url('../fonts/Montserrat-SemiBold.svg') format('svg');    
+}
+$conv-montserrat-semibold: "Conv_Montserrat-SemiBold";
+
+/** Montserrat bold fonts **/
+@font-face {
+  font-family: 'Conv_Montserrat-Bold';
+  src: url('../fonts/Montserrat-Bold.woff');
+    src: url('../fonts/Montserrat-Bold.eot'); 
+    src: url('../fonts/Montserrat-Bold.eot?#iefix') format('embedded-opentype'), 
+    url('../fonts/Montserrat-Bold.ttf') format('truetype'), 
+    url('../fonts/Montserrat-Bold.woff') format('woff'),
+    url('../fonts/Montserrat-Bold.svg') format('svg');    
+}
+$conv-montserrat-bold: "Conv_Montserrat-Bold";
+
+/** Raleway  light fonts **/
+// @font-face {
+//   font-family: 'Conv_Raleway-Light';
+//   src: url('../fonts/Raleway-Light.woff');
+//     src: url('../fonts/Raleway-Light.eot'); 
+//     src: url('../fonts/Raleway-Light.eot?#iefix') format('embedded-opentype'), 
+//     url('../fonts/Raleway-Light.ttf') format('truetype'), 
+//     url('../fonts/Raleway-Light.woff') format('woff'),
+//     url('../fonts/Raleway-Light.svg') format('svg');    
+// }
+// $conv_raleway-light: "Conv_Raleway-Light";
+
+// /** Raleway regular fonts **/
+// @font-face {
+//   font-family: 'Conv_Raleway-Regular';
+//   src: url('../fonts/Raleway-Regular.woff');
+//     src: url('../fonts/Raleway-Regular.eot'); 
+//     src: url('../fonts/Raleway-Regular.eot?#iefix') format('embedded-opentype'), 
+//     url('../fonts/Raleway-Regular.ttf') format('truetype'), 
+//     url('../fonts/Raleway-Regular.woff') format('woff'),
+//     url('../fonts/Raleway-Regular.svg') format('svg');    
+// }
+// $conv_raleway-regular: "Conv_Raleway-Regular";
+
+// /** Raleway semibold fonts **/
+// @font-face {
+//   font-family: 'Conv_Raleway-SemiBold';
+//   src: url('../fonts/Raleway-SemiBold.woff');
+//     src: url('../fonts/Raleway-SemiBold.eot'); 
+//     src: url('../fonts/Raleway-SemiBold.eot?#iefix') format('embedded-opentype'), 
+//     url('../fonts/Raleway-SemiBold.ttf') format('truetype'), 
+//     url('../fonts/Raleway-SemiBold.woff') format('woff'),
+//     url('../fonts/Raleway-SemiBold.svg') format('svg');    
+// }
+// $conv_raleway-semibold: "Conv_Raleway-SemiBold";
+
+// /** Raleway bold fonts **/
+// @font-face {
+//   font-family: 'Conv_Raleway-Bold';
+//   src: url('../fonts/Raleway-Bold.woff');
+//     src: url('../fonts/Raleway-Bold.eot'); 
+//     src: url('../fonts/Raleway-Bold.eot?#iefix') format('embedded-opentype'), 
+//     url('../fonts/Raleway-Bold.ttf') format('truetype'), 
+//     url('../fonts/Raleway-Bold.woff') format('woff'),
+//     url('../fonts/Raleway-Bold.svg') format('svg');    
+// }
+// $conv_raleway-bold: "Conv_Raleway-Bold";
+
+// /** Raleway ExtraBold fonts **/
+// @font-face {
+//   font-family: 'Conv_Raleway-ExtraBold';
+//   src: url('../fonts/Raleway-ExtraBold.woff');
+//     src: url('../fonts/Raleway-ExtraBold.eot'); 
+//     src: url('../fonts/Raleway-ExtraBold.eot?#iefix') format('embedded-opentype'), 
+//     url('../fonts/Raleway-ExtraBold.ttf') format('truetype'), 
+//     url('../fonts/Raleway-ExtraBold.woff') format('woff'),
+//     url('../fonts/Raleway-ExtraBold.svg') format('svg');    
+// }
+// $conv_raleway-extrabold: "Conv_Raleway-ExtraBold";
+
+/*End Fonts*/
+
+/* Iconmoon*/
+$icomoon: "icomoon";
+@font-face {
+    font-family: 'icomoon';
+    src: url("../fonts/icomoon.eot?q30x3x");
+    src: url("../fonts/icomoon.eot?q30x3x#iefix") format("embedded-opentype"), url("../fonts/icomoon.ttf?q30x3x") format("truetype"), url("../fonts/icomoon.woff?q30x3x") format("woff"), url("../fonts/icomoon.svg?q30x3x#icomoon") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+    /* use !important to prevent issues with browser extensions that change fonts */
+    font-family: 'icomoon' !important;
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-location:before {
+    content: "\e900";
+}
+
+.icon-stats-arrow:before {
+    content: "\e901";
+}
+
+.icon-call_us:before {
+    content: "\e903";
+}
+
+.icon-click:before {
+    content: "\e904";
+}
+
+.icon-Location:before {
+    content: "\e905";
+}
+
+.icon-call_center:before {
+    content: "\e906";
+}
+
+.icon-home-finance2:before {
+    content: "\e94c";
+}
+
+.icon-living-and-lifestyle:before {
+    content: "\e94f";
+}
+
+.icon-non-housing-loans-and-more:before {
+    content: "\e950";
+}
+
+.icon-property-and-real-estate:before {
+    content: "\e951";
+}
+
+.icon-eye:before {
+    content: "\e902";
+}
+/* End Iconmoon*/

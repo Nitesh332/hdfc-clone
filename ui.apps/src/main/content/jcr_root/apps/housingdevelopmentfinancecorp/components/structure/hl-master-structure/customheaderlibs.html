@@ -1,0 +1,255 @@
+<sly data-sly-use.head="script.js" data-sly-test="${inheritedPageProperties.langDropdown}">
+	<link rel="alternate" href="${request.scheme}://${request.serverName}${head.langHref}" hreflang="en-in" />
+	<link rel="alternate" href="${request.scheme}://${request.serverName}/hindi${head.langHref}" hreflang="hi-in" />
+	<link rel="alternate" href="${request.scheme}://${request.serverName}/marathi${head.langHref}" hreflang="mr-in" />
+	<link rel="alternate" href="${request.scheme}://${request.serverName}/telugu${head.langHref}" hreflang="te-in" />
+	<link rel="alternate" href="${request.scheme}://${request.serverName}/tamil${head.langHref}" hreflang="ta-in" />
+	<link rel="alternate" href="${request.scheme}://${request.serverName}/kannada${head.langHref}" hreflang="kn-in" />
+	<link rel="alternate" href="${request.scheme}://${request.serverName}/malayalam${head.langHref}" hreflang="ml-in" />
+</sly>
+
+
+<!--/*============OG Tags Start=============*/-->
+
+<meta property="og:${inheritedPageProperties.ogMetaName}" content="${inheritedPageProperties.ogMetaContent}" />
+<sly data-sly-list.ogTags="${resource.children}">
+	<sly data-sly-test="${ogTags.name=='ogTags'}">
+		<sly data-sly-list.listItem="${ogTags.children}">
+			<meta property="og:${listItem.propertyName}" content="${listItem.ogContent}" />
+		</sly>
+	</sly>
+</sly>
+<!--/*============OG Tags End=============*/-->
+
+<sly>
+	${properties.metatagschema @ context='scriptComment'}
+</sly>
+
+<sly>
+	${properties.organizationschema @ context='scriptComment'}
+</sly>
+
+<sly>
+	${pageProperties.pixelcode @ context='scriptComment'}
+</sly>
+
+
+<sly data-sly-list.videoMultifield="${resource.children}">
+	<sly data-sly-test="${videoMultifield.name=='videoschema'}">
+		<sly data-sly-list.videoschema="${videoMultifield.children}">
+			${videoschema.video @ context='scriptComment'}
+		</sly>
+	</sly>
+</sly>
+
+<!--/*============Robort Tag Start=============*/-->
+
+<meta name="robots" content="noindex" data-sly-test="${properties.noindex}">
+
+<meta name="robots" content="nofollow" data-sly-test="${properties.nofollow}">
+
+<sly data-sly-use.encr="com.housingdevelopmentfinancecorp.core.config.EncryptDecryptConfigService" />
+<sly data-sly-use.parse="com.housingdevelopmentfinancecorp.core.services.HdfcConfigService" />
+	
+<script>
+  var blogDetailsObj = {
+    "path": "${pageProperties.pagePath @ context='unsafe'}",
+    "orderBy": "${pageProperties.orderBy @ context='unsafe'}",
+    "featured": "${pageProperties.featured @ context='unsafe'}",
+    "related": "${pageProperties.related @ context='unsafe'}",
+    "count": "${pageProperties.count @ context='unsafe'}",
+  }
+
+  var itemOneFlag = "${parse.enabledAPIResponseType @ context = 'scriptToken'}";
+  var itemTwoFlag = "${encr.isEnableEncDecrypt @ context = 'scriptToken'}";
+  var itemThreeText = "${encr.getSecretKey @ context = 'scriptToken'}";
+
+</script>
+<!--/*============Robort Tag End=============*/-->
+
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-bold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.ttf" rel="preload"
+	type="font/ttf" data-sly-test="${pageProperties.loadIcomoon}" />
+<link as='font' crossorigin='' href='/content/housingdevelopmentfinancecorp/resources/fonts/fa-solid-900.woff2'
+	rel='preload' type='font/woff2' data-sly-test="${pageProperties.loadFontAwesome}" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Light.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Bold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Regular.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-SemiBold.woff2"
+	rel="preload" type="font/woff2" />
+<link as="font" crossorigin="" href="/content/housingdevelopmentfinancecorp/resources/fonts/fontawesome-webfont.woff2"
+	rel="preload" type="font/woff2"  data-sly-test="${pageProperties.loadFontWebFont}"/>
+<link as="font" crossorigin=""
+	href="/content/housingdevelopmentfinancecorp/resources/fonts/glyphicons-halflings-regular.woff2" rel="preload"
+	type="font/woff2" />
+
+<style>
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 700;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Bold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 600;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-SemiBold.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Regular.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: "Titillium Web";
+		font-weight: 300;
+		font-style: normal;
+		font-display: swap;
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/TitilliumWeb-Light.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: 'Font Awesome 6 Free';
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/fa-solid-900.woff2') format('woff2');
+		font-weight: 900;
+		font-display: swap;
+	}
+
+	@font-face {
+		font-family: "icomoon";
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/icomoon.ttf");
+		font-weight: normal;
+		font-display: swap;
+		font-style: normal;
+	}
+
+	@font-face {
+		font-family: "Glyphicons Halflings";
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/glyphicons-halflings-regular.woff2");
+		font-weight: 400;
+		font-display: swap;
+		font-style: normal;
+
+	}
+
+	@font-face {
+		font-family: "FontAwesome";
+		src: url("/content/housingdevelopmentfinancecorp/resources/fonts/fontawesome-webfont.woff2");
+		font-weight: 400;
+		font-display: swap;
+		font-style: normal;
+	}
+
+	@font-face {
+		font-family: 'Montserrat';
+		font-style: normal;
+		font-weight: 700;
+		font-display: swap;
+		src: url('/content/housingdevelopmentfinancecorp/resources/fonts/montserrat-bold.woff2') format('woff2');
+	}
+</style>
+
+<script>
+
+	var locationHash = location.hash
+
+	function replaceHash(href) {
+		var newLocation = href.replace('#', '/')
+		location.href = newLocation
+	}
+
+	var locationArr = location.href.split('/')
+	var lastItem = locationArr[locationArr.length - 1]
+	var locationHref = location.href
+
+	if (lastItem == 'investor-relations') {
+		location.href = locationHref.replace('investor-relations', 'investor-relations/financials')
+	} else if (lastItem == 'investor-services') {
+		location.href = locationHref.replace('investor-services', 'investor-services/grievances')
+	} else if (lastItem == 'nri-locations') {
+		location.href = locationHref.replace('nri-locations', 'nri-locations/middle-east')
+	} else if (lastItem == 'about-us') {
+		location.href = locationHref.replace('about-us', 'about-us/our-profile')
+	}
+
+	if (locationHash) {
+		switch (locationHash) {
+			case '#singapore':
+				replaceHash(location.href)
+				break;
+			case '#middle-east':
+				replaceHash(location.href)
+				break;
+			case '#united-kingdom':
+				replaceHash(location.href)
+				break;
+			case '#other-locations':
+				replaceHash(location.href)
+				break;
+			case '#financials':
+				replaceHash(location.href)
+				break;
+			case '#investor-presentations':
+				replaceHash(location.href)
+				break;
+			case '#annual-reports':
+				replaceHash(location.href)
+				break;
+			case '#environmental-social-and-governance':
+				replaceHash(location.href)
+				break;
+			case '#stock-information':
+				replaceHash(location.href)
+				break;
+			case '#media-interactions':
+				replaceHash(location.href)
+				break;
+			case '#contact-us':
+				replaceHash(location.href)
+				break;
+			case '#grievances':
+				replaceHash(location.href)
+				break;
+			case '#codes-policies':
+				replaceHash(location.href)
+				break;
+			case '#board-committees':
+				replaceHash(location.href)
+				break;
+			case '#listing':
+				replaceHash(location.href)
+				break;
+			case '#disclosures':
+				replaceHash(location.href)
+				break;
+			case '#debentures':
+				replaceHash(location.href)
+				break;
+			case '#qualfied-institutions-placement':
+				replaceHash(location.href)
+				break;
+			case '#dividend':
+				replaceHash(location.href)
+				break;
+			case '#credit-ratings':
+				replaceHash(location.href)
+				break;
+			case '#shareholders-info':
+				replaceHash(location.href)
+				break;
+		}
+	}
+
+</script>

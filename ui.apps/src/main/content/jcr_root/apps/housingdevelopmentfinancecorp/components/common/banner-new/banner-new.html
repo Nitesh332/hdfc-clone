@@ -1,0 +1,12 @@
+
+<picture>
+  <source media="(max-width:550px)" srcset="${properties.mobileImg}">
+  <img data-sly-attribute.data-src="${properties.noLazyLoad ? '' : properties.desktopImg}" data-sly-attribute.src="${!properties.noLazyLoad ? '' : properties.desktopImg}" alt="${properties.desktopaltText}" class="${properties.noLazyLoad ? 'no-lazyload' : 'lozad'}" fetchpriority="${properties.fetchpriority ? 'high' : ''}" data-sly-attribute.decoding="${properties.fetchpriority ? 'sync' : ''}">
+</picture>
+<div class="detail-text">
+  ${properties.bannerHeading @ context = 'html'}
+  <a class="${properties.ctaClass}" href="${properties.ctaLink}" id="${properties.ctaId}" title="${properties.ctaTitle}">${properties.ctaTitle}</a>
+  ${properties.bannerDesc @ context = 'html'}
+  <input type="hidden" name="formname" class="for-datalayer-formname" value="${properties.datalayerBannerFormName}">
+  <input type="hidden" name="formid" class="for-datalayer-forid" value="${properties.datalayerBannerFormId}">
+</div>

@@ -1,0 +1,7 @@
+<div class="blog-banner-wrap">
+  <div class="banner-img-wrap">
+    <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.bannerImagePath}" />
+    <img src="${properties.bannerImagePath}" alt="${properties.imageAltText}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+  </div>
+  <div class="banner-text-wrap boxContainer ${properties.bannerAlign}">${properties.bannerText @ context = 'html'}</div>
+</div>

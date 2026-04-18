@@ -1,0 +1,205 @@
+/* faq's component start */
+
+.simple-accordion .a-accHead button{
+    background: none;
+    outline: none;
+    border: 0;
+    width: 93%;
+}
+
+.simple-accordion .a-accHead .cmp-accordion__title{
+    background: transparent;
+    border: none;
+    color: #000;
+    cursor: pointer;
+    display: flex;
+    font-size: 16px;
+    font-weight: 700;
+    justify-content: space-between;
+    line-height: 24px;
+    margin: 0;
+    padding: 17px 0;
+	text-align: left;
+}
+
+.simple-accordion .a-accItem:first-child {
+    border-top: 1px solid #70707024;
+}
+
+.simple-accordion .a-accItem{
+    border-bottom: 1px solid #70707024;
+    position: relative;
+}
+
+.simple-accordion .a-accItem[expanded] .cmp-accordion__title{
+    color: #004c8f;
+}
+
+.simple-accordion .a-accItem .a-accHead:after {
+    content: '\e908';
+    font-family: 'icomoon', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+	right: 0;
+    position: absolute;
+    top: 16px;
+}
+
+.simple-accordion .a-accItem[expanded] .a-accHead:after {
+    color: #004c8f;
+    /* content: "\ea0b"; */
+    content: "";
+    font-weight: 900;
+    top: 28px;
+    display: flex;
+    align-items: center;
+    background: #004c8f;
+    width: 19px;
+    height: 2px;
+    border-radius: 10px;
+    opacity: 0.8;
+}
+
+.simple-accordion .a-accDesc {
+    color: #666;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    /*width: 95%;*/
+	/*margin-bottom : 25px;*/
+}
+
+.simple-accordion .a-accHead{
+    background-color: transparent;
+	border : 0;
+    padding-right: 25px;
+}
+
+.accordion .rte .rte-wrap a {
+	color: #004c8f;
+    display: inline;
+    font-weight: 400;
+}
+.accordion .rte .rte-wrap a b{
+    color: #004c8f;
+    font-weight: 600;
+}
+/*.accordion .rte-wrap {
+    margin: 0;
+                    }
+   .accordion .rte-wrap p {
+    color: #666;
+    font-weight: 400;
+    line-height: 24px;
+}*/
+
+
+.accordion .rte .rte-wrap h3 {
+    font-size: 18px;
+    line-height: 25px;
+    margin: 0 0 15px;
+    font-weight: 700;
+}
+
+.accordion .rte-wrap {
+    margin-bottom: 25px;
+}
+
+.accordion .rte-wrap p {
+    color: #666;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: unset;
+    width: 95%;
+}
+
+.accordion .rte-wrap ul {
+        margin-left: 20px;
+}
+
+.accordion .rte-wrap ul li {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+    padding-bottom: 5px;
+    list-style-type: disc;
+}
+
+.accordion .rte-wrap ul li::marker {
+    color: #004c8f;
+}
+
+/* faq's component end */
+
+
+
+
+/* do's and dont's css start */
+
+.white-box-accordion .a-accItem {
+    background-color: #fff;
+    color: #000;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    /*padding: 20px 20px 0px 26px;*/
+    text-align: left;
+    text-decoration: none;
+    width: 100%;
+    border: 1px solid #e2e2e2;
+    margin-bottom: 10px;
+}
+
+.white-box-accordion .a-accHead {
+    background-color: transparent;
+    border: 0;
+    font-weight: 400;
+    padding: 20px 20px 20px 26px;
+}
+
+.white-box-accordion .cmp-accordion__title::after {
+    content: "\e908";
+    font-family: 'icomoon', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.white-box-accordion .a-accItem[expanded] .cmp-accordion__title::after {
+    content: "\e907";
+    font-weight: 400;
+    font-size: 5px;
+}
+
+.white-box-accordion .cmp-accordion__title {
+    display: flex;
+    justify-content: space-between;
+}
+.accordion.white-box-accordion>.cmp-accordion .cmp-accordion__panel>.container>.cmp-container {
+    padding: 17px 16px 46px 26px;
+}
+/* do's and dont's css end */
+
+.simple-accordion .a-accDesc .a-trte {
+    box-shadow: 0 3px 20px rgba(0, 0, 0, .161);
+    overflow-x: scroll;
+    position: relative;
+}
+.simple-accordion .a-accDesc .a-trte table {
+    overflow-x: scroll;
+    display: block;
+    border-bottom: 1px solid #e0e0e0;
+}
+.simple-accordion .a-accDesc .a-trte table::-webkit-scrollbar {
+    height: 8px;
+    background: #fff;
+}
+.simple-accordion .a-accDesc .a-trte table::-webkit-scrollbar-thumb {
+    background: #b2b2b2;
+    border-radius: 20px;
+}
+.simple-accordion .a-accDesc .a-trte table tbody tr td:first-child {
+    border-left: 1px solid #e0e0e0;
+}
+.simple-accordion .a-accDesc .a-trte table tbody tr td:last-child {
+    border-right: 1px solid #e0e0e0;
+}

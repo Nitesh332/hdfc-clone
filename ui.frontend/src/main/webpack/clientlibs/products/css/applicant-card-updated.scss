@@ -1,0 +1,358 @@
+.container.responsivegrid.eligibility-details {
+  .cmp-container {
+    background: #f9f9f9;
+  }
+}
+
+.container.responsivegrid.applicant-card {
+  margin: 32px auto 0px;
+
+  @media only screen and (max-width: 992px) {
+    margin: 32px auto 40px;
+  }
+
+  .cmp-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+
+    @media only screen and (max-width: 992px) {
+      margin-top: 20px;
+      display: block;
+    }
+  }
+
+  .teaser {
+   @media screen and (max-width:992px) {
+    line-height: 0;
+   }
+    .cmp-teaser {
+      padding-top: 20px;
+      width: 395px;
+      height: 100%;
+      position: relative;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px 2px rgb(0 0 0 / 8%);
+      background: #fff;
+
+      @media only screen and (max-width: 992px) {
+        display: inline-block;
+        margin-bottom: 0;
+        padding: 0;
+        position: static;
+        box-shadow: none;
+        text-align: left;
+        vertical-align: top;
+        width: 100%;
+      }
+
+      .cmp-teaser__image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 75px;
+        height: 75px;
+        margin: 0 auto;
+        border-radius: 50%;
+        background-color: #f2f2f2;
+        margin-bottom: 15px;
+
+        img {
+          width: 35px;
+        }
+      }
+
+      .cmp-teaser__content {
+
+        .cmp-teaser__pretitle {
+          color: #000;
+          font-size: 15px;
+          font-weight: 600;
+          line-height: 1.18;
+          text-align: center;
+          position: relative;
+          padding-bottom: 20px;
+
+          @media only screen and (max-width: 992px) {
+            border: none;
+            border-radius: 0;
+            display: inline-block;
+            height: auto;
+            letter-spacing: .05px;
+            margin-left: 0;
+            position: absolute;
+            text-align: left;
+            text-transform: capitalize;
+            width: 50%;
+            z-index: 1;
+            background-color: #fff;
+            opacity: .7;
+            min-height: 80px;
+            text-align: center;
+            padding: 0 0 15px 0;
+          }
+
+          @media only screen and (max-width: 420px) {
+            font-size: 13px;
+            min-height: 138px;
+          }
+
+          &::after {
+            content: "";
+            position: absolute;
+            width: 70%;
+            height: 1px;
+            background-color: #e5e5e5;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: 0 auto;
+          }
+        }
+
+        .cmp-teaser__description {
+          box-shadow: none;
+          display: inline-block;
+          margin: 0;
+          padding-top: 20px;
+          position: relative;
+          text-align: left;
+          width: 100%;
+
+          @media only screen and (max-width: 992px) {
+            display: none;
+          }
+
+          h3 {
+            color: #000;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            line-height: 1;
+            margin: 0;
+            opacity: .5;
+            padding: 0;
+            text-align: left;
+            text-transform: uppercase;
+            // padding: 0 60px;
+
+            @media only screen and (max-width: 992px) {
+              font-size: 12px;
+            }
+          }
+
+          p {
+            color: #000;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.39;
+            margin: 0;
+            text-align: left;
+            width: auto;
+            // padding: 0 60px;
+            padding-bottom: 15px;
+          }
+
+          ul {
+            padding: 0;
+            @media screen and (max-width:992px) {
+              margin-top:20px
+            }
+
+            li {
+              font-size: 16px;
+              font-weight: 400;
+              line-height: 1.56;
+              margin-bottom: 20px;
+              margin-left: 80px;
+              position: relative;
+              width: 74%;
+
+              @media only screen and (max-width: 992px) {
+                font-size: 18px;
+              }
+
+              @media only screen and (max-width: 420px) {
+                font-size: 14px;
+                padding-bottom: 0;
+                margin-left: 60px;
+              }
+
+              p {
+                padding: 0;
+                font-weight: 300;
+                font-size: 16px;
+
+                @media only screen and (max-width: 992px) {
+                  font-size: 18px;
+                }
+              }
+
+              &::before {
+                background-color: transparent;
+                border-radius: 50px;
+                color: #004c8f;
+                content: "\e935";
+                font-size: 24px;
+                font-family: "icomoon";
+                font-weight: 400;
+                left: -45px;
+                position: absolute;
+                top: -5px;
+
+                @media only screen and (max-width: 992px) {
+                  left: -35px;
+                }
+              }
+            }
+          }
+        }
+
+        .cmp-teaser__action-container {
+          padding-bottom: 10px;
+
+          @media only screen and (max-width: 992px) {
+            display: none;
+          }
+        }
+
+        .cmp-teaser__action-link {
+          display: block;
+          margin: 0 auto;
+          width: fit-content;
+          font-size: 15px;
+          font-weight: 700;
+          text-decoration: none;
+          color: #fff;
+          padding: 7px 24px;
+          border-radius: 6px;
+          background-color: #004c8f;
+          transition: all 0.5s linear;
+          border: 1px solid #004c8f;
+        }
+
+        .cmp-teaser__action-link::after {
+          content: "\e931";
+          display: inline-block;
+          text-rendering: auto;
+          margin-left: 10px;
+          font-family: 'icomoon';
+          font-weight: 400;
+          font-size: 15px;
+          -webkit-font-smoothing: antialiased;
+        }
+
+        .cmp-teaser__action-link:hover {
+          color: #004c8f;
+          background: #fff;
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: 992px) {
+    .teaser.active {
+      >.cmp-teaser{
+        background: #f6f6f6;
+      }
+      .cmp-teaser__content {
+        background: #f6f6f6;
+
+        .cmp-teaser__pretitle {
+          opacity: 1;
+          background: #f6f6f6;
+        }
+
+        .cmp-teaser__description {
+          display: block;
+          min-width: auto;
+          width: auto;
+        }
+
+        .cmp-teaser__action-container {
+          display: block;
+        }
+      }
+    }
+  }
+
+  .primary-applicant-card {
+    .cmp-teaser {
+      .cmp-teaser__content {
+        .cmp-teaser__pretitle::before {
+          content: "\e904";
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-family: icomoon;
+          font-size: 35px;
+          background: #f2f2f2;
+          border-radius: 50%;
+          width: 75px;
+          height: 75px;
+          margin: 20px auto 7px;
+
+          @media only screen and (max-width: 768px) {
+            font-size: 25px;
+          }
+        }
+
+        .cmp-teaser__description {
+          padding: 20px 60px;
+
+          @media only screen and (max-width: 992px) {
+            padding: 169px 40px 0;
+          }
+
+          @media only screen and (max-width: 768px) {
+            padding: 160px 20px 0;
+          }
+        }
+      }
+    }
+  }
+
+  .co-applicant-card {
+    .cmp-teaser {
+
+      @media only screen and (max-width: 992px) {
+        background: #f6f6f6;
+      }
+
+      .cmp-teaser__content {
+        .cmp-teaser__pretitle {
+
+          @media only screen and (max-width: 992px) {
+            right: 0;
+            top: 0;
+          }
+
+          &::before {
+            content: "\e912";
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: icomoon;
+            font-size: 35px;
+            background: #f2f2f2;
+            border-radius: 50%;
+            width: 75px;
+            height: 75px;
+            margin: 20px auto 7px;
+
+            @media only screen and (max-width: 768px) {
+              font-size: 25px;
+            }
+          }
+        }
+
+        @media only screen and (max-width: 992px) {
+          .cmp-teaser__description {
+            padding: 150px 0 0;
+          }
+        }
+      }
+    }
+  }
+}

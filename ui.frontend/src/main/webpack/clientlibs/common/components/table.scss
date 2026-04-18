@@ -1,0 +1,248 @@
+.text.generic-table-heading {
+
+    p,
+    h3 {
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 36px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+
+.container.responsivegrid .cmp-container .generic-table.table-revamp {
+
+    .generic-rates-table {
+        .tableHeading {
+            font-size: 20px;
+            font-weight: 400;
+            text-align: center;
+            line-height: 26px;
+            margin-bottom: 15px;
+        }
+    }
+
+    &.min-width-table {
+        .table-rte {
+            table {
+                @media screen and (max-width:768px) {
+                    width: 535px;
+                }
+            }
+        }
+    }
+
+    .table-rte {
+        position: relative;
+
+        @media only screen and (max-width: 768px) {
+            overflow-x: scroll;
+            box-shadow: 0px 3px 20px #00000029;
+        }
+
+        table {
+            text-align: center;
+            box-shadow: 0px 3px 20px #00000029;
+            background-color: #003D72;
+
+            @media screen and (min-width:500px) {
+                width: 100%;
+            }
+
+            thead {
+
+                tr {
+
+                    th {
+                        font-weight: 600;
+                        font-size: 20px;
+                        color: #fff;
+                        padding: 15px 40px;
+                        line-height: 24px;
+                        vertical-align: middle;
+                        border-right: 1px solid #70707024;
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 16px;
+                            padding: 15px 35px;
+                        }
+
+                        b {
+                            font-weight: 700;
+                        }
+
+                        &:last-child {
+                            border-right: 0;
+                        }
+                    }
+
+                    &:nth-child(2) {
+                        th {
+                            background-color: #f3f3f3;
+                            // border-right: 1px solid #003D72;
+                            border-bottom: 1px solid #003D72;
+                            color: #000;
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+
+            tbody {
+                background: unset;
+
+                tr {
+                    border-bottom: 1px solid #70707024;
+
+                    th {
+                        font-weight: 600;
+                        font-size: 18px;
+                        color: #fff;
+                        padding: 15px 40px;
+                        line-height: 24px;
+                        vertical-align: middle;
+                        border-right: 1px solid #70707024;
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 16px;
+                            padding: 15px 35px;
+                        }
+
+                        &:last-child {
+                            border-right: 0;
+                        }
+                    }
+
+                    &:nth-child(2) {
+                        th {
+                            background-color: #f3f3f3;
+                            border-left: 1px solid #003D72;
+                            border-bottom: 1px solid #003D72;
+                            color: #000;
+                        }
+                    }
+
+                    &:last-child {
+                        border-bottom: none;
+                    }
+
+                    td {
+                        vertical-align: middle;
+                        font-size: 16px;
+                        color: #000;
+                        font-weight: 400;
+                        background-color: #fff;
+                        padding: 15px 30px;
+                        line-height: 24px;
+                        border-right: 1px solid #e0e0e0;
+
+                        &:last-child {
+                            border-right: unset;
+                        }
+
+                        b {
+                            font-weight: 600;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .table-rte::-webkit-scrollbar {
+        height: 8px;
+        background: #fff;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        margin-bottom: 20px;
+
+    }
+
+    .table-rte::-webkit-scrollbar-thumb {
+        background: #b2b2b2;
+        border-radius: 20px;
+        position: absolute;
+        top: -10px;
+    }
+
+    .tableDisclaimer {
+        margin-top: 28px;
+
+        p {
+            font-size: 14px;
+            line-height: 27px;
+            font-weight: 400;
+            color: #4c4c4c;
+
+            @media only screen and (max-width: 768px) {
+                text-align: center;
+            }
+        }
+
+        .arrow-anchor {
+            color: #004C8F;
+            font-weight: 600;
+            display: inline-block;
+
+            @media only screen and (max-width: 768px) {
+                text-align: center;
+                margin-top: 5px;
+                font-weight: 600;
+            }
+        }
+    }
+
+    .get-custom-quote {
+        text-align: center;
+
+        .custom-quote-btn {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            background-color: #004C8F;
+            border-radius: 4px;
+            border: 1px solid #004C8F;
+            transition: all .5s linear;
+            padding: 10px 24px;
+            display: inline-block;
+            margin: 42px 0 10px;
+            line-height: 20px;
+
+            &:hover {
+                background: #fff;
+                color: #004C8F;
+
+                &::after {
+                    color: #004C8F;
+                }
+            }
+        }
+
+        .generic-rates-table .table-rte table tbody th {
+            border-left: 1px solid #707070;
+        }
+    }
+}
+
+.container.responsivegrid .cmp-container .generic-table.table-revamp.fees-and-charges {
+    margin-bottom: 30px;
+}
+
+.generic-table.table-head-border-grey .table-rte table thead tr th {
+    border-right: 1px solid #f9fafb;
+
+    &:first-child {
+        border-left: 0px;
+        border-bottom: 1px solid #00406a;
+    }
+
+    &:last-child {
+        border-right: 0px;
+    }
+}
+
+.generic-table.table-head-border-grey .table-rte table tbody tr td {
+    b {
+        font-weight: 700;
+    }
+}

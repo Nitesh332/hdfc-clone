@@ -1,0 +1,22 @@
+<sly data-sly-list.itemBox="${currentPage.getContentResource.children}">
+  <sly data-sly-test="${itemBox.name == 'langaugesList'}">
+    <sly data-sly-list.languageObj="${itemBox.children}">
+      <sly data-sly-set.flag="true"/>
+    </sly>  
+  </sly>
+</sly>
+<div class="${flag=='true'?'region-select':'region-select region-select-remove'}">
+  <fieldset class="cmp-form-options cmp-form-options--drop-down">
+    <label class="cmp-form-options__label" for="langSelect">${properties.title}</label>
+    <select class="cmp-form-options__field cmp-form-options__field--drop-down" name="language select" id="langSelect" data-sly-element="${flag=='true'?'select':'div'}">
+      <option value="/">English</option>  
+      <sly data-sly-list.itemBox="${currentPage.getContentResource.children}">
+        <sly data-sly-test="${itemBox.name == 'langaugesList'}">
+          <sly data-sly-list.languageObj="${itemBox.children}">
+            <option value="${languageObj.value}"> ${languageObj.label}</option>
+          </sly>
+        </sly>
+      </sly>
+    </select>
+  </fieldset>
+</div>

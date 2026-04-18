@@ -1,0 +1,48 @@
+.background-blue>.cmp-container{
+    padding: 85px 0 68px;
+    text-align: center;
+    backdrop-filter: invert(0%) brightness(133%) contrast(74%) blur(0px) hue-rotate(5deg) saturate(197%) grayscale(0%) sepia(0%) opacity(100%);
+    @media screen and (max-width:768px) {
+        padding: 45px 0 55px;
+    }
+    .training-centre-title{
+        .cmp-title__text{
+            color: #fff;
+            font-weight: 600;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            margin-bottom: 35px;
+            @media screen and (max-width:768px) {
+                font-size: 38px;
+            }
+        }   
+    }
+    .anchor-btn-wrap{
+        justify-content: center;
+        
+    }
+}
+.dark-red-arrow-btn{
+    border-radius: 4px;
+    margin: 0;
+    min-width: 147px;
+    padding: 9px 33px;
+    background: #fff;
+    color: #004C8F;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    position: relative;
+    transition: all 0.5s linear 0.1s; 
+    line-height: 32px; 
+    
+    &:hover{
+        background: #004C8F;
+        transition: all 0.5s linear 0s;
+        color: #fff;
+    }  
+    
+    @media screen and (max-width:768px) {
+        line-height: 24px;
+    }
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Files List"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                  <pdfMultifield
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Enter Files List Items">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./pdfMultifieldList">
+                            <items jcr:primaryType="nt:unstructured">
+                                <pdfName
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Enter File name"
+                                    name="./pdfName"/>
+                                <pdfUrl
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                    fieldLabel="Enter File url"
+                                    name="./pdfUrl"/>
+                                <file-icon 
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                    fieldLabel="Choose File Icon"
+                                    name="./fileIcon">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <pdf
+                                            jcr:primaryType="nt:unstructured"
+                                            text="PDF"
+                                            value="pdf-file"/>
+                                        <video
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Video"
+                                            value="video-file"/>
+                                        <audio
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Audio"
+                                            value="audio-file"/>
+                                        <other
+                                            jcr:primaryType="nt:unstructured"
+                                            text="Other"
+                                            value="other-links"/>
+                                    </items>
+                                </file-icon>
+                                <cta-newtab
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                    name="./checkNewTab"
+                                    text="Check for redirect to new tab"
+                                    value="{Boolean}true"/>
+                            </items>
+                        </field>
+                    </pdfMultifield>
+                    <grid-cb
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                        name="./gridLayout"
+                        text="Enable Grid Layout"
+                        value="true"/>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

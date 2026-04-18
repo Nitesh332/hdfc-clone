@@ -1,0 +1,39 @@
+<sly data-sly-list.memberContFragmentMultifield="${resource.children}">
+  <sly data-sly-test="${memberContFragmentMultifield.name == 'memberContFragmentList'}">
+    <sly data-sly-list.memberContFragmentMultifieldItem="${memberContFragmentMultifield.children}">
+      <sly data-sly-test.searchPath="${memberContFragmentMultifieldItem.contentRef}">
+
+        <sly
+          data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.AboutUsSlingModel' @searchpath=searchPath }" />
+        <div class="teaser profile-teaser-aboutus" data-popup-id="${testModel.memberid  @context='number'}"
+          data-title="${testModel.mangementTeamMemberName @ context='text'}" data-imgpath="${testModel.managementTeamMemberImage @ context='text'}"
+          data-description="${testModel.managementTeamMemberDescription @context = 'html'}" data-ctabtn="${testModel.ctaText @ context='text'}" data-ctalink="${testModel.ctaLink @ context='text'}">
+          <div class="cmp-teaser">
+            <div class="cmp-teaser__image">
+              <div class="cmp-image">
+                <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=testModel.managementTeamMemberImage}" />
+                <img src="${testModel.managementTeamMemberImage @ context='text'}" class="cmp-image__image" alt=""
+                width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+                <div class="caption">
+                  <div class="team-member-profile">View Profile</div>
+                </div>
+              </div>
+            </div>
+            <div class="cmp-teaser__content">
+              <div class="cmp-teaser__pretitle">
+                ${testModel.mangementTeamMemberName @ context='text'}
+              </div>
+              <h2 class="cmp-teaser__title">${testModel.managementTeamMemberDesignation @ context='text'}</h2>
+              <div class="cmp-teaser__description">
+                <p>${testModel.city @ context='text'}</p>
+                <p>${testModel.telephoneNumber @ context='text'}</p>
+                <p>${testModel.fax @ context='text'}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </sly>
+    </sly>
+  </sly>
+</sly>

@@ -1,0 +1,127 @@
+<div class="backdrop bd-hidden" id="afford-backdrop"></div>
+<dialog class="calculator error-modal" id="afford-error">
+  <div class="calculator modal-content-div">
+    <p>
+      ${properties.modalText}
+    </p>
+  </div>
+  <div class="calculator modal-btn-div">
+    <button class="calculator modal-close-btn cmp-byline" id="afford-close">${properties.modalBtnText}</button>
+  </div>
+</dialog>
+
+<div class="calculator-div">
+  <div class="calculator-range-inputs-div">
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="afford-down-payment-range" class="calculator-inp-label">${properties.downPaymentLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="afford-down-payment-inp"
+            value="${properties.downPaymentValue @ context='text'}" maxlength="11" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="afford-down-payment-range" min="${properties.minHiddenDownPaymentValue @ context='text'}"
+        max="${properties.maxHiddenDownPaymentValue @ context='text'}" step="1" value="${properties.downPaymentValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minDownPaymentSlider @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxDownPaymentSlider @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="afford-gross-range" class="calculator-inp-label">${properties.grossIncomeLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="afford-gross-inp" value="${properties.grossIncomeValue @ context='text'}"
+            maxlength="11" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="afford-gross-range" min="${properties.minHiddenGrossIncomeValue @ context='text'}"
+        max="${properties.maxHiddenGrossIncomeValue @ context='text'}" step="1" value="${properties.grossIncomeValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minGrossIncomeSlider @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxGrossIncomeSlider @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="tenure-range" class="calculator-inp-label">${properties.tenureLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="afford-tenure-inp" value="${properties.tenureValue @ context='text'}"
+            maxlength="2" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="afford-tenure-range" min="${properties.minHiddenTenureValue @ context='text'}"
+        max="${properties.maxHiddenTenureValue @ context='text'}" step="1" value="${properties.tenureValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minTenureSliderAmt @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxTenureSliderAmt @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="rate-range" class="calculator-inp-label">${properties.roiLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="afford-rate-inp" value="${properties.roiValue @ context='text'}"
+            maxlength="6" />
+          <span class="input-suffix">%</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="afford-rate-range" min="${properties.minHiddenRoiValue @ context='text'}"
+        max="${properties.maxHiddenRoiValue @ context='text'}" step="0.01" value="${properties.roiValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minRoiSliderAmt @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxRoiSliderAmt @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="emi-range" class="calculator-inp-label">${properties.emiLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="afford-emi-inp" value="${properties.emiValue @ context='text'}"
+            maxlength="11" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="afford-emi-range" min="${properties.minHiddenEmiValue @ context='text'}"
+        max="${properties.maxHiddenEmiValue @ context='text'}" step="1" value="${properties.emiValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minEmiSliderAmt @ context='text'}</span>
+        <span class="max-inp-amt">${properties.maxEmiSliderAmt @ context='text'}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="result-div">
+    <div class="calculator-result-div">
+      <div class="result-wrap">
+        <label class="result-label">${properties.eligibleLoanAmtText @ context='text'}
+        </label>
+        <span>
+          <div class="result-output main-output" id="affordability-result">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+  
+      <div class="result-wrap">
+        <label class="result-label">${properties.propertyCost @ context='text'}
+        </label>
+        <span>
+          <div class="result-output" id="hl-affordability-result">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+    </div>
+    <div class="result-redirections">
+      <a href="${properties.applyOnlineUrl}" title="${properties.applyOnline @ context='text'}" class="calc-apply-online" target="${properties.checkNewTabApply ? '_blank' :'' }" data-sly-test="${properties.applyOnline}">${properties.applyOnline @ context='text'}</a>
+      <a href="${properties.letUsContactYouUrl}" title="${properties.letUsContactYou @ context='text'}" class="calc-contact-you" target="${properties.checkNewTabContact ? '_blank' :'' }" data-sly-test="${properties.letUsContactYou @ context='text'}">${properties.letUsContactYou @ context='text'}</a>
+    </div>
+  </div>
+</div>

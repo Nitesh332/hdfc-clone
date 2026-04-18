@@ -1,0 +1,321 @@
+.container.responsivegrid.bank-services-container {
+    margin-bottom: 20px;
+    background: #fff;
+    padding: 12px;
+    box-shadow: 4px 4px 6px #cccbcb;
+    border: 1px solid #e2e2e2;
+    border-radius: 6px;
+
+    >.cmp-container {
+        display: flex;
+        max-width: 90%;
+        flex-wrap: wrap;
+        margin: 0 auto;
+        justify-content: space-evenly;
+
+        @media screen and (max-width:992px) {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            max-width: 100%;
+
+        }
+
+        .bank-services {
+            flex: 0 0 33%;
+            border-right: 1px solid #ccc;
+            width: 100%;
+
+            &:last-child {
+                border-right: none;
+            }
+
+            @media screen and (max-width:992px) {
+                flex: 0 0 100%;
+                border-bottom: 1px solid #ccc;
+                border-right: none;
+                width: 100%;
+
+                &:last-child {
+                    border-bottom: none;
+                }
+            }
+        }
+    }
+
+    .list-unstyled {
+        padding-left: 20px;
+
+        @media screen and (max-width:992px) {
+            padding-bottom: 20px;
+            padding-top: 20px;
+            padding-left: 0px;
+        }
+
+        .list-title {
+            margin-left: 30px;
+            display: inline-flex;
+        }
+
+        li {
+            margin: 0;
+            padding: 10px;
+        }
+    }
+
+    .sprite-icon {
+        position: relative;
+
+        &::before {
+            content: "\f061";
+            color: #004C8F;
+            font-family: Font Awesome\ 6 Free;
+            font-size: 16px;
+            font-weight: 900;
+            position: absolute;
+        }
+    }
+}
+
+.banking-service-title .cmp-title__text {
+    // font-size: 26px;
+    // font-weight: 600;
+    // margin: 0 0 15px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+
+// For Contact Us - Branch Locator
+
+.contact-us-text {
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.container.responsivegrid.branch-locator-contact-container {
+
+    .card-body {
+        display: flex;
+
+        @media screen and (max-width:768px) {
+            flex-direction: column;
+        }
+    }
+
+    .info-card {
+        margin-bottom: 15px;
+    }
+
+    .branch-locator-contact {
+        margin-top: 15px;
+    }
+
+    ul.list-unstyled.info-group {
+        float: left;
+        width: 50%;
+        padding: 0;
+        padding-right: 30px;
+
+        @media screen and (max-width:768px) {
+            padding-right: 0px;
+            padding-bottom: 10px;
+            width: 100%;
+        }
+    }
+
+    .list-unstyled {
+        border-right: 1px solid #ccc;
+
+        @media screen and (max-width:768px) {
+            border-right: 0;
+            border-bottom: 1px solid #ccc;
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        &:last-child {
+            border-right: none;
+        }
+    }
+
+    .contact-second-ul {
+        padding-left: 20px;
+        border-right: 0;
+
+        @media screen and (max-width:768px) {
+            padding-left: 0;
+            padding-top: 20px;
+        }
+    }
+
+    .sprite-icon {
+        position: relative;
+    }
+
+    a {
+        color: #004c8f;
+    }
+
+    .info-text {
+        margin-left: 35px;
+        display: inline-flex;
+    }
+
+    .icn-phone {
+        &::after {
+            font-family: icomoon;
+            font-size: 16px;
+            font-weight: 900;
+            left: 4px;
+            position: absolute;
+            color: #004C8F;
+            content: "\e901";
+        }
+
+    }
+
+    .icn-address {
+        &::after {
+            font-family: icomoon;
+            font-size: 16px;
+            font-weight: 900;
+            left: 4px;
+            position: absolute;
+            color: #004C8F;
+            content: "\e916";
+        }
+    }
+
+    .icn-alternative_name {
+        &::after {
+            font-family: Font Awesome\ 6 Free;
+            font-size: 16px;
+            font-weight: 900;
+            left: 4px;
+            position: absolute;
+            color: #004C8F;
+            content: "\f0b1";
+        }
+    }
+
+    .icn-website {
+        &::after {
+            font-family: Font Awesome\ 6 Free;
+            font-size: 16px;
+            font-weight: 900;
+            left: 4px;
+            position: absolute;
+            color: #004C8F;
+            content: "\f0ac";
+        }
+    }
+
+    .icn-envelope {
+        &::after {
+            font-family: Font Awesome\ 6 Free;
+            font-size: 16px;
+            font-weight: 900;
+            left: 4px;
+            position: absolute;
+            color: #004C8F;
+            content: "\f0e0";
+        }
+    }
+}
+
+#current-branch-location {
+    height: 400px;
+}
+
+.branch-location-map {
+    margin-top: 50px;
+    position: relative;
+}
+
+.direction-cta {
+    background: #004c8f;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    width: 180px;
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    border: 1px solid #004c8f;
+    bottom: 20px;
+    margin: 0 auto;
+    right: 0;
+    transition: all 0.3s;
+    text-transform: uppercase;
+
+    &:hover {
+        border: 1px solid #004c8f;
+        background: #fff;
+        color: #004c8f;
+    }
+}
+
+
+
+// About us Card CSS
+.about-us-card {
+    margin-top:60px;
+    .read-more-card-title {
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 54px;
+        margin: 0 auto 32px;
+        padding: 0;
+        text-align: center;
+        text-transform: capitalize;
+
+        @media screen and (max-width:992px) {
+            line-height: normal;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+    }
+}
+
+.about-us-card .read-more-wrapper {
+    margin-top:0px;
+    .main-content.content-para {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 5;
+        transition: all 0.2s ease-in-out;
+
+        &.expanded-content {
+            -webkit-line-clamp: unset;
+        }
+    }
+
+    .read-cta {
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+        font-size: 16px;
+        color: #004C8F;
+        font-weight: 600;
+
+        @media screen and (max-width:992px) {
+            font-size: 14px;
+        }
+
+        &.rm-link {
+            justify-content: flex-end;
+
+            @media screen and (max-width:992px) {
+                justify-content: flex-start;
+            }
+        }
+    }
+}

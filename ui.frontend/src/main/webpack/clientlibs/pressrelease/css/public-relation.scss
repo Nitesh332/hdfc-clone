@@ -1,0 +1,109 @@
+.container.responsivegrid.public-relation-team-container {
+    .cmp-container {
+        display: flex;
+        align-items: stretch;
+        background-color: #fff;
+        border: 1px solid #E5E5E5;
+        box-shadow: 0px 4px 46px rgba(0, 0, 0, 0.06);
+        width: 100%;
+        margin: auto;
+        justify-content: center;
+        position: relative;
+        z-index: 5;
+
+        @media screen and (max-width:768px) {
+            flex-direction: column;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+        }
+    }
+}
+
+.public-relation-team {
+    border-left: 1px solid #E5E5E5;
+    min-height: 230px;
+    padding:40px 105px 40px 80px;
+    width: 50%;
+
+    &:first-child{
+        border-left: 0;
+        @media screen and (max-width:768px) {
+            border-left:1px solid #E5E5E5;
+        }
+    }
+
+    @media screen and (max-width:768px) {
+        width: 100%;
+        padding: 32px;
+        border: 1px solid #E5E5E5;
+        border-radius: 5px;
+        box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.12);
+        margin-bottom: 20px;
+    }
+
+    .info-card {
+        width: fit-content;
+        margin: auto;
+
+        @media screen and (max-width: 992px) {
+          margin: 0;
+        }
+
+        .public-relation-name {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        .social-list {
+            margin-bottom: 30px;
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            img{
+              max-width: 18px;
+              position: absolute;
+              max-height: 20px;
+              top: 5px;
+            }
+
+            .social-list-inner {
+                padding-left: 40px;
+                font-size: 14px;
+                font-weight: 500;
+                line-height: 24px;
+            }
+
+            label {
+                color: #000;
+                display: block;
+                font-size: 14px;
+                font-weight: 500;
+                font-stretch: normal;
+                font-style: normal;
+                line-height: 1.5;
+                margin-bottom: 5px;
+            }
+
+            p {
+                font-size: 14px;
+
+                @media screen and (max-width:768px) {
+                    font-size: 14px;
+                }
+                a{
+                    transition: all 0.5s linear 0.1s;
+                    &:hover{
+                        text-decoration: underline;
+                    }
+                }
+            }
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+}

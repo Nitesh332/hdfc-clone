@@ -1,0 +1,125 @@
+.home-loanPro {
+    >.cmp-container {
+        .home-loan-product {
+            >.cmp-container {
+                .teaser {
+                    border: 1px solid #ebebeb;
+                    border-radius: 6px;
+                    margin: 0px 12px;
+
+                    >.cmp-teaser {
+                        .cmp-teaser__content {
+                            position: relative;
+
+                            .cmp-teaser__pretitle {
+                                font-size: 20px;
+                                font-weight: 700;
+                                line-height: 20px;
+                                margin-bottom: 12px;
+                                padding-right: 5px;
+                                min-height: 41px;
+                            }
+
+                            .cmp-teaser__description {
+                                p {
+                                    font-size: 18px;
+                                    font-weight: 400;
+                                    font-stretch: normal;
+                                    font-style: normal;
+                                    line-height: 28px;
+                                    letter-spacing: normal;
+                                    color: #000;
+                                    margin-bottom: 16px;
+                                    min-height: 190px;
+
+                                    @media screen and (max-width:768px) {
+                                        min-height: 250px;
+                                    }
+                                }
+                            }
+
+                            .cmp-teaser__action-container {
+                                display: flex;
+                                flex-direction: row;
+                                justify-content: center;
+                                position: absolute;
+                                bottom: 1rem;
+                                left: 0;
+                                right: 0;
+
+                                .cmp-teaser__action-link {
+                                    font-size: 16px;
+                                    padding: 10px 20px;
+                                    border-radius: 4px;
+                                    background-color: #fff;
+                                    color: #004c8f;
+                                    border: 1px solid #004c8f;
+                                    font-weight: 600;
+                                    margin-right: 20px;
+                                    line-height: 20px;
+                                    -webkit-transition: all 0.3s ease-in-out;
+                                    transition: all 0.3s ease-in-out;
+
+                                    &::after {
+                                        display: none;
+                                    }
+
+                                    &:last-child {
+                                        margin-right: 0;
+                                    }
+
+                                    &:hover {
+                                        color: #fff;
+                                        background-color: #004c8f;
+                                    }
+
+                                    &:last-child {
+                                        background: #004c8f;
+                                        color: #fff;
+                                        border: 1px solid #004c8f;
+                                        transition: all 0.3s ease-in-out;
+
+                                        &:hover {
+                                            background-color: #fff;
+                                            color:#004c8f
+                                        }
+                                    }
+                                }
+                            }
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .container.responsivegrid.home-loan-product .cmp-container.slick-initialized .slick-prev {
+        left: 0;
+
+        @media screen and (max-width:580px) {
+            left: -15px
+        }
+
+    }
+
+    .container.responsivegrid.home-loan-product .cmp-container.slick-initialized .slick-next {
+        right: 0;
+
+        @media screen and (max-width:580px) {
+            right: -15px
+        }
+
+    }
+
+    .container.responsivegrid.home-loan-product .cmp-container.slick-initialized .slick-list {
+        @media screen and (max-width:580px) {
+            width: 100%;
+        }
+    }
+}
+
+.branchlocatortitle .homepage-block-title .cmp-title__text,
+.homepage-block-title .cmp-title__text {
+    text-transform: capitalize;
+}

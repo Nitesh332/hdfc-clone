@@ -1,0 +1,24 @@
+
+<sly data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.BlogsSlingModel' @searchpath=pageProperties.pagePath,  count=pageProperties.count, related=pageProperties.relatedBlog, featured=pageProperties.featuredBlog, orderBy=pageProperties.orderBy}" />
+<sly data-sly-list.child="${testModel.blogsDataList}">
+  <div class="latest-post">
+    <div class="postCard">
+      <div class="postData">
+        <p class="postCategory">
+          <a href="${child.url @extension='html'}" role="link" aria-label="${child.pageTitle}"> ${child.categoryText} </a>
+        </p>
+        <h2 class="postTitle"><a href="${child.url}" role="link" aria-label="${child.pageTitle}">${child.pageTitle}</a></h2>
+        <p class="postDescription"> ${child.description} </p>
+        <div class="read-more">
+          <a href="${child.url @extension='html'}" role="link" aria-label="${child.pageTitle}">Read More</a>
+        </div>
+      </div>
+      <div class="postImg">
+        <a href="${child.url @extension='html'}">
+          <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=child.pageImage}" />
+          <img src="${child.pageImage}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" alt="${child.pageTitle}">
+        </a>
+      </div>
+    </div>
+  </div>
+</sly>

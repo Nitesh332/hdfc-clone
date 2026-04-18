@@ -1,0 +1,128 @@
+<div class="home-buyer-apply-online-bottom-wrapper">
+  <div class="home-buyer-apply-online-blue-bg"></div>
+  <div class="home-buyer-apply-online-bottom boxContainer">
+    <h3>${properties.applyOnlineTitle}</h3>
+    <div class="home-loan-table-wrapper">
+      <div class="table-left-progress-section">
+        <p>${properties.homeLoanSanction}</p>
+        <ul>
+          <sly data-sly-list.progresssList="${resource.children}">
+            <sly data-sly-test="${progresssList.name == 'processList'}">
+              <sly data-sly-list.processListItem="${progresssList.children}">
+                <li>
+                  <span class="progress-icon"></span>
+                  <span class="table-left-progress-text">${processListItem.processName}</span>
+                </li>
+              </sly>
+            </sly>
+          </sly>
+        </ul>
+      </div>
+      <form action="" id="buyersGuideFormSubmit">
+        <div class="home-buyer-form-wrapper">
+          <div id="home-buyer-form-wrapper">
+            <div class="home-loan-amt">
+              <div class="form-with-slider-wrap">
+                <div class="form-label">
+                  <p>${properties.inpLabel}</p>
+                </div>
+                <div class="input-amount">
+                  <input type="text" min="${properties.inpMinVal}" max="${properties.inpMaxVal}" size="60" maxlength="12" name="${properties.inpName}" value="${properties.inpValue}"
+                    class="amount-input-field" id="apply-online-inp">
+                  <span class="error-txt"></span>
+                </div>
+                <div class="slider-with-range">
+                  <div class="slidecontainer">
+                    <input type="range" min="${properties.sliderMinValue}" step="1" max="${properties.sliderMaxValue}" value="${properties.sliderDefaultValue}" class="slider"
+                      id="apply-online-slider">
+                  </div>
+                  <div class="range-values">
+                    <span class="min">${properties.sliderMinLabel}</span>
+                    <span class="max">${properties.sliderMaxLabel}</span>
+                  </div>
+                </div>
+              </div>
+              <div class="home-buyer-name-form form-fields">
+                <div class="form-inp-fields">
+                  <label for="${properties.nameInputId}" class="form-label">${properties.nameLabel}</label>
+                  <input placeholder="${properties.namePlaceholder}" class="form-text" type="text" id="${properties.nameInputId}" name="name" data-validation="${properties.nameValid @ context='text'}" data-param="${properties.nameParams @ context='text'}"
+                    value="" size="60" aria-required="true" data-error-msg="${properties.nameMsg @ context='text'}">
+                    <span class="error-txt"></span>
+                </div>
+              </div>
+              <div class="home-buyer-name-form form-fields">
+                <div class="form-inp-fields">
+                  <label for="${properties.mobileInputId}" class="form-label">${properties.mobileLabel}</label>
+                  <input placeholder="${properties.mobilePlaceholder}" class="form-text" type="text" id="${properties.mobileInputId}" name="mobileNo" data-validation="${properties.mobileValid @ context='text'}" data-param="${properties.mobileParams @ context='text'}"
+                    value="" size="60" aria-required="true" data-error-msg="${properties.mobileMsg @ context='text'}">
+                    <span class="error-txt"></span>
+                </div>
+              </div>
+              <div class="home-buyer-name-form form-fields">
+                <div class="form-inp-fields">
+                  <label for="${properties.emailInputId}" class="form-label">${properties.emailLabel}</label>
+                  <input placeholder="${properties.emailPlaceholder}" class="form-text" type="text" id="${properties.emailInputId}" name="email" data-validation="${properties.emailValid @ context='text'}" data-param="${properties.emailParams @ context='text'}"
+                    value="" size="60" aria-required="true" data-error-msg="${properties.emailMsg @ context='text'}">
+                    <span class="error-txt"></span>
+                </div>
+              </div>
+              <sly data-sly-list.inputTagMultifield="${resource.children}">
+                  <sly data-sly-test="${inputTagMultifield.name == 'inputTagMultifield'}">
+                      <sly data-sly-list.inputTagMultifieldItem="${inputTagMultifield.children}">
+                          <div class="home-buyer-name-form form-fields ${inputTagMultifieldItem.isTagHidden}"  
+                          data-hidden="${inputTagMultifieldItem.isTagHidden == 'on' @ context='text'}">
+                              <div class="form-inp-fields">
+                                  <label for="${inputTagMultifieldItem.tagId}" class="form-label">${inputTagMultifieldItem.tagLabel}</label>
+                                  <input placeholder="${inputTagMultifieldItem.emailPlaceholder}" class="form-text" type="text" 
+                                  data-validation="${inputTagMultifieldItem.isTagHidden ? '' : inputTagMultifieldItem.tagValidation @ context='text'}"
+                                  id="${inputTagMultifieldItem.tagId}" name="${inputTagMultifieldItem.tagName}"  
+                                  value="${inputTagMultifieldItem.tagValue}" size="60" maxlength="${inputTagMultifieldItem.emailMaxLenght}" >
+                                  <span class="error-txt"></span>
+                              </div>  
+                          </div>
+                      </sly>
+                  </sly>
+              </sly>
+              <div class="home-buyer-name-form form-fields" data-dropdown-apitype="${properties.apitype @ context='text'}">
+                <div class="form-inp-fields">
+                  <label for="${properties.locationInputId}" class="form-label">${properties.locationLabel}</label>
+                  <div class="select-wrapper">
+                    <select class="form-select required form-control cmp-form-options__field--drop-down" id="${properties.locationInputId}" name="${properties.locationName}"
+	                    
+                      data-validation="${properties.locationValidation @ context='text'}" 
+                      aria-required="true" data-error-msg="${properties.locationMsg @ context='text'}">
+                      <sly data-sly-list.locationMf=${resource.children}>
+                        <sly data-sly-test="${locationMf.name == 'inputTabListField'}">
+                          <sly data-sly-list.locationItems=${locationMf.children}>
+                            <option value="${locationItems.locationValue}" selected="${locationItems.checkSelected ? 'selected' :'' }">${locationItems.locationLabel}</option>
+                          </sly>
+                        </sly>
+                      </sly>
+                    </select>
+                    <span class="error-txt"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="form-checkbox-disclaimer">
+                <label for="${properties.disclaimerInputId}" class="checked">
+                  <input class="form-checkbox required cmp-form-options__field--checkbox" type="checkbox" id="${properties.disclaimerInputId}" name="consent_content" value="${properties.disclaimerVal}"
+                    data-validation="${properties.checkValidation @ context='text'}" aria-required="true" data-error-msg="${properties.disclaimerMsg @ context='text'}">
+                  <span class="cmp-form-options__field-description">${properties.disclaimerLabel}</span>
+                  <span class="error-txt"></span>
+                </label>
+              </div>
+              <div class="submitOrCall">
+                <button type="submit" class="red-arrow-btn" id="apply-online-btn">${properties.buttonText}</button>
+                <span class="orSeparator">${properties.orSeparatorText}</span>
+                <a href="${properties.missedCallUrl}" class="missedCallClass">${properties.missedCallText}</a>
+              </div>
+            </div>
+          </div>
+          <div id="thanks-you-comp"  style="display: none;">
+              Thank you! Our Loan Expert will call you soon!
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

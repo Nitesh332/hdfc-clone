@@ -1,0 +1,16 @@
+<input type="hidden" id="page-name" value="${pageProperties.dataLayer}" />
+<input type="hidden" id="page-category" value="${pageProperties.dataLayerCategory}" />
+<input type="hidden" id="page-subcategory" value="${pageProperties.dataLayerSubCategory}" />
+<input type="hidden" id="lang-enabled" value="${pageProperties.langDropdown}" data-sly-test="${pageProperties.langDropdown}" />
+<sly data-sly-use.ocdHdfc="com.housingdevelopmentfinancecorp.core.models.AdobeSlingModel"/>
+<sly>${pageProperties.breadcrumbsschema @ context='scriptComment'}</sly>
+<sly>${properties.productschema @ context='scriptComment'}</sly>
+<sly>${properties.faqschema @ context='scriptComment'}</sly>
+<sly>${properties.blogschema @ context='scriptComment'}</sly>
+${ocdHdfc.googleAnalyticsBody @context='unsafe'}
+<sly data-sly-use.templatedContainer="com.day.cq.wcm.foundation.TemplatedContainer"
+  data-sly-repeat.child="${templatedContainer.structureResources}"
+  data-sly-resource="${child.path @ resourceType=child.resourceType, decorationTagName='div'}"></sly>
+  <div id="isShowPopup" data-sly-test="${pageProperties.showPopup}"></div>
+  <div id="isGenericPopup" data-sly-test="${pageProperties.showGenericPopup}"></div>
+<div id="isShowPopup" data-sly-test="${pageProperties.showPopup}"></div>

@@ -1,0 +1,503 @@
+#helpline-background {
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/contact-page/tnc-bg-img.png");
+    background-position: 0 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    @media screen and (max-width: 992px) {
+        background-image: unset;
+    }
+}
+
+// Css for title and subtitle
+.container.responsivegrid.helpline-container {
+    padding-top: 20px;
+
+    .title {
+        text-align: center;
+
+        @media only screen and (max-width: 991px) {
+            font-size: 34px;
+        }
+
+        @media only screen and (max-width: 375px) {
+            font-size: 28px;
+        }
+    }
+
+    .cmp-title__text {
+        font-weight: 700;
+        font-size: 40px;
+        color: #000;
+        margin: 50px auto 10px;
+        line-height: 54px;
+
+        @media only screen and (max-width: 768px) {
+            font-size: 24px;
+            margin: 40px auto 0;
+        }
+
+    }
+
+    .text {
+        display: flex;
+        justify-content: center;
+
+        .cmp-text {
+            max-width: 760px;
+            margin: 0px 25px 20px 25px;
+
+            h2 {
+                font-size: 28px;
+                font-weight: 400;
+                line-height: 21px;
+
+                span {
+                    color: #4C4C4C;
+                }
+
+                b {
+                    color: #333333;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    line-height: 32px;
+                    text-align: center;
+                }
+
+                b {
+                    @media only screen and (max-width: 991px) {
+                        font-size: 22px;
+                    }
+                }
+            }
+
+            p {
+                text-align: right;
+                font-size: 15px;
+                line-height: 21px;
+                color: #4C4C4C;
+                margin-top: 3px;
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 14px;
+                    margin-top: 0;
+                }
+            }
+
+            @media only screen and (max-width: 768px) {
+                margin: 0px 25px 39px 25px;
+            }
+        }
+    }
+}
+
+// Css for dropdown container
+.container.responsivegrid.dropdown-container {
+    >.cmp-container {
+        display: flex;
+        align-items: baseline;
+        justify-content: center;
+        margin-bottom: 40px;
+
+        @media only screen and (max-width: 991px) {
+            flex-direction: column;
+            margin-bottom: 16px;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    .cmp-container {
+        .dropdown-text {
+            font-size: 22px;
+            font-weight: 500;
+            line-height: 21px;
+            margin-bottom: 15px;
+            text-align: left;
+
+            @media only screen and (max-width: 767px) {
+                text-align: left;
+                min-width: 320px;
+                margin-bottom: 10px;
+            }
+
+            @media screen and (max-width:350px) {
+                max-width: 310px;
+            }
+
+            .cmp-text {
+                p {
+                    color: #333333;
+                }
+            }
+
+        }
+
+        .dropdown-option {
+            max-width: 218px;
+            width: 100%;
+            background-color: #fff;
+            border: 1px solid #E5E5E5;
+            margin-left: 15px;
+            display: block;
+            position: relative;
+
+            @media only screen and (max-width:768px) {
+                margin-left: 0;
+                max-width: 320px;
+            }
+
+            .cmp-form-options {
+                padding: 7px 12px;
+
+                @media only screen and (max-width:768px) {
+                    padding: 12px;
+                }
+
+                label {
+                    display: none;
+                }
+
+                .cmp-form-options__field {
+                    appearance: none;
+                    position: relative;
+                    line-height: 18px;
+                    font-size: 18px;
+                    color: #333333;
+                }
+            }
+
+            .cmp-form-options__field {
+                background: transparent;
+                border: 0;
+                font-size: 18px;
+                font-weight: 600;
+                padding: 0 15px 0 0;
+                width: 100%;
+                color: #000;
+
+                @media only screen and (max-width:768px) {
+                    font-size: 17px;
+                }
+            }
+
+            &:after {
+                content: "\f078";
+                font-family: "Font Awesome\ 6 Free";
+                font-size: 13.5px;
+                font-weight: 900;
+                left: 87.5%;
+                pointer-events: none;
+                position: absolute;
+                top: 10px;
+                color: #000;
+
+                @media only screen and (max-width: 991px) {
+                    left: 92%;
+                    top: 14px;
+                }
+            }
+        }
+    }
+}
+
+// extra Css for table (table basic css apply from product page)
+.container.responsivegrid.table-container {
+    background-color: #fff;
+    box-shadow: 0 4px 27px 0 rgb(0 0 0 / 25%);
+
+    @media only screen and (max-width: 991px) {
+        background-color: unset;
+        box-shadow: none;
+    }
+
+    .cmp-container {
+        display: flex;
+        flex-wrap: wrap;
+        margin-bottom: unset;
+        justify-content: center;
+
+        @media only screen and (max-width: 991px) {
+            gap: 15px;
+        }
+
+        @media only screen and (max-width: 991px) {
+            gap: 0px;
+        }
+
+        .generic-table {
+            width: 49%;
+
+            @media only screen and (max-width: 991px) {
+                width: fit-content;
+            }
+
+            &:first-child {
+                margin-right: 2%;
+
+                @media only screen and (max-width: 645px) {
+                    margin-right: unset;
+                }
+
+                @media only screen and (max-width: 991px) {
+                    margin-right: 1%;
+                }
+            }
+
+        }
+
+        .generic-rates-table {
+            .table-rte {
+                border: none;
+
+                @media only screen and (max-width: 991px) {
+                    overflow-x: unset;
+                }
+
+                table {
+
+                    @media only screen and (max-width: 645px) {
+                        width: 100%;
+                    }
+
+                    thead {
+
+                        @media only screen and (max-width: 991px) {
+                            display: none;
+                        }
+
+                        th {
+                            font-size: 18px;
+                            padding: 13px;
+                            font-weight: 600;
+                        }
+                    }
+
+                    tbody {
+                        border: 1px solid #e0e0e0;
+
+                        @media only screen and (max-width:991px) {
+                            border: none;
+                        }
+
+                        @media only screen and (max-width:645px) {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                        }
+
+                        td {
+                            width: 50%;
+                            font-size: 18px;
+                            padding: 13px;
+
+                            @media only screen and (max-width:991px) {
+                                border: none;
+                                width: 100%;
+                                color: #000;
+                                font-size: 15px;
+                                font-weight: 600;
+                                padding: 0;
+
+                                &:first-child {
+                                    font-weight: 800;
+                                    padding-bottom: 5px;
+                                }
+                            }
+                        }
+
+                        tr {
+                            &:nth-child(odd) {
+                                background-color: #F2F2F2;
+                            }
+
+                            &:nth-child(even) {
+                                background-color: #fff;
+                            }
+
+                            @media only screen and (max-width: 991px) {
+                                border: 1px solid #e0e0e0;
+                                background-color: #fff;
+                                box-shadow: 0 4px 27px 0 rgb(0 0 0 / 25%);
+                                display: flex;
+                                flex-direction: column;
+                                margin: 0 auto;
+                                margin-top: 15px;
+                                max-width: 300px;
+                                width: 300px;
+                                padding: 13px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .text {
+            .cmp-text {
+                font-size: 22px;
+                font-weight: 500;
+                margin-bottom: 15px;
+            }
+        }
+    }
+
+    .table-title-center {
+        .cmp-container {
+            @media only screen and (max-width: 645px) {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            @media only screen and (max-width: 991px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+
+#helpline-table {
+    display: flex;
+
+    @media only screen and (max-width: 991px) {
+        display: block;
+        background-color: transparent;
+        box-shadow: none;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    @media only screen and (max-width: 768px) {
+        width: 100%;
+        margin: unset;
+    }
+
+    .helpline-first-table,
+    .helpline-second-table {
+        width: 50%;
+        margin-right: 2%;
+
+        @media only screen and (max-width: 991px) {
+            width: 100%;
+        }
+
+        #helpline-first-half,
+        #helpline-second-half {
+            background-color: #fff;
+
+            @media only screen and (max-width: 991px) {
+                background-color: transparent;
+                margin: auto;
+                text-align: center;
+            }
+
+            @media only screen and (max-width: 767px) {
+                width: 100%;
+            }
+
+            .helpline-table-heading {
+                display: flex;
+
+                @media only screen and (max-width: 991px) {
+                    display: none;
+                }
+
+                .city-title,
+                .tele-title {
+                    background-color: #003D72;
+                    border: 1px solid #003D72;
+                    font-size: 18px;
+                    font-weight: 600;
+                    line-height: 18px;
+                    min-width: 190px;
+                    padding: 12px;
+                    width: 50%;
+                    text-align: center;
+                    text-transform: capitalize;
+                    color: #fff;
+                }
+            }
+
+            .helpline-data {
+                display: flex;
+                line-height: 20px;
+
+                @media only screen and (max-width: 768px) {
+                    line-height: 18px;
+                }
+
+                @media only screen and (max-width: 991px) {
+
+                    border: 1px solid #E5E5E5;
+                    display: inline-block;
+                    margin: 16px 0 0 0;
+                    margin-right: 1%;
+                    max-width: 320px;
+                    text-align: left;
+                    width: 100%;
+                }
+
+                .helpline-city,
+                .helpline-numbers {
+                    border: solid 1px #E5E5E5;
+                    font-size: 18px;
+                    font-weight: 600;
+                    color: #333;
+                    min-width: 190px;
+                    line-height: 18px;
+                    padding: 12px;
+                    width: 50%;
+                    text-align: center;
+
+                    @media only screen and (max-width: 991px) {
+                        border: none;
+                        width: 100%;
+                        padding: 17px;
+                    }
+                }
+
+                &:nth-child(even) {
+                    background-color: #F2F2F2;
+                }
+
+                &:nth-child(odd) {
+                    background-color: #fff;
+                }
+
+                .helpline-city {
+                    @media only screen and (max-width: 991px) {
+                        font-size: 15px;
+                        font-weight: 700;
+                        padding-bottom: 0;
+                        text-transform: capitalize;
+                    }
+                }
+
+                .helpline-numbers {
+                    @media only screen and (max-width: 991px) {
+                        font-size: 15px;
+                        font-weight: 600;
+                        padding-top: 8px;
+                    }
+                }
+            }
+        }
+    }
+
+    .helpline-second-table {
+        margin-right: unset;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    #helpline-table .helpline-second-table #helpline-second-half .helpline-data:nth-child(even) {
+        background: #fff;
+    }
+    
+    #helpline-table .helpline-second-table #helpline-second-half .helpline-data:nth-child(odd) {
+        background: #f2f2f2;
+    }
+}

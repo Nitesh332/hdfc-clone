@@ -1,0 +1,148 @@
+.img-modal-custom {
+    display: none;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1050;
+    -webkit-overflow-scrolling: touch;
+    outline: 0;
+    padding: 0;
+    text-align: center;
+    height: 100%;
+    width: 100%;
+
+    @media only screen and (max-width: 420px) {
+        margin: 0 auto;
+        width: 100%;
+    }
+}
+
+.modal-custom {
+    display: none;
+    height: 80%;
+    left: 0;
+    bottom: 0;
+    margin: auto;
+    outline: 0;
+    overflow: hidden;
+    padding: 0;
+    position: fixed;
+    right: 0;
+    text-align: center;
+    top: 0;
+    width: fit-content;
+    z-index: 1050;
+
+    @media only screen and (max-width: 420px) {
+        top: 25px;
+        height: 250px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    @media only screen and (max-width: 767px) and (min-width: 421px) {
+        height: 270px;
+        margin: 0 auto;
+    }
+
+}
+
+.modal-popup {
+    display: inline-block;
+    text-align: left;
+    vertical-align: middle;
+    width: 95%;
+    position: relative;
+    height: 96%;
+    min-width: 1150px;
+    overflow: hidden;
+    padding: 50px 0px 0px;
+
+    @media only screen and (max-width: 1200px) and (min-width: 991px){
+        min-width: 800px;
+    }
+
+    @media only screen and (max-width: 990px) and (min-width: 768px){
+        min-width: 720px;
+    }
+
+    @media only screen and (max-width: 767px) and (min-width: 519px){
+        min-width: 500px;
+    }
+
+    @media only screen and (max-width: 520px) and (min-width:425px){
+        min-width: 380px;
+    }
+
+    @media only screen and (max-width: 424px) and (min-width: 320px){
+        min-width: 320px;
+    }
+}
+
+.modal-custom-content {
+    outline: 0;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    border-radius: 4px;
+    background-color: transparent;
+    height: 100%;
+}
+
+.modal-custom-header {
+    background-image: none;
+    border: 0;
+    height: auto;
+    position: relative;
+    z-index: 200;
+    display: block;
+
+    .close {
+        background: #ddd;
+        border: none;
+        border-radius: 50px;
+        color: #000;
+        cursor: pointer;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        font-size: 23px;
+        font-weight: 500;
+        height: 27px;
+        justify-content: center;
+        align-items: center;
+        opacity: 1;
+        padding: 0 9px 5px;
+        position: absolute;
+        right: 0;
+        top: -36px;
+        width: 27px;
+        z-index: 100;
+
+        @media only screen and (max-width: 420px){
+          width: 23px;
+          height: 23px;
+          font-size: 21px;
+        }
+    }
+}
+
+.modal-custom-body {
+    font-size: 14px;
+    max-height: revert;
+    overflow-y: unset;
+    position: static;
+    width: 100%;
+    height: 95%;
+
+    iframe {
+        background: #000;
+        height: 100%;
+        width: 100%;
+        box-shadow: 1px 2px 19px 1px rgb(0 0 0 / 50%);
+        border-radius: 0;
+    }
+}

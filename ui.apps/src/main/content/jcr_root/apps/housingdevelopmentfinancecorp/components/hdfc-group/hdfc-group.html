@@ -1,0 +1,17 @@
+<div class="hdfc-group-container">
+  <sly data-sly-list.groupMf=${resource.children}>
+    <sly data-sly-test="${groupMf.name == 'groupImages'}">
+      <sly data-sly-list.groupItem=${groupMf.children}>
+        <div class="image hdfc-group-image">
+          <div class="cmp-image">
+            <a class="cmp-image__link" href="${groupItem.groupLink}" target="${groupItem.newTabCb ? '_blank' :'' }">
+              <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=groupItem.groupIconPath}" />
+              <img width="${imageModel.imageWidth}" height="${imageModel.imageLength}" class="cmp-image__image lozad" alt="${groupItem.groupIconAltText}"
+                data-src="${groupItem.groupIconPath @ context='text'}">
+            </a>
+          </div>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    jcr:primaryType="cq:ClientLibraryFolder"
+    allowProxy="{Boolean}true"
+    categories="[amp.hdfc.product-revamp-template]"
+    embed="[amp.hdfc.common,amp.hdfc.header,amp.hdfc.intersection-slider,amp.hdfc.anchor-btn,amp.hdfc.emi-calculator,amp.hdfc.generic.table,amp.hdfc.floating-menu,amp.hdfc.faq,amp.hdfc.dropdown-tabs,amp.hdfc.related-videos,amp.hdfc.recommendedarticle,amp.hdfc.stepper-slider,amp.hdfc.testimonials,amp.hdfc.footer]"/>

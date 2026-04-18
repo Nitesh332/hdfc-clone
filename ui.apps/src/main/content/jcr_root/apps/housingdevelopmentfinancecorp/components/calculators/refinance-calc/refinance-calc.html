@@ -1,0 +1,138 @@
+<div class="calculator-div">
+  <div class="calculator-range-inputs-div">
+    <h3 class="calculator-inp-heading">${properties.grpOneHeading @ context='text'}</h3>
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="ref-principal-range" class="calculator-inp-label">${properties.prinLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="ref-principal-inp" value="${properties.prinValue @ context='text'}"
+            maxlength="12" />
+        </div>
+      </span>
+      <input type="range"  class="range-input" id="ref-principal-range" min="${properties.prinMinVal @ context='text'}" max="${properties.prinMaxVal @ context='text'}"
+        step="1" value="${properties.prinValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.prinMinLabel @ context='text'}</span>
+        <span class="max-inp-amt">${properties.prinMaxLabel @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="ref-tenure-range" class="calculator-inp-label">${properties.tenureLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="ref-tenure-inp" value="${properties.tenureValue @ context='text'}"
+            maxlength="2" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="ref-tenure-range" min="${properties.tenureMinVal @ context='text'}" max="${properties.tenureMaxVal @ context='text'}"
+        step="1" value="${properties.tenureValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.tenureMinLabel @ context='text'}</span>
+        <span class="max-inp-amt">${properties.tenureMaxLabel @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="ref-rate-range" class="calculator-inp-label">${properties.roiLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="ref-rate-inp" value="${properties.roiValue @ context='text'}"
+            maxlength="6" />
+          <span class="input-suffix">%</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="ref-rate-range" min="${properties.roiMinVal @ context='text'}" max="${properties.roiMaxVal @ context='text'}" step="0.01"
+        value="${properties.roiValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.roiMinLabel @ context='text'}</span>
+        <span class="max-inp-amt">${properties.roiMaxLabel @ context='text'}</span>
+      </div>
+    </div>
+
+    <h3 class="calculator-inp-heading">${properties.grpTwoHeading @ context='text'}</h3>
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="ref-hl-tenure-range" class="calculator-inp-label">${properties.hlTenureLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="ref-hl-tenure-inp" value="${properties.hlTenureValue @ context='text'}"
+            maxlength="2" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="ref-hl-tenure-range" min="${properties.hlTenureMinVal @ context='text'}" max="${properties.hlTenureMaxVal @ context='text'}"
+        step="1" value="${properties.hlTenureValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.hlTenureMinLabel @ context='text'}</span>
+        <span class="max-inp-amt">${properties.hlTenureMaxLabel @ context='text'}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="ref-hl-rate-range" class="calculator-inp-label">${properties.hlRoiLabel @ context='text'}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="ref-hl-rate-inp" value="${properties.hlRoiValue @ context='text'}"
+            maxlength="6" />
+          <span class="input-suffix">%</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="ref-hl-rate-range" min="${properties.hlRoiMinVal @ context='text'}" max="${properties.hlRoiMaxVal @ context='text'}"
+        step="0.01" value="${properties.hlRoiValue @ context='text'}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.hlRoiMinLabel @ context='text'}</span>
+        <span class="max-inp-amt">${properties.hlRoiMaxLabel @ context='text'}</span>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="result-div">
+    <div class="calculator-result-div">
+      <div class="result-wrap">
+        <label class="result-label">${properties.cashOutputLabel @ context='text'}
+        </label>
+        <span>
+          <div class="result-output main-output" id="cash-outflow-result">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+  
+      <div class="result-wrap">
+        <label class="result-label">${properties.existOutputLabel @ context='text'}
+        </label>
+        <span>
+          <div class="result-output" id="exist-emi-result">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+  
+      <div class="result-wrap">
+        <label class="result-label">${properties.propOutputLabel @ context='text'}
+        </label>
+        <span>
+          <div class="result-output" id="prop-emi-result">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+  
+      <div class="result-wrap">
+        <label class="result-label">${properties.savingOutputLabel @ context='text'} 
+        </label>
+        <span>
+          <div class="result-output" id="saving-result">
+            <span class="text-super">₹ </span>11,86,698
+          </div>
+        </span>
+      </div>
+    </div>
+    <div class="result-redirections">
+      <a href="${properties.applyOnlineUrl @ context='text'}" title="${properties.applyOnline @ context='text'}" class="calc-apply-online" target="${properties.checkNewTabApply ? '_blank' :'' }" data-sly-test="${properties.applyOnline @ context='text'}">${properties.applyOnline @ context='text'}</a>
+      <a href="${properties.letUsContactYouUrl @ context='text'}" title="${properties.letUsContactYou @ context='text'}" class="calc-contact-you" target="${properties.checkNewTabContact ? '_blank' :'' }" data-sly-test="${properties.letUsContactYou}">${properties.letUsContactYou @ context='text'}</a>
+    </div>
+
+  </div>
+</div>

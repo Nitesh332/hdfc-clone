@@ -1,0 +1,127 @@
+<div class="calculator-div${properties.pieChart ? ' calc-with-chart' : ''} ">
+  <div class="calculator-range-inputs-div">
+    <div class="calculator-title" data-sly-test="${properties.calculatorTitle}">
+      ${properties.calculatorTitle @context='html'}
+    </div>
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="loan-amt-range" class="calculator-inp-label">${properties.loanAmountLabel}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="loan-amt-inp" value="${properties.loanAmountValue}"
+            maxlength="12" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="loan-amt-range" min="${properties.minHiddenLoanValue}"
+        max="${properties.maxHiddenLoanValue}" step="1" value="${properties.loanAmountValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minLoanSliderAmt}</span>
+        <span class="max-inp-amt">${properties.maxLoanSliderAmt}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="tenure-range" class="calculator-inp-label">${properties.tenureLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="tenure-inp" value="${properties.tenureValue}"
+            maxlength="2" />
+          <span class="yr-suffix" data-sly-test="${properties.tenureSuffix}">${properties.tenureSuffix}</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="tenure-range" min="${properties.minHiddenTenureValue}"
+        max="${properties.maxHiddenTenureValue}" step="1" value="${properties.tenureValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minTenureSliderAmt}</span>
+        <span class="max-inp-amt">${properties.maxTenureSliderAmt}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="rate-range" class="calculator-inp-label">${properties.roiLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="rate-inp" value="${properties.roiValue}" maxlength="6" />
+          <span class="input-suffix">%</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="rate-range" min="${properties.minHiddenRoiValue}" max="${properties.maxHiddenRoiValue}"
+        step="0.01" value="${properties.roiValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minRoiSliderAmt}</span>
+        <span class="max-inp-amt">${properties.maxRoiSliderAmt}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="result-div-wrapper">
+    <div class="result-div">
+      <div class="emi calculator-result-div">
+        <div class="result-wrapper-div">
+          <div class="result-wrap">
+            <label class="result-label">${properties.monthlyEmiLabel}
+            </label>
+            <span>
+              <div class="result-output main-output" id="monthly-emi">
+                <span>₹</span>${properties.monthlyEMIAmt}
+              </div>
+              <a href="${properties.viewDetailsUrl}" class="result-details-link"
+                data-sly-test="${properties.viewDetails}">${properties.viewDetails}</a>
+            </span>
+          </div>
+  
+          <div class="wrapCanvasForText">            
+          <div class="result-amt-wrap">
+            <div class="result-wrap">
+              <label class="result-label interest-amt">${properties.interestAmountLabel}
+                <div class="pie-arrow ia"></div>
+              </label>
+              <span>
+                <div class="result-output" id="interest-amt">
+                  <span>₹</span>198341
+                </div>
+              </span>
+            </div>
+            <div class="result-wrap">
+              <label class="result-label principal-amt">${properties.principalAmtLabel}
+                <div class="pie-arrow pa"></div>
+              </label>
+              <span>
+                <div class="result-output" id="principal-amt">
+                  <span>₹</span>198341
+                </div>
+              </span>
+            </div>
+          </div>
+          </div>
+          <div class="result-wrap" data-sly-test="${properties.totalAmountLabel}">
+            <label class="result-label">${properties.totalAmountLabel}</label>
+            <span>
+              <div class="result-output" id="total-amt">
+                <span>₹</span>198341
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="result-redirections">
+        <a href="${properties.applyOnlineUrl}" class="calc-apply-online ss"
+          title="${properties.applyOnline}"
+          target="${properties.checkNewTabApply ? '_blank' :'' }" data-sly-test="${properties.applyOnline}">${properties.applyOnline}</a>
+        <a href="${properties.letUsContactYouUrl}" class="calc-contact-you"
+          title="${properties.letUsContactYou}"
+          target="${properties.checkNewTabContact ? '_blank' :'' }" data-sly-test="${properties.letUsContactYou}">${properties.letUsContactYou}</a>
+      </div>
+      
+    </div>
+
+    <div>
+      <h3 class="calculator-note" data-sly-test="${properties.noteTitle}">${properties.noteTitle}</h3>
+      <div class="calculator-note-info" data-sly-test="${properties.noteContent}">${properties.noteContent @context = 'html'}</div>
+    </div>
+  </div>
+</div>
+
+
+<input type="hidden" value="${properties.datalayerBannerFormName}" name="calFormName">
+<input type="hidden" value="${properties.datalayerBannerFormId}" name="calFormId">

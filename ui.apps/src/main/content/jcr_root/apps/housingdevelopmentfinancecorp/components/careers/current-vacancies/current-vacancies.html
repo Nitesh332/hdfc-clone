@@ -1,0 +1,64 @@
+<div class="vacancy-avaiable">
+  <div class="current-vacancy-card">
+    <sly data-sly-test.searchPath="${properties.cardVacancySearchPath @ context='text'}" />
+    <sly
+      data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.TestimoinialDetailsModel' @searchpath=searchPath ,uploadDate='desc'}" />
+    <sly data-sly-list.childd="${testModel.TestimonialModel}">
+      <div class="vacancy-filter" id="vacancy-data" data-sly-test="${childdList.last == true}">
+        ${childdList.count @ context='text'} Results
+      </div>
+    </sly>
+    <sly data-sly-list.child="${testModel.TestimonialModel @start=0,end=8}">
+      <div class="vacancy vacancy-item vacancy-item-${childList.count}">
+        <div class="vacancy-desc">
+          <div class="job-info">
+            <div class="job-title">
+              <sly
+                  data-sly-use.replaceDetailsModel="${'com.housingdevelopmentfinancecorp.core.models.ReplaceDetailsModel' @replaceValue=child.title,replaceStr='&amp;,&' }">
+                  ${replaceDetailsModel.replaceValue @context='html'}
+                </sly>
+              </div>
+            <div class="place-requirement">
+              <div class="job-location">
+                <span class="place">${child.altTitle @ context='text'}</span>
+              </div>
+              <div class="job-requirement desk">
+                ${child.imageAltText @ context='text'}
+              </div>
+              <div class="job-requirement mob">
+                <sly
+                  data-sly-use.replaceDetailsModel="${'com.housingdevelopmentfinancecorp.core.models.ReplaceDetailsModel' @replaceValue=child.imageAltText,replaceStr='|,<br>' }">
+                  ${replaceDetailsModel.replaceValue @context='html'}
+                </sly>
+              </div>
+            </div>
+          </div>
+          <div class="action apply-desk">
+            <a title="Apply Now" href="${child.callToActionLink @ context='text'}?position=${child.id @ context='text'}" class="apply-btn"
+              target="_blank" rel="noopener">${child.callToActionText @ context='text'}</a>
+          </div>
+        </div>
+
+        <div class="vacancy-content" style="display: none;">
+          <div class="job-description">
+            ${child.description @context='html'}
+          </div>
+          <div class="candidate-profile">
+            ${child.altDescription @context='html'}
+          </div>
+          <div class="action apply-mob">
+            <a title="Apply Now" href="${child.callToActionLink @ context='text'}?position=${child.id @ context='text'}" class="apply-btn"
+              target="_blank" rel="noopener">${child.callToActionText @ context='text'}</a>
+          </div>
+        </div>
+      </div>
+    </sly>
+  </div>
+  <div class="action load-more">
+    <div title="${properties.loadMoreText @ context='text'}" class="apply-btn" id="vacancy-load-more-btn">${properties.loadMoreText @ context='text'}
+    </div>
+  </div>
+</div>
+<div class="vacancy-not-avaiable">
+  <h4 class="no-vacancy-found">No Vacancies Found.</h4>
+</div>

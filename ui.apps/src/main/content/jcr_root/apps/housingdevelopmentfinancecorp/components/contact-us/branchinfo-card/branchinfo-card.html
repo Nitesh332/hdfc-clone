@@ -1,0 +1,133 @@
+<sly  data-sly-use.branchModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.branchObj="${branchModel.getModelData}" />
+<div class="branch-info-card" data-sly-test="${currentStyle.isActive=='false'}">
+<div class="about-us" data-sly-test="${!properties.disableBranchCard}">
+    <div class="card business-hours about-card">
+        <div class="card-header">
+            <h3 class="sub-heading" id="speakableBusinessHours"> <span class="sprite-icon service-icon icn-time"></span>
+                <span class="title">Business Hours</span> </h3>
+        </div>
+        <div class="card-body" id="speakableBusinessHoursContent">
+            <div class="row">
+                <ul class="col-md-6 col-12 list-unstyled service-list">
+                    <li class="info-card"> <span class="d-table-cell first-text">Mon</span> <span
+                            class="d-table-cell info-text ">09:30 AM - 03:30 PM</span> </li>
+                    <li class="info-card"> <span class="d-table-cell first-text">Tue</span> <span
+                            class="d-table-cell info-text ">09:30 AM - 03:30 PM</span> </li>
+                    <li class="info-card"> <span class="d-table-cell first-text">Wed</span> <span
+                            class="d-table-cell info-text ">09:30 AM - 03:30 PM</span> </li>
+                    <li class="info-card"> <span class="d-table-cell first-text">Thu</span> <span
+                            class="d-table-cell info-text ">09:30 AM - 03:30 PM</span> </li>
+                </ul>
+                <ul class="col-md-6 col-12 list-unstyled service-list">
+                    <li class="info-card"> <span class="d-table-cell first-text">Fri</span> <span
+                            class="d-table-cell info-text ">09:30 AM - 03:30 PM</span> </li>
+                    <li class="info-card"> <span class="d-table-cell first-text">Sat</span> <span
+                            class="d-table-cell info-text ">09:30 AM - 03:30 PM</span> </li>
+                    <li class="info-card"> <span class="d-table-cell first-text">Sun</span> <span
+                            class="d-table-cell info-text text-danger">Closed</span> </li>
+                </ul> <span class="business-content"> The branch will remain closed on the 2nd and 4th Saturday of every
+                    month. </span>
+            </div>
+        </div>
+    </div>
+    <div class="card parking-option about-card">
+        <div class="card-header">
+            <h3 class="sub-heading" id="speakableParkingOptions"> <span
+                    class="sprite-icon service-icon icn-parking"></span> <span class="title">Parking Options</span>
+            </h3>
+        </div>
+        <div class="card-body" id="speakableParkingOptionsContent">
+            <ul class="list-unstyled service-list">
+                <li> <span class="list-icon"></span> <span class="list-text">Free parking on site</span> </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card other-store">
+        <div class="card-header">
+            <h3 class="sub-heading" id="speakableOtherStores"> <span class="sprite-icon service-icon icn-other"></span>
+                <span class="title">Other Branch/ATMs of HDFC Bank</span> </h3>
+        </div>
+        <div class="card-body" id="speakableOtherStoresContent">
+            <ul class="list-unstyled service-list">
+                <li><span>HDFC Bank branch/ATMs in</span> <a onclick="clickEventGa('home_page', 'state', '274847')"
+                        href="https://near-me.hdfcbank.com/branch-atm-locator/location/delhi"> Delhi </a> </li>
+                <li><span>HDFC Bank branch/ATMs in</span> <a onclick="clickEventGa('home_page', 'city', '274847')"
+                        href="https://near-me.hdfcbank.com/branch-atm-locator/location/delhi/new-delhi"> New Delhi </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card other-stores pluscode-location">
+        <div class="card-header">
+            <h3 class="sub-heading" id="speakablePluscode"> <span
+                    class="sprite-icon service-icon icn-pluscode"></span><span class="title"> Get Direction To HDFC
+                    Bank</span> </h3>
+        </div>
+        <div class="card-body" id="speakablePluscodeContent">
+            <ul class="list-unstyled service-list">
+                <li>
+                    <div class="pluscode-location-item"><a target="_blank"
+                            onclick="clickEventGa('home_page', 'pluscode', '274847')" class="state-link"
+                            href="https://plus.codes/7JWVJ6J8+CQ" data-track-event-section-title="Branch Information"
+                            data-track-event-sub-section-title="Get Direction To HDFC Bank">7JWVJ6J8+CQ </a></div>
+                    <div class="pluscode-location-item"><a target="_blank"
+                            onclick="clickEventGa('home_page', 'pluscode', '274847')" class="state-link"
+                            href="https://plus.codes/7JWVJ6J8+CQ" data-track-event-section-title="Branch Information"
+                            data-track-event-sub-section-title="Get Direction To HDFC Bank"> New Delhi, Delhi, India
+                        </a></div>
+                </li>
+                <li> <a aria-label="Get Direction" href="https://plus.codes/7JWVJ6J8+CQ" target="_blank"
+                        onclick="clickEventGa('home_page', 'directions', '274847')" data-track-event-click="Directions"
+                        data-track-event-section-title="Branch Information"
+                        data-track-event-sub-section-title="Get Direction To HDFC Bank"> <span
+                            class="common-sprite icn-get-dir-icon"></span> </a> </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card nearby-locality">
+        <div class="card-header">
+            <h3 class="sub-heading"> <span class="sprite-icon service-icon icn-nearby"></span> <span
+                    class="title">Nearby Locality</span> </h3>
+        </div>
+        <div class="card-body custom-tags"> <span class="badge badge-pill badge-light"> <a
+                    href="https://near-me.hdfcbank.com/branch-atm-locator/?search=Indira+Chowk%2C+New+Delhi%2C+110001"
+                    onclick="clickEventGa('home_page', 'nearby_locality', '274847')">Indira Chowk</a> </span> <span
+                class="badge badge-pill badge-light"> <a
+                    href="https://near-me.hdfcbank.com/branch-atm-locator/?search=Connaught+Circle%2C+New+Delhi%2C+110001"
+                    onclick="clickEventGa('home_page', 'nearby_locality', '274847')">Connaught Circle</a> </span> </div>
+    </div>
+    <div class="card category">
+        <div class="card-header">
+            <h3 class="sub-heading" id="speakableCategories"> <span
+                    class="sprite-icon service-icon icn-categories"></span> <span class="title"> Categories</span> </h3>
+        </div>
+        <div class="card-body" id="speakableCategoriesContent"> <span class="badge badge-pill badge-light">Loan
+                Agency</span> </div>
+    </div>
+    <div class="card tag">
+        <div class="card-header">
+            <h3 class="sub-heading" id="speakableTags"> <span class="sprite-icon service-icon icn-tags"></span> <span
+                    class="title">Tags</span> </h3>
+        </div>
+        <div class="card-body" id="speakableTagsContent"> <span class="badge badge-pill badge-light">Credit Cards</span>
+            <span class="badge badge-pill badge-light"> Home Loan</span> <span class="badge badge-pill badge-light"> Car
+                Loan</span> <span class="badge badge-pill badge-light"> Personal Loan</span> <span
+                class="badge badge-pill badge-light"> Two wheeler Loan</span> <span
+                class="badge badge-pill badge-light"> Mutual Funds</span> <span class="badge badge-pill badge-light">
+                Financial Services</span> <span class="badge badge-pill badge-light"> Gold loan</span> <span
+                class="badge badge-pill badge-light"> Loan against securities</span> <span
+                class="badge badge-pill badge-light"> Demat account</span> <span class="badge badge-pill badge-light">
+                Forex account</span> <span class="badge badge-pill badge-light"> Insurance</span> <span
+                class="badge badge-pill badge-light"> Current Account</span> <span class="badge badge-pill badge-light">
+                Salary Account</span> <span class="badge badge-pill badge-light"> IFSC Code</span> <span
+                class="badge badge-pill badge-light"> Auto Loan</span> </div>
+    </div>
+</div>
+<sly  data-sly-use.branchModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.branchObj="${branchModel.getModelData}" />
+<div class="current-map ${properties.disableBranchCard ? 'width-100' : ''}" style="display:none;" data-sly-test="${!properties.disableMap}">
+    <sly data-sly-test.url="http://www.google.com/maps/place/${branchObj.LONGITUDE},${branchObj.LATITUDE}"></sly>
+    <div id="current-branch-location-map" data-latitude="${branchObj.LATITUDE}" data-longitude="${branchObj.LONGITUDE}"></div>
+</div>
+</div>

@@ -1,0 +1,23 @@
+<sly data-sly-list.memberContFragmentMultifield="${resource.children}">
+  <sly data-sly-test="${memberContFragmentMultifield.name == 'memberContFragmentList'}">
+    <sly data-sly-list.memberContFragmentMultifieldItem="${memberContFragmentMultifield.children}">
+      <sly data-sly-test.searchPath="${memberContFragmentMultifieldItem.contentRefteamMember}"></sly>
+      <sly
+        data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.AboutUsSlingModel' @searchpath=searchPath, ascDesc='asc'}" />
+      <div class="text rest-team-member" data-popup-id="${testModel.memberid  @context='number'}" data-img="${testModel.managementTeamMemberImage @ context='text'}"
+        data-name="${testModel.mangementTeamMemberName @ context='text'}"
+        data-desc="${testModel.managementTeamMemberDescription @context='html'}" data-ctatext="${testModel.ctaText @ context='text'}"
+        data-ctalink="${testModel.ctaLink @ context='text'}">
+        <div class="cmp-text">
+          <h2 class="member-name">${testModel.mangementTeamMemberName @ context='text'}</h2>
+          <h3 class="member-designation">${testModel.managementTeamMemberDesignation @context='html'}</h3>
+          <sly data-sly-test="${!memberContFragmentMultifieldItem.memInfo}">
+            <p class="member-department">${testModel.managementTeamMemberDepartment @ context='text'}</p>
+            <p class="member-city">${testModel.city @ context='text'}</p>
+            <p class="member-tel">${testModel.telephoneNumber @ context='text'}</p>
+          </sly>
+        </div>
+      </div>
+    </sly>
+  </sly>
+</sly>

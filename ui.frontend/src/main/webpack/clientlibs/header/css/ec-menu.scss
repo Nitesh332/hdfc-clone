@@ -1,0 +1,308 @@
+
+.aem-Grid>.exist-custo-menu.aem-GridColumn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.exist-custo-menu-wrap {
+  position: relative;
+}
+
+.exist-custo-menu-link {
+  display: inline-block;
+  position: relative;
+  color: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #FFFFFF;
+  padding: 9px 41px 9px 62px;
+  line-height: 32px;
+  margin-left: 16px;
+  font-weight: 400;
+  font-size: 16px;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out, color 0.2s ease-in-out;
+
+  @media screen and (max-width: 1024px) {
+    padding: 6px 40px;
+    margin-left: 10px;
+  }
+}
+
+.exist-custo-menu-link.active::after {
+  transform: rotate(180deg);
+}
+
+.exist-custo-menu-link::before {
+  content: '';
+  background-image: url("/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/user-login.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  top: 14px;
+  left: 20px;
+  transition: all 0.2s ease-in-out;
+  
+  @media screen and (max-width: 1024px) {
+    width: 18px;
+    height: 18px;
+    left: 16px;
+    top: 13px;
+  }
+}
+
+.exist-custo-menu-link::after {
+  content: '\f078';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 13px;
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  transition: all 0.2s ease-in-out;
+
+  @media screen and (max-width: 1024px) {
+    top: 6px;
+  }
+}
+
+.exist-custo-menu-link.active {
+  background-color: #fff;
+  color: #004C8F;
+
+  &::after {
+    color: #004C8F;
+  }
+  &::before {
+    background-image: url("/content/dam/housingdevelopmentfinancecorp/hdfc-ltd-merger/header/user-blue.svg");
+  }
+}
+
+#ec-menu {
+  display: none;
+  position: absolute;
+  top: 50px;
+  right: 0;
+  padding-top: 13.5px;
+  z-index: 99;
+}
+
+.ec-pop-up-div {
+  display: flex;
+  justify-content: space-between;
+  background-color: #f7f7f7;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid #F2F2F2;
+  border-radius: 4px;
+  padding: 0px 32px;
+  max-height: 75vh;
+  overflow: auto;
+  scrollbar-width: auto;
+  scrollbar-color: #d4d4d4 #ffffff;
+
+  @media screen and (max-width: 992px) {
+    max-height: unset;
+  }
+
+  &::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: #d4d4d4;
+    border-radius: 10px;
+    border: 3px solid #ffffff;
+  }
+}
+
+.ec-menu-wrap {
+  width: 242px;
+  padding: 32px 0;
+
+  @media screen and (max-width: 992px) {
+    padding: 0;
+
+    &:last-child {
+
+      .ec-sub-menu {
+
+        .ec-menu-item:last-child {
+          border-bottom: 1px solid #e2e2e2;
+        }
+      }
+    }
+  }
+}
+
+.ec-hr {
+  display: block;
+  max-height: 900px;
+  width: 1.5px;
+  background-color: #EBEBEB;
+  margin: 0px 32px;
+}
+
+.ec-menu-heading {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+
+  &.extra-heading {
+    margin-top: 20px;
+  }
+}
+
+.ec-menu-btn-wrap {
+  width: 100%;
+  margin-bottom: 6px;
+
+  @media screen and (max-width: 992px) {
+    padding: 0 16px;
+  }
+}
+
+.ec-menu-btn {
+  display: block;
+  position: relative;
+  padding: 8px 24px;
+  background-color: #004C8F;
+  color: #fff;
+  border: 1px solid #004C8F;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.5s ease-in-out;
+  font-size: 14px;
+  text-align: center;
+}
+
+.ec-menu-btn:hover {
+  background-color: #fff;
+  color: #004C8F;
+}
+
+.ec-menu-item:last-child {
+  border: none;
+}
+
+.ec-menu-item {
+  position: relative;
+  font-size: 14px;
+  border-bottom: 1px solid #e2e2e2;
+  padding: 10px 0px;
+  cursor: pointer;
+
+  p {
+    display: block;
+    font-size: 12px;
+    line-height: 16px;
+    width: 90%;
+    color: #666666;
+    margin-bottom: 4px;
+    transition: all 0.5s linear 0.1s;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+    
+    b {
+      line-height: 19px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+  }
+
+  a {
+    display: inline;
+    font-size: 12px;
+    color: #004C8F;
+    line-height: 16px;
+  }
+}
+
+.ec-menu-item::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 8px;
+  margin: auto;
+  background: none;
+  border-bottom: 1.5px solid #004C8F;
+  border-left: 1.5px solid #004C8F;
+  display: inline-block;
+  height: 6px;
+  width: 6px;
+  transform: rotate(225deg);
+}
+
+.ec-vr {
+  display: block;
+  max-width: 900px;
+  height: 1.5px;
+  background-color: #3370A5;
+  margin: 20px 0px;
+}
+
+.mn.ec-pop-up-div {
+  padding: 20px 20px 100px 20px;
+  display: none;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: scroll;
+  transform: translateX(-100%);
+  transition: all 400ms 300ms ease;
+
+  @media screen and (max-width: 992px) {
+    display: block;
+  }
+}
+
+.mn-ec-nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.mn-ec-nav-wrap .ec-menu-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.mn.close-ec-btn {
+  display: inline-flex;
+}
+
+.mn.ec-pop-up-div .ec-menu-wrap {
+  width: 100%;
+}
+
+.mn.ec-pop-up-div .ec-menu-heading {
+  font-size: 20px;
+}
+
+.mn.ec-pop-up-div .ec-menu-btn {
+  font-size: 16px;
+  padding-left: 20px;
+}
+
+.mn.ec-pop-up-div .ec-menu-link {
+  font-size: 16px;
+}
+
+.ec-sub-menu {
+
+  @media screen and (max-width: 992px) {
+    padding: 0 16px;
+  }
+}

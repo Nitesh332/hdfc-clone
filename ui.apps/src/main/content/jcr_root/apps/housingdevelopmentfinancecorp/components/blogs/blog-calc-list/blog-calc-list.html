@@ -1,0 +1,22 @@
+<section class="bd-aside-calc-section">
+  <div class="bd-aside-calc-info">
+    <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.calcIcon}" />
+    <img src="${properties.calcIcon}" alt="${properties.altIcon}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+    <p>
+      ${properties.calcText}
+    </p>
+  </div>
+
+  <ul class="bd-aside-calc-list">
+
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'calcField'}">
+        <sly data-sly-list.listCalc=${item.children}>
+
+          <li><a href="${listCalc.calculatoPath @extension='html'}" target="_blank" rel="noopener">${listCalc.calculatorName}</a></li>
+
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</section>

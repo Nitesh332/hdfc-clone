@@ -1,0 +1,674 @@
+.slider-tabs {
+  margin: 0 0 40px;
+
+  @media screen and (max-width:768px) {
+    margin: 0 auto 40px;
+  }
+}
+
+#press-bg,
+#media-bg {
+  position: relative;
+
+  &::after {
+    background-image: url(/content/dam/housingdevelopmentfinancecorp/press-release/press-release-tab-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    content: "";
+    height: 360px;
+    left: -16%;
+    position: absolute;
+    top: 84%;
+    transform: rotate(-33deg);
+    width: 418px;
+    z-index: 0;
+
+    @media screen and (max-width: 768px) {
+      background-image: unset;
+      content: unset;
+    }
+  }
+}
+
+.press-release-title {
+  position: relative;
+  z-index: 5;
+
+  .cmp-title__text {
+    color: #000;
+    font-size: 40px;
+    line-height: 54px;
+    margin: 0 auto 24px;
+    text-align: center;
+    font-weight: 700;
+
+    @media screen and (max-width:992px) {
+      font-size: 34px;
+      margin-bottom: 18px;
+      line-height: 32px;
+    }
+
+    @media screen and (max-width:768px) {
+      font-size: 28px;
+    }
+  }
+}
+
+.award-description {
+  max-width: 993px;
+
+  @media screen and (max-width: 480px) {
+    max-width: 316px;
+  }
+}
+
+.press-release-description.award-description {
+  max-width: 920px;
+
+  @media screen and (max-width: 480px) {
+    max-width: 316px;
+  }
+}
+
+.press-release-description,
+.award-description {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  margin: auto;
+
+  p {
+    font-size: 16px;
+    text-align: center;
+    word-wrap: break-word;
+    line-height: 24px;
+    font-weight: 400;
+    color: #4c4c4c;
+  }
+
+  h3 {
+    font-size: 24px;
+    margin: 40px 0 59px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 24px;
+
+    @media screen and (max-width:554px) {
+      margin: 32px 0 56px;
+    }
+  }
+}
+
+.press-release-dropdown {
+  position: relative;
+  margin: 48px auto 24px;
+  display: inline-block;
+  width: 100%;
+
+  @media screen and (max-width: 768px) {
+    margin: 32px auto 24px;
+  }
+
+  .cmp-form-options--drop-down {
+    max-width: 218px;
+    width: 100%;
+    background-color: #fff;
+    margin: auto;
+    position: relative;
+
+    &:after {
+      content: "\f078";
+      font-family: "Font Awesome 6 Free";
+      font-size: 14px;
+      font-weight: 900;
+      right: 13px;
+      pointer-events: none;
+      position: absolute;
+      top: 5px;
+      color: #000;
+
+      @media screen and (max-width: 992px) {
+        font-size: 12px;
+        top: 14px;
+      }
+    }
+  }
+
+  .cmp-form-options__label {
+    display: none;
+  }
+
+  .cmp-form-options__field {
+    display: block;
+    width: 100%;
+    font-weight: 600;
+    height: 32px;
+    font-size: 16px;
+    padding: 0 13px;
+    appearance: none;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    color: #000;
+    background: transparent;
+    line-height: 18px;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+
+    @media screen and (max-width: 992px) {
+      height: 46px;
+    }
+
+    &:focus {
+      border: 1px solid #66afe9;
+    }
+  }
+}
+
+.pdf-data {
+  .container.responsivegrid.annual-reports-flex>.cmp-container {
+
+    @media screen and (max-width: 992px) {
+      flex-direction: column-reverse;
+    }
+  }
+}
+
+.container.responsivegrid.annual-reports-flex>.cmp-container {
+  margin-top: 25px;
+  gap: 32px;
+
+  @media screen and (max-width:992px) {
+    gap: 129px;
+  }
+
+  &>.container.responsivegrid {
+    width: 48.7%;
+    margin: unset;
+
+    @media screen and (max-width:992px) {
+      width: 100%;
+    }
+
+    .annual-report-item {
+
+      .annual-background.cmp-container,
+      .quarter-background.cmp-container {
+        border-radius: 0;
+        background: url("/content/dam/housingdevelopmentfinancecorp/press-release/light-blue-annual-report-bg.jpg");
+        background-position: 100% 0;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100%;
+        padding: 43px 24px;
+        min-height: unset;
+
+        @media screen and (max-width:992px) {
+          background-position: 95% 0;
+        }
+
+        .title {
+          margin-bottom: 24px;
+        }
+      }
+
+      &:last-child {
+        @media screen and (max-width:992px) {
+          margin-bottom: 0;
+        }
+      }
+
+      .quarter-background.cmp-container {
+        background: url("/content/dam/housingdevelopmentfinancecorp/press-release/dark-blue-quarter-bg.jpg");
+      }
+    }
+  }
+}
+
+.title.annual-report-title .cmp-title .cmp-title__text {
+  font-size: 22px;
+  color: #000;
+  line-height: 28px;
+  margin-bottom: 23px;
+  font-weight: 700;
+
+  @media screen and (max-width:768px) {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}
+
+.container.responsivegrid.annual-reports-flex>.cmp-container>.container.responsivegrid.annual-report-lists {
+
+  &>.cmp-container {
+    width: 100%;
+  }
+}
+
+.container.responsivegrid.annual-report-slider {
+  margin-bottom: 0;
+
+  @media screen and (max-width: 992px) {
+    margin-bottom: 25px;
+  }
+
+  .text.pdf-list .cmp-text ul {
+    li {
+      padding: 15px 55px 15px 14px;
+
+      ul {
+        li {
+          padding: 0 4px;
+
+          &:first-child {
+            padding: 0 4px 0 0;
+          }
+
+          @media screen and (max-width: 768px) {
+            &:nth-child(4) {
+              padding: 0 4px 0 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.text.pdf-list .cmp-text ul {
+  li {
+    flex-direction: column;
+    align-items: unset;
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 0;
+      margin-top: 6px;
+
+      li {
+        margin: 0;
+        padding: 0 4px;
+        border-right: 1px solid #00334e;
+        width: unset;
+        background-color: unset;
+
+        &:first-child {
+          padding-left: 0;
+        }
+
+        &:nth-child(odd) {
+          background-color: unset;
+        }
+
+        a {
+          color: #3370A5;
+          font-size: 12px;
+          margin-bottom: 0;
+          padding: 0;
+          text-decoration: none;
+          text-transform: uppercase;
+          font-weight: 400;
+          line-height: 12px;
+
+          &:hover {
+            text-decoration: underline;
+            transition: all 0.5s linear 0.1s;
+          }
+
+          &::after {
+            content: unset;
+          }
+        }
+
+        // &::after {
+        //   content: "";
+        // }
+
+        &:last-child {
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+.pdf-data .annual-report-lists .text.pdf-list .cmp-text ul {
+  li{
+    a{
+      padding: 0;
+
+      @media only screen and (max-width: 768px){
+        content: unset;
+      }
+    }
+  }
+}
+
+.text.pdf-list.grid-list .cmp-text {
+  width: 100%;
+  margin: 0 auto;
+
+  ul {
+    gap: 0 35px;
+
+    li {
+      width: 100%;
+
+      &::after {
+        content: "";
+      }
+    }
+  }
+}
+
+.awards-title {
+  position: relative;
+  z-index: 5;
+
+  .cmp-title__text {
+    width: 100%;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 28px;
+    margin: 15px auto 27px;
+
+    @media screen and (max-width: 992px) {
+      margin: 36px auto 40px;
+      font-size: 18px;
+    }
+  }
+}
+
+.video-popup {
+  top: 0;
+  overflow-y: scroll;
+  height: 100%;
+
+  &::-webkit-scrollbar {
+    appearance: none;
+  }
+}
+
+.video-popup .video-popup-wrap {
+  max-width: 900px;
+  margin: 30px auto;
+  overflow: unset;
+
+  @media screen and (max-width:768px) {
+    padding: 31px 1px 21px 1px;
+  }
+}
+
+.data-wrapper {
+  .awards-accolades-modal-title {
+    font-size: 28px;
+    letter-spacing: .1px;
+    line-height: 34px;
+    font-weight: 700;
+    margin: 0 0 15px;
+    text-align: center;
+
+    @media screen and (max-width:768px) {
+      font-size: 19px;
+      line-height: 26px;
+    }
+  }
+
+  .awards-accolades-modal-desc {
+    p {
+      font-weight: 300;
+      font-size: 20px;
+      line-height: 1.4;
+      margin-top: 20px;
+      text-align: center;
+
+      @media screen and (max-width:768px) {
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+.text.pdf-list.zip-icon {
+  .cmp-text {
+    ul {
+      li a::after {
+        content: "\e923";
+      }
+    }
+  }
+}
+
+.award-popup-card a {
+  cursor: pointer;
+}
+
+.public-relation-title {
+  margin-top: 60px;
+
+  @media screen and (max-width: 992px) {
+    margin-top: 24px;
+
+    .cmp-title__text {
+      margin-bottom: 32px;
+    }
+  }
+}
+
+.text.pdf-list.award-pdf-list .cmp-text ul li {
+  display: none;
+}
+
+.pdf-data {
+  margin: 24px 0 0 0;
+
+  @media screen and (max-width: 992px) {
+    margin: 40px 0 0 0;
+  }
+}
+
+.award-popup {
+  display: none;
+  position: fixed;
+  top: 0px;
+  left: 0;
+  width: 100%;
+  overflow-y: auto;
+  z-index: 100;
+  height: 100%;
+
+  .award-popup-wrap {
+    position: relative;
+    padding: 60px;
+    background: #fff;
+    border-radius: 4px;
+    max-width: 1024px;
+    margin: 30px auto;
+    overflow-x: auto;
+
+    @media screen and (max-width: 768px) {
+      width: 90%;
+      padding: 30px;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 20px;
+      font-size: 20px;
+
+      @media only screen and (max-width: 768px) {
+        margin-top: 10px;
+        font-size: 13px;
+      }
+
+      h4::before {
+        content: unset;
+
+        @media only screen and (max-width: 992px) {
+          content: unset;
+        }
+      }
+
+      thead {
+
+        th {
+          background: #00334e;
+          padding: 20px 40px;
+          color: #fff;
+          font-size: 16px;
+          font-weight: 700;
+          border: 1px solid #00334e;
+          vertical-align: middle;
+
+          @media only screen and (max-width: 992px) {
+            padding: 15px;
+            font-size: 15px;
+            width: 50vw;
+          }
+
+          @media only screen and (max-width: 461px) {
+            padding: 15px 10px;
+          }
+        }
+      }
+
+      tr {
+        border-top: 1px solid #e0e0e0;
+      }
+
+      td {
+        border-left: 1px solid #e0e0e0;
+        border-right: 1px solid #e0e0e0;
+      }
+
+      tbody tr:nth-child(odd) {
+        background: #f3f3f3;
+      }
+
+      tbody {
+        background: #fff;
+
+        td {
+          padding: 20px 40px;
+          color: #000;
+          font-size: 20px;
+          font-weight: 400;
+          vertical-align: middle;
+
+          @media only screen and (max-width: 992px) {
+            padding: 15px 30px;
+            font-size: 13px;
+          }
+
+          @media only screen and (max-width: 460px) {
+            padding: 15px 10px;
+          }
+        }
+      }
+    }
+
+    .close-award {
+      position: absolute;
+      font-size: 37px;
+      right: 25px;
+      top: 15px;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #878787;
+      cursor: pointer;
+
+      &:hover {
+        color: #004C8F;
+      }
+
+      @media screen and (max-width: 768px) {
+        font-size: 30px;
+        right: 10px;
+        top: -5px;
+      }
+    }
+  }
+}
+
+.pdf-filter-wrap.dropdown-filter {
+  background-color: #fff;
+  border: unset;
+  border-radius: unset;
+  padding: unset;
+  width: 245px;
+  position: relative;
+  margin: 0 auto 15px auto;
+
+  @media screen and (max-width: 768px) {
+    width: 245px;
+  }
+}
+
+.pdf-filter-wrap.dropdown-filter::after {
+  content: '\f078';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 15px;
+  right: 13px;
+  position: absolute;
+  top: 10px;
+  pointer-events: none;
+}
+
+.pdf-filter-wrap.dropdown-filter select {
+  background-color: #fff;
+  color: #333333;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18px;
+  display: inline-block;
+  appearance: none;
+  border: 1px solid #ccc;
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  outline: none;
+  text-transform: capitalize;
+  transition: border-color ease-in-out 0.15s;
+
+  &:focus {
+    border: 1px solid #7ebbec;
+  }
+
+  option {
+    text-transform: capitalize;
+  }
+}
+
+.pdf-data {
+  position: relative;
+  z-index: 5;
+}
+
+.text.pdf-list .cmp-text ul li:nth-child(odd) {
+  background: unset;
+}
+
+.text.pdf-list.grid-list .cmp-text ul li:nth-of-type(4n+1),
+.text.pdf-list.grid-list .cmp-text ul li:nth-of-type(4n+1)+* {
+  background: #f2f2f2;
+}
+
+.text.pdf-list .cmp-text ul li:nth-of-type(4n+1),
+.text.pdf-list .cmp-text ul li:nth-of-type(4n+1)+* {
+  background: #f2f2f2;
+}
+
+.text.pdf-list.grid-list .cmp-text ul li ul li:nth-of-type(4n+1),
+.text.pdf-list.grid-list .cmp-text ul li ul li:nth-of-type(4n+1)+* {
+  background: transparent;
+}
+
+.text.pdf-list .cmp-text ul li ul li:nth-of-type(4n+1),
+.text.pdf-list .cmp-text ul li ul li:nth-of-type(4n+1)+* {
+  background: transparent;
+}
+
+.container.responsivegrid.annual-report-item>.cmp-container .anchor-btn {
+  margin: 0;
+}

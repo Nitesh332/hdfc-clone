@@ -1,0 +1,16 @@
+<section class="bd-aside-reach-us-section">
+    <ul class="bd-aside-reach-us-panel">
+    <sly data-sly-list.item=${resource.children}>
+        <sly data-sly-test="${item.name == 'reachUsField'}">
+          <sly data-sly-list.listItem=${item.children}>
+              <li class="reach-us">
+                <a href="${listItem.iconLink}" target="${listItem.checkNewTab ? '_blank' :'' }" role="link" aria-label="${listItem.altTitle}" class="toolTip" id="${listItem.popupId}">
+                  <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=listItem.mediaIcon}" />
+                  <img src="${listItem.mediaIcon}" alt="${listItem.altTitle}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+                </a>
+              </li>
+            </sly>
+          </sly>
+        </sly>
+    </ul>
+</section>

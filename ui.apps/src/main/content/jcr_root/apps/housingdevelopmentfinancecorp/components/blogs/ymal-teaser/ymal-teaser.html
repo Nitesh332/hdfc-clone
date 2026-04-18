@@ -1,0 +1,32 @@
+<div class="ymal-teaser-comp teaser ymal-teaser ymal-grid-card">
+<sly data-sly-use.ymalTeaserModel="${'com.housingdevelopmentfinancecorp.core.models.BlogsSlingModel' @searchpath=Properties.pagePath,  count=properties.count, related=properties.relatedBlog, featured=properties.featuredBlog, orderBy=properties.orderBy}" />
+<sly data-sly-list.child="${ymalTeaserModel.blogsDataList}">
+  
+    <div class="ymal-teaser-comp teaser ymal-teaser-card">
+      <div class="cmp-teaser">
+        <div class="cmp-teaser__image">
+          <div class="cmp-image">
+            <a class="cmp-teaser__title-link" href=" ${child.url @extension='html'}">
+              <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=child.pageImage}" />
+              <img src="${child.pageImage @ context='text'}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" class="cmp-image__image" itemprop="contentUrl" data-cmp-hook-image="image" alt="${child.pageTitle @ context='text'}">
+            </a>
+          </div>
+        </div>
+        <div class="cmp-teaser__content">
+          <a href="${properties.blogPageLink @ context='text'}">
+            <div class="cmp-teaser__pretitle">${child.categoryText @ context='text'}</div>
+          </a>
+          <h2 class="cmp-teaser__title">
+            <a class="cmp-teaser__title-link" href=" ${child.url @extension='html'}">${child.pageTitle @ context='text'}</a>
+          </h2>
+          <div class="cmp-teaser__description">
+            <p>${child.description @ context='text'}</p>
+          </div>
+          <div class="cmp-teaser__action-container">
+            <a class="cmp-teaser__action-link" href=" ${child.url @extension='html'}">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </sly>
+</div>

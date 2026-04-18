@@ -1,0 +1,30 @@
+<h2 class="page-header"></h2>
+<div class="view-header" data-sly-test="${properties.lspTitle}">
+  <h1 class="lspheadertext">${properties.lspTitle}</h1>
+</div>
+
+<div class="rte lsp-common-text" data-sly-test="${properties.lspParagraph}">
+  <div class="rte-wrap">
+   ${properties.lspParagraph @context='html'}
+  </div>
+ </div>
+
+<div class="lspAlphabets">
+    <div class="view-content">
+      <sly data-sly-list.item=${resource.children}>
+        <sly data-sly-test="${item.name == 'tabsFieldset'}">
+          <sly data-sly-list.listItem=${item.children}>
+            <span>
+                <a role="link" aria-label="${listItem.tabText}" data-lsp="${listItem.tabText @ context='text'}" class="lsphref ${listItem.isActive ? ' is-active' : ''} nolsphref" data-sly-test="${listItem.tabLink == '#'}">${listItem.tabText}</a>
+                <a href="${listItem.tabLink @extension='html'}" role="link" aria-label="${listItem.tabText}" data-lsp="${listItem.tabText @ context='text'}" class="lsphref ${listItem.isActive ? ' is-active' : ''}" data-sly-test="${listItem.tabLink != '#'}">${listItem.tabText}</a>
+            </span>
+          </sly>
+        </sly>
+      </sly>
+      
+    </div>
+</div>
+
+<div class="lspContent">
+    
+</div>

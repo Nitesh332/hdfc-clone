@@ -1,0 +1,127 @@
+.common-block-title {
+
+  &.archive-title {
+
+    h1 {
+      margin-bottom: 15px;
+
+      @media screen and (max-width: 768px) {
+        margin-bottom: 15px;
+      }
+    }
+  }
+
+  h1 {
+    font-size: 50px;
+    margin-top: 40px;
+    margin-bottom: 35px;
+    line-height: 1.27;
+    font-weight: 700;
+    text-align: center;
+
+    @media screen and (max-width: 768px) {
+      font-size: 28px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+  }
+}
+
+.accordion.gray-accordion {
+
+  .cmp-accordion .cmp-accordion__panel .container>.cmp-container {
+    .rte.wup-content {
+
+      .rte-wrap {
+        font-weight: 300;
+  
+        p {
+          font-size: 16px;
+          margin-bottom: 10px;
+          line-height: 1.39;
+
+          .paragraph-ol {
+            padding-left: 20px;
+            display: inline-block;
+          }
+        }
+  
+        a {
+          color: #004C8F;
+  
+          b {
+            font-weight: 600;
+          }
+        }
+  
+        b {
+          font-weight: 700;
+        }
+  
+        ol {
+          list-style: disc;
+          margin-left: 21px;
+  
+          li {
+            font-size: 16px;
+            line-height: 1.39;
+
+            &::marker {
+              color: #004C8F;
+              font-size: 14px;
+            }
+  
+            b {
+              font-weight: 700;
+            }
+
+            ul {
+              list-style: square;
+              margin-top: 9px;
+
+              li {
+                font-size: 16px;
+                padding-bottom: 5px;
+
+                &::marker {
+                  color: #000;
+                  font-size: 13px;
+                }
+              }
+            }
+          }
+        }
+  
+        ul {
+          list-style: square;
+          margin-top: 5px;
+          margin-left: 30px;
+
+  
+          li {
+            padding-bottom: 20px;
+            font-size: 16px;
+            
+            &::marker {
+              color: #004C8F;
+              font-size: 13px;
+            }
+            
+            ul {
+              margin-left: 18px;
+              
+              li {
+                font-size: 16px;
+                
+                &::marker {
+                  color: #000;
+                  font-size: 13px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

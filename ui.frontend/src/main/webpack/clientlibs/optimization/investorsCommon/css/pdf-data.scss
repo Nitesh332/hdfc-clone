@@ -1,0 +1,54 @@
+.pdf-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.pdf-filter-wrap.dropdown-filter {
+  background-color: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 3.5px;
+  padding: 10px 12px 10px 15px;
+  width: 245px;
+  position: relative;
+  margin-bottom: 15px;
+ 
+  @media screen and (max-width: 768px) {
+    width: 215px;
+  }
+}
+
+.pdf-filter-wrap.dropdown-filter::after {
+  content: '\f078';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 12px;
+  right: 10px;
+  position: absolute;
+  top: 17px;
+  pointer-events: none;
+}
+
+.pdf-filter-wrap.dropdown-filter select {
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 600;
+  display: inline-block;
+  appearance: none;
+  border: none;
+  width: 100%;
+  padding-right: 10px;
+  height: 34px;
+  outline: none;
+  text-transform: capitalize;
+
+  option {
+    text-transform: capitalize;
+  }
+}

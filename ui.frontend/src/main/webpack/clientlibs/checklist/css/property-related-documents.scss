@@ -1,0 +1,90 @@
+.container.responsivegrid.property-related-documents {
+
+    >.cmp-container {
+        background-color: #fff;
+        margin: 20px 0px 0;
+        box-shadow: 0 0 30px 0 #0000001f;
+        overflow: hidden;
+        padding: 40px 40px 37px;
+        border-radius: 15px;
+
+        @media only screen and (max-width: 992px) {
+            padding: 30px 20px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            padding: 30px 20px 10px;
+        }
+
+        .property-related-title {
+            .cmp-title__text {
+                font-size: 23px;
+                font-weight: 600;
+                margin: 0 0 30px 0;
+                position: unset;
+                padding: 0 15px;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 20px;
+                }
+            }
+        }
+
+        .property-related-wrap {
+            .cmp-container {
+                display: flex;
+                flex-wrap: wrap;
+
+                @media only screen and (max-width: 992px) {
+                    flex-direction: column;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    padding: 0;
+                }
+
+                .text {
+                    flex: 0 1 49%;
+                    padding: 0 0 30px 20px;
+                    font-size: 18px;
+                    position: relative;
+
+                    @media only screen and (max-width: 768px) {
+
+                        &::before {
+                            top: 0;
+                            font-size: 14px;
+                            content: '';
+                            background: #F0F6FB;
+                            height: 70px;
+                            width: 4px;
+                            position: absolute;
+                            left: 7px;
+                        }
+                    }
+
+                    @media only screen and (max-width: 992px) {
+                        padding: 0 20px 30px 20px;
+                        font-size: 15px;
+                    }
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 14px;
+                    }
+
+                    h5,
+                    h3 {
+                        font-size: 16px;
+                        line-height: 18px;
+                        margin-bottom: 15px;
+                        font-weight: 700;
+
+                        @media only screen and (max-width: 768px) {
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

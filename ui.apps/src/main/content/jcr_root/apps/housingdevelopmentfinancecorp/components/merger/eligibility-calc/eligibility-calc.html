@@ -1,0 +1,117 @@
+<div class="backdrop bd-hidden" id="eligi-backdrop"></div>
+<dialog class="calculator error-modal" id="eligi-modal">
+  <div class="calculator modal-content-div">
+    <p>
+      ${properties.modalText}
+    </p>
+  </div>
+  <div class="calculator modal-btn-div">
+    <button class="calculator modal-close-btn" id="eligi-close">${properties.modalBtnText}</button>
+  </div>
+</dialog>
+
+<div class="calculator-div">
+  <div class="calculator-range-inputs-div">
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="gross-income-range" class="calculator-inp-label">${properties.giLabel}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix" data-sly-test="${properties.giPrefix}">${properties.giPrefix}</span>
+          <input type="text" class="calculator-num-inp" id="gross-income-inp" value="${properties.giValue}" maxlength="11" />
+          <span class="input-suffix" data-sly-test="${properties.giSuffix}">${properties.giSuffix}</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="gross-income-range" min="${properties.giMinVal}" max="${properties.giMaxVal}" step="1" value="${properties.giValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.giMinLabel}</span>
+        <span class="max-inp-amt">${properties.giMaxLabel}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="le-tenure-range" class="calculator-inp-label">${properties.tenureLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="le-tenure-inp" value="${properties.tenureValue}" maxlength="2" />
+          <span class="yr-suffix" data-sly-test="${properties.tenureSuffix}">${properties.tenureSuffix}</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="le-tenure-range" min="${properties.tenureMinVal}" max="${properties.tenureMaxVal}" step="1" value="${properties.tenureValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.tenureMinLabel}</span>
+        <span class="max-inp-amt">${properties.tenureMaxLabel}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="le-rate-range" class="calculator-inp-label">${properties.roiLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="le-rate-inp" value="${properties.roiValue}" maxlength="6" />
+          <span class="input-suffix" data-sly-test="${properties.roiSuffix}">${properties.roiSuffix}</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="le-rate-range" min="${properties.roiMinVal}" max="${properties.roiMaxVal}" step="0.01" value="${properties.roiValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.roiMinLabel}</span>
+        <span class="max-inp-amt">${properties.roiMaxLabel}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="le-emi-range" class="calculator-inp-label">${properties.emiLabel}</label>
+        <div class="num-inp-wrap">
+          <span class="input-prefix">₹</span>
+          <input type="text" class="calculator-num-inp" id="le-emi-inp" value="${properties.emiValue}" maxlength="11" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="le-emi-range" min="${properties.emiMinVal}" max="${properties.emiMaxVal}" step="1" value="${properties.emiValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.emiMinLabel}</span>
+        <span class="max-inp-amt">${properties.emiMaxLabel}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="result-div-wrapper">
+    <div class="result-div">
+      <div class="calculator-result-div">
+        <div class="result-wrap">
+          <label class="result-label">${properties.eligibilityOutputLabel}
+          </label>
+          <span>
+            <div class="result-output main-output" id="eligibility-result">
+              <span class="text-super">₹ </span>11,86,698
+            </div>
+            <a href="${properties.viewDetailsUrl}" class="emi result-details-link"
+                data-sly-test="${properties.viewDetails}">${properties.viewDetails}</a>
+          </span>
+        </div>
+    
+        <div class="result-wrap">
+          <label class="result-label">${properties.emiOutputLabel}
+          </label>
+          <span>
+            <div class="result-output" id="hl-emi-result">
+              <span class="text-super">₹ </span>11,86,698<span class="text-sub">/monthly</span>
+            </div>
+          </span>
+        </div>
+      </div>
+      <div class="result-redirections">
+        <a href="${properties.applyOnlineUrl}" title="${properties.applyOnline}" class="calc-apply-online ${properties.addwidth}" target="${properties.checkNewTabApply ? '_blank' :'' }" data-sly-test="${properties.applyOnline}">${properties.applyOnline}</a>
+        <a href="${properties.letUsContactYouUrl}" title="${properties.letUsContactYou}" class="calc-contact-you" target="${properties.checkNewTabContact ? '_blank' :'' }" data-sly-test="${properties.letUsContactYou}">${properties.letUsContactYou}</a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="calculator-note" data-sly-test="${properties.noteTitle}">${properties.noteTitle}</h3>
+      <div class="calculator-note-info" data-sly-test="${properties.noteContent}">${properties.noteContent @context = 'html'}</div>
+    </div>
+  </div>
+
+</div>
+
+<input type="hidden" value="${properties.datalayerBannerFormName}" name="calFormName">
+<input type="hidden" value="${properties.datalayerBannerFormId}" name="calFormId">

@@ -1,0 +1,24 @@
+<div class="deposit-form-tabs-wrap">
+  <ul class="cmp-tabs__tablist">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'depositTabsFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="cmp-tabs__tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.tabId @ context='text'}">
+              ${listItem.tabTitle}
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>
+<div class="deposit-form-tabs-panel">
+  <sly data-sly-list.itemPanel=${resource.children}>
+    <sly data-sly-test="${itemPanel.name == 'depositTabsFieldset'}">
+      <sly data-sly-list.listItem=${itemPanel.children}>
+        <div class="cmp-tab__panel${listItem.isActive ? ' panel-active' : ''}" id="${listItem.tabId}">
+          <sly data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>

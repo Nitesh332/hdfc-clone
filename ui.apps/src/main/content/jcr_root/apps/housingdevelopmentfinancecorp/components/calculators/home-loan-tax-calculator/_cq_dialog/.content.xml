@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Home Loan Tax Benefit Calculator Component"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <calculatorValues
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <inputTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Input Tabs"
+                                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <principalAmount
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Principal Amount Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <principalAmountLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Principal Amount Label"
+                                                name="./principalAmountLabel"/>
+                                            <principalAmountValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Principal Amount Value"
+                                                name="./principalAmountValue"/>
+                                            <minHiddenPrincipalAmountValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for hidden Principal Amount input"
+                                                name="./minHiddenPrincipalAmountValue"/>
+                                            <maxHiddenPrincipalAmountValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for hidden Principal Amount input"
+                                                name="./maxHiddenPrincipalAmountValue"/>
+                                            <minPrincipalAmountSlider
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for Principal Amount range slider"
+                                                name="./minPrincipalAmountSlider"/>
+                                            <maxPrincipalAmountSlider
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for Principal Amount range slider"
+                                                name="./maxPrincipalAmountSlider"/>
+                                        </items>
+                                    </principalAmount>
+                                    <annualincome
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Annual Income Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <annualincomeLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Annual Income Label"
+                                                name="./annualIncomeLabel"/>
+                                            <annualincomeValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Annual Income Value"
+                                                name="./annualIncomeValue"/>
+                                            <minHiddenannualincomeValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for hidden input Annual Income"
+                                                name="./minHiddenAnnualIncomeValue"/>
+                                            <maxHiddenannualincomeValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for hidden input Annual Income"
+                                                name="./maxHiddenAnnualIncomeValue"/>
+                                            <minannualincomeSlider
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for Annual Income range slider"
+                                                name="./minAnnualIncomeSlider"/>
+                                            <maxannualincomeSlider
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for Annual Income range slider"
+                                                name="./maxAnnualIncomeSlider"/>
+                                        </items>
+                                    </annualincome>
+                                    <tenure
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Tenure Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <tenureLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Tenure Label (in years)"
+                                                name="./tenureLabel"/>
+                                            <tenureValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Tenure Value"
+                                                name="./tenureValue"/>
+                                            <minHiddenTenureValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for hidden input "
+                                                name="./minHiddenTenureValue"/>
+                                            <maxHiddenTenureValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for hidden input "
+                                                name="./maxHiddenTenureValue"/>
+                                            <minTenureSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for tenure range slider"
+                                                name="./minTenureSliderAmt"/>
+                                            <maxTenureSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for tenure range slider"
+                                                name="./maxTenureSliderAmt"/>
+                                        </items>
+                                    </tenure>
+                                    <roi
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Rate of Interest Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <roiLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter rate of interest Label"
+                                                name="./roiLabel"/>
+                                            <roiValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter rate of interest value"
+                                                name="./roiValue"/>
+                                            <minHiddenRoiValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for hidden input "
+                                                name="./minHiddenRoiValue"/>
+                                            <maxHiddenRoiValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for hidden input "
+                                                name="./maxHiddenRoiValue"/>
+                                            <minRoiSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for ROI range slider"
+                                                name="./minRoiSliderAmt"/>
+                                            <maxRoiSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for ROI range slider"
+                                                name="./maxRoiSliderAmt"/>
+                                        </items>
+                                    </roi>
+                                    <otherEmis
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Other EMIs Input"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <emiLabel
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter other EMIs Label"
+                                                name="./emiLabel"/>
+                                            <emiValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter other EMIs Value"
+                                                name="./emiValue"/>
+                                            <minHiddenEmiValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for other EMIs hidden input"
+                                                name="./minHiddenEmiValue"/>
+                                            <maxHiddenEmiValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for other EMIs hidden input"
+                                                name="./maxHiddenEmiValue"/>
+                                            <minEmiSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter minimum value for other EMIs range slider"
+                                                name="./minEmiSliderAmt"/>
+                                            <maxEmiSliderAmt
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter maximum value for other EMIs range slider"
+                                                name="./maxEmiSliderAmt"/>
+                                        </items>
+                                    </otherEmis>
+                                </items>
+                            </inputTab>
+                            <outputTab
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Output Tabs"
+                                sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <taxbeforeloan
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Tax Before Loan Text"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <taxbeforetext
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Tax Before Loan Text"
+                                                name="./taxBeforeLoanText"/>
+                                        </items>
+                                    </taxbeforeloan>
+                                    <taxafterloan
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Tax After Loan Text"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <taxaftertext
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Tax After Loan Text"
+                                                name="./taxAfterLoanText"/>
+                                        </items>
+                                    </taxafterloan>
+                                    <savingloan
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Saving Home loan Text"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <saving
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Saving Home Loan Text"
+                                                name="./savingHomeLoanText"/>
+                                        </items>
+                                    </savingloan>
+                                    <resultRedirections
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Result Redirections"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <forProduct
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                name="./forProduct"
+                                                text="Enable button for Product page EMI calculator"
+                                                value="{Boolean}true"/>
+                                            <applyOnline
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Apply Online text"
+                                                name="./applyOnline"/>
+                                            <applyOnlineUrl
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Enter apply online redirection URL"
+                                                name="./applyOnlineUrl"/>
+                                            <classForForm
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter classname for Instant call back popup"
+                                                name="./classForForm"/>
+                                            <cta-newtab-apply
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Check for redirect to new tab"
+                                                name="./checkNewTabApply"
+                                                text="Check for redirect to new tab"
+                                                value="{Boolean}true"/>
+                                            <letUsContactYou
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="Enter Let us contact you text"
+                                                name="./letUsContactYou"/>
+                                            <letUsContactYouUrl
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                fieldLabel="Enter Let us contact you redirection URL"
+                                                name="./letUsContactYouUrl"/>
+                                            <cta-newtab-contact
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Check for redirect to new tab"
+                                                name="./checkNewTabContact"
+                                                text="Check for redirect to new tab"
+                                                value="{Boolean}true"/>
+                                        </items>
+                                    </resultRedirections>
+                                </items>
+                            </outputTab>
+                            <datalayerName
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Banner Datalayer Text"
+                                sling:resourceType="granite/ui/components/coral/foundation/container"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <columns
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                        margin="{Boolean}true">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <column
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <datalayerBannerFormName
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Banner form name for datalayer"
+                                                        fieldLabel="Datalayer Banner Form Name"
+                                                        name="./datalayerBannerFormName"/>
+                                                    <datalayerBannerFormId
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Banner form id for datalayer"
+                                                        fieldLabel="Datalayer Banner Form Id"
+                                                        name="./datalayerBannerFormId"/>
+                                                </items>
+                                            </column>
+                                        </items>
+                                    </columns>
+                                </items>
+                            </datalayerName>
+                        </items>
+                    </calculatorValues>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

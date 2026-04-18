@@ -1,0 +1,50 @@
+
+<sly  data-sly-use.testModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.bannerData="${testModel.getModelData}" />
+<div class="intro">
+    <div class="card">
+        <h2 class="card-header heading card-banner-title" title="HDFC Bank Home Loan Branch"> HDFC Bank Home Loan Branch </h2>
+        <div class="card-body">
+            <ul class="list-unstyled info-group">
+                <li class="info-card business-name"> <span class="info-icon"> <span
+                            class="sprite-icon intro-icon icn-business"></span> </span>
+                    <div class="info-text"> <span class="info-head">Branch</span> <span>${bannerData.Title}</span> </div>
+                </li>
+                <li class="info-card info-address"> <span class="info-icon"> <span
+                            class="sprite-icon intro-icon icn-address"></span> </span>
+                    <div class="info-text"> <span class="info-head">Address</span> <span><span>
+                        ${bannerData.Address}
+                    </span><br><span><span>${bannerData.City}</span></span><br><span
+                                class="merge-in-next"><span>${bannerData.State}</span><span> -
+                                </span><span>${bannerData.Pincode}</span></span></span> </div>
+                </li>
+                <li class="info-card call-us"> <span class="info-icon"> <span
+                            class="sprite-icon intro-icon icn-phone"></span> </span>
+                    <div class="info-text"> <span class="info-head">Phone No.</span> <a class="hover-hide-url"
+                            onclick="clickEventGa('home_page', 'click_to_call', '274847')" data-href="${bannerData.Telephone}"
+                            style=""> <span>${bannerData.Telephone}</span> </a> </div>
+                </li>
+                <li class="info-card info-card-timing"> <span class="info-icon"> <span
+                            class="sprite-icon intro-icon icn-time"></span> </span>
+                    <ul class="info-text list-unstyled">
+                        <li><span class="info-head">Hours</span></li>
+                        <li class="store-clock intro-hours dropdown">
+                            ${bannerData.Working_Hours}
+                        </li>
+                    </ul>
+                </li>
+                </li>
+            </ul>
+            <sly data-sly-test.url="http://www.google.com/maps/place/${bannerData.LATITUDE},${bannerData.LONGITUDE}"></sly>
+            <sly data-sly-test.newUrl="${bannerData.branchUrl}"></sly>
+            <div class="cta-wrapper">
+                <a target="_blank" data-lat="${bannerData.LATITUDE @ context='text'}"
+                data-lng="${bannerData.LONGITUDE @ context='text'}" rel="noopener" class="direction-office"
+                href="${newUrl ? newUrl : url}">Get Direction</a>
+                <a target="${properties.checkCta ? '_blank' : '_self'}"  data-sly-test="${properties.linkText}" class="review-cta ${properties.linkText ? '' : 'no-icon'} "
+                href="${properties.linkURL}">${properties.linkText}</a>
+            </div>
+        </div>
+    </div>
+</div>
+

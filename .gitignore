@@ -20,9 +20,6 @@ local.properties
 # External tool builders
 .externalToolBuilders/
 
-# Escape dummy_sdk bin folder
-!dispatcher.cloud/test/dummy_sdk/bin
-
 # Locally stored "Eclipse launch configurations"
 *.launch
 
@@ -61,7 +58,6 @@ hs_err_pid*
 
 
 ### Maven ###
-target/
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
@@ -70,6 +66,14 @@ release.properties
 dependency-reduced-pom.xml
 buildNumber.properties
 .mvn/timing.properties
+.classpath
+.project
+.settings/
+target/
+/target/
+*/target/**
+# **/META-INF/
+!.mvn/wrapper/maven-wrapper.jar
 
 
 ### Vault ###
@@ -79,7 +83,9 @@ buildNumber.properties
 ### IntelliJ ###
 .idea/
 *.iml
-
+*.dir
+*.dir/
+.dir/
 
 ### Node.js ###
 
@@ -88,15 +94,26 @@ buildNumber.properties
 
 # NPM
 node_modules/
+package-lock.json
 yarn.lock
 
 # Webpack
 build/
 dist/
-actions/common/
 
 # Frontend Maven Plugin
 node/
+
+# HDFC Home Loan vs code 
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-common
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-contact
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-popups
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-blogcategory
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-checklist
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-investors
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-termsandconditions
+ui.apps/src/main/content/jcr_root/apps/housingdevelopmentfinancecorp/clientlibs/clientlib-blog
+
 
 # Tests
 coverage/
@@ -104,8 +121,9 @@ reports/
 
 # Others
 dispatcher/src/conf.d/variables/default.vars
-ui.tests.wdio/test-module/assets/form/themes/**/*diff.png
-ui.tests.wdio/test-module/assets/form/themes/**/*current.png
 
-# vscode
+#ESLint
+ignore.eslintignore
+ignore.eslintrc.js
+
 .vscode

@@ -13,7 +13,7 @@ module.exports = merge(common, {
                 minimizerOptions: {
                     preset: ['default', {
                         calc: true,
-                        convertValues: true,
+                        convertValues: false,
                         discardComments: {
                             removeAll: true
                         },

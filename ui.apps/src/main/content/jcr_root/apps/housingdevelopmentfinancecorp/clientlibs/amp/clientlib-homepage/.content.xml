@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    jcr:primaryType="cq:ClientLibraryFolder"
+    allowProxy="{Boolean}true"
+    categories="[amp.hdfc.homepage]"
+    embed="[amp.hdfc.common,amp.hdfc.header,amp.hdfc.banner-new,amp.hdfc.instant-home-loan,amp.hdfc.recommendedarticle,amp.hdfc.testimonials,amp.hdfc.floating-menu,amp.hdfc.calculator-tabs,amp.hdfc.footer,amp.hdfc.anchor-btn,amp.hdfc.generic.table]"/>

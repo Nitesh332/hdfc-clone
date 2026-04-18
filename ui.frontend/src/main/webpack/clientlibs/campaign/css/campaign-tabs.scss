@@ -1,0 +1,212 @@
+.campaign-tabs,
+.campaign-tabs-for-lap {
+    position: relative;
+    z-index: 1;
+
+    .cmp-tabs__tablist {
+        padding-left: 0;
+        justify-content: center;
+
+    }
+
+    .cmp-tabs__tab {
+        flex: 1;
+        color: #000;
+        border: none;
+        font-weight: 600;
+        text-align: center;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @media screen and (max-width: 767px) {
+            padding: 12px 12px;
+            font-size: 14px;
+        }
+
+        &.cmp-tabs__tab--active {
+            color: #fff;
+            border:none;
+            cursor: default;
+        }
+    }
+}
+
+.campaign-tabs {
+    .cmp-tabs__tablist {
+        border: 2px solid #cfcfcf;
+        border-bottom: none;
+    }
+
+    .cmp-tabs__tab {
+        background-color: #ebebeb;
+        border-bottom: 1px solid transparent;
+    }
+}
+
+.campaign-tabs-for-lap {
+    .cmp-tabs__tablist {
+        // box-shadow: 0px 3px 12px #646464;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+
+    }
+
+    .cmp-tabs__tab {
+        background-color: #fff;
+        border-bottom: 1px solid #004c8f;
+
+        &:first-child {
+            border-top-left-radius: 5px;
+        }
+
+        &:last-child {
+            border-top-right-radius: 5px;
+        }
+    }
+}
+
+.campaign-light-blue-tabs {
+    .cmp-tabs__tab {
+        &.cmp-tabs__tab--active {
+            background-color: #3370a5;
+        }
+    }
+}
+
+.campaign-dark-blue-tabs {
+    .cmp-tabs__tab {
+        background-color: #002e56;
+        color:#fff;
+        &.cmp-tabs__tab--active {
+            background-color: #fff;
+            color: #004c8f;
+            // border:none;
+            
+        }
+    }
+}
+
+.remove-floating-container {
+    .cmp-container {
+        clear: both;
+        padding-top: 40px;
+
+        @media screen and (max-width: 767px) {
+            padding-top: 25px;
+        }
+    }
+}
+
+.container.responsivegrid.common-lap-core-form-container>.cmp-container .container.responsivegrid.lap-core-form-container.tabs-container {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    box-shadow: 0px 6px 12px #646464;
+
+    @media screen and (max-width: 1400px) {
+        // max-width: 100%;
+        width: 100%;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+        margin-bottom: 40px;
+
+    }
+
+    // @media screen and (max-width: 1399px) {
+    //     max-width: 45%;
+    // }
+    // @media screen and (max-width: 999px) {
+    //     max-width: 100%;
+    // }
+    .red-static-btn .cmp-form-button {
+        margin: 10px 0 15px;
+    }
+}
+
+.container.responsivegrid.common-lap-core-form-container>.cmp-container .container.responsivegrid.lap-core-form-container.scroll-container {
+    max-height: 500px;
+    overflow: auto;
+    box-shadow: none;
+    &::-webkit-scrollbar {
+        width: 7px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: #004c8f;
+        border-radius: .625rem;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: #e5e7eb;
+        border-radius: .625rem;
+    }
+
+    @media screen and (max-width: 1057px) {
+        max-height: unset;
+    }
+}
+
+// .container.responsivegrid.common-lap-core-form-container {
+//     // @media screen and (max-width: 1400px) {
+//     //     max-width: 70%;
+//     // }
+
+//     // @media screen and (max-width: 800px) {
+//     //     max-width: 100%;
+//     // }
+
+// }
+
+ .container.responsivegrid.common-banner-lap-text-container>.cmp-container .rte.hdfc-campaign-banner-txt {
+    @media screen and (max-width: 1350px) {
+        margin: 0px 0 0 5%;
+    }
+
+    @media screen and (max-width: 1057px) {
+        margin: 0 auto;
+    }
+}
+ .container.responsivegrid.common-lap-core-form-container>.cmp-container {
+    @media screen and (max-width: 1350px) {
+        position: absolute;
+        width: auto;
+
+    }
+
+    @media screen and (max-width: 1057px) {
+        position: static;
+        width: 90%;
+
+    }
+}
+
+
+.container.responsivegrid.common-lap-core-form-container>.cmp-container .container.responsivegrid.lap-core-form-container {
+    @media screen and (max-width: 1140px) {
+        width: 100%;
+        max-width: 460px;
+    }
+    @media screen and (max-width: 1056px) {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+.container.responsivegrid.common-banner-lap-text-container>.cmp-container .rte.hdfc-campaign-banner-txt .rte-wrap {
+    @media screen and (max-width: 992px) {
+        left: 20px;
+        right: 20px;
+        max-width: 80%;
+        margin: 0 auto;
+
+    }
+
+}
+.common-lap-banner-main-container:not(.campaign-wrapper-for-form) .container.responsivegrid.common-banner-lap-text-container > .cmp-container .rte.hdfc-campaign-banner-txt .rte-wrap p
+{
+    @media screen and (max-width:768px) {
+        margin: 0 0 0 15%;
+    }
+}

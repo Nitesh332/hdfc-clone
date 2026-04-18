@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Existing Customers Menu"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <exist-custo-title
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldLabel="Existing Customer Menu Title"
+                        name="./ecMenuTitle"/>
+                    <exist-custo-mf
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                        composite="{Boolean}true"
+                        fieldLabel="Existing Customer Main Menu">
+                        <field
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Existing Customer Main Menu"
+                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                            name="./ecMenuFieldset">
+                            <items jcr:primaryType="nt:unstructured">
+                                <column
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <main-menu-link-title
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Main Menu Link Title"
+                                            name="./ecMainMenuLinkTitle"/>
+                                        <cta-text
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Call to action button text"
+                                            name="./ecCtaText"/>
+                                        <cta-link
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                            fieldLabel="Call to action button link"
+                                            name="./ecCtaLink"/>
+                                        <cta-accordion 
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/accordion">
+                                            <items jcr:primaryType="nt:unstructured">
+                                              <extra-container
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Add Extra CTA Section"
+                                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                  <items jcr:primaryType="nt:unstructured">
+                                                      <extra-cta-title
+                                                          jcr:primaryType="nt:unstructured"
+                                                          sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                          fieldLabel="Main Menu Title"
+                                                          name="./extraTitle"/>
+                                                      <extra-cta-text
+                                                          jcr:primaryType="nt:unstructured"
+                                                          sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                          fieldLabel="Call to action button text"
+                                                          name="./extraCtaText"/>
+                                                      <extra-cta-link
+                                                          jcr:primaryType="nt:unstructured"
+                                                          sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                          fieldLabel="Call to action button link"
+                                                          name="./extraCtaLink"/>
+                                                      <extra-target
+                                                          jcr:primaryType="nt:unstructured"
+                                                          sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                          fieldLabel="Set Link Target"
+                                                          name="./extraLink">
+                                                          <items jcr:primaryType="nt:unstructured">
+                                                              <self
+                                                                  jcr:primaryType="nt:unstructured"
+                                                                  text="Same Tab"
+                                                                  value="_self"/>
+                                                              <blank
+                                                                  jcr:primaryType="nt:unstructured"
+                                                                  text="New Tab"
+                                                                  value="_blank"/>
+                                                              <top
+                                                                  jcr:primaryType="nt:unstructured"
+                                                                  text="Top"
+                                                                  value="_top"/>
+                                                              <parent
+                                                                  jcr:primaryType="nt:unstructured"
+                                                                  text="Parent"
+                                                                  value="_parent"/>
+                                                          </items>
+                                                      </extra-target>
+                                                  </items>
+                                                </extra-container>
+                                            </items>
+                                        </cta-accordion>
+                                        <link-target-dd
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                            fieldLabel="Set Link Target"
+                                            name="./outerLink">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <self
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="Same Tab"
+                                                    value="_self"/>
+                                                <blank
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="New Tab"
+                                                    value="_blank"/>
+                                                <top
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="Top"
+                                                    value="_top"/>
+                                                <parent
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="Parent"
+                                                    value="_parent"/>
+                                            </items>
+                                        </link-target-dd>
+                                        <add-separator-cb
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            name="./addSeparator"
+                                            text="Add Separator"
+                                            value="true"/>                                        
+                                        <noFollowExternal
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            name="./noFollowExternal"
+                                            text="Add No Follow for external link"
+                                            value="true"/>
+                                        <sub-menu-mf
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                            composite="{Boolean}true"
+                                            fieldLabel="Existing Customer Sub Menu">
+                                            <field
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Existing Customer Sub Menu"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                                name="./ecSubMenuFieldset">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <column
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                        <items jcr:primaryType="nt:unstructured">
+                                                          <description
+                                                              jcr:primaryType="nt:unstructured"
+                                                              sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                                              fieldLabel="Sub Menu Content"
+                                                              name="./ecContent"
+                                                              useFixedInlineToolbar="{Boolean}true">
+                                                              <rtePlugins jcr:primaryType="nt:unstructured">
+                                                                  <format
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="bold,italic"/>
+                                                                  <justify
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="-"/>
+                                                                  <links
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="modifylink,unlink"/>
+                                                                  <lists
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="*"/>
+                                                                  <misctools jcr:primaryType="nt:unstructured">
+                                                                      <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                                                          <chars jcr:primaryType="nt:unstructured">
+                                                                              <default_copyright
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  entity="&amp;copy;"
+                                                                                  name="copyright"/>
+                                                                              <default_euro
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  entity="&amp;euro;"
+                                                                                  name="euro"/>
+                                                                              <default_registered
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  entity="&amp;reg;"
+                                                                                  name="registered"/>
+                                                                              <default_trademark
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  entity="&amp;trade;"
+                                                                                  name="trademark"/>
+                                                                          </chars>
+                                                                      </specialCharsConfig>
+                                                                  </misctools>
+                                                                  <styles
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="*">
+                                                                      <styles jcr:primaryType="nt:unstructured">
+                                                                          <new-badge
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              cssName="new-badge"
+                                                                              text="Add New Badge"/>
+                                                                      </styles>
+                                                                  </styles>
+                                                                  <paraformat
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="*">
+                                                                      <formats jcr:primaryType="nt:unstructured">
+                                                                          <default_p
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Paragraph"
+                                                                              tag="p"/>
+                                                                          <default_h1
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Heading 1"
+                                                                              tag="h1"/>
+                                                                          <default_h2
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Heading 2"
+                                                                              tag="h2"/>
+                                                                          <default_h3
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Heading 3"
+                                                                              tag="h3"/>
+                                                                          <default_h4
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Heading 4"
+                                                                              tag="h4"/>
+                                                                          <default_h5
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Heading 5"
+                                                                              tag="h5"/>
+                                                                          <default_h6
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Heading 6"
+                                                                              tag="h6"/>
+                                                                          <default_blockquote
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Quote"
+                                                                              tag="blockquote"/>
+                                                                          <default_pre
+                                                                              jcr:primaryType="nt:unstructured"
+                                                                              description="Preformatted"
+                                                                              tag="pre"/>
+                                                                      </formats>
+                                                                  </paraformat>
+                                                                  <table
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="-">
+                                                                      <hiddenHeaderConfig
+                                                                          jcr:primaryType="nt:unstructured"
+                                                                          hiddenHeaderClassName="cq-wcm-foundation-aria-visuallyhidden"
+                                                                          hiddenHeaderEditingCSS="cq-RichText-hiddenHeader--editing"/>
+                                                                  </table>
+                                                                  <tracklinks
+                                                                      jcr:primaryType="nt:unstructured"
+                                                                      features="*"/>
+                                                              </rtePlugins>
+                                                              <uiSettings jcr:primaryType="nt:unstructured">
+                                                                  <cui jcr:primaryType="nt:unstructured">
+                                                                      <inline
+                                                                          jcr:primaryType="nt:unstructured"
+                                                                          toolbar="[format#bold,format#italic,format#underline,#justify,#lists,links#modifylink,links#unlink,#styles,#paraformat]">
+                                                                          <popovers jcr:primaryType="nt:unstructured">
+                                                                              <justify
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  items="[justify#justifyleft,justify#justifycenter,justify#justifyright]"
+                                                                                  ref="justify"/>
+                                                                              <lists
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  items="[lists#unordered,lists#ordered,lists#outdent,lists#indent]"
+                                                                                  ref="lists"/>
+                                                                              <paraformat
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  items="paraformat:getFormats:paraformat-pulldown"
+                                                                                  ref="paraformat"/>
+                                                                              <styles
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  items="styles:getStyles:styles-pulldown"
+                                                                                  ref="styles"/>
+                                                                          </popovers>
+                                                                      </inline>
+                                                                      <dialogFullScreen
+                                                                          jcr:primaryType="nt:unstructured"
+                                                                          toolbar="[format#bold,format#italic,format#underline,justify#justifyleft,justify#justifycenter,justify#justifyright,lists#unordered,lists#ordered,lists#outdent,lists#indent,links#modifylink,links#unlink,table#createoredit,#paraformat,image#imageProps]">
+                                                                          <popovers jcr:primaryType="nt:unstructured">
+                                                                              <paraformat
+                                                                                  jcr:primaryType="nt:unstructured"
+                                                                                  items="paraformat:getFormats:paraformat-pulldown"
+                                                                                  ref="paraformat"/>
+                                                                          </popovers>
+                                                                      </dialogFullScreen>
+                                                                      <tableEditOptions
+                                                                          jcr:primaryType="nt:unstructured"
+                                                                          toolbar="[table#insertcolumn-before,table#insertcolumn-after,table#removecolumn,-,table#insertrow-before,table#insertrow-after,table#removerow,-,table#mergecells-right,table#mergecells-down,table#mergecells,table#splitcell-horizontal,table#splitcell-vertical,-,table#selectrow,table#selectcolumn,-,table#ensureparagraph,-,table#modifytableandcell,table#removetable,-,undo#undo,undo#redo,-,table#exitTableEditing,-]"/>
+                                                                  </cui>
+                                                              </uiSettings>
+                                                          </description>
+                                                        </items>
+                                                    </column>
+                                                </items>
+                                            </field>
+                                        </sub-menu-mf>
+                                    </items>
+                                </column>
+                            </items>
+                        </field>
+                    </exist-custo-mf>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

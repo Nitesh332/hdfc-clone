@@ -1,0 +1,71 @@
+<style data-sly-test="${wcmmode.edit}">
+  .quicklinks-menu {
+    position: static;
+  }
+</style>
+
+<div id="block-floatingmenu" class="quicklinks-menu" data-sly-test="${pageProperties.hideFloatingMenu != 'true'}">
+  <div class="field">
+    <div class="field--item">
+      <div class="inner-wrapper">
+        <ul class="menu nav">
+          <li class="desktop-menu">
+            <ul class="menu">
+
+              <sly data-sly-list.floatMf=${resource.children}>
+                <sly data-sly-test="${floatMf.name == 'floatIcons'}">
+                  <sly data-sly-list.floatItem=${floatMf.children}>
+                      <li id="${floatItem.floatId}" class="animate-li ${floatItem.floatClass}" title="${floatItem.floatText}" data-sly-test.animateTest="${floatItem.animate}">
+                        <a title="${floatItem.floatText}" target="${floatItem.linkTarget}"
+                          href="${floatItem.floatLink}">
+                          <span class="float-icon">
+                            <sly data-sly-use.floatAnim="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=floatItem.floatIconPath}" />
+                            <img src="${floatItem.floatIconPath}" width="${floatAnim.imageWidth}" height="${floatAnim.imageLength}" alt="${floatItem.floatIconAltText}">
+                          </span>
+                          <span>${floatItem.floatText}</span>
+                        </a>
+                        <input type="hidden" value="${floatItem.datalayerBannerFormName}"
+                          class="for-datalayer-formname">
+                        <input type="hidden" value="${floatItem.datalayerBannerFormId}" class="for-datalayer-formid">
+                      </li>
+                      <li id="${floatItem.floatId}" class="no-animate ${floatItem.floatClass}" title="${floatItem.floatText}" data-sly-test="${!animateTest}">
+                        <a title="${floatItem.floatText}" target="${floatItem.linkTarget}"
+                          href="${floatItem.floatLink}">
+                          <span class="float-icon">
+                            <sly data-sly-use.floatBasic="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=floatItem.floatIconPath}" />
+                            <img src="${floatItem.floatIconPath}" alt="${floatItem.floatIconAltText}" width="${floatBasic.imageWidth}" height="${floatBasic.imageLength}">
+                          </span>
+                          <span>${floatItem.floatText}</span>
+                        </a>
+                      </li>
+                  </sly>
+                </sly>
+              </sly>
+            </ul>
+          </li>
+
+          <li class="mobile-menu">
+            <ul class="menu">
+              <sly data-sly-list.floatMfMobile=${resource.children}>
+                <sly data-sly-test="${floatMfMobile.name == 'floatIcons'}">
+                  <sly data-sly-list.floatItem=${floatMfMobile.children}>
+                      <li id="${floatItem.floatId}" class="float-mobile ${floatItem.floatClass}" title="${floatItem.floatText}" data-sly-test.testMobile="${floatItem.showMobile}">
+                        <a title="${floatItem.floatText}" target="${floatItem.linkTarget}"
+                          href="${floatItem.floatLink}">
+                          <span class="float-icon">
+                            <sly data-sly-use.floatMob="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=floatItem.floatIconPath}" />
+                            <img src="${floatItem.floatIconPath}" alt="${floatItem.floatIconAltText}" width="${floatMob.imageWidth}" height="${floatMob.imageLength}">
+                          </span>
+                          <span>${floatItem.floatText}</span>
+                        </a>
+                      </li>
+                  </sly>
+                </sly>
+              </sly>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,32 @@
+  <style data-sly-test="${wcmmode.edit}">
+    .accordion-panel-heading-box .nested-accordion-collapsed-panel .accordion-panel-collapsed {
+      display: block;
+    }
+  </style>
+
+<div class="nested-accordion-wrap">
+  <div class="accordion-panel-box">
+    <sly data-sly-list.accordionItem=${resource.children}>
+      <sly data-sly-test="${accordionItem.name == 'accordionItemFieldset'}">
+        <sly data-sly-list.accordionItemList=${accordionItem.children}>
+          <div class="accordion-panel-heading-box" data-target="${accordionItemList.accordionId @ context='text'}">
+            <div class="accordion-panel-heading">
+              <div>
+                <h2 class="accordion-panel-title" data-sly-element="${accordionItemList.type}">${accordionItemList.panelTitle}</h2>
+                <p class="accordion-panel-desc">${accordionItemList.panelDesc}</p>
+              </div>
+              <span class="accord-icon-toggle"></span>
+            </div>
+            <div class="nested-accordion-collapsed-panel">
+              <div class="accordion-panel-collapsed" id="${accordionItemList.accordionId}">
+                <sly
+                  data-sly-resource="${accordionItemList.accordionId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}">
+                </sly>
+              </div>
+            </div>
+          </div>
+        </sly>
+      </sly>
+    </sly>
+  </div>
+</div>

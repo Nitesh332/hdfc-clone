@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+  xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+  xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+  jcr:primaryType="nt:unstructured"
+  jcr:title="Banner"
+  sling:resourceType="cq/gui/components/authoring/dialog">
+  <content
+    jcr:primaryType="nt:unstructured"
+    sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+    <items jcr:primaryType="nt:unstructured">
+      <column
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+          <cfPath
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+            fieldLabel="Enter Content Fragment Path"
+            name="./cfPath" />
+          <title
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+            fieldLabel="Enter Instant Home Loan Title"
+            name="./hlTitle" />
+          <cta-one-accordion
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/coral/foundation/accordion">
+            <items jcr:primaryType="nt:unstructured">
+              <cta-container
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Author First CTA"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                  <cta-text
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA Text"
+                    name="./ctaTitle" />
+                  <cta-link
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                    fieldLabel="Enter CTA Link"
+                    name="./ctaLink" />
+                  <cta-class
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA Class (For Styling)"
+                    name="./ctaClass" />
+                  <cta-id
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA ID"
+                    name="./ctaId" />
+                  <cta-newtab
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                    fieldDescription="Check for redirect to new tab"
+                    name="./checkNewTab"
+                    text="Check for redirect to new tab"
+                    value="{Boolean}true" />
+                </items>
+              </cta-container>
+            </items>
+          </cta-one-accordion>
+          <cta-two-accordion
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/coral/foundation/accordion">
+            <items jcr:primaryType="nt:unstructured">
+              <cta-two-container
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Author Second CTA"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                  <cta-text
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA Text"
+                    name="./ctaTitleTwo" />
+                  <cta-link
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                    fieldLabel="Enter CTA Link"
+                    name="./ctaLinkTwo" />
+                  <cta-class
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA Class (For Styling)"
+                    name="./ctaClassTwo" />
+                  <cta-id
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/textfield"
+                    fieldLabel="Enter CTA ID"
+                    name="./ctaIdTwo" />
+                  <cta-newtab
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                    fieldDescription="Check for redirect to new tab"
+                    name="./checkNewTabTwo"
+                    text="Check for redirect to new tab"
+                    value="{Boolean}true" />
+                </items>
+              </cta-two-container>
+            </items>
+          </cta-two-accordion>
+        </items>
+      </column>
+    </items>
+  </content>
+</jcr:root>

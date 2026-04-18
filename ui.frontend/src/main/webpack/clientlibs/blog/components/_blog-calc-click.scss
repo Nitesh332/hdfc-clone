@@ -1,0 +1,46 @@
+.bd-aside-calc-section {
+  color: #607683;
+}
+
+.bd-aside-calc-info {
+  display: flex;
+  padding: 20px 0px 0px;
+  margin: 0 0 30px;
+  @media screen and (max-width:768px) {
+    padding: 0;
+  }
+}
+
+.bd-aside-calc-info > img {
+  display: inline;
+  width: 70px;
+  margin-right: 10px;
+}
+
+.bd-aside-calc-info > p{
+  font-size: 15px;
+  color: #607683;
+  padding: 7px 0 0;
+  margin: 0;
+  line-height: 19px;
+}
+
+.bd-aside-calc-list li {
+  margin-bottom: 20px;
+  line-height: 19px;
+}
+
+.bd-aside-calc-list li:last-child {
+  margin-bottom: 40px;
+}
+
+.bd-aside-calc-list li a {
+  font-size: 16px;
+  color: #607683;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+}
+
+.bd-aside-calc-list li > a:hover {
+  color: #90cbdb;
+}

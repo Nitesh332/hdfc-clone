@@ -1,0 +1,160 @@
+<footer class="footer">
+    <div class="footerWrapper">
+        <div class="boxContainer">
+            <div class="footerSection footerTop">
+              <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.footerLogo}" />
+                <img src="${properties.footerLogo}" alt="footer-logo" class="logoInFooter" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" loading="lazy">
+                <div class="mainRedirectSection">
+                    <sly data-sly-list.footerLinks="${resource.children}">
+                        <sly data-sly-test="${footerLinks.name == 'redirectionList'}">
+                            <sly data-sly-list.footerLinksItem="${footerLinks.children}">
+                                <div class="wrapLists ${footerLinksItem.enterClassName}">
+                                    <sly data-sly-list.footerUlItem="${footerLinksItem.children}">
+                                        <sly data-sly-test="${footerUlItem.name == 'wrapListMultifield'}">
+                                            <sly data-sly-list.footerUlWrapItems="${footerUlItem.children}">
+                                                <ul class="boldHead accordion">
+                                                    <h4>${footerUlWrapItems.liItemText}</h4>
+                                                    <ul class="accordianShow panel">
+                                                        <sly
+                                                            data-sly-list.footerInsideLinks="${footerUlWrapItems.children}">
+                                                            <sly
+                                                                data-sly-test="${footerInsideLinks.name == 'innerItemsMultifield'}">
+                                                                <sly
+                                                                    data-sly-list.footerInsideLinksItem="${footerInsideLinks.children}">
+                                                                    <li>
+                                                                        <a id="${footerInsideLinksItem.linkId}"
+                                                                            href="${footerInsideLinksItem.innerLiItemUrl}"
+                                                                            target="${footerInsideLinksItem.checkForNew ? '_blank' :'' }"
+                                                                            title="${footerInsideLinksItem.liItemText}">${footerInsideLinksItem.liItemText}
+                                                                        </a>
+                                                                    </li>
+                                                                </sly>
+                                                            </sly>
+                                                        </sly>
+                                                    </ul>
+                                                    <ul class="boldHead downloadApp"
+                                                        data-sly-test="${footerUlWrapItems.checkForDownloadApp}">
+                                                        <h4>${properties.downloadApp}</h4>
+                                                        <ul class="storeToInstall">
+                                                            <sly data-sly-list.platformMobile="${resource.children}">
+                                                                <sly data-sly-test="${platformMobile.name == 'platformList'}">
+                                                                    <sly
+                                                                        data-sly-list.platformItems="${platformMobile.children}">
+                                                                        <li>
+                                                                            <a href="${platformItems.redirectToStore}"
+                                                                                target="_blank" rel="noopener">
+                                                                                <picture>
+                                                                                  <sly data-sly-use.platImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=platformItems.redirectAppImage}" />
+                                                                                    <img data-src="${platformItems.redirectAppImage @ context='uri'}"
+                                                                                    width="${platImg.imageWidth}" height="${platImg.imageLength}"
+                                                                                        class="lozad"
+                                                                                        alt="${platformItems.redirectAppImageAlt}">
+                                                                                </picture>
+                                                                            </a>
+                                                                        </li>
+                                                                    </sly>
+                                                                </sly>
+                                                            </sly>
+                                                        </ul>
+                                                    </ul>
+                                                </ul>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </div>
+                            </sly>
+                        </sly>
+                    </sly>
+                    <ul class="supportTab">
+                        <h4>${properties.supportText}</h4>
+                        <ul class="iconWithEnquiry">
+                            <sly data-sly-list.supportTabList="${resource.children}">
+                                <sly data-sly-test="${supportTabList.name == 'supportTabListField'}">
+                                    <sly data-sly-list.supportTabListItem="${supportTabList.children}">
+                                        <li>
+                                            <p>${supportTabListItem.supportTextMain}</p>
+                                            <a href="${supportTabListItem.supportTextUrl}" class="needHelpPart"
+                                                target="_blank" rel="noopener">
+                                                <sly data-sly-use.supportImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=supportTabListItem.supportTextIcon}" />
+                                                <img class="lozad" data-src="${supportTabListItem.supportTextIcon @ context='uri'}"
+                                                width="${supportImg.imageWidth}" height="${supportImg.imageLength}"
+                                                    alt="${supportTabListItem.supportIconAlt}">
+                                                <span>${supportTabListItem.supportTextValue}</span>
+                                            </a>
+                                        </li>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </ul>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="footerBottom">
+            <div class="boxContainer">
+                <div class="bottomEnquiryFooter">
+                    <div class="boldHead downloadApp" data-sly-test="${properties.downloadApp}">
+                        <h4>${properties.downloadApp}</h4>
+                        <ul class="storeToInstall">
+                            <sly data-sly-list.platform="${resource.children}">
+                                <sly data-sly-test="${platform.name == 'platformList'}">
+                                    <sly data-sly-list.platformItems="${platform.children}">
+                                        <li>
+                                            <a href="${platformItems.redirectToStore}" target="_blank" rel="noopener">
+                                                <picture>
+                                                  <sly data-sly-use.mobilePlat="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=platformItems.redirectAppImage}" />
+                                                    <img class="lozad" data-src="${platformItems.redirectAppImage @ context='uri'}"
+                                                    width="${mobilePlat.imageWidth}" height="${mobilePlat.imageLength}"
+                                                        alt="${platformItems.redirectAppImageAlt}">
+                                                </picture>
+                                            </a>
+                                        </li>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mobileViewFooterBottom">
+                    <div class="copyrightSection">
+                        ${properties.copyrightRte @ context = 'html'}
+                    </div>
+                    <div class="followUsLinks">
+                        <p>${properties.followUsText}</p>
+                        <ul>
+                            <sly data-sly-list.socialMediaLinks="${resource.children}">
+                                <sly data-sly-test="${socialMediaLinks.name == 'socialMediaLinksList'}">
+                                    <sly data-sly-list.socialMediaLinksItems="${socialMediaLinks.children}">
+                                        <li>
+                                            <a href="${socialMediaLinksItems.socialMediaIconUrl}" target="_blank"
+                                                rel="noopener">
+                                                <sly data-sly-use.socialImg="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=socialMediaLinksItems.socialMediaIcon}" />
+                                                <img class="lozad" data-src="${socialMediaLinksItems.socialMediaIcon @ context='uri'}"
+                                                width="${socialImg.imageWidth}" height="${socialImg.imageLength}"
+                                                    role="link" aria-label="${socialMediaLinksItems.socialMediaIconAlt}"
+                                                    alt="${socialMediaLinksItems.socialMediaIconAlt}">
+                                                <span
+                                                    style="display:none;">${socialMediaLinksItems.socialMediaIconAlt}</span>
+                                            </a>
+                                        </li>
+                                    </sly>
+                                </sly>
+                            </sly>
+                        </ul>
+                    </div>
+                    <div class="takeToTopRedirect">
+                        <a class="backToTop" href="${properties.backToTopRedirect}" role="link"
+                            aria-label="${properties.backToTopText}">
+                            <sly data-sly-use.backToTopIcon="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.backToTopIcon}" />
+                            <img class="lozad" data-src="${properties.backToTopIcon @ context='uri'}" width="${backToTopIcon.imageWidth}" height="${backToTopIcon.imageLength}" alt="${properties.backToTopAltText}">
+                            ${properties.backToTopText}</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</footer>
+<div class="loan-modal-backdrop backdrop-hidden"></div>

@@ -1,0 +1,15 @@
+<div class="videos-teaser" data-toggle="modal" data-target="${properties.youtubeTarget @ context='text'}" data-src="https://www.youtube.com/embed/${properties.youtubeIframe @ context='text'}?autoplay=1">
+  <div class="cmp-teaser">
+    <div class="cmp-teaser__image">
+      <div class="cmp-image">
+        <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.imagePath}" />
+        <img class="cmp-image__image lozad" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" data-src="${properties.imagePath @ context='uri'}" alt="${properties.imageAltText}">
+      </div>
+    </div>
+    <div class="cmp-teaser__content"> 
+      <div class="cmp-teaser__description">
+        <a href="${properties.videoLink @context='text'}" role="link" aria-label="${properties.videoTitle}" title="${properties.videoTitle}">${properties.videoTitle}</a>
+      </div>
+    </div>
+  </div>
+</div>

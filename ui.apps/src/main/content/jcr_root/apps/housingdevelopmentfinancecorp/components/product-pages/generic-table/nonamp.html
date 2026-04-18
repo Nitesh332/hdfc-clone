@@ -1,0 +1,13 @@
+<div class="generic-rates-table">
+  <p class="tableHeading" data-sly-test="${properties.tableHeading}" data-sly-element="${properties.type}">${properties.tableHeading @context = 'html'}</p>
+  <div class="table-rte" id="${properties.tableId}">
+    ${properties.tableRte @context = "html"}
+  </div>
+  <div class="tableDisclaimer" data-sly-test="${properties.tableDisclaimer}">
+    ${properties.tableDisclaimer @context = "html"}
+  </div>
+  <div class="action get-custom-quote" data-sly-test="${properties.customQuoteBtn}">
+    <a title="${properties.customQuoteBtn}" href="${properties.getQuoteBtnUrl}"
+      class="custom-quote-btn ${properties.btnClass}">${properties.customQuoteBtn}</a>
+  </div>
+</div>

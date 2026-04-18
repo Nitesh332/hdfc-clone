@@ -1,0 +1,6 @@
+  <sly data-sly-template.title="${@ teaser}">
+    <h5 class="cmp-teaser__title" data-sly-test.title="${teaser.title}" data-sly-element="${teaser.titleType}">
+        <a class="cmp-teaser__title-link" href="${teaser.linkURL}"
+           data-cmp-clickable="${teaser.data ? true : false @ context='attribute'}" data-sly-unwrap="${!teaser.linkURL || teaser.titleLinkHidden}">${title}</a>
+    </h5>
+</sly>

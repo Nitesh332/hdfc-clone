@@ -1,0 +1,405 @@
+.intro {
+    color: #000;
+    height: 100%;
+    min-height: 372px
+}
+
+.intro a {
+    color: #000
+}
+
+.intro .direction-office {
+    font-weight: 600;
+    color: #004C8F;
+    cursor: pointer;
+    outline: 0;
+    margin-right: 20px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    padding-bottom:15px;
+    align-items: baseline;
+
+    &::after {
+        content: "\f061";
+        font-family: "Font Awesome 6 Free";
+        font-size: 0.75em;
+        font-weight: 900;
+        margin: 0 0 0 8px;
+        color: #004C8F;
+        transition: all 0.5s ease-in-out 0s;
+    }
+    &:hover{
+        &::after{
+            margin-left:16px;
+        }
+    }
+
+    &.no-icon{  
+        &::after {
+            content:unset
+        }
+    }
+}
+
+.intro .card-body {
+    padding: 0 10px
+}
+
+@media (max-width: 1024px) {
+    .intro .card-body {
+        padding: 0
+    }
+
+    .intro .card-body .category-services,
+    .intro .card-body .info-card {
+        padding: 0 10px
+    }
+
+    .intro .card-body .category-services {
+        padding: 10px
+    }
+
+    .intro .card-body .call-direction {
+        padding: 0;
+        margin-bottom: 22px
+    }
+}
+
+.intro .card {
+    background: #fff;
+    min-height: 100%;
+    box-shadow: 1px 3px 4px #cccbcb;
+    border-radius: 6px;
+    position: relative;
+    border-radius: 6px
+}
+
+.intro .card-banner-title {
+    font-size: 18px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    background: #0e478a;
+    color: #fff;
+    border-radius: 6px 6px 0 0;
+    // font-family: "opensanssemibold"
+}
+
+.intro .info-head,
+.intro ul.info-text li:first-child {
+    flex: 95px 0 0;
+    position: relative
+}
+
+.intro ul.info-text li.store-clock {
+    width: calc(100% - 95px)
+}
+
+.intro .info-head::after {
+    content: ":";
+    float: right;
+    padding-right: 12px
+}
+
+.intro .info-icon {
+    display: none
+}
+
+.intro .info-text {
+    display: flex;
+    vertical-align: middle
+}
+
+.intro .info-card {
+    margin-bottom: 10px;
+    display: inline-block;
+    width: 100%
+}
+
+.intro .info-card.info-address .info-icon {
+    vertical-align: top
+}
+
+.intro .info-icon {
+    padding-right: 10px
+}
+
+.intro .category-services {
+    position: absolute;
+    width: 100%;
+    bottom: 40px;
+    left: 0;
+    padding: 12px
+}
+
+.intro .contact-office {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    border-radius: 0 0 6px 6px;
+    background-color: #0e478a;
+    color: #fff;
+    font-size: 14px;
+    padding: 10px 0;
+    text-align: center;
+    width: 100%;
+    z-index: 99999
+}
+
+@media (max-width: 1024px) {
+    .intro .contact-office {
+        left: unset;
+        bottom: unset;
+        position: static
+    }
+}
+
+.intro .contact-office .contact-office-rel {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.intro .contact-office .contact-trg {
+    cursor: pointer;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.intro .contact-office .contact-trg.active .cta-mob-list::after {
+    transform: rotate(224deg);
+    -webkit-transform: rotate(224deg);
+    margin-top: 0
+}
+
+.intro .contact-office .cta-mob-list {
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    display: inline-flex;
+    margin-left: 10px;
+    transform: rotate(0);
+    -webkit-transform: rotate(0);
+    -webkit-transform: rotate(0);
+    align-items: center;
+    justify-content: center;
+    cursor: pointer
+}
+
+.intro .contact-office .cta-mob-list::after {
+    content: "";
+    border: solid #0a5ca6;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 2px;
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    margin-top: -2px;
+    cursor: pointer
+}
+
+.intro .contact-office .contact-branch-list {
+    position: absolute;
+    left: 0;
+    top: 28px;
+    width: 100%;
+    background: #0a5ca6;
+    padding: 3px 0;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    z-index: 99999;
+    display: none
+}
+
+.intro .contact-office .contact-branch-list.showlist {
+    display: flex
+}
+
+.intro .contact-office .contact-branch-list span.branch-manager {
+    flex: 0 0 100%;
+    color: #fff;
+    font-size: 14px;
+    padding: 12px 0;
+    text-align: center;
+    border-bottom: 1px solid #fff;
+    cursor: auto
+}
+
+.intro .contact-office .contact-branch-list span.branch-manager:last-child {
+    border: none
+}
+
+.intro .contact-office .contact-branch-list .contact-btn {
+    padding: 7px 0 !important
+}
+
+.intro .contact-office .contact-branch-list .contact-btn img {
+    cursor: pointer
+}
+
+.store-clock button {
+    border: 0;
+    background: 0 0;
+    margin-left: 6px;
+    font-size: 14px;
+    padding-right: 0;
+    font-family: opensans, arial
+}
+
+@media (max-width: 375px) {
+    .store-clock button {
+        display: block;
+        margin-left: 0;
+        padding-left: 0
+    }
+}
+
+.intro .info-card-timing .info-text {
+    flex-wrap: wrap
+}
+
+.intro-hours li {
+    margin-bottom: 5px;
+    font-size: 13px
+}
+
+.intro-hours .first-text,
+.intro-hours .info-text {
+    display: table-cell
+}
+
+.intro-hours .first-text {
+    min-width: 38px
+}
+
+.intro-hours .arrow-btn {
+    position: relative;
+    cursor: pointer
+}
+
+.intro-hours .arrow-btn::after {
+    content: " ";
+    position: absolute;
+    right: -12px;
+    top: 7px;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 7px solid #000
+}
+
+.intro-hours .dropdown-list {
+    list-style: none;
+    z-index: 999999;
+    min-width: 180px;
+}
+
+.intro-hours .dropdown-list {
+    display: none;
+}
+
+.intro-hours.active .dropdown-list {
+    display: block;
+}
+
+.weekly_off {
+    margin-left: 95px;
+    color: #eb1c24;
+    width: 100%
+}
+
+.intro .call-direction {
+    display: none;
+    background: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin-bottom: 18px
+}
+
+.intro .call-direction a {
+    color: #fff;
+    padding: 5px;
+    font-size: 13px;
+    -ms-flex-preferred-size: 100%;
+    flex-basis: 100%;
+    text-align: center
+}
+
+.intro .call-direction a:last-child {
+    border-right: 0
+}
+
+.intro .call-direction a.action-call {
+    background: #ed1b24;
+    margin-right: 2px
+}
+
+.intro .call-direction a.action-direction {
+    background: #1a73e9
+}
+
+.intro .call-direction a span {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 4px;
+    text-transform: uppercase;
+    font-size: 14px
+}
+
+.intro .call-direction .sprite-icon {
+    width: 24px;
+    height: 24px
+}
+
+.intro .call-direction .sprite-icon.cta-phone {
+    background-position: -174px -406px
+}
+
+.intro .call-direction .sprite-icon.cta-direction {
+    background-position: -174px -441px
+}
+.cta-wrapper
+{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 15px;
+    align-items: baseline;
+    padding-bottom: 15px;
+    @media screen and (max-width:580px) {
+        gap:10px
+    }
+
+}
+.card-body a.review-cta{
+    padding: 10px 20px;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #004c8f;
+    border: 1px solid #004c8f;
+    font-weight: 600;
+    text-align: center;
+    line-height: 20px;
+    transition: all 0.3s ease-in-out;
+    &:hover{
+        background-color: #004c8f;
+        color: #fff;
+    }
+
+}
+.branch-breadcrumb{
+    .cmp-breadcrumb__item{
+        span{
+            text-transform: uppercase;
+        }
+    }
+}

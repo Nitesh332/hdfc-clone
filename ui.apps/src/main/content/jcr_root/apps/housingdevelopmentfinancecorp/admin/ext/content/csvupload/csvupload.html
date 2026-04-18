@@ -1,0 +1,341 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coral UI Form</title>
+    <link rel="stylesheet" href="/etc.clientlibs/coral-commons/clientlibs/coralui3.min.css">
+    <style>
+        .error-message {
+            color: red;
+            font-size: 12px;
+        }
+                 #submitButton,#pageSubmitButton{
+            margin-top:20px;
+        }
+                .file-container{
+            display: flex;
+            align-items: center;
+            gap:10px;
+        }
+    </style>
+</head>
+<div class="loader-container" style="display:none">
+<coral-wait size="M" centered>
+</coral-wait>
+</div>
+<div class="container">
+
+    <coral-tabview>
+        <coral-tablist target="coral-demo-panel-1">
+            <coral-tab>CSV Upload</coral-tab>
+        </coral-tablist>
+        <coral-panelstack id="coral-demo-panel-1">
+            <coral-panel class="coral-Well">
+                <form id="hdfcPwsCsvForm">
+                    <label id="label-aligned-1" class="coral-Form-fieldlabel">Root Path</label>
+                    <foundation-autocomplete class="coral-Form-field" id="rootPath"
+                        data-cq-msm-lockable="cq:redirectPath" placeholder="Enter Root Path" name="./cq:redirectTarget"
+                        pickersrc="/mnt/overlay/granite/ui/content/coral/foundation/form/pathfield/picker.html{value}?_charset_=utf-8&amp;root=%2fcontent&amp;filter=hierarchyNotFile&amp;selectionCount=single"
+                        labelledby="label_rootPath">
+                        <div class="foundation-autocomplete-inputgroupwrapper">
+                            <div class="coral-InputGroup">
+                                <input is="coral-textfield" class="coral3-Textfield coral-InputGroup-input"
+                                    autocomplete="off" placeholder="" name="rootPath" id="coral-id-8" aria-labelledby=""
+                                    aria-expanded="" aria-label="" aria-invalid="false" aria-controls
+                                    aria-autocomplete="none"
+                                    value="/content/dam/housingdevelopmentfinancecorp/content-fragments/branch-locator">
+                                <span class="coral-InputGroup-button">
+                                    <button is="coral-button" class="coral3-Button coral3-Button--secondary" size="M"
+                                        variant="secondary" title="Open Selection Dialog" type="button"
+                                        aria-label="Open Selection Dialog" id="openPathDialog">
+                                        <coral-icon class="coral3-Icon coral3-Icon--sizeS coral3-Icon--select"
+                                            icon="select" size="S" role="img" aria-label="select">
+                                        </coral-icon>
+                                        <coral-button-label></coral-button-label>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+                        <coral-overlay class="foundation-picker-buttonlist coral3-Overlay"
+                            data-foundation-picker-buttonlist-src="/mnt/overlay/granite/ui/content/coral/foundation/form/pathfield/suggestion{.offset,limit}.html?_charset_=utf-8&amp;root=%2fcontent&amp;filter=hierarchyNotFile{&amp;query}"
+                            aria-hidden="true"></coral-overlay>
+                    </foundation-autocomplete>
+                    <div id="rootPathError" class="error-message"></div>
+                    <label id="label-aligned-2" class="coral-Form-fieldlabel">Content Fragment Model Path</label>
+                    <foundation-autocomplete class="coral-Form-field" id="contentFragmentModel"
+                        data-cq-msm-lockable="cq:redirectPath" placeholder="Enter Content Fragment Model Path"
+                        name="./cq:redirectTarget"
+                        pickersrc="/mnt/overlay/granite/ui/content/coral/foundation/form/pathfield/picker.html{value}?_charset_=utf-8&amp;root=%2fconf&amp;filter=hierarchyNotFile&amp;selectionCount=single"
+                        labelledby="label_contentFragmentModel">
+                        <div class="foundation-autocomplete-inputgroupwrapper">
+                            <div class="coral-InputGroup">
+                                <input is="coral-textfield" class="coral3-Textfield coral-InputGroup-input"
+                                    autocomplete="off" placeholder="" name="contentFragmentModel"
+                                    value="/conf/housingdevelopmentfinancecorp/settings/dam/cfm/models/branch-locator-model"
+                                    id="coral-id-contentFragmentModel" aria-labelledby="label_contentFragmentModel">
+                                <span class="coral-InputGroup-button">
+                                    <button is="coral-button" class="coral3-Button coral3-Button--secondary" size="M"
+                                        variant="secondary" title="Open Selection Dialog" type="button"
+                                        aria-label="Open Selection Dialog" id="openContentFragmentModelDialog">
+                                        <coral-icon class="coral3-Icon coral3-Icon--sizeS coral3-Icon--select"
+                                            icon="select" size="S" role="img" aria-label="select">
+                                        </coral-icon>
+                                        <coral-button-label></coral-button-label>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+                        <coral-overlay class="foundation-picker-buttonlist coral3-Overlay"
+                            data-foundation-picker-buttonlist-src="/mnt/overlay/granite/ui/content/coral/foundation/form/pathfield/suggestion{.offset,limit}.html?_charset_=utf-8&amp;root=%2fconf&amp;filter=hierarchyNotFile{&amp;query}"
+                            aria-hidden="true"></coral-overlay>
+                    </foundation-autocomplete>
+                    <div id="contentFragmentModelError" class="error-message"></div>
+                    <div class="coral-Form--aligned">
+                        <label id="label-aligned-3" class="coral-Form-fieldlabel">Branch Locator Title</label>
+                        <div class="coral-Form-fieldwrapper--singleline">
+                            <input is="coral-textfield" class="coral-Form-field" placeholder="Enter your text"
+                                name="propertyName" labelledby="label-aligned-3">
+                            <div id="propertyNameError" class="error-message"></div>
+                        </div>
+                    </div>
+                    <div class="coral-Form--aligned coral-Form-fieldwrapper--singleline">
+                        <coral-checkbox class="coral-Form-field" name="requestVariations" value="true"
+                            labelledby="label-aligned-4">Is Variations</coral-checkbox>
+                        <div id="requestVariationsError" class="error-message"></div>
+                    </div>
+                    <div class="coral-Form--aligned coral-Form-fieldwrapper--singleline">
+                        <coral-checkbox class="coral-Form-field" name="isPublished" value="true"
+                            labelledby="label-aligned-5">Is
+                            Published</coral-checkbox>
+                        <div id="isPublishedError" class="error-message"></div>
+                    </div>
+                    <div class="coral-Form--aligned coral-Form-fieldwrapper--singleline file-container">
+                        <label id="label-aligned-0" class="coral-Form-fieldlabel">Choose File</label>
+                        <coral-fileupload class="coral-Form-field" name="csv" labelledby="label-aligned-0"
+                            action="/upload">
+                            <button is="coral-button" id="uploadButton" coral-fileupload-select icon="upload">Upload
+                                Files</button>
+                        </coral-fileupload>
+                        <div id="fileName" class="field-name"></div>
+                        <div id="csvError" class="error-message"></div>
+                    </div>
+                    <button is="coral-button" id="submitButton">Create Branch</button>
+                    <button is="coral-button" id="pageSubmitButton">Create Branch Pages</button>
+                    <coral-dialog id="submitDialog">
+                        <coral-dialog-header>Message</coral-dialog-header>
+                        <coral-dialog-content id='csvMessage'></coral-dialog-content>
+                        <coral-dialog-footer><button is="coral-button" variant="primary" coral-close=""
+                                class="closeDialog">Ok</button></coral-dialog-footer>
+                    </coral-dialog>
+                </form>
+            </coral-panel>
+        </coral-panelstack>
+    </coral-tabview>
+</div>
+<script>
+    function delegateEvent(element, callFunction, event) {
+        document.addEventListener(event, function (e) {
+            if (e.target.closest(element)) {
+                callFunction(e.target.closest(element), e);
+            }
+        });
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+        try {
+         	setTimeout(function()
+            {
+				document.querySelector('coral-fileupload[name="csv"]').addEventListener('change', function (event) {
+                var fileUpload = document.querySelector('coral-fileupload[name="csv"] input[type="file"]');
+                var file = fileUpload.files[0];
+                document.querySelector("#fileName").innerHTML=file.name;
+            });
+
+                document.querySelector('#rootPath input').value = "/content/dam/housingdevelopmentfinancecorp/content-fragments/branch-locator";
+				document.querySelector('#contentFragmentModel input').value = "/conf/housingdevelopmentfinancecorp/settings/dam/cfm/models/branch-locator-model";
+
+
+            },100);
+            document.getElementById('uploadButton').addEventListener('click', function (event) {
+                event.preventDefault();
+            });
+
+            document.getElementById('submitButton').addEventListener('click', function (event) {
+                event.preventDefault();
+                var errorElements = document.querySelectorAll('.error-message');
+                errorElements.forEach(function (element) {
+                    element.textContent = '';
+                });
+                var isValid = true;
+                var rootPathInput = document.querySelector('#rootPath input').value;
+                if (!rootPathInput) {
+                    document.querySelector('#rootPathError').textContent = 'Root Path is required.';
+                    isValid = false;
+                }
+                  var contentFragmentModelInput = document.querySelector('#contentFragmentModel input').value;
+                if (!contentFragmentModelInput) {
+                    document.querySelector('#contentFragmentModelError').textContent = 'Content Fragment Model Path is required.';
+                    isValid = false;
+                }
+                var propertyNameInput = document.querySelector('[name="propertyName"]').value;
+                if (!propertyNameInput) {
+                    document.querySelector('#propertyNameError').textContent = 'Title is required.';
+                    isValid = false;
+                }
+                // var requestVariationsInput = document.querySelector('[name="requestVariations"]').checked;
+                // if (!requestVariationsInput) {
+                //     document.querySelector('#requestVariationsError').textContent = 'Is Variation is required.';
+                //     isValid = false;
+                // }
+                // var isPublishedInput = document.querySelector('[name="isPublished"]').checked;
+                // if (!isPublishedInput) {
+                //     document.querySelector('#isPublishedError').textContent = 'Is Published is required.';
+                //     isValid = false;
+                // }
+                var fileUpload = document.querySelector('coral-fileupload[name="csv"] input[type="file"]');
+                var file = fileUpload.files[0];
+                console.log(file,"files ");
+                if (!file) {
+                    document.getElementById('csvError').textContent = 'CSV file is required.';
+                    isValid = false;
+                } else if (file.type !== 'text/csv') {
+                    document.getElementById('csvError').textContent = 'Please upload a valid CSV file.';
+                    isValid = false;
+                }
+                if (isValid) {
+                    var formData = new FormData();
+                    formData.append("rootPath", rootPathInput);
+                    formData.append("contentFragmentModel", contentFragmentModelInput);
+                    formData.append("propertyName", propertyNameInput);
+                    formData.append("requestVariations", document.querySelector('[name="requestVariations"]').checked);
+                    formData.append("isPublished", document.querySelector('[name="isPublished"]').checked);
+                    formData.append("csv", file);
+                    document.querySelector(".loader-container").style.display='block';
+                    var xhr = new XMLHttpRequest();
+                    xhr.open('POST', '/content/housingdevelopmentfinancecorp/api/createcontentfragment.json', true);
+                    xhr.onload = function () {
+                        if (xhr.status === 200) {
+                            var data = JSON.parse(xhr.responseText);
+
+                            document.getElementById('csvMessage').textContent = data.response;
+                            document.querySelector(".loader-container").style.display='none';
+                            showsubmitDialog(document.querySelector('#submitDialog'));
+                        } else {
+                            console.error('Error submitting form:', xhr.statusText);
+                        }
+                    };
+                    xhr.onerror = function () {
+                        console.error('Request failed');
+                    };
+                    xhr.send(formData);
+                }
+            });
+            document.getElementById('pageSubmitButton').addEventListener('click', function (event) {
+                event.preventDefault();
+                document.querySelector(".loader-container").style.display='block';
+                var xhr = new XMLHttpRequest();
+                xhr.open('POST', '/content/housingdevelopmentfinancecorp/api/pageGeneration.json', true);
+                xhr.onload = function () {
+                    if (xhr.status === 200) {
+                        var data = JSON.parse(xhr.responseText);
+                        console.log("Response Data",data);
+                        document.getElementById('csvMessage').textContent = data.response;
+                        document.querySelector(".loader-container").style.display='none';
+                        showsubmitDialog(document.querySelector('#submitDialog'));
+                    } else {
+                        console.error('Error submitting form:', xhr.statusText);
+                    }
+                };
+                xhr.onerror = function () {
+                    console.error('Request failed');
+                };
+                xhr.send();
+            });
+            function showsubmitDialog(dialog) {
+                if (dialog) {
+                    dialog.show();
+                } else {
+                    console.warn('#submitDialog not found');
+                }
+            }
+            function buttonClicked(element, event) {
+                const closestAutocomplete = event.target.closest('foundation-autocomplete');
+                if (closestAutocomplete) {
+                    const autocompleteId = closestAutocomplete.getAttribute('id');
+                    let inputField;
+                    if (autocompleteId === 'rootPath') {
+                        inputField = document.querySelector('#rootPath input');
+                    } else if (autocompleteId === 'contentFragmentModel') {
+                        inputField = document.querySelector('#contentFragmentModel input');
+                    } else if (autocompleteId === 'pageRootPath') {
+                        inputField = document.querySelector('#pageRootPath input');
+                    }
+                    if (inputField) {
+                        setupObserver(inputField);
+                    } else {
+                        console.warn('Input field not found for autocomplete with id' + autocompleteId);
+                    }
+                }
+            }
+            delegateEvent(".coral3-Button--secondary", buttonClicked, "click");
+            function setupObserver(inputField) {
+                const observer = new MutationObserver((mutationsList) => {
+                    for (const mutation of mutationsList) {
+                        if (mutation.type === 'childList') {
+                            const submitButton = document.querySelector('.granite-pickerdialog-submit');
+                            if (submitButton) {
+                                submitButton.addEventListener('click', () => {
+                                    const selectedItem = document.querySelector('.foundation-selections-item.is-selected');
+                                    if (selectedItem) {
+                                        const text = selectedItem.getAttribute('data-foundation-picker-collection-item-text');
+                                        if (inputField) {
+                                            inputField.value = text;
+                                            console.log("Input field updated with:", text);
+                                        } else {
+                                            console.warn('Input field is not set.');
+                                        }
+                                    } else {
+                                        console.warn('Selected item with class "foundation-selections-item is-selected" not found.');
+                                    }
+                                });
+                            }
+                        }
+                    }
+                });
+                observer.observe(document.body, { childList: true, subtree: true });
+                setTimeout(() => {
+                    observer.disconnect();
+                    console.log("Observer disconnected");
+                }, 100);
+            }
+            function resetForm() {
+                var form = document.getElementById('hdfcPwsCsvForm');
+ 				document.querySelector("#fileName").innerHTML="";
+                if (form) {
+                    form.reset();
+                }
+
+                var fileUpload = document.querySelector('coral-fileupload[name="csv"]');
+                if (fileUpload) {
+                    fileUpload.clear();
+                }
+                var coralTextFields = document.querySelectorAll('foundation-autocomplete input');
+                coralTextFields.forEach(function (input) {
+                    input.value = '';
+                });
+                setTimeout(function()
+            {
+
+                document.querySelector('#rootPath input').value = "/content/dam/housingdevelopmentfinancecorp/content-fragments/branch-locator";
+				document.querySelector('#contentFragmentModel input').value = "/conf/housingdevelopmentfinancecorp/settings/dam/cfm/models/branch-locator-model";
+
+
+            },100);
+            }
+            document.querySelector('.closeDialog').addEventListener('click', function () { resetForm(); });
+        } catch (e) {
+            console.log(e);
+        }
+    });
+</script>
+<script src="/etc.clientlibs/granite/ui/components/coral/foundation/clientlibs/foundation.js" defer></script>
+</html>

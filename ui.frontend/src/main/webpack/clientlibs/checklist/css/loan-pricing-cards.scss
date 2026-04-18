@@ -1,0 +1,130 @@
+.tabs.panelcontainer.buyers-guide-tab .tabs.panelcontainer.loan-pricing-tabs {
+    ol {
+        li {
+            width: 23%;
+
+            @media only screen and (max-width: 992px) {
+                width: auto;
+            }
+        }
+    }
+}
+
+.container.responsivegrid.checklist-card-flex {
+    .cmp-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+
+        @media only screen and (max-width: 992px) {
+            flex-direction: column;
+            margin-bottom: 70px;
+            gap: 0;
+        }
+    }
+}
+
+.rte.loan-pricing-cards {
+    width: 48%;
+    margin-bottom: 25px;
+    margin-top: 33px;
+
+    @media only screen and (max-width: 992px) {
+        width: auto;
+        margin-top: 20px;
+    }
+
+    .rte-wrap {
+        flex: 1;
+        margin: 20px 0px 0;
+        box-shadow: 0 0 30px 0 #0000001f;
+        overflow: hidden;
+        padding: 35px 85px 40px 40px;
+        border-radius: 15px;
+        background-color: #fff;
+        font-size: 18px;
+        height: 100%;
+        min-height: 716px;
+
+        h3{
+            color: #004C8F;
+            margin-bottom: 12px;
+        }
+
+        @media only screen and (max-width: 992px) {
+            margin: 20px 15px 0;
+            min-height: unset;
+        }
+
+        @media only screen and (max-width: 768px){
+            padding: 30px 20px 20px;
+            margin: 0;
+        }
+
+        p {
+            width: 100%;
+            margin-bottom: 5px;
+            text-align: left;
+            word-wrap: break-word;
+
+            @media only screen and (max-width: 992px) {
+                font-size: 15px;
+            }
+
+            @media only screen and (max-width: 768px) {
+                font-size: 14px;
+            }
+        }
+
+        ul {
+            text-align: left;
+            vertical-align: top;
+            margin-left: 0;
+            margin-top: 10px;
+
+            li {
+                position: relative;
+                padding-left: 28px;
+                padding-bottom: 25px;
+                display: inline-block;
+                vertical-align: top;
+                width: 100%;
+                font-size: 18px;
+                list-style-type: none;
+                color: #000000;
+                line-height: 26px;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 15px;
+                    padding-bottom: 16px;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    font-size: 14px;
+                    line-height: 26px;
+                }
+
+                &::before {
+                    color: #004C8F;
+                    content: "";
+                    font-family: icomoon;
+                    font-size: 20px;
+                    font-weight: 400;
+                    left: 0;
+                    position: absolute;
+                    top: 2px;
+                }
+            }
+        }
+
+        .floatingLoanNumber{
+            padding: 0px 8px 0;
+            height: 25px;
+            width: 25px;
+            background-color: #F0F6FB;
+            border-radius: 50px;
+            font-size: 16px;
+            color: #004C8F;
+        }
+    }
+}

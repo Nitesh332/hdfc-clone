@@ -1,0 +1,231 @@
+.container.responsivegrid.common-flex {
+    .cmp-container {
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+}
+
+.title.sitemap-navigation-title {
+    .cmp-title__text {
+        font-size: 40px;
+        line-height: 1.27;
+        color: #000;
+        font-weight: 600;
+        letter-spacing: normal;
+        margin: 0 0 15px;
+
+        @media only screen and (max-width: 992px) {
+            font-size: 20px;
+        }
+    }
+}
+
+.container.responsivegrid.sitemap-container>.cmp-container {
+    margin-bottom: 65px;
+    padding: 0 68px;
+
+    @media only screen and (max-width: 1200px) {
+        padding: 0 32px;
+        margin-bottom: 15px;
+    }
+
+    @media only screen and (max-width: 992px) {
+        padding: 0 20px;
+    }
+
+    .text .cmp-text {
+        @media only screen and (max-width: 1200px) {
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #000;
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.28;
+            margin: 10px 0 10px;
+            padding: 0 0;
+            text-transform: capitalize;
+
+            @media only screen and (max-width: 992px) {
+                background-color: #f2f2f2;
+                border: none;
+                border-radius: 5px;
+                padding: 15px 20px;
+                position: relative;
+                font-size: 17px;
+
+                &::before {
+                    content: "\e908";
+                    position: absolute;
+                    font-family: icomoon;
+                    font-size: 15px;
+                    font-weight: 300;
+                    right: 15px;
+                }
+            }
+        }
+
+        @media only screen and (max-width: 992px) {
+            h2.active-heading {
+                &::before {
+                    color: #00334e;
+                    content: "\e903";
+                    font-weight: 700;
+                }
+            }
+        }
+
+        ul {
+            max-width: 240px;
+
+            @media only screen and (max-width: 992px) {
+                max-width: 100%;
+                padding: 0 20px;
+            }
+
+            li {
+                font-size: 18px;
+                background-color: transparent;
+                line-height: 1.5;
+                margin: 0 0 5px;
+                padding: 0;
+                text-decoration: none;
+
+                @media only screen and (max-width: 992px) {
+                    font-size: 17px;
+                }
+
+                a {
+                    color: #004C8F;
+                    display: block;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+    .text.first-item-gray .cmp-text {
+
+        ul {
+            li {
+                &:first-child {
+                    font-size: 20px;
+                    display: block;
+                    
+                    @media only screen and (max-width: 992px) {
+                        font-size: 19px;
+                        padding: 10px 0 6px;
+                    }
+                    
+                    a {
+                        display: block;
+                        cursor: default;
+                        color: #4d4d4d;
+                        
+                        @media only screen and (max-width: 992px) {
+                            &::before {
+                                color: #9ba7a8;
+                                content: "\e908";
+                                font-family: icomoon;
+                                font-size: 15px;
+                                font-weight: 300;
+                                position: absolute;
+                                right: 15px;
+                            }
+                        }
+
+                        @media only screen and (max-width: 992px) {
+                            position: relative;
+                        }
+                    }
+                }
+
+                @media only screen and (max-width: 992px) {
+                    display: none;
+                }
+            }
+
+            li.inner-list-active{
+                a{
+                    @media only screen and (max-width: 992px) {
+                        &::before {
+                            content: "\e903";
+                            font-weight: 700;
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        .text.first-item-gray:not(:first-child) .cmp-text {
+            h2 {
+                display: none;
+            }
+        }
+    }
+
+
+    .text.investor-relations-sitemap {
+        .cmp-text {
+            ul li {
+                cursor: auto;
+                font-size: 16px;
+                line-height: 1.25;
+                padding: 0;
+
+                a {
+                    // margin: 0 0 10px;
+                    color: #000;
+                    display: block;
+                }
+
+                ul {
+                    padding: 0 0 0 15px;
+                    display: block;
+                    margin: 10px 0 0;
+                    
+                    li {
+                        font-size: 17px;
+                        cursor: pointer;
+                        opacity: 1;
+                        padding: 0;
+                        line-height: 1.5;
+                        
+                        a {
+                            color: #004C8F;
+                            font-weight: 300;
+                            margin: 0 0 5px;
+                        }
+                    }
+                    
+                    @media only screen and (max-width: 992px) {
+                        padding: 0;
+                        margin: 5px 0 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .common-flex {
+        margin-bottom: 65px;
+
+        @media only screen and (max-width: 992px) {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.container.sitemap-container.accordion-in-mobile>.cmp-container {
+    .text .cmp-text {
+        ul {
+            @media only screen and (max-width: 992px) {
+                display: none;
+            }
+        }
+    }
+}

@@ -1,0 +1,22 @@
+<div id="branch-list">
+    <sly data-sly-list.item=${resource.children}>
+        <sly data-sly-test="${item.name == 'cardsFieldset'}">
+            <sly data-sly-list.listItem=${item.children}>
+                <div class="locate-us-cards">
+                    <h3 class="branch-name">${listItem.cardTitle}</h3>
+                    <div class="branch-address">
+                        <p>${listItem.address}</p>
+                    </div>
+                    <div class="branch-time">
+                        <p>${listItem.workingDays @context = "html"}</p>
+                        <P>${listItem.workingHours @context = "html"}</P>
+                    </div>
+
+                    <div class="branch-phone">
+                        <div>${listItem.telephone @context = "html"}</div>
+                    </div>
+                </div>
+            </sly>
+        </sly>
+    </sly>
+</div>

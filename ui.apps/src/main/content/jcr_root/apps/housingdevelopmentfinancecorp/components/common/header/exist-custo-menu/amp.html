@@ -1,0 +1,43 @@
+<amp-sidebar id="hdfcSidebar2" layout="nodisplay" side="left" class="a-hdSdBx">
+	<div class="a-sdWrp">
+  <div class="a-loginSid">
+    <div class="a-lgWrp">
+      <div class="a-logTop">
+          <h2>${properties.ecMenuTitle}</h2>
+          <a on="tap:hdfcSidebar2.close">
+              <amp-img src="/content/dam/housingdevelopmentfinancecorp/header/icons/close.svg" alt="Close Icon" width="16" height="16">
+              </amp-img>
+          </a>
+      </div>
+      <sly data-sly-list.ecMenuMf=${resource.children}>
+          <sly data-sly-test="${ecMenuMf.name == 'ecMenuFieldset'}">
+              <sly data-sly-list.ecMainMenuItems=${ecMenuMf.children}>
+                  <div class="a-logMid">
+                      <h6 class="a-menHd" title="${ecMainMenuItems.ecMainMenuLinkTitle}">${ecMainMenuItems.ecMainMenuLinkTitle}</h6>
+                      <div class="a-menBtnWr" data-sly-test="${ecMainMenuItems.ecCtaText}">
+                          <a target="${ecMainMenuItems.outerLink}" href="${ecMainMenuItems.ecCtaLink}" class="a-menBtn" title="${ecMainMenuItems.ecCtaText}">${ecMainMenuItems.ecCtaText}</a>
+                      </div>
+                      <ul class="a-subMen">
+                          <sly data-sly-list.ecSubMenu=${ecMainMenuItems.children}>
+                              <sly data-sly-test="${ecSubMenu.name == 'ecSubMenuFieldset'}">
+                                  <sly data-sly-list.ecSubMenuItems=${ecSubMenu.children}>
+                                      <li class="a-menItm">
+                                          ${ecSubMenuItems.ecContent @ context = 'html'}
+                                      </li>
+                                  </sly>
+                              </sly>
+                          </sly>
+                      </ul>
+                      <h6 class="a-menHd a-exTx" title="${ecMainMenuItems.extraTitle}">${ecMainMenuItems.extraTitle}</h6>
+                      <div class="a-menBtnWr" data-sly-test="${ecMainMenuItems.extraCtaText}">
+                          <a href="${ecMainMenuItems.extraCtaLink}" target="${ecMainMenuItems.extraLink}" class="a-menBtn" title="${ecMainMenuItems.extraCtaText}">${ecMainMenuItems.extraCtaText}</a>
+                      </div>
+                  </div>
+                  <span class="a-hrLin" data-sly-test="${ecMainMenuItems.addSeparator}"></span>
+              </sly>
+          </sly>
+      </sly>
+    </div>
+  </div>
+</div>
+</amp-sidebar>

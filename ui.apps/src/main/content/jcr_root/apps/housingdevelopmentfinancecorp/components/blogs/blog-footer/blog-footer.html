@@ -1,0 +1,57 @@
+<footer class="footer blogFooter">
+    <div class="blogCommonContainer">
+        <div class="footerWrapper">
+            <div class="footerSection footerTop">
+                <div class="mainRedirectSection">
+                    <sly data-sly-list.footerLinks="${resource.children}">
+                        <sly data-sly-test="${footerLinks.name == 'redirectionList'}">
+                            <sly data-sly-list.footerLinksItem="${footerLinks.children}">
+                                <ul>
+                                    <sly data-sly-list.footerLinksList="${footerLinksItem.children}">
+                                        <sly data-sly-test="${footerLinksList.name == 'listItemMulti'}">
+                                            <sly data-sly-list.footerLinksListItem="${footerLinksList.children}">
+                                                <li>
+                                                    <span data-sly-test="${footerLinksListItem.urlCheckbox @ context='text'}">${footerLinksListItem.liItemText @ context='text'}</span>
+                                                    <a href="${footerLinksListItem.liItemUrl @ context='text'}" rel="noopener"
+                                                        title="${footerLinksListItem.liItemText @ context='text'}" target="${footerLinksListItem.newTab ? '_blank' : '' @ context='text'}"
+                                                        data-sly-test="${!footerLinksListItem.urlCheckbox @ context='text'}">${footerLinksListItem.liItemText @ context='text'}</a>
+                                                </li>
+                                            </sly>
+                                        </sly>
+                                    </sly>
+                                </ul>
+                            </sly>
+                        </sly>
+                    </sly>
+                </div>
+            </div>
+
+            <div class="footerBottom">
+                <div class="socialIcons">
+                    <ul>
+                        <sly data-sly-list.socialIconsMf=${resource.children}>
+                            <sly data-sly-test="${socialIconsMf.name == 'socialIconsFieldset'}">
+                                <sly data-sly-list.socialIconItems=${socialIconsMf.children}>
+                                    <li>
+                                        <a href="${socialIconItems.socialIconLink @ context='text'}" target="${socialIconItems.mediaNewTab ? '_blank' : '' }">
+                                          <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=socialIconItems.socialIconPath}" />
+                                          
+                                          <img
+                                                class="socialIconsImage"
+                                                src="${socialIconItems.socialIconPath @ context='text'}"
+                                                width="${imageModel.imageWidth}" height="${imageModel.imageLength}"
+                                                alt="${socialIconItems.socialAltText @ context='text'}">
+                                        </a>
+                                    </li>
+                                </sly>
+                            </sly>
+                        </sly>
+                    </ul>
+                </div>
+                <div class="copyrightSection">
+                    ${properties.copyrightRte @ context = 'html'}
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>

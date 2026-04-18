@@ -1,0 +1,22 @@
+<style data-sly-test="${wcmmode.edit}">
+  .generic-content-modal {
+    display: block;
+    position: static;
+    opacity: 1;
+  }
+</style>
+
+<div class="generic-fixed-div">
+  <div class="generic-content-modal-wrap" id="callUs-popup">
+    <div class="modal-header">
+      <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.callUsImg}" />
+        <img src="${properties.callUsImg}" alt="${properties.callUsaltText}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+        <a href="javascript:void(0)" role="link" aria-label="Close Pop Up" id="close-popup">×</a>
+    </div>
+    <div class="modal-body">
+        ${properties.callUsText @context = "html"}
+    </div>
+
+    <div class="modal-footer">&nbsp;</div>
+  </div>
+</div>

@@ -1,0 +1,45 @@
+<div class="cmp-image${!wcmmode.disabled ? ' cq-dd-image' : ''}" data-cmp-is="image"
+    data-cmp-lazy="${image.lazyEnabled @ context='text'}" data-cmp-lazythreshold="${image.lazyThreshold @ context='text'}"
+    data-cmp-src="${image.srcUriTemplate ? image.srcUriTemplate : image.src @ context='uri'}" data-cmp-widths="${image.widths @ context='text'}"
+    data-cmp-dmimage="${image.dmImage @ context='text'}" data-cmp-smartcroprendition="${image.smartCropRendition @ context='text'}"
+    data-asset="${image.fileReference @ context='text'}" data-asset-two="${properties.srcTwo @ context='text'}" data-asset-three="${properties.srcThree @ context='text'}"
+    data-asset-four="${properties.srcFour @ context='text'}" data-asset-id="${image.uuid @ context='text'}" data-title="${image.title || image.alt @ context='text'}"
+    id="${component.id}" data-cmp-data-layer="${image.data.json @ context='text'}" itemscope itemtype="http://schema.org/ImageObject"
+    data-sly-use.image="com.adobe.cq.wcm.core.components.models.Image"
+    data-sly-use.component="com.adobe.cq.wcm.core.components.models.Component"
+    data-sly-use.templates="core/wcm/components/commons/v1/templates.html" data-sly-test="${image.src}">
+
+    <a class="cmp-image__link" target="${properties.checkNewTab}" 
+        href="${image.link}" data-cmp-clickable="${image.data ? true : false @ context='text'}" data-cmp-hook-image="link" data-sly-test="${properties.enableSidebar}" data-sly-unwrap="${!image.link}">
+        <sly data-sly-test.usemap="${'{0}{1}' @ format=['#', resource.path]}"></sly>
+
+        <amp-img on="tap:hdfcSidebar" layout="${properties.layout}" width="${properties.imgWidth}"
+            height="${properties.imgHeight}" src="${image.src}" class="cmp-image__image lozad"
+            alt="${image.alt || true}" title="${image.displayPopupTitle && image.title}" role=""
+            tabindex="" data-sly-test="${properties.imgWidth && properties.imgHeight}"></amp-img>
+
+        <amp-img on="tap:hdfcSidebar" layout="intrinsic" width="20" height="20" src="${image.src}"
+            class="cmp-image__image lozad" alt="${image.alt || true}"
+            title="${image.displayPopupTitle && image.title}" role="" tabindex="" data-sly-test="${!properties.imgWidth && !properties.imgHeight}"></amp-img>
+    </a>
+
+    <a class="cmp-image__link" target="${properties.checkNewTab}" 
+        href="${image.link}" data-cmp-clickable="${image.data ? true : false @ context='text'}" data-cmp-hook-image="link" data-sly-test="${!properties.enableSidebar}" data-sly-unwrap="${!image.link}">
+        <sly data-sly-test.usemap="${'{0}{1}' @ format=['#', resource.path]}"></sly>
+
+        <amp-img layout="${properties.layout}" width="${properties.imgWidth}" height="${properties.imgHeight}"
+            src="${image.src}" class="cmp-image__image lozad" alt="${image.alt || true}"
+            title="${image.displayPopupTitle && image.title}" data-sly-test="${properties.imgWidth && properties.imgHeight}"></amp-img>
+
+        <amp-img layout="intrinsic" width="20" height="20" src="${image.src}" class="cmp-image__image lozad"
+            alt="${image.alt || true}" title="${image.displayPopupTitle && image.title}" data-sly-test="${!properties.imgWidth && !properties.imgHeight}"></amp-img>
+
+    </a>
+    <a href="${image.link}" class="cmp-image__mobile-link" data-sly-test.mobileTest="${properties.mobileImg}">
+        <amp-img layout="${properties.layout}" width="${properties.imgWidth}" height="${properties.imgHeight}"
+            src="${properties.mobileImg}" alt="${image.alt || true}" class="cmp-image__mobile-image"></amp-img>
+    </a>
+    <span class="cmp-image__title" itemprop="caption"
+        data-sly-test="${!image.displayPopupTitle && image.title}">${image.title}</span>
+    <meta itemprop="caption" content="${image.title}" data-sly-test="${image.displayPopupTitle && image.title}">
+</div>

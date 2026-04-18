@@ -1,0 +1,12 @@
+<div class="cmp-image-text">
+  <a href="${properties.refLink}" target="${properties.checkNewTab ? '_blank' :'' }" title="${properties.linkTitle ? properties.linkTitle : properties.imageText }" data-sly-test="${!properties.enableSidebar}">
+    <amp-img class="lozad" src="${properties.imagePath @ context='uri'}" alt="${properties.imageAltText}" height="351" width="247" layout="intrinsic" data-sly-test="${!properties.imgWidth && !properties.imgHeight}"></amp-img>
+    <amp-img class="lozad" src="${properties.imagePath @ context='uri'}" alt="${properties.imageAltText}" layout="${properties.layout}" width="${properties.imgWidth}" height="${properties.imgHeight}" data-sly-test="${properties.imgWidth && properties.imgHeight}"></amp-img>
+    <span>${properties.imageText @ context = 'html'}</span>
+  </a>
+  <a href="${properties.refLink}" target="${properties.checkNewTab ? '_blank' :'' }" title="${properties.linkTitle ? properties.linkTitle : properties.imageText }" data-sly-test="${properties.enableSidebar}">
+    <amp-img on="tap:hdfcSidebar" class="lozad" src="${properties.imagePath @ context='uri'}" alt="${properties.imageAltText}" layout="${properties.layout}" width="${properties.imgWidth}" height="${properties.imgHeight}" role="" tabindex="" data-sly-test="${properties.imgWidth && properties.imgHeight}"></amp-img>
+    <amp-img on="tap:hdfcSidebar" class="lozad" src="${properties.imagePath @ context='uri'}" alt="${properties.imageAltText}" layout="intrinsic" width="20" height="20" role="" tabindex="" data-sly-test="${!properties.imgWidth && !properties.imgHeight}"></amp-img>
+    <span>${properties.imageText @ context = 'html'}</span>
+  </a>
+</div>

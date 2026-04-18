@@ -1,0 +1,699 @@
+.boxContainer, .container.responsivegrid.boxContainer {
+    padding: 0 20px;
+}
+.a-cmpSpc{
+	position: relative;
+    top: -135px;
+	visibility: hidden;
+}
+
+.a-hide{
+	display:none
+}
+/* the below code is for breadcrumb */
+
+.breadcrumb.static-breadcrumb {
+    position: static;
+    /*margin:4px 0;*/
+        margin-top: 2px;
+}
+
+.a-bCrm {
+    display: inline-block;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 5px;
+}
+
+ol[class], ul[class] {
+    list-style: none;
+}
+
+.breadcrumb .a-bCrLs{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.breadcrumb .a-bCrLs .a-bCrbIm:first-child {
+    margin-left: 0;
+}
+
+.breadcrumb .a-bCrLs .a-bCrbIm {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 24px;
+    margin: 0 5px;
+    text-transform: capitalize;
+}
+
+.a-bCrbIm {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.a-bCrbIm a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.breadcrumb .a-bCrLs .a-bCrbIm:after {
+    color: #4c4c4c;
+    content: "\e90b";
+    font-family: 'icomoon', sans-serif;
+    font-size: 8px;
+    font-weight: 900;
+    margin-left: 5px;
+}
+
+.breadcrumb .a-bCrLs .a-bCrbIm:last-child:after {
+   content:unset;
+}
+.breadcrumb .a-bCrLs .a-bCrbIm--active span {
+    color: #004c8f;
+    -webkit-transition: all .3s ease-in-out;
+    transition: all .3s ease-in-out;
+}
+
+.breadcrumb .a-bCrbIm a span{
+    color: #4c4c4c;
+}
+/* the above code is for breadcrumb */
+
+/* css START --- balance transfer benefits and key features */
+
+   .text.benefits-box {
+        width: 100%;
+        max-width: none;
+        border-radius: 15px;
+        margin: 0px;
+        border: 1px solid #dadada;
+    }
+
+    .text.benefits-box .cmp-text {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 30px 15px 30px 66px;
+    }
+
+    .text.benefits-box .cmp-text p {
+        font-size: 17px;
+        margin-top: 6px;
+        line-height: 28px;
+        font-weight: 400;
+
+    }
+
+    .text.benefits-box .cmp-text h3,
+    .text.benefits-box .cmp-text h2 {
+        color: #004C8F;
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: 400;
+        position: relative;
+    }
+
+    .text.benefits-box .cmp-text h3::before,
+    .text.benefits-box .cmp-text h2::before {
+        content: "\e935";
+        font-size: 22px;
+        font-family: 'icomoon', sans-serif;
+        font-weight: 400;
+        position: absolute;
+        color: #004c8f;
+        top: 0px;
+        margin-left: -33px;
+    }
+
+    .b-box .cmp-container{
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+        flex-direction:column;
+    }
+
+    .b-box .cmp-container .cmp-container{
+        display:flex;
+        gap:25px;
+        flex-direction: column;
+    }
+
+/* css END --- balance transfer benefits and key features */
+/* the below code is for title in the page */
+.title.product-title-common .cmp-title__text {
+    line-height: 45px;
+    margin: 40px 0px 15px;
+    font-size:30px;
+    font-weight:700;
+    text-align:center;
+}
+
+.product-calc .text .cmp-text h2 {
+    font-size: 24px;
+    line-height: 32px;
+    padding: 0 15px;
+    font-weight: 700;
+    text-align: center;
+}
+/* the above code is for title in the page */
+/* Eligibility For Balance Transfer Loans  CSS START*/
+
+.title.product-title-common.product-title-with-desc .cmp-title__text {
+    margin-bottom: 20px;
+}
+.text.product-description .cmp-text p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.text.product-description {
+    margin: auto;
+    width: 100%;
+}
+
+.text.red-check-icon-list .cmp-text ul {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: auto;
+    list-style: none;
+    list-style-position: inside;
+    /*margin-bottom:15px;*/
+}
+
+/*.text.red-check-icon-list .cmp-text ul li {
+    font-size: 16px;
+    line-height: 24px;
+    position: relative;
+	background-color: #fff;
+    box-shadow: 0px 3px 20px #00000029;
+    padding: 22px 25px 22px 66px;
+}*/
+
+/* .text.red-check-icon-list .cmp-text ul li:before {
+    color: #004c8f;
+    content: "\e935";
+    font-family: 'icomoon', sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    left: 26px;
+    position: absolute;
+    top: 22px;
+} */
+
+/* .text.disclaimer .cmp-text p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    margin-left: 0;
+    text-align: center;
+} */
+/* Eligibility For Balance Transfer Loans  CSS END*/
+
+/* check your eligibility component start*/
+.product-info>.cmp-container {
+    min-height: fit-content;
+    padding: 32px 21px;
+    width: 100%;
+    border-radius: 22px;
+        background-color: #F5F5F5;
+        margin-bottom: 40px;
+    margin-top: 20px;
+}
+.product-info .text h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.product-info .text p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    margin-bottom: 25px;
+}
+/* check your eligibility component end */
+
+/*Terms and conditions component start*/
+.rte .rte-wrap {
+    margin-bottom: 25px;
+}
+.rte.terms-and-condition .rte-wrap h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 21px;
+    margin: 0 0 15px;
+}
+.rte.terms-and-condition .rte-wrap p{
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 28px;
+}
+.rte.terms-and-condition .rte-wrap a b {
+    color: #004c8f;
+    font-weight: 600;
+}
+/*Terms and conditions component end*/
+
+/*repayment options component start */
+.teaser.red-shadow-card {
+    border: 1px solid #d6d6d6;
+    border-radius: 20px;
+    margin-left: 7px;
+    box-shadow: -7px 0px 0px 0px #004c8f;
+    padding: 25px 41px 25px 43px;
+    width: 100%;
+}
+.hlrb-flex .cmp-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+.red-shadow-card .cmp-teaser__pretitle {
+    color: #000;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+    position: relative;
+}
+.red-shadow-card .cmp-teaser__content p {
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-top: 11px;
+}
+.text.disclaimer .cmp-text p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    text-align: center;
+    margin-left: 0px;
+}
+.text.disclaimer .cmp-text p i {
+    font-style: normal;
+}
+.text.disclaimer .cmp-text p sup {
+    color: #004c8f;
+    font-size: 14px;
+    top: 0;
+}
+/* repayment Options component end */
+
+
+/*key features CSS START */
+
+.a-hlpCaro amp-img.cmp-image__image.lozad{
+    margin-bottom: 15px;
+}
+.a-hlpCaro .a-tsr-cont p{
+    color: #4c4c4c;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+}
+.a-hlpCaro .a-tsr-cont p a{
+        color: #004c8f;
+}
+.a-hlpCaro .teaser.key-feature-teaser.amp-carousel-slide {
+    border: 1px solid #dadada;
+    border-radius: 15px;
+    height: auto;
+    margin: 0 9px;
+    min-height: 355px;
+    padding: 34px 37px 25px;
+}
+@media screen and (max-width: 360px){
+    .a-hlpCaro .teaser.key-feature-teaser.amp-carousel-slide{
+        margin: 0 10px;
+    }
+}
+.key-features-slider .a-hlpCaro amp-carousel#carouselwithpreview{
+    height: 356px;
+}
+
+.a-hlpCaro .amp-carousel-button-next, .a-hlpCaro .amp-carousel-button-prev, .a-hlpCaro .amp-carousel-button.amp-disabled{
+    display: none;
+}
+
+.key-features-slider .a-dcr div span {
+            display: inline-block;
+            height: 9pt;
+            margin: 0 3px;
+            width: 9pt;
+            background: #c9c9c9;
+            border: none;
+            border-radius: 50%;
+            color: transparent;
+            cursor: pointer;
+            overflow: hidden;
+            padding: 0;
+            vertical-align: top;
+        }
+.key-features-slider .a-dcr .a-dot[aria-selected="true"] span{
+    background: #004c8f;
+}
+.key-features-slider .a-dcr{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.key-features-slider .a-dcr .a-dot{
+        margin: 0;
+}
+
+.a-hlpCaro+.carousel-preview{
+	    margin: 30px auto 60px;
+}
+
+
+.bg-wrapper .product-title-common:first-child .cmp-title__text{
+    margin-top: 0;
+}
+
+/*.white-arrow-btn {
+    background-color: #fff;
+    border: 1px solid #004c8f;
+    border-radius: 4px;
+    color: #004c8f;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 32px;
+    padding: 8px 12px;
+    text-decoration: none;
+    transition: all .5s linear;
+}
+
+.anchor-btn-row{    
+    text-align: center;
+}*/
+
+@media screen and (max-width: 405px) and (min-width: 390px) {
+    .a-keyFetr .a-hlpCaro amp-carousel#carouselwithpreview{
+    	height: 400px;
+	}
+
+}
+
+@media only screen and (max-width: 391px) {
+    .key-features-slider .a-hlpCaro amp-carousel#carouselwithpreview{
+    	height: 424px;
+    	margin-top: -33px;
+	}
+    .a-hlpCaro+.carousel-preview {
+    	margin: -5px auto 60px;
+	}
+    .a-keyFetr .a-hlpCaro amp-carousel#carouselwithpreview {
+    	height: 398px;
+        margin-top: 0;
+	}
+    .a-keyFetr .a-hlpCaro+.carousel-preview {
+    	margin: 30px auto 60px;
+	}
+}
+
+@media screen and (max-width: 367px) and (min-width: 360px) {
+.a-keyFetr .a-hlpCaro amp-carousel#carouselwithpreview {
+    	height: 424px;
+        margin-top: 0;
+	}
+}
+/*key features CSS END */
+
+/* more-compo bottom */
+div#more-section{
+	padding-bottom:5px;
+}
+
+
+
+
+
+/************** things to check css start ***********/
+
+.text.red-check-icon-list .cmp-text ul li {
+    font-size: 16px;
+    line-height: 24px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.text.red-check-icon-list .cmp-text ul li:before {
+    color: #004c8f;
+    content: "\e935";
+    font-family: 'icomoon', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    left: 0px;
+    position: absolute;
+    top: 0;
+}
+
+.text.red-check-white-bg .cmp-text ul li:before {
+    font-size: 22px;
+    left: 26px;
+    top: 22px;
+}
+
+.text.red-check-white-bg .cmp-text ul li {
+    font-size: 16px;
+    line-height: 24px;
+    position: relative;
+    background-color: #fff;
+    box-shadow: 0px 3px 20px #00000029;
+    padding: 22px 25px 22px 66px;
+}
+
+.text.red-check-white-bg .cmp-text ul {
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/************** things to check css end ***********/
+
+.text.scroll-card .cmp-text p {
+    height: 223px;
+    margin-bottom: 40px;
+    overflow-y: scroll;
+    padding-right: 23px;
+}
+
+.text.scroll-card .cmp-text p::-webkit-scrollbar {
+    background: #8f8f8f;
+    cursor: pointer;
+    width: 4px
+}
+
+.text.scroll-card .cmp-text p::-webkit-scrollbar-track {
+    background: #d6d4d4
+}
+
+.text.scroll-card .cmp-text p::-webkit-scrollbar-thumb {
+    background: rgba(26,25,25,.102)
+}
+.text .cmp-text p a, .text .cmp-text p a b{
+    color: #0f4d8b;
+}
+
+
+
+/* Interest Rate */
+.rte .rte-wrap ul {
+    margin-left: 27px;
+    list-style-type: disc;
+}
+.rte .rte-wrap li {
+    color: #4c4c4c;
+    font-weight: 400;
+    padding-bottom: 2px;
+    font-size: 14px;
+    line-height: 21px;
+}
+.rte .rte-wrap li::marker {
+    color: #004c8f;
+}
+/*.rte .rte-wrap ul li p{
+    font-size: 100%;
+    line-height: 1.5;
+    margin: 0;
+}*/
+.text.product-description .cmp-text p a {
+    color: #004c8f;
+    text-decoration: underline;
+}
+
+#container-5ad06bff0f + .cmp-container, #container-ca0137abaa + .cmp-container{
+    background-color: rgb(255,255,255);
+}
+
+
+/* different cities component css start -------- */
+
+.card-slider .a-hlpCaro amp-carousel .amp-carousel-button-next,
+.card-slider .a-hlpCaro amp-carousel .amp-carousel-button-prev {
+    display: none;
+}
+
+
+/* .card-slider .a-hlpCaro {
+    background-color: #ececed;
+    position: relative;
+    padding: 0 7px 20px;
+} */
+.card-slider {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.card-slider .a-hlpCaro amp-carousel {
+    max-height: 117px;
+    height: 100%;
+    margin-top: -27px;
+}
+.card-slider .a-hlpCaro amp-carousel .image-text{
+    width: 100%;
+    max-width: 229px;
+    height: 75px;
+    /* height: auto; */
+    margin: 0 26%;
+    /* margin: 0px 25.4%; */
+    -webkit-box-flex: 1;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 19px;
+    -webkit-box-shadow: 0 0.4px 0.8px rgba(0,0,0,.051);
+    box-shadow: 0 0.4px 0.8px rgba(0,0,0,.051);
+    -ms-flex: 1;
+    flex: 1;
+    font-size: 14px;
+    overflow: hidden;
+}
+.card-slider.budget-cnt .a-hlpCaro amp-carousel .image-text {
+    height: auto;
+}
+.card-slider .a-hlpCaro amp-carousel .image-text .cmp-image-text {
+    height: 100%;
+}
+.card-slider .a-hlpCaro amp-carousel .image-text .cmp-image-text a {
+    height: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 14.5px 16px;
+}
+
+@media screen and (max-width: 366px) {
+    .card-slider .a-hlpCaro amp-carousel .image-text .cmp-image-text a {
+        padding: 16px 14px;
+    }
+}
+
+.card-slider .a-hlpCaro amp-carousel .image-text a amp-img {
+    height: 32px;
+    width: 73px;
+    max-width: 32px;
+}
+.card-slider .a-hlpCaro amp-carousel .image-text a amp-img img {
+    object-fit: fill;
+}
+
+.card-slider .a-hlpCaro amp-carousel .image-text a span{
+    color: #333;
+    word-break: break-word;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+    line-height: 15px;
+
+    
+}
+
+.card-slider .carousel-preview {
+    margin: 0;
+}
+.card-slider .carousel-preview .a-dcr .a-dot[option]{
+    width: 16px;
+    height: 5px;
+    border-radius: 4px;
+    background-color: transparent;
+    border-color: transparent;
+
+    vertical-align: top;
+}
+
+.card-slider .carousel-preview .a-dcr .a-dot[option][selected]{
+    background-color: #1776d3;
+    border: 1px solid #1776d3;
+}
+
+.card-slider .carousel-preview .a-dcr{
+    display: flex;
+    position: absolute;
+    gap: 2px;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    top: 81%;
+    background-color: #e9e9e9;
+    border: 2px solid #e9e9e9;
+    border-radius: 10px;
+    box-shadow: 0 0.4px 0.8px #0000000d;
+    margin: 10px auto 20px;
+
+}
+
+@media screen and (max-width: 389px) {
+    .card-slider .carousel-preview .a-dcr {
+        top: 90%;
+    }
+    .card-slider.budget-cnt .carousel-preview .a-dcr {
+        top: 86%;
+    }
+}
+@media screen and (min-width: 768px) {
+    .card-slider .carousel-preview .a-dcr {
+        top: 90%;
+    }
+}
+
+@media screen and (min-width: 381px) and (max-width: 766px) {
+    .card-slider .a-hlpCaro amp-carousel .image-text a span{
+        word-wrap: break-word;
+        color: #333;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none; 
+    }
+    .card-slider .a-hlpCaro amp-carousel .image-text a amp-img {
+        height: 40px;
+        width: 73px;
+        max-width: 37px;
+    }
+    /* .card-slider .a-hlpCaro amp-carousel .image-text {
+        height: 96.6px;
+    } */
+    .card-slider.budget-cnt .a-hlpCaro amp-carousel .image-text {
+        height: 74px;
+    }
+    .card-slider .a-hlpCaro amp-carousel {
+        margin-top: -21px;
+    }
+    
+    .card-slider .carousel-preview .a-dcr{
+        top: 90%;
+    }
+    .card-slider.budget-cnt .carousel-preview .a-dcr {
+        top: 90%;
+    }
+}
+
+/* different cities component end start -------- */
+@media screen and (max-width: 768px) {
+    .festive-main-container .anchor-btn.btn-align-center {
+        padding-bottom: 40px;
+    }
+}

@@ -1,0 +1,176 @@
+.rte.section-table {
+    width: 100%;
+    margin: 50px auto 95px;
+    overflow-x: auto;
+    padding-bottom: 40px;
+
+    @media only screen and (max-width: 768px) {
+        padding-bottom: 0;
+    }
+
+    .rte-wrap {
+        box-shadow: none;
+        min-height: 0.01%;
+        box-shadow: 0 0 30px 0 #0000001f;
+        border-radius: 15px;
+        background: #fff;
+        border: 1px solid #6694BC;
+
+        @media only screen and (max-width: 992px) {
+            width: fit-content;
+            margin-bottom: 0;
+        }
+
+        table {
+            margin-bottom: 30px;
+            border: 0;
+            box-shadow: none;
+            width: 100%;
+
+            tbody {
+                background: #fff;
+                border: 0;
+            }
+
+            tr {
+
+                &:nth-child(odd) {
+                    background: #FFFFFF;
+                }
+
+                &:nth-child(even) {
+                    background: #F2F2F2;
+                }
+
+                th {
+                    background-color: #99B7D2;
+                    color: rgba(0, 51, 78, 0.4);
+                    color: #003D72;
+                    font-size: 16px;
+                    padding: 26px 40px 26px;
+                    border: none;
+                    text-align: left;
+
+                    &:first-child {
+                      border-top-left-radius: 15px;
+                    }
+                    
+                    &:last-child {
+                      border-top-right-radius: 15px;
+                    }
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 15px;
+                        padding: 24px 40px;
+                    }
+                }
+
+                td {
+                    border: none;
+                    padding: 30px;
+                    text-align: left;
+                    min-width: 245px;
+                    font-size: 16px;
+                    line-height: 20px;
+
+                    @media only screen and (max-width: 768px) {
+                        font-size: 15px;
+                        padding: 20px 16px 20px 21px;
+                        // text-align: center;
+                        min-width: 300px;
+                    }
+
+                    span.sectionNumber {
+                        background-color: #fff;
+                        border: 1px solid #004C8F;
+                        border-radius: 10px;
+                        color: #004C8F;
+                        font-size: 9pt;
+                        font-weight: 600;
+                        left: 30px;
+                        margin: 0;
+                        padding: 8px 20px;
+                        display: inline-block;
+
+                        @media only screen and (max-width: 992px) {
+                            padding: 8px 25px;
+                        }
+                    }
+
+                    &:first-child {
+                        padding: 20px;
+                        text-align: center;
+                        min-width: 160px;
+
+                        @media only screen and (max-width: 992px) {
+                            padding: 20px 8px 20px 5px;
+                            min-width: 173px;
+                        }
+                    }
+
+                    ul {
+                        margin-left: 0;
+                        padding: 0;
+                    }
+
+                    li {
+                        position: relative;
+                        list-style-type: none;
+                        font-size: 16px;
+                        padding-bottom: 5px;
+                        line-height: 20px;
+
+                        &::before {
+                            content: unset;
+                        }
+                    }
+                }
+
+                p {
+                    margin-left: 0;
+                    padding-left: 0;
+                }
+            }
+        }
+    }
+
+    p,
+    ul {
+        padding: 0 20px;
+        font-size: 15px;
+        line-height: 20px;
+
+        @media only screen and (max-width: 768px) {
+            font-size: 15px;
+            text-size-adjust: none;
+        }
+    }
+
+    p {
+      padding-bottom: 20px;
+    }
+
+    ul li {
+        position: relative;
+        list-style-type: none;
+        font-size: 15px;
+        padding-bottom: 10px;
+        color: #000000;
+
+        &::before {
+            color: #004C8F;
+            content: "";
+            font-family: icomoon;
+            font-size: 22px;
+            font-weight: 400;
+            left: -37px;
+            position: absolute;
+            top: 0;
+
+            @media only screen and (max-width: 768px){
+                font-size: 18px;
+                left: -27px;
+            }
+        }
+    }
+}

@@ -1,0 +1,141 @@
+/* --------------- EMI RESULT STYLING --------------- */
+.emi-result-div {
+    width: 69%;
+    margin: 22px auto 0 auto;
+}
+
+.emi.calculator-result-chart-div {
+    color: #fff;
+    background-color: #004c8f;
+    padding: 20px 0 30px;
+    text-align: center;
+    height: 120px;
+    margin-bottom: 40px;
+
+    @media screen and (max-width: 992px) {
+      justify-content: center;
+    }
+}
+
+.emi.result-wrap {
+    margin: 0 auto 25px;
+    display: block;
+    width: fit-content;
+}
+
+.emi.result-wrap>span {
+    display: flex;
+    align-items: center;
+}
+
+.emi.result-label {
+    position: relative;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    position: relative;
+    display: block;
+    margin: 0 0 5px;
+    text-align: center;
+}
+
+.emi.result-output {
+    color: #000;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.emi.result-output>span {
+    font-size: 40px;
+    margin-right: 8px;
+}
+
+.emi.result-details-link.mobile {
+    display: none;
+}
+
+.emi.result-details-link {
+    color: #004C8F;
+    border-bottom: 1px dashed;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.emi.result-details-link:hover {
+    color: #004C8F;
+}
+
+#monthly-emi,#mb-monthly-emi {
+    line-height: 1;
+    font-size: 42px;
+    color: #fff;
+
+    span {
+        color: #fff;
+    }
+}
+
+.emi-calculator.calculator-div {
+    align-items: flex-start;
+}
+
+.emi-calculator {
+    .le-result-div {
+        .result-redirections {
+            margin-top: 20px;
+        }
+    }
+}
+
+@media screen and (max-width: 992px) {
+
+    .emi-result-div {
+        width: 97%;
+    }
+
+    .emi.result-wrap {
+        margin-bottom: 10px;
+    }
+
+    .emi.result-details-link.mobile {
+        display: inline-block;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+  .emi.calculator-result-div {
+    width: 100%;
+  }
+
+    .emi.calculator-result-chart-div {
+        gap: 0;
+        justify-content: space-between;
+    }
+
+    #monthly-emi {
+        font-size: 39px;
+    }
+
+    .emi.result-output {
+        font-size: 23px;
+    }
+
+    .emi.result-wrap {
+      margin-bottom: 10px;
+      width: max-content;
+  }
+
+    .emi.result-label {
+        font-size: 14px;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    .emi.result-details-link:not(.mobile) {
+        display: none;
+    }
+}

@@ -1,0 +1,14 @@
+<div class="webform-links">
+    <sly data-sly-list.item=${resource.children}>
+        <sly data-sly-test="${item.name == 'quickLinksField'}">
+            <sly data-sly-list.listItem=${item.children}>
+                <div class="webform-quicklinks">
+                    <a href="${listItem.imgRedirection}" role="link" aria-label="Locate Us" target="_blank" rel="noopener" title="Locate Us">
+                        <img data-src="${listItem.linkImg @ context='uri'}" class="lozad" alt="Locate Us">
+                        <p>${listItem.linkTitle}</p>
+                    </a>
+                </div>
+            </sly>
+        </sly>
+    </sly>
+</div>

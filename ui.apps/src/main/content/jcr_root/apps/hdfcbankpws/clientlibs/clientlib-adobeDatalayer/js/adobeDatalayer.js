@@ -1,1 +1,0 @@
-!function(){"use strict";var e=document.getElementById("page-name").value.trim().replace(/ /g,"").toLowerCase(),n=document.getElementById("channel-name").value.trim().replace(/ /g,"").toLowerCase();try{window.addEventListener("DOMContentLoaded",(function(){window.adobeDataLayer.push({event:"landed",eventInfo:{eventName:"landed"},page:{pageName:e,channel:n}})}))}catch{}}();

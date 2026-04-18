@@ -1,0 +1,19 @@
+<div class="info-card">
+  <div class="info-data">
+    <h3 class="public-relation-name">${properties.teamName}</h3>
+    <sly data-sly-list.socialMf=${resource.children}>
+      <sly data-sly-test="${socialMf.name == 'sociallist'}">
+        <sly data-sly-list.socialList=${socialMf.children}>
+          <div class="social-list">
+            <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=socialList.socialImage}" />
+            <img class="lozad" data-src="${socialList.socialImage @ context='uri'}" alt="${socialList.socialImgAlt}">
+            <div class="social-list-inner" width="${imageModel.imageWidth}" height="${imageModel.imageLength}">
+              <label>${socialList.socialListName}</label>
+              ${socialList.socialListDetail @context='html'}
+            </div>
+          </div>
+        </sly>
+      </sly>
+    </sly>
+  </div>
+</div>

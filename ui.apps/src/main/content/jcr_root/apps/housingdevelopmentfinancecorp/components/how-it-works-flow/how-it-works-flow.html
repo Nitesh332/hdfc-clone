@@ -1,0 +1,18 @@
+<div class="how-it-works-flows">
+    <ul>
+        <sly data-sly-list.item=${resource.children}>
+            <sly data-sly-test="${item.name == 'workflowFieldset'}">
+                <sly data-sly-list.listItem=${item.children}>
+                    <li class="referral-hiw-login how-it-works-row aos-item aos-init aos-animate">
+                        <span class="how-it-works-icon"><img
+                                data-src="${listItem.flowImage @ context='uri'}" class="lozad"
+                                title="${listItem.imageTitle}" alt="${listItem.imageAltText}" loading="lazy"></span>
+                        <span class="how-it-works-text">
+                            <p>${listItem.flowText}</p>
+                        </span>
+                    </li>
+                </sly>
+            </sly>
+        </sly>
+    </ul>
+</div>

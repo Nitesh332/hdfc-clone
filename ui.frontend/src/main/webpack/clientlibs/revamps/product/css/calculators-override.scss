@@ -1,0 +1,90 @@
+.container.responsivegrid.product-calc > .cmp-container, .dropdown-tabs .dropdown-tab-panels .cmp-tab__panel {
+
+  .calculator-inp-wrap {
+    margin-bottom: 15px;
+
+    @media screen and (max-width: 992px) {
+      margin-bottom: 24px;
+    }
+  }
+
+  .calculator-div {
+    gap: 40px;
+
+    @media screen and (max-width: 992px) { 
+      gap: 30px;
+    }
+  }
+
+  .result-wrap {
+    margin-bottom: 10px;
+
+    @media screen and (max-width: 992px) { 
+      width: 100%;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+  }
+
+  .emi-calculator .result-wrapper-div .result-wrap .result-label, .result-label {
+    font-size: 15px;
+    line-height: 22px;
+
+    @media screen and (max-width: 992px) {
+      font-size: 20px;
+      text-align: center;
+      line-height: 30px;
+    }
+  }
+
+  .emi-calculator .result-wrapper-div .result-wrap .result-output, .result-output {
+    font-size: 25px;
+    line-height: 38px;
+    color: #000;
+
+    @media screen and (max-width: 992px) { 
+      font-size: 35px;
+      line-height: 53px;
+    }
+  }
+
+  .emi-calculator .result-wrapper-div.no-division #monthly-emi, .result-output.main-output {
+    font-size: 40px;
+    line-height: 60px;
+    color: #6694BC;
+
+    @media screen and (max-width: 992px) { 
+      font-size: 56px;
+      line-height: 85px;
+    }
+  }
+
+  .result-redirections {
+    margin-top: 15px;
+
+    @media screen and (max-width: 992px) {
+      margin-top: 20px;
+      justify-content: center;
+    }
+  }
+}
+
+.container.responsivegrid.product-calc > .cmp-container {
+  
+  .calculator-range-inputs-div {
+    width: 63%;
+
+    @media screen and (max-width: 992px) {
+      width: 100%;
+    }
+  }
+
+  .emi-calculator .result-div .result-redirections .calc-apply-online {
+    border-radius: 4px;
+    font-size: 12px;
+    padding: 6px 30px;
+    width: fit-content;
+    line-height: 24px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,8 @@
+<h3 class="read-more-card-title">About HDFC Bank Home Loan Branch - ${properties.city} <span data-sly-test="${properties.state}">(${properties.state})</span></h3>
+<div class="read-more-wrapper">
+  <div class="main-content ${properties.disableReadMore ?  '' : 'content-para' }">
+		${properties.readMoreContent @context = "html"}
+  </div>
+  
+  <a href="${properties.linkURL}" target="${properties.checkCta ? '_blank' : '_self'}"  data-sly-test="${properties.linkText}" class="read-cta ${properties.linkURL ? '' : 'rm-link'}">${properties.linkText}</a>
+</div>

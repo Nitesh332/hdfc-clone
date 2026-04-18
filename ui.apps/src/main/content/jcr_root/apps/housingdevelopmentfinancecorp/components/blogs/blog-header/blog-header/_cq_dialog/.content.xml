@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Blog Header"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <column
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/container">
+                <items jcr:primaryType="nt:unstructured">
+                    <blog-header-tabs
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/tabs">
+                        <items jcr:primaryType="nt:unstructured">
+                            <desktop-header
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Desktop Blog Header"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <logo-path
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                        fieldLabel="Enter Logo Path"
+                                        name="./logoPath"
+                                        rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                    <logo-link
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                        fieldLabel="Enter Logo Link"
+                                        name="./logoLink"/>
+                                    <logo-alt-text
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Alternate Text for Logo"
+                                        name="./logoAltText"/>
+                                    <lang-options-mf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Language Select Options">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            jcr:title="Language Select Options"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./blogLangSelectFieldset">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <lang-name
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Enter Language Name"
+                                                            name="./blogLangName"/>
+                                                        <lang-value
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Enter Language Name (In English and Lowercase)"
+                                                            name="./blogLangValue"/>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </lang-options-mf>
+                                    <search-icon
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                        fieldLabel="Enter Search Icon Path"
+                                        name="./searchIconPath"
+                                        rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                    <search-link
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                        fieldLabel="Enter Search Link Path"
+                                        name="./searchLink"/>
+                                    <search-placeholder
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                        fieldLabel="Enter Placeholder Text for Search Input"
+                                        name="./searchPlaceholder"/>
+                                    <social-icons-mf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Social Media Icons">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            jcr:title="Social Media Icons"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./blogSocialIconsFieldset">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <social-icon-link
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Social Media Link"
+                                                            name="./socialIconLink" /> 
+                                                        <social-icon-path
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Social Media Icon Path"
+                                                            name="./socialIconPath"
+                                                            rootPath="/content/dam/housingdevelopmentfinancecorp"/>
+                                                        <social-icon-alt-text
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Alt Text for Icon"
+                                                            name="./socialAltText"/>
+                                                        <new-tab                                                                
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                            fieldDescription="Check to redirect on new tab"
+                                                            name="./newTab"
+                                                            text="Check to redirect on new tab"
+                                                            value="{Boolean}true"/>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </social-icons-mf>
+                                </items>
+                            </desktop-header>
+                            <mobile-header
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Mobile Blog Header"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <mob-nav-links-mf
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        composite="{Boolean}true"
+                                        fieldLabel="Enter Mobile Navigation Links">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            jcr:title="Mobile Navigation Links"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/fieldset"
+                                            name="./mobNavLinksFieldset">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <nav-link-text
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Enter Nav Link Text"
+                                                            name="./navLinkText"/>
+                                                        <nav-link-address
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Enter Nav Link Address"
+                                                            name="./navLinkAddress"/>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </mob-nav-links-mf>
+                                </items>
+                            </mobile-header>
+                        </items>
+                    </blog-header-tabs>
+                </items>
+            </column>
+        </items>
+    </content>
+</jcr:root>

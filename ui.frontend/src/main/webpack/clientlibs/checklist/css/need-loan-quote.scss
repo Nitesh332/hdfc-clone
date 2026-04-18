@@ -1,0 +1,135 @@
+.need-loan-quote {
+    width: fit-content;
+    margin: 0 auto 58px;
+
+    @media screen and (max-width: 768px) {
+        width: 100%;
+        margin: 0 auto 20px;
+    }
+
+    .need-loan-quote-wrapper {
+        padding: 0 35px;
+
+        @media screen and (max-width: 768px) {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .need-loan-text {
+            font-size: 40px;
+            line-height: 1.13;
+            max-width: 270px;
+            margin-bottom: 20px;
+
+            @media screen and (max-width: 768px) {
+                font-size: 28px;
+                max-width: unset;
+            }
+        }
+
+        .need-loan-quote-form {
+
+            label {
+                font-size: 15px;
+                display: block;
+                font-weight: 700;
+                color: #4d4d4d;
+                letter-spacing: normal;
+                margin-bottom: 0;
+                margin-top: 0;
+                text-transform: capitalize;
+                width: 100%;
+
+                @media screen and (max-width: 768px) {
+                    display: inline;
+                    font-size: 14px;
+                    margin-left: -61px;
+                }
+            }
+
+            .need-loan-inp-wrap {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: flex-end;
+            }
+
+            .need-loan-inp-div {
+                position: relative;
+                margin-right: 25px;
+
+                @media screen and (max-width: 768px) {
+                    width: fit-content;
+                    margin: auto;
+                }
+
+                &::before {
+                    content: '₹';
+                    position: absolute;
+                    font-size: 22px;
+                    top: 12px;
+                    left: 0;
+                    color: #4d4d4d;
+
+                    @media only screen and (max-width: 768px){
+                        top: 13px;
+                    }
+                }
+
+                .error-txt {
+                    display: block;
+                }
+            }
+
+            input {
+                background: transparent;
+                border: none;
+                border-bottom: 1px solid #c9c9c9;
+                border-radius: 0;
+                box-shadow: none;
+                color: #000;
+                font-size: 31px;
+                font-weight: 600;
+                height: auto;
+                line-height: normal;
+                padding-left: 15px;
+                padding-top: 2px;
+                width: 210px;
+                
+            }
+
+            button {
+                display: inline-block;
+                font-size: 15px;
+                text-decoration: none;
+                padding: 9px 25px;
+                outline: none;
+                border-radius: 6px;
+                background: #004C8F;
+                color: #fff;
+                border: 1px solid #004C8F;
+                transition: all 0.5s linear 0.1s;
+                font-weight: 600;
+
+                @media screen and (max-width: 768px) {
+                    margin: 25px auto 0;
+                }
+
+                &::after {
+                    content: "\f061";
+                    display: inline-block;
+                    text-rendering: auto;
+                    margin-left: 10px;
+                    font-family: 'Font Awesome 6 Free';
+                    font-weight: 900;
+                    font-size: 15px;
+                    -webkit-font-smoothing: antialiased;
+                }
+
+                &:hover {
+                    background: transparent;
+                    color: #004C8F;
+                }
+            }
+        }
+    }
+}

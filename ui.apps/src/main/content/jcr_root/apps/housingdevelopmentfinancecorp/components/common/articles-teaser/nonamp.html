@@ -1,0 +1,34 @@
+<div class="container responsivegrid articles">
+  <div class="cmp-container" id="${properties.dataType}">
+    <sly data-sly-list.blogList=${resource.children}>
+      <sly data-sly-test="${blogList.name == 'articlesList'}">
+        <sly data-sly-list.item=${blogList.children}>
+          <div class="articles teaser">
+            <div title="${item.catTitle}" class="hl-recom-teaser cmp-teaser">
+              <div class="cmp-teaser__image">
+                <div class="cmp-image">
+                  <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=item.blogImg}" />
+                  <img class="cmp-image__image lozad" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" data-src="${item.blogImg @ context='uri'}" alt="${item.altTitle}">
+                </div>
+              </div>
+              <div class="cmp-teaser__content">
+                <div>
+                  <h5 class="cmp-teaser__title" data-sly-test="${item.catTitle}">${item.catTitle}</h5>
+                  <div class="cmp-teaser__description">
+                    <p>${item.blogTitle}</p>
+                    <div class="para-content" data-sly-test=" ${item.blogPara}">
+                      ${item.blogPara @ context='html'}
+                    </div>
+                  </div>
+                </div>
+                <div class="cmp-teaser__readmore">
+                  <a href="${item.blogUrl}" target="${item.checkNewTab ? '_blank' :'' }">${item.readMore}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </sly>
+      </sly>
+    </sly>
+  </div>
+</div>

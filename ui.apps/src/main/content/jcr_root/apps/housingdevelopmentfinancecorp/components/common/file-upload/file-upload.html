@@ -1,0 +1,14 @@
+<div class="cmp-file-upload">
+  <label class="${properties.isRequired ? ' field-required' : ''}" for="${properties.inputId}">${properties.inputLabel}</label>
+  <div class="cmp-input-wrapper">
+    <input type="file" name="${properties.inputName}" id="${properties.inputId}" required="${properties.isRequired}">
+    <span class="error-txt"></span>
+  </div>
+  <div class="uploaded-file-wrap">
+    <span class="uploaded-file-name">helloworld.pdf</span>
+    <button class="remove-file-btn">
+      <span class="icon glyphicon glyphicon-trash"></span>
+      Remove
+    </button>
+  </div>
+</div>

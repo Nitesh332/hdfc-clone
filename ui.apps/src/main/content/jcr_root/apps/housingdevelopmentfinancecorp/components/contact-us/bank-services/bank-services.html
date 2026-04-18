@@ -1,0 +1,12 @@
+
+
+    <ul class="list-unstyled">
+      <sly data-sly-list.bankServicesMultifield=${resource.children}>
+        <sly data-sly-test="${bankServicesMultifield.name == 'bankingServicesField'}">
+          <sly data-sly-list.bankingList=${bankServicesMultifield.children}>
+            <li> <span class="sprite-icon icon-arrow-right" data-sly-test="${!bankingList.disableArrow}"></span> <span class="list-title">${bankingList.bankServicesTitle @context='text'
+            }</span> </li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>

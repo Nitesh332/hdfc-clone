@@ -1,0 +1,124 @@
+.text.nri-sub-text {
+
+  .cmp-text {
+
+    a {
+      color: #004C8F;
+    }
+
+    p {
+      font-size: 18px
+    }
+
+    b {
+      font-weight: 700;
+    }
+  }
+}
+
+.container.responsivegrid.nri-block-banner {
+
+  & > .cmp-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 38px auto;
+
+    @media screen and (max-width: 1200px) {
+      margin: 38px 0px;
+    }
+
+    @media screen and (max-width: 768px) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}
+
+.teaser.nri-block-banner {
+  width: 49%;
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+  }
+
+  .cmp-teaser {
+
+    border-radius: 5px;
+    padding: 35px;
+    height: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    box-shadow: 0 2px 10px 0 rgb(0 0 0 / 15%);
+
+    @media screen and (max-width: 768px) {
+      padding: 20px;
+    }
+
+    .cmp-teaser__content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      
+      .cmp-teaser__description {
+
+        h3 {
+          font-size: 40px;
+          font-weight: 300;
+          line-height: 1.13;
+          text-transform: capitalize;
+          margin-bottom: 15px;
+
+          @media screen and (max-width: 768px) {
+            font-size: 28px;
+          } 
+        }
+
+        h2 {
+          margin: 10px 0 35px 0;
+          line-height: 1.2;
+          font-size: 20px;
+          color: #00334e;
+
+          @media screen and (max-width: 768px) {
+            font-size: 17px;
+          }
+        }
+      }
+
+      .cmp-teaser__action-container {
+
+        .cmp-teaser__action-link {
+          display: inline-block;
+          font-size: 15px;
+          text-decoration: none;
+          color: #fff;
+          padding: 7px 24px;
+          border-radius: 6px;
+          background-color: #004C8F;
+          transition: all 0.5s linear;
+          border: 1px solid #004C8F;
+          font-weight: 600;
+        }
+
+        .cmp-teaser__action-link::after {
+          content: "\f061";
+          display: inline-block;
+          text-rendering: auto;
+          margin-left: 10px;
+          font-family: 'Font Awesome 6 Free', sans-serif;
+          font-weight: 900;
+          font-size: 15px;
+          -webkit-font-smoothing: antialiased;
+        }
+    
+        .cmp-teaser__action-link:hover {
+          color: #004C8F;
+          background: #fff;
+        }
+      }
+    }
+  }
+}

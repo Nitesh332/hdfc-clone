@@ -1,0 +1,65 @@
+<!--/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  ~ Copyright 2016 Adobe
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/-->
+  <div class="cmp-form-text${properties.isRequired ? '' : ' notRequired'}"
+  data-cmp-is="formText"
+  data-cmp-constraint-message="${text.constraintMessage @ context='text'}"
+  data-cmp-required-message="${text.requiredMessage @ context='text'}"
+  data-sly-use.text="com.adobe.cq.wcm.core.components.models.form.Text">
+   
+ <label class="cmp-form-text__label${properties.isRequired ? ' field-required' : ''}" for="${text.id}" data-sly-test="${text.title && !text.hideTitle}">${text.title}</label>
+ <p id="${text.id}-helpMessage"
+    class="cmp-form-text__help-block" data-sly-test.placeTest="${!text.placeholder && text.helpMessage}">${text.helpMessage}</p>
+ <textarea class="cmp-input__field cmp-form-text__textarea"
+           data-cmp-hook-form-text="input"
+           aria-label="${text.hideTitle && text.title}"
+           id="${text.id}"
+           placeholder="${text.placeholder}"
+           name="${text.name}"
+           readonly="${text.readOnly}"
+           required="${text.required}"
+           pattern="${properties.requiredPattern}"
+           rows="${text.rows}"
+           data-validation="${properties.dataValidationAttr ? properties.dataValidationAttr : 'generic' @ context='text'}"
+           data-inp-title="${properties.inputTitleAttr @ context='text'}"
+           title="${properties.inputTitleAttr}"
+           data-duplicate-val="${properties.duplicateValue @ context='text'}"
+           data-error-msg="${properties.dataValidationErrorMsg @ context='text'}"
+           data-param="${properties.dataValidationParam @ context='text'}"
+           data-sly-attribute.aria-describedby="${text.helpMessage ? [text.id, 'helpMessage'] : '' @ join = '-'}"
+           data-sly-test.useTextarea="${text.type == 'textarea'}">${text.value}</textarea>
+ <input class="cmp-input__field cmp-form-text__text"
+        data-cmp-hook-form-text="input"
+        aria-label="${text.hideTitle && text.title}"
+        type="${text.type}"
+        id="${text.id}"
+        placeholder="${text.placeholder}"
+        name="${text.name}"
+        data-e-item-1="${properties.isEncryp @ context='text'}"
+		    value="${text.value}"
+        readonly="${text.readOnly}"
+        required="${text.required}"
+        pattern="${properties.requiredPattern}"
+        data-validation="${properties.dataValidationAttr ? properties.dataValidationAttr : 'generic' @ context='text'}"
+        data-param="${properties.dataValidationParam @ context='text'}"
+        data-error-msg="${properties.dataValidationErrorMsg @ context='text'}"
+        data-inp-title="${properties.inputTitleAttr @ context='text'}"
+        title="${properties.inputTitleAttr}"
+        data-duplicate-val="${properties.duplicateValue @ context='text'}"
+        data-sly-attribute.aria-describedby="${text.helpMessage ? [text.id, 'helpMessage'] : '' @ join = '-'}"
+        data-sly-test.textareaTest="${!useTextarea}"/>
+        <span class="error-txt"></span>
+<span class="cmp-error" data-errormsg="${properties.dataValidationErrorMsg @ context='text'}"></span>
+</div>

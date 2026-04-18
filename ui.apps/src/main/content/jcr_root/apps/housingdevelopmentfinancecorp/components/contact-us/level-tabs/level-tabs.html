@@ -1,0 +1,27 @@
+<div class="level-tabs-wrap">
+  <ul class="cmp-tabs__tablist">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'tabsFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="cmp-tabs__tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.tabId @ context='text'}">
+              <a href="javascript:void(0)" class="cmp-tab__tab-link">
+                <div class="tab-title">${listItem.tabTitle}</div>
+                <p class="tab-desc">${listItem.tabDesc}</p>
+              </a>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>
+<div class="level-tab-panels">
+  <sly data-sly-list.itemPanel=${resource.children}>
+    <sly data-sly-test="${itemPanel.name == 'tabsFieldset'}">
+      <sly data-sly-list.listItem=${itemPanel.children}>
+        <div class="cmp-tab__panel" id="${listItem.tabId}">
+          <sly data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>

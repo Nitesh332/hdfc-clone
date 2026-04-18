@@ -1,0 +1,38 @@
+<div class="a-article">
+    <div class="a-artAthor">
+        <amp-carousel class="a-crusl" width="400" height="430" type="slides" role="region"
+            aria-label="Basic carousel" controls>
+            <sly data-sly-list.blogList=${resource.children}>
+                <sly data-sly-test="${blogList.name == 'articlesList'}">
+                    <sly data-sly-list.item=${blogList.children}>
+                    <div>
+                        <div class="a-artsTser">
+                            <div class="a-hlRecom" title="${item.catTitle}">
+                                <div class="cmp-tea">
+                                    <div class="a-cmImage">
+                                        <amp-img class="a-imgAm" src="${item.blogImg}"
+                                            width="289" height="168" alt="${item.altTitle}" layout="intrinsic"
+                                            ></amp-img>
+                                    </div>
+                                </div>
+                                <div class="a-cmTsr-cont">
+                                    <div>
+                                        <h5 class="a-cmTitle">${item.catTitle}</h5>
+                                        <div class="a-cmTsrDes">
+                                            <p>${item.blogTitle}</p>
+                                        </div>
+                                    </div>
+                                    <div class="a-cmRdmore">
+                                        <a href="${item.blogUrl}" target="${item.checkNewTab ? '_blank' :'' }">${item.readMore}</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </sly>
+                </sly>
+            </sly>
+
+        </amp-carousel>
+    </div>
+</div>

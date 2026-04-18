@@ -1,0 +1,78 @@
+<div class="a-olay" id="overLay" hidden on="tap:more-options.hide, overLay.hide" role="" tabindex=""></div>
+<div class="a-isWp${properties.boxTab ? ' boxContainer' : ''}"
+  data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+  <amp-selector layout="container" class="a-fxTb" id="stickyTab">
+    <amp-base-carousel class="a-intSld" layout="fixed-height" height="85"
+      visible-count="(min-width: 768px) 2, (min-width: 580px) 3, 2" advance-count="1" loop="false" controls="always">
+      <sly data-sly-list.tabLinks="${resource.children}">
+        <sly data-sly-test="${tabLinks.name == 'tabLinkFieldset'}">
+          <sly data-sly-list.tabLinksItem="${tabLinks.children}">
+
+            <sly data-sly-test="${tabLinksItemList.index == 0}">
+              <sly data-sly-test="${tabLinksItem.observerId != 'calculators-block'}">
+                <div option="${tabLinksItemList.index}" selected
+                  class="a-sldIm${tabLinksItem.checkActive ? ' item-active' : ''}"
+                  data-observe="${tabLinksItem.observerId @ context='text'}"
+                  data-target="${tabLinksItem.observerId @ context='text'}">
+                  <span class="a-isldI" on="tap:overLay.hide, more-options.hide" role tabindex>
+                    <a href="#${tabLinksItem.observerId}" role="link" aria-label="${tabLinksItem.tabTitle @context = 'html'}"
+                      target="${tabLinksItem.checkNewTab ? '_blank' : ''}" title="${tabLinksItem.tabTitle @context = 'html'}"
+                      class="slider-item-link">${tabLinksItem.tabText @ context='html'}</a>
+                  </span>
+                </div>
+              </sly>
+              <sly data-sly-test.calculatorblock="${tabLinksItem.observerId == 'calculators-block'}"></sly>
+            </sly>
+            <sly data-sly-test="${tabLinksItemList.index != 0}">
+              <sly data-sly-test="${tabLinksItem.observerId != 'calculators-block'}">
+                <div option="${tabLinksItemList.index}" class="a-sldIm${tabLinksItem.checkActive ? ' item-active' : ''}"
+                  data-observe="${tabLinksItem.observerId @ context='text'}"
+                  data-target="${tabLinksItem.observerId @ context='text'}">
+                  <span class="a-isldI" on="tap:overLay.hide, more-options.hide" role tabindex>
+                    <a href="#${tabLinksItem.observerId}" role="link" aria-label="${tabLinksItem.tabTitle @context = 'html'}"
+                      target="${tabLinksItem.checkNewTab ? '_blank' : ''}" title="${tabLinksItem.tabTitle @context = 'html'}"
+                      class="slider-item-link">${tabLinksItem.tabText @ context='html'}</a>
+                  </span>
+                </div>
+              </sly>
+              <sly data-sly-test="${calculatorblock}"></sly>
+            </sly>
+
+            <sly data-sly-test="${properties.moreItems && tabLinksItemList.last}">
+              <div option="${tabLinksItemList.count}" class="a-sldIm more-items" id="${properties.moreId}-link"
+                data-observe="${properties.moreId @ context='text'}" data-target="${properties.moreId @ context='text'}"
+                on="tap:more-options.toggleVisibility, overLay.show" role="" tabindex="">
+                <span class="item a-meItm">
+                  <a role="link" aria-label="${properties.moreTitle @context = 'html'}" title="${properties.moreTitle @context = 'html'}"
+                    class="slider-item-link">${properties.moreText @ context='html'}</a>
+                </span>
+              </div>
+            </sly>
+
+          </sly>
+
+        </sly>
+      </sly>
+
+    </amp-base-carousel>
+  </amp-selector>
+
+  <span class="a-mlWp" style="display: flex;" hidden id="more-options" data-sly-test="${properties.moreItems}">
+    <ul class="a-mlkLt">
+      <sly data-sly-list.tabLinks="${resource.children}">
+        <sly data-sly-test="${tabLinks.name == 'moreLinksFieldset'}">
+          <sly data-sly-list.tabLinksItem="${tabLinks.children}">
+            <li class="a-mrIt ${tabLinksItem.checkActive ? ' item-active' : ''}"
+              data-observe="${tabLinksItem.observerId @ context='text'}" data-target="${tabLinksItem.observerId @ context='text'}"
+              on="tap:more-options.hide, more-section.show, overLay.hide, AMP.setState({moreLess: 'View Less'})"
+              tabindex="" role="">
+              <a href="#${tabLinksItem.observerId}" role="link" aria-label="${tabLinksItem.tabTitle @context = 'html'}"
+                target="${tabLinksItem.checkNewTab ? '_blank' : ''}" title="${tabLinksItem.tabTitle @context = 'html'}"
+                class="a-miLk">${tabLinksItem.tabText @ context='html'}</a>
+            </li>
+          </sly>
+        </sly>
+      </sly>
+    </ul>
+  </span>
+</div>

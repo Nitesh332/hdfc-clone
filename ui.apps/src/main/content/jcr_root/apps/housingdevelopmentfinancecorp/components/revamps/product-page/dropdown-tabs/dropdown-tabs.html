@@ -1,0 +1,36 @@
+  <style data-sly-test="${wcmmode.edit}">
+    .dropdown-tab-panels .cmp-tab__panel {
+      display: block;
+    }
+  </style>
+
+<div class="dropdown-tabs-wrap" data-sly-use.templates="core/wcm/components/commons/v1/templates.html">
+  <ul class="cmp-tabs__tablist">
+    <sly data-sly-list.item=${resource.children}>
+      <sly data-sly-test="${item.name == 'tabsFieldset'}">
+        <sly data-sly-list.listItem=${item.children}>
+          <li class="cmp-tabs__tab${listItem.isActive ? ' tab-active' : ''}" data-target="${listItem.tabId @ context='text'}">
+            <div class="variation-${properties.variationType}">
+              <p class="tab-title" data-sly-test="${listItem.tabTitle}" data-sly-attribute.href="${listItem.linkURL}" data-sly-element="${listItem.linkURL ? 'a': 'p'}">${listItem.tabTitle}</p>
+              <p class="tab-desc" data-sly-test="${listItem.tabDesc}">${listItem.tabDesc}</p>
+            </div>
+          </li>
+        </sly>
+      </sly>
+    </sly>
+  </ul>
+</div>
+
+<div class="dropdown-tab-panels">
+  <sly data-sly-list.itemPanel=${resource.children}>
+    <sly data-sly-test="${itemPanel.name == 'tabsFieldset'}">
+      <sly data-sly-list.listItem=${itemPanel.children}>
+        <div class="cmp-tab__panel${listItem.isActive ? ' panel-active' : ''}" id="${listItem.tabId}">
+          <sly data-sly-resource="${listItem.tabId @ resourceType='/apps/housingdevelopmentfinancecorp/components/container'}"></sly>
+        </div>
+      </sly>
+    </sly>
+  </sly>
+</div>
+
+<sly data-sly-call="${templates.placeholder @ isEmpty = !resource.children}"></sly>

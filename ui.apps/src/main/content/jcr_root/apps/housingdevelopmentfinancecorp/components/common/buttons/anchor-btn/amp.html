@@ -1,0 +1,22 @@
+<div class="a-ahBtW ${properties.btnLayout}">
+  <sly data-sly-list.item=${resource.children}>
+    <sly data-sly-test="${item.name == 'anchorFieldset'}">
+      <sly data-sly-list.anchor=${item.children}>
+
+        <a on="tap:more-section.toggleVisibility,stickyTab.toggle(index=4), AMP.setState({moreLess: !moreLess})"
+          href="${anchor.aLink}" id="${anchor.aId}" target="${anchor.checkNewTab ? '_blank' :'' }"
+          class="anchor-btn-link ${anchor.aClass}" [text]="moreLess ? 'View Less' : 'View More'"
+          data-sly-test="${anchor.aId =='more-content'}">View More</a>
+
+        <a href="#emi_calculator_copy_" id="${anchor.aId}" target="${anchor.checkNewTab ? '_blank' :'' }"
+          class="anchor-btn-link ${anchor.aClass}" title="${anchor.aTitle}"
+          data-sly-test="${anchor.aId == 'check-eligibility'}">${anchor.aTitle}</a>
+
+        <a href="${anchor.aLink}" id="${anchor.aId}" target="${anchor.checkNewTab ? '_blank' :'' }"
+          class="anchor-btn-link ${anchor.aClass}" title="${anchor.aTitle}"
+          data-sly-test="${anchor.aId !='more-content' && anchor.aId != 'check-eligibility'}">${anchor.aTitle}</a>
+
+      </sly>
+    </sly>
+  </sly>
+</div>

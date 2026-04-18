@@ -1,0 +1,18 @@
+<div class="container responsivegrid call-popup" id="callPopup">
+  <div id="container-62e2b8e325" class="cmp-container">
+    <button type="button" class="close-icon" id="btn-close" data-dismiss="modal">${properties.crossText}</button>
+    <div class="call-description-card">
+      <p class="call-text" data-sly-test="${properties.callTitle}">${properties.callTitle}</p>
+      <p class="call-description" data-sly-test="${properties.callDesc}">${properties.callDesc}</p>
+    </div>
+    <a href="${properties.callHref}" class="call-no">
+      <sly data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @ imagePath=properties.callImg}" />
+      <img class="lozad" data-src="${properties.callImg @ context='uri'}" width="${imageModel.imageWidth}" height="${imageModel.imageLength}" alt="${properties.callAlt}">
+      <p class="">${properties.contactNo}</p>
+    </a>
+    <div class="modal-footer hidden-lg hidden-md hidden-sm" data-sly-test="${properties.cancelTxt}">
+      <button type="button" class="btn-cancel" data-dismiss="modal" id="btn-close">${properties.cancelTxt}</button>
+      <a href="${properties.callHref}" class="header_phone_number">${properties.callTxt}</a>
+    </div>
+  </div>
+</div>

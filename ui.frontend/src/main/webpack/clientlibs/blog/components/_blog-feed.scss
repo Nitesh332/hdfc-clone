@@ -1,0 +1,50 @@
+.main-iframe-div {
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    height: 400px;
+    padding: 20px 0 30px;
+
+    @media screen and (max-width:768px) {
+      padding: 20px 0;
+    }
+  }
+  
+  .iframe-heading {
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-weight: 400;
+    @media screen and (max-width:768px) {
+      margin-bottom: 27px;
+      font-weight: 600;
+    }
+  }
+  
+  iframe {
+    border-radius: 12px;
+    margin: auto;
+    width: 500px;
+    height: 300px;
+  }
+  
+  @media screen and (max-width: 992px) {
+    iframe {
+      width: 370px;
+      height: 300px;
+    }
+  }
+  
+  @media screen and (max-width: 768px) {
+    iframe {
+      width: 400px;
+      height: 300px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+  
+    iframe {
+      width: 300px;
+      height: 300px;
+    }
+  }

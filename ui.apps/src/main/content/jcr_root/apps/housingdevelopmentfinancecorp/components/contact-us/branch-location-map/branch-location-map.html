@@ -1,0 +1,7 @@
+<sly  data-sly-use.branchModel="${'com.housingdevelopmentfinancecorp.core.models.CFModel'}" />
+<sly data-sly-test.branchObj="${branchModel.getModelData}" />
+<div id="current-branch-location" data-latitude="${branchObj.LONGITUDE}" data-longitude="${branchObj.LATITUDE}" style="display:none"></div>
+<sly data-sly-test.url="http://www.google.com/maps/place/${branchObj.LONGITUDE},${branchObj.LATITUDE}"></sly>
+<a target="_blank" rel="noopener" class="direction-cta" href="${newUrl ? newUrl : url}">Get Direction</a>
+
+         

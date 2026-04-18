@@ -1,0 +1,11 @@
+<sly
+  data-sly-use.imageModel="${'com.housingdevelopmentfinancecorp.core.models.ImageModelOptimized' @imagePath = properties.imagePath}">
+</sly>
+<div class="cmp-image-text">
+  <a href="${properties.refLink}" target="${properties.checkNewTab ? '_blank' :'' }" 
+    title="${properties.linkTitle ? properties.linkTitle : properties.imageText }">
+    <img class="${properties.noLazyLoad ? 'no-lazyload' : 'lozad'} cmp-image__image_text" width="${imageModel.imageWidth}" height="${imageModel.imageLength}"
+      data-src="${properties.imagePath @ context='uri'}"  data-sly-attribute.src="${properties.noLazyLoad ? properties.imagePath : ''}" alt="${properties.imageAltText}" />
+    <span>${properties.imageText @ context = 'html'}</span>
+  </a>
+</div>

@@ -1,0 +1,59 @@
+RewriteCond %{HTTP_HOST} !^(aem-uat.hdfc.com|housingdevelopment-stage.adobecqms.net|homeloans.hdfcuat.bank.in)
+RewriteRule ^(.*)$ $1 [R=403,L]
+
+RewriteCond %{HTTP:X-Forwarded-Host} !^$
+RewriteCond %{HTTP:X-Forwarded-Host} !^([a-zA-Z0-9-_]{1,20}\.){0,3}(aem-uat.hdfc.com|housingdevelopment-stage.adobecqms.net|homeloans.hdfcuat.bank.in)$
+RewriteRule ^(.*)$ / [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^aem-uat\.hdfc\.com$ [NC]
+RewriteRule ^/?(.*)$ https://homeloans.hdfcuat.bank.in/$1 [R=301,L]
+
+RewriteRule ^/amp$ /content/housingdevelopmentfinancecorp/in/en.amp.html [PT,L]
+RewriteRule ^/(.*)/amp$ /content/housingdevelopmentfinancecorp/in/en/$1.amp.html [PT,L]
+
+###Rule for sitemap###
+
+RewriteRule ^/content/housingdevelopmentfinancecorp/in/en/index-sitemap.html$ /sitemap [R=301,L]
+RewriteRule ^/index-sitemap$ /sitemap [R=301,L]
+
+RewriteCond %{HTTP_HOST} !^housingdevelopment-stage.adobecqms.net
+RewriteRule ^/english-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/english-sitemap.xml [PT,L]
+RewriteRule ^/hindi-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/hindi-sitemap.xml [PT,L]
+RewriteRule ^/marathi-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/marathi-sitemap.xml [PT,L]
+RewriteRule ^/telugu-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/telugu-sitemap.xml [PT,L]
+RewriteRule ^/tamil-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/tamil-sitemap.xml [PT,L]
+RewriteRule ^/kannada-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/kannada-sitemap.xml [PT,L]
+RewriteRule ^/malayalam-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/malayalam-sitemap.xml [PT,L]
+RewriteRule ^/index-sitemap.xml$ /content/housingdevelopmentfinancecorp/in/en/index-sitemap.xml [PT,L]
+
+RewriteRule ^/$ /content/housingdevelopmentfinancecorp/in/en.html [PT,L]
+RewriteRule ^/content/housingdevelopmentfinancecorp/in/en$ / [R=301,L]
+
+RewriteRule ^/favicon.ico$ /content/dam/housingdevelopmentfinancecorp/favicon.ico [PT,L]
+RewriteRule ^/content/dam/housingdevelopmentfinancecorp/favicon.ico$ /favicon.ico [R=301,L]
+
+RewriteRule ^(.*)/$ $1 [R=301,L]
+
+ErrorDocument 404 /content/housingdevelopmentfinancecorp/in/en/page-not-found.html
+
+RewriteRule ^/service-worker.js$ /content/housingdevelopmentfinancecorp/sw-ltd/service-worker.js [PT,L]
+RewriteRule ^/ads.txt$ /content/housingdevelopmentfinancecorp/in/ads.txt [PT,L]
+RewriteRule ^/manifest.json$ /content/housingdevelopmentfinancecorp/in/en/manifest.json [PT,L]
+
+###Extension less Redirection ###
+
+    RewriteRule ^/calculator/(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+    RewriteRule ^/calculators$ https://%{HTTP_HOST}/calculators/home-loan-emi-calculator [R=301,L]
+    RewriteCond %{REQUEST_URI} !^/content/experience-fragments/
+    RewriteRule ^/(.*).html$ /$1 [R=301,L]
+    RewriteCond %{REQUEST_URI} !^.*\.(js|tff|woff|css|jpg|gif|svg|png|jpeg|pdf|ico|mp4)
+    RewriteRule ^/content/housingdevelopmentfinancecorp/in/en/(.*)$ /$1 [R=301,L]
+    RewriteCond %{REQUEST_URI} !^/(apps|content|etc|libs|system|tmp|var|services|images)
+    RewriteCond %{REQUEST_URI} !^.*\.(js|tff|woff|css|jpg|gif|svg|png|jpeg|pdf|ico|xml)
+    RewriteCond %{REQUEST_URI} !^/robots.txt
+    RewriteRule ^/(.*)$ /content/housingdevelopmentfinancecorp/in/en/$1.html [PT,L]
+
+
+##rule for robots.txt##
+
+RewriteRule ^/robots.txt$ /content/housingdevelopmentfinancecorp/in/robots.txt [PT,L]

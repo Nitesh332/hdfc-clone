@@ -1,0 +1,146 @@
+  <div class="filters-wrap" data-sly-test="${properties.filters}">
+      <div class="investor-slider" data-sly-test="${properties.filterOption == 'slider'}">
+        <div class="investor-tabs-wrap" data-filter-id="${properties.filterId @ context='text'}">
+          <div class="dropdown-active-item"></div>
+          <ul class="investor-tab-list ${properties.lineStyle}">
+          </ul>
+        </div>
+      </div>
+
+      <div class="pdf-filters single-filter" data-filter-id="filter-${properties.filterId @ context='text'}" data-sly-test="${properties.filterOption == 'single-dd'}">
+        <div class="pdf-filter-wrap dropdown-filter">
+          <select class="pdf-single-filter" id="filter-${properties.filterId}">
+          </select>
+        </div>
+      </div>
+
+      <div class="pdf-filters multi-filter" data-filter-id="${properties.filterId @ context='text'}" data-sly-test="${properties.filterOption == 'multi-dd'}">
+        <div class="pdf-filter-wrap dropdown-filter">
+          <select class="pdf-multi-filter" id="years-${properties.filterId}">
+          </select>
+        </div>
+        <div class="pdf-filter-wrap dropdown-filter">
+          <select class="pdf-multi-filter" id="months-${properties.filterId}">
+          </select>
+        </div>
+      </div>
+  </div>
+
+  <div class="pdf-data-wrap files-list" data-sly-test="${properties.renderLayout == 'pdfList'}">
+    <div data-render-id="render-${properties.renderId @ context='text'}" data-pdf-path="${properties.dataPath @ context='text'}"
+      class="text${properties.filters ? '' : ' unfiltered-pdfs'} pdf-list${properties.gridLayout ? ' grid-list' : ''}">
+      <div class="cmp-text">
+        <ul class="files-list-ul">
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="container responsivegrid annual-reports-flex" data-sly-test="${properties.renderLayout == 'annual'}">
+    <div data-render-id="${properties.renderId @ context='text'}" data-pdf-path="${properties.dataPath @ context='text'}" class="cmp-container">
+      <div id="annual-reports" class="container responsivegrid">
+        <div class="cmp-container">
+          <div class="container responsivegrid annual-report-item">
+            <div class="cmp-container" style="background-color:#00334e;">
+
+              <div class="title">
+                <div class="cmp-title">
+                  <h2 class="cmp-title__text">Annual Report FY 2021-2022</h2>
+                </div>
+              </div>
+
+              <div class="anchor-btn">
+                <div class="anchor-btn-wrap anchor-btn-row">
+                  <a href="#" class="anchor-btn-link white-border-arrow-btn" title="Download">Digital
+                    Annual Report</a> <a href="#" class="anchor-btn-link download-btn" title="Download">Download</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container responsivegrid annual-report-lists">
+        <div class="cmp-container">
+          <div id="other-reports">
+            <div class="title annual-report-title">
+              <div class="cmp-title">
+                <h2 class="cmp-title__text">${properties.otherReportTitle}</h2>
+              </div>
+            </div>
+            <div class="container responsivegrid annual-report-slider">
+              <div class="cmp-container">
+                <div class="text pdf-list">
+                  <div class="cmp-text">
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="subsidiaries-reports">
+            <div class="title annual-report-title">
+              <div class="cmp-title">
+                <h2 class="cmp-title__text">${properties.subsidiariesAR}</h2>
+              </div>
+            </div>
+            <div class="container responsivegrid annual-report-slider">
+              <div class="cmp-container">
+                <div class="text pdf-list">
+                  <div class="cmp-text">
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container responsivegrid annual-reports-flex" data-sly-test="${properties.renderLayout == 'pressReport'}">
+    <div data-render-id="${properties.renderId @ context='text'}" data-pdf-path="${properties.dataPath @ context='text'}" class="cmp-container">
+      <div id="press-reports" class="container responsivegrid">
+        <div class="cmp-container">
+          <div class="container responsivegrid annual-report-item">
+            <div class="cmp-container" style="background-color:#00334e;">
+
+              <div class="title">
+                <div class="cmp-title">
+                  <h2 class="cmp-title__text">Annual Report FY 2021-2022</h2>
+                </div>
+              </div>
+
+              <div class="anchor-btn">
+                <div class="anchor-btn-wrap anchor-btn-row">
+                  <a href="#" class="anchor-btn-link white-border-arrow-btn" title="Download">Download</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container responsivegrid annual-report-lists">
+        <div class="cmp-container">
+          <div id="news-reports">
+            <div class="title annual-report-title">
+              <div class="cmp-title">
+                <h2 class="cmp-title__text">${properties.newsPressCorner}</h2>
+              </div>
+            </div>
+            <div class="container responsivegrid annual-report-slider">
+              <div class="cmp-container">
+                <div class="text pdf-list">
+                  <div class="cmp-text">
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>

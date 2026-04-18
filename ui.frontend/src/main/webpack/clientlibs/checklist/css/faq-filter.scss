@@ -1,0 +1,373 @@
+.container.responsivegrid.boxContainer .title.faq-title,
+.title.faq-title {
+    text-align: center;
+    margin: 38px auto 10px;
+
+    .cmp-title__text {
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 54px;
+        color: #000;
+        margin-bottom: 42px;
+
+        @media only screen and (max-width: 992px) {
+            font-size: 24px;
+            line-height: 32px;
+            margin: 54px 0 40px;
+            padding: 0 32px;
+        }
+    }
+
+    @media only screen and (max-width: 992px) {
+        margin: 25px auto 5px;
+    }
+}
+
+.title.faq-title+.text {
+    margin-bottom: 30px;
+
+    p {
+        font-size: 16px;
+        margin-bottom: 10px;
+
+        @media screen and (max-width: 768px) {
+            font-size: 15px;
+        }
+    }
+
+    .accordion-disclaimer {
+        font-size: 12px;
+    }
+
+    ul {
+        list-style: disc;
+        padding-left: 20px;
+        font-size: 15px;
+        margin-top: 20px;
+        line-height: 20px;
+
+        @media screen and (max-width: 768px) {
+            font-size: 14px;
+        }
+
+        li {
+            padding-bottom: 5px;
+
+            &::marker {
+                color: #004C8F;
+            }
+
+            i {
+                font-style: normal;
+                font-size: 12px;
+                font-weight: 300;
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+#faqs-background,
+#interest-rates-background {
+    background: url(/content/dam/housingdevelopmentfinancecorp/checklist-page/faqs/faqs-background.jpg);
+    background-position: 0 0;
+    background-size: auto;
+    background-repeat: no-repeat;
+    padding-top: 10px;
+
+    @media only screen and (max-width: 768px) {
+        padding-top: 10px;
+        padding-bottom: 1px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    #interest-rates-background {
+        background-position: bottom 52% left 196%;
+    }
+}
+
+.filter-menu {
+    background-color: #eaeaea;
+
+    .cmp-container {
+        position: relative;
+
+        .calc-page-tabs-wrap {
+            background: #eaeaea;
+        }
+
+        @media only screen and (max-width: 992px) {
+            .anchor-btn {
+                width: fit-content;
+            }
+
+            .anchor-btn:last-child {
+                display: none;
+            }
+        }
+    }
+}
+
+.container.responsivegrid.boxContainer.calculator-card-container {
+    margin: 40px auto 38px;
+
+    @media only screen and (max-width: 992px) {
+        margin: 10px auto 20px
+    }
+}
+
+.anchor-btn-row {
+    justify-content: center;
+}
+
+.container.responsivegrid.table-title-center .cmp-container {
+    .tableDisclaimer {
+        width: auto;
+        text-align: left;
+        font-size: 15px;
+        margin-bottom: 0;
+
+        @media only screen and (max-width: 768px) {
+            font-size: 14px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            p {
+                text-align: justify;
+            }
+        }
+
+
+        a {
+            font-weight: 300;
+            text-decoration: underline;
+            border-bottom: none;
+        }
+    }
+
+    .action.get-custom-quote {
+        display: none;
+    }
+
+}
+
+.white-wrapper {
+    display: block;
+    position: absolute;
+    top: 53px;
+    left: 0;
+    z-index: 55;
+    width: 100%;
+    padding: 60px 75px 0px;
+    background-color: #f5f5f5;
+    border-bottom: 4px solid #004C8F;
+
+    @media only screen and (max-width: 992px) {
+        top: 46px;
+        padding: 45px 38px 0;
+    }
+
+    @media only screen and (max-width: 768px) {
+        top: 55px;
+        padding: 45px 15px 0;
+    }
+
+    .filter-text {
+        h3 {
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 24px;
+            color: #000;
+            margin: 0 0 40px;
+
+            @media only screen and (max-width: 768px) {
+                font-size: 21px;
+                margin: 0 0 30px;
+            }
+        }
+    }
+
+    .loanRequirements {
+        display: flex;
+        gap: 30px;
+
+        @media only screen and (max-width: 768px) {
+            flex-direction: column;
+            gap: 20px;
+        }
+    }
+
+    .labelFilter p {
+        font-size: 20px;
+        font-weight: 600;
+        color: #000;
+        line-height: 1.1;
+    }
+
+    .residentNriTab,
+    .salariedSelfEmployed {
+
+        @media only screen and (max-width: 992px) {
+            border-bottom: 1px solid #ccc;
+            margin: 0 0 50px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            margin-bottom: 0;
+        }
+
+
+        .tabsForFilter {
+            display: flex;
+            margin: 15px 0 30px;
+
+            @media only screen and (max-width: 992px) {
+                padding: 0 30px 30px 0;
+                margin: 15px 0 0;
+            }
+
+            a {
+                background-color: #ebebeb;
+                color: #000;
+                font-weight: 500;
+                opacity: .7;
+                border: 0;
+                font-size: 16px;
+                min-width: 190px;
+                text-align: center;
+                letter-spacing: 0.5px;
+                padding: 8px 16px;
+
+                @media only screen and (max-width: 992px) {
+                    width: 100%;
+                }
+
+                @media only screen and (max-width: 768px) {
+                    width: unset;
+                    min-width: 150px;
+                    padding: 5px 16px;
+                }
+
+                @media only screen and (max-width: 420px) {
+                    font-size: 14px;
+                    padding: 7px 16px;
+                }
+
+                &:first-child {
+                    border-radius: 5px 0 0 5px;
+                }
+
+                &:last-child {
+                    border-radius: 0 5px 5px 0;
+                }
+
+                &.active {
+                    background-color: #004C8F;
+                    color: #fff;
+                    opacity: 1;
+                }
+            }
+        }
+    }
+
+    .salariedSelfEmployed {
+
+        .tabsForFilter {
+
+            a {
+                min-width: 152px;
+            }
+        }
+    }
+
+    .filterButton {
+        width: fit-content;
+        margin: 37px auto;
+
+        @media screen and (max-width: 768px) {
+            margin: 35px auto;
+        }
+    }
+
+    .white-arrow-btn {
+        display: inline-block;
+        font-size: 15px;
+        text-decoration: none;
+        color: #004C8F;
+        padding: 8px 24px;
+        border-radius: 6px;
+        background: transparent;
+        transition: all 0.5s linear;
+        border: 1px solid #004C8F;
+        font-weight: 600;
+        cursor: pointer;
+
+        @media screen and (max-width: 768px) {
+            padding: 6px 12px;
+            font-size: 14px;
+        }
+
+        &::after {
+            content: "\f061";
+            display: inline-block;
+            text-rendering: auto;
+            margin-left: 10px;
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            font-size: 15px;
+            -webkit-font-smoothing: antialiased;
+
+            @media only screen and (max-width: 768px) {
+                margin-left: 13px;
+            }
+        }
+
+        &:hover {
+            color: #fff;
+            background-color: #004C8F;
+        }
+    }
+}
+
+.nested-accordion {
+    display: flow-root;
+}
+
+.product-accordion .cmp-accordion .cmp-accordion__panel>.container>.cmp-container p {
+    text-align: justify;
+}
+
+.container.responsivegrid.table-title-center .cmp-container .add-orange-box .cmp-text {
+    margin: 0 auto 15px;
+
+    @media screen and (max-width: 768px) {
+        margin: 0 auto 15px;
+    }
+}
+
+.html-frag .accordion.product-accordion>.cmp-accordion .cmp-accordion__panel>.container>.cmp-container {
+    width: 100%;
+}
+
+.container.responsivegrid.table-title-center.prepayment-table .cmp-container .generic-rates-table .table-rte table tbody tr td:first-child {
+    max-width: unset;
+}
+
+.container.responsivegrid.table-title-center .cmp-container .tableDisclaimer {
+    margin-bottom: 20px;
+}
+
+.container.responsivegrid.table-title-center .cmp-container .generic-rates-table .table-rte table thead th {
+    font-size: 18px;
+
+    @media screen and (max-width: 768px) {
+        font-size: 17px;
+    }
+}
+
+.accordion.product-accordion {
+    @media screen and (max-width: 768px) {
+        margin-top: 16px;
+    }
+}

@@ -1,0 +1,74 @@
+.container.responsivegrid.stock-info-card {
+  height: 100%;
+  width: 66.6%;
+  padding: 0px;
+
+  @media screen and (max-width: 992px) {
+    width: 100%;
+  }
+  
+  & > .cmp-container {
+    padding: 45px 60px;
+    background-position: right top;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    @media screen and (max-width: 992px) {
+      padding: 40px 30px;
+    }
+
+    .title {
+      text-align: center;
+
+      .cmp-title {
+        font-size: 32px;
+
+        .cmp-title__text {
+          color: #fff;
+          line-height: 1.5;
+        }
+      }
+    }
+
+    .anchor-btn {
+      margin: 30px 0 15px;
+
+      .anchor-btn-wrap {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+        gap: 30px;
+
+        @media screen and (max-width: 768px) {
+          gap: 10px;
+        }
+
+        .white-border-arrow-btn {
+          min-width: 140px;
+          text-align: center;
+          font-size: 18px;
+          font-weight: 600;
+
+          @media screen and (max-width: 768px) {
+            font-size: 16px;
+          }
+
+          &::after {
+            font-size: 18px;
+            margin-left: 23px;
+
+            @media screen and (max-width: 768px) {
+              font-size: 16px;
+            }
+          }
+
+          &:hover {
+            color: #004C8F;
+            background-color: #fff;
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
+}

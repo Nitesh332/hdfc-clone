@@ -1,0 +1,72 @@
+<div class="calculator-div">
+  <div class="calculator-range-inputs-div">
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="mb-loan-amt-range" class="calculator-inp-label">${properties.loanAmountLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="mb-loan-amt-inp" value="${properties.loanAmountValue}"
+            maxlength="12" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="mb-loan-amt-range" min="${properties.minHiddenLoanValue}"
+        max="${properties.maxHiddenLoanValue}" step="1" value="${properties.loanAmountValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minLoanSliderAmt}</span>
+        <span class="max-inp-amt">${properties.maxLoanSliderAmt}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="mb-tenure-range" class="calculator-inp-label">${properties.tenureLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="mb-tenure-inp" value="${properties.tenureValue}"
+            maxlength="2" />
+        </div>
+      </span>
+      <input type="range" class="range-input" id="mb-tenure-range" min="${properties.minHiddenTenureValue}"
+        max="${properties.maxHiddenTenureValue}" step="1" value="${properties.tenureValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minTenureSliderAmt}</span>
+        <span class="max-inp-amt">${properties.maxTenureSliderAmt}</span>
+      </div>
+    </div>
+
+    <div class="calculator-inp-wrap">
+      <span>
+        <label for="mb-rate-range" class="calculator-inp-label">${properties.roiLabel}</label>
+        <div class="num-inp-wrap">
+          <input type="text" class="calculator-num-inp" id="mb-rate-inp" value="${properties.roiValue}" maxlength="6" />
+          <span class="rate-unit">${properties.roiUnit}</span>
+        </div>
+      </span>
+      <input type="range" class="range-input" id="mb-rate-range" min="${properties.minHiddenRoiValue}" max="${properties.maxHiddenRoiValue}"
+        step="0.01" value="${properties.roiValue}" />
+      <div class="min-max-wrap">
+        <span class="min-inp-amt">${properties.minRoiSliderAmt}</span>
+        <span class="max-inp-amt">${properties.maxRoiSliderAmt}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="emi-result-div">
+    <div class="emi calculator-result-chart-div">
+      <div class="emi calculator-result-div">
+        <div class="emi result-wrap">
+          <label class="emi result-label">${properties.monthlyEmiLabel}
+          </label>
+          <span>
+            <div class="emi result-output" id="mb-monthly-emi">
+              <span>₹</span>198341
+            </div>
+          </span>
+        </div>
+      </div>
+    </div>
+    <div class="result-redirections">
+      <a href="${properties.applyOnlineUrl}" class="calc-apply-online s2"
+        title="${properties.applyOnline}"
+        target="${properties.checkNewTabApply ? '_blank' :'' }" data-sly-test="${properties.applyOnline}">${properties.applyOnline}</a>
+    </div>
+  </div>
+</div>

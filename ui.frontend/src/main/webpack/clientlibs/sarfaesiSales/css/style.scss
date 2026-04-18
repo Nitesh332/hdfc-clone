@@ -1,0 +1,371 @@
+.breadcrumb{
+    position: unset;
+}
+.sarfaesiSales{
+    max-width: 1077px;
+    margin: 0 auto;
+    padding-top: 20px;
+    @media only screen and (max-width: 992px) {
+        padding-top:40px;
+    }
+
+    h1.page-header {
+        border-bottom: none;
+        text-align: center;
+        color: #000000;
+        font-size: 40px;
+        line-height: 54px;
+        max-width: 100%;
+        font-weight: 700;
+        
+        @media only screen and (max-width: 992px) {
+            font-size:35px;
+        }
+    }
+    .view-filters{
+        margin-bottom: 15px;
+
+        form{
+            margin: 24px auto 48px;
+            min-width: 800px;
+            width: 88%;
+            text-align: center;
+
+            @media only screen and (max-width: 992px) {
+                width:100%;
+                min-width: auto;
+                margin: 16px auto 40px;
+            }
+
+            .form-inline{
+                display: flex;
+                justify-content: center;
+
+                @media only screen and (max-width: 992px) {
+                    flex-wrap:wrap;
+                    justify-content: center;
+                }
+                @media screen and (max-width:768px) {
+                    align-items: unset;
+                }
+            }
+            .form-group{
+                margin-right: 15px;
+                display: flex;
+                align-items:center;
+
+                @media only screen and (max-width: 992px) {
+                    margin-bottom:22px;
+                }
+
+                label{
+                    width: auto;
+                    font-size: 21px;
+                    font-weight: 700;
+                    display: inline-block;
+                    padding: 0;
+                    margin: 0px 10px 0 0;
+                    vertical-align: middle;
+                    line-height: 16px;
+                    color: #333333;
+
+                    @media only screen and (max-width: 992px) {
+                        font-size:15px;
+                    }
+                }
+                .select-wrapper{
+                    width: 218px;
+                    background-color: #fff;
+                    border-radius: 3.5px;
+                    float: none;
+                    margin-bottom: 0;
+                    margin-right: 10px;
+                    padding: 0;
+                    height:34px;
+                    display: inline-flex;
+
+                    select{
+                        border-radius: 0;
+                        font-weight:600;
+                        padding:7px 12px;
+                        font-size: 16px;
+                        line-height: 18px;
+                        color: #333333;
+                        border: 1px solid #dbdbdb;
+
+                        @media only screen and (max-width: 992px) {
+                            font-size: 16px;
+                        }
+
+                        option:checked {
+                            font-weight:400; 
+                        }
+
+                        &:focus{
+                            outline:0;
+                            box-shadow: none;
+                        }
+                    }
+                   
+                }
+                
+            }
+            .form-submit{
+                margin: 0;
+                color: #fff;
+                font-size: 16px;
+                line-height: 24px;
+                display: inline-block;
+                padding: 4px 30px;
+                border-radius: 4px;
+                border: 1px solid #004C8F;
+                background-color: #004C8F;
+                letter-spacing: normal;
+                position: relative;
+                text-align: center;
+                min-width: auto;
+                font-weight: 700;
+                transition: all 0.5s linear 0.1s;
+
+                @media screen and (max-width:992px) {
+                    font-size: 16px;
+                    line-height: 20px;
+                    padding: 10px 39px;
+                }
+
+                &:hover{
+                    background:#fff;
+                    color:#004C8F;
+
+                }
+            }
+        }
+    }
+    .table-responsive {
+        min-height: 0.01%;
+        @media screen and (max-width:992px){
+            overflow-x: auto;
+        }
+        .table{
+          border: 1px solid rgba(151,151,151,0.3);
+            thead{
+                tr{
+                    th:first-child {
+                        width: 100px;
+                        @media only screen and (max-width: 992px) {
+                          padding: 17px 11px 17px 18px;
+                          width: 74px;
+                        }
+                      }
+                      th:nth-child(2) {
+                        width:170px;
+                        @media only screen and (max-width: 992px) {
+                          padding: 17px 18px 17px 25px;
+                            width: 141px;
+                        }
+                      }
+                      th:nth-child(3) {
+                        width:807px;
+                        @media only screen and (max-width: 992px) {
+                          padding: 17px 18px 17px 25px;
+                            width: unset;
+                        }
+                      }
+                }
+            }
+            @media only screen and (max-width: 992px) {
+                min-width: 500px;
+            }
+        }
+        table tr th{
+            background-color: #003D72;
+            color: #fff;
+            padding: 17px 25px;
+            font-size: 16px;
+            line-height: 18px;
+            font-weight: 600;
+            
+            @media only screen and (max-width: 992px) {
+              font-size: 14px;
+              padding:17px 11px;
+            }
+        }
+        table tr td{
+            padding: 17px 25px;
+            text-align: left;
+            vertical-align: middle;
+            border: 1px solid rgba(151,151,151,0.3);
+            line-height: 18px;
+            font-size: 16px;
+            color: #333333;
+            font-weight: 600;
+
+            a{
+                color: #333333;
+                font-size:16px;
+            }
+
+            @media only screen and (max-width: 992px) {
+              font-size: 14px;
+              line-height: 18px;
+            }
+        }
+        table tr td.views-field-counter{
+            font-size: 16px;
+            font-weight: 600;
+            min-width: 80px;
+
+            @media only screen and (max-width: 992px) {
+              font-size: 14px;
+              min-width: unset;
+            }
+        }
+        table tr td.view-field-sarfaesi-offices-table-column{
+            font-size: 16px;
+            font-weight: 500;
+            min-width: 80px;
+
+            @media only screen and (max-width: 992px) {
+              font-size: 14px;
+              min-width: unset;
+            }
+        }
+        .table tbody tr{
+            background-color: #fff;
+            text-transform: uppercase;
+        }
+
+        .table a{
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+#pagination-container ul{
+    display: inline-block;
+    padding-left: 0;
+    margin: 35px auto 0;
+    text-align: center;
+    border-radius: 4px;
+    @media screen and (max-width:768px) {
+        margin: 22px auto 0;
+    }
+
+    li{        
+        display: inline-block;
+        margin-bottom:15px;
+
+        @media screen and (max-width:768px) {
+            margin-bottom: 0;
+        }
+
+        a{
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 3px 8px;
+            text-align: center;
+            text-transform: uppercase;
+            vertical-align: top;
+            color: #666666;
+
+            @media only screen and (max-width: 992px) {
+                font-size:14px;
+            }
+            @media screen and (max-width:382px) {
+                font-size: 12px;
+            }
+        }        
+
+        .active{
+            background-color: #004C8F;
+            border-radius: 3px;
+            color: #f2f2f2;
+            font-weight: 700;
+            padding: 3px 8px;
+            font-size: 16px;
+        }
+
+        .next, .prev{
+            background: #004C8F;
+            border: 1px solid #004C8F;
+            font-size: 16px;
+            border-radius: 25px;
+            color: #f2f2f2;
+            font-weight: 600;
+            letter-spacing: 1px;
+            padding: 5px 17px;
+            line-height: 18px;
+            transition: all .5s linear 0.1s;
+            min-width: auto;
+            margin: 0 0 5px 0px;
+            text-transform: uppercase;
+
+            &:hover{
+                background: #fff;
+                color: #004C8F;
+            }
+
+            @media only screen and (max-width:992px){
+                padding: 5px 18px;
+                font-size:14px;
+            }
+            @media screen and (max-width:382px) {
+                font-size: 12px;
+            }
+        }       
+       
+    }
+}
+
+@media screen and (max-width:992px) {
+    #pagination-container ul li .next{
+        margin-left: 1px;
+    } 
+}
+
+@media screen and (max-width:358px) {
+    #pagination-container ul li .next{
+        margin-left: 0px;
+    } 
+}
+
+#pagination-container ul li.disabled .prev {
+    margin-right: 14px;
+    @media screen and (max-width:382px) {
+        margin-right: 6px;
+    }
+}
+
+.simple-pagination{
+    text-align:center;
+}
+
+.light-theme a, .light-theme span{
+    background:transparent;
+    border:none;
+    box-shadow:none;
+    font-weight:600;
+    font-size:14px;
+}
+
+.light-theme .current{
+    background-color: #004C8F;
+    border-radius: 3px;
+    color: #f2f2f2;
+    font-weight: 600;
+    padding: 2px 8px;
+    line-height:24px; 
+    font-size: 16px;
+
+    @media only screen and (max-width:992px){
+        font-size:14px;
+        padding: 2px 11px;
+    }
+    @media screen and (max-width:382px) {
+        font-size: 12px;
+    }   
+}
+

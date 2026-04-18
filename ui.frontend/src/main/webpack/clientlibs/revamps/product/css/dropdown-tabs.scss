@@ -1,0 +1,195 @@
+.dropdown-tabs {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown-tabs-wrap {
+
+  .cmp-tabs__tablist {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    border: 1px solid #E3E3E3;
+    padding: 0;
+
+    @media screen and (max-width: 768px) {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .cmp-tabs__tab {
+      border: none;
+      min-height: 78px;
+      padding: 0;
+      width: 25%;
+      cursor: pointer;
+      border-right: 1px solid #E3E3E3;
+
+      @media screen and (max-width: 768px) {
+        background-color: #004C8F;
+        border: 0;
+        color: #fff;
+        opacity: 0.8;
+        text-align: left;
+        width: 100%;
+        z-index: 0;
+        min-height: unset;
+      }
+
+      &.tab-active {
+        background-color: #004C8F;
+        border: none;
+        color: #fff;
+        opacity: 1;
+        position: relative;
+
+        @media screen and (max-width: 768px) {
+
+          &::after {
+            border-bottom: 2px solid #fff;
+            border-left: 2px solid #fff;
+            content: "";
+            margin: 0;
+            padding: 0;
+            position: absolute;
+            right: 20px;
+            top: 18px;
+            transform: rotate(-45deg);
+            height: 14px;
+            width: 14px;
+          }
+        }
+
+        .variation-normal {
+          
+          .tab-title {
+            color: #fff;
+          }
+
+          @media screen and (min-width: 768px) {
+
+            &::after {
+              content: "";
+              background-color: #fff;
+              bottom: -11px;
+              display: inline-block;
+              height: 20px;
+              left: 0;
+              margin: auto;
+              position: absolute;
+              right: 0;
+              transform: rotate(45deg);
+              width: 20px;
+              z-index: 9;  
+            } 
+          }
+        }
+
+        .variation-with-desc {
+
+          .tab-title {
+            color: #F0F6FB;
+            font-size: 9px;
+            font-weight: 400;
+            margin-bottom: 2px;
+            max-width: initial;
+            opacity: .5;
+            text-align: left;
+  
+            @media screen and (max-width: 768px) {
+              font-size: 18px;
+              margin-bottom: 0px;
+              max-width: initial;
+              opacity: 1;
+              text-align: left;
+            }
+          }
+  
+          .tab-desc {
+            display: block;
+            line-height: 22px;
+            font-weight: 400;
+            color: #fff;
+            font-size: 15px;
+  
+            @media screen and (max-width: 768px) {
+              display: none;
+            }
+          }
+        }
+      }
+      
+      div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100%;
+        padding: 18px 25px;
+        position: relative;
+
+        @media screen and (max-width: 768px) {
+          padding: 18px 35px 18px 25px;
+        }
+
+        // &.variation-normal {
+        //   padding: 34px 25px;
+
+        //   @media screen and (max-width: 768px) {
+        //     padding: 18px 35px 18px 25px;
+        //   }
+        // }
+
+        .tab-title {
+          color: #000000;
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 22px;
+          text-align: center;
+          letter-spacing: normal;
+          text-transform: uppercase;
+  
+          @media screen and (max-width: 768px) {
+            color: #fff;
+            font-size: 18px;
+            line-height: 24px;
+            font-weight: normal;
+            margin: 0;
+            opacity: 1;
+            text-transform: capitalize;
+            text-align: left;
+          }
+        }
+         
+        .tab-desc {
+          display: none;
+        }
+      }
+
+      &:last-child {
+        border-right: 0;
+      }
+    }
+  }
+}
+
+.dropdown-tab-panels {
+
+  @media screen and (min-width: 768px) {
+    border: 1px solid #E3E3E3;
+  }
+
+  .cmp-tab__panel {
+    padding: 40px 75px 55px 75px;
+    background: #fff;
+    
+    @media screen and (max-width: 768px) {
+      padding: 40px 0px 0px 0px;
+      background: transparent;
+
+      .result-div {
+        align-items: center;
+      }
+    }
+  }
+}
